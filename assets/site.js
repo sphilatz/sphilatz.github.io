@@ -1,4 +1,4 @@
-(()=>{let mode;try{mode=localStorage.getItem('sphilatz-theme')}catch(e){}if(!mode)mode=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';function theme(m){document.documentElement.dataset.theme=m;document.querySelectorAll('[data-theme-toggle]').forEach(b=>{b.textContent=m==='dark'?'☀ 라이트':'◐ 다크';b.setAttribute('aria-pressed',String(m==='dark'))});try{localStorage.setItem('sphilatz-theme',m)}catch(e){}}theme(mode);document.querySelectorAll('[data-theme-toggle]').forEach(b=>b.addEventListener('click',()=>theme(document.documentElement.dataset.theme==='dark'?'light':'dark')));const q=document.querySelector('#album-search'),sort=document.querySelector('#album-sort'),list=document.querySelector('#album-list');if(q&&sort&&list){const cards=[...list.children];function apply(){const term=q.value.trim().toLowerCase();cards.sort((a,b)=>sort.value==='old'?+a.dataset.n-+b.dataset.n:+b.dataset.n-+a.dataset.n);let count=0;cards.forEach(c=>{c.hidden=!c.dataset.search.toLowerCase().includes(term);if(!c.hidden)count++;list.append(c)});document.querySelector('#result-count').textContent=count+' / '+cards.length+' albums';}q.addEventListener('input',apply);sort.addEventListener('change',apply);apply()}document.querySelectorAll('img[data-cover]').forEach(img=>{const show=()=>{if(img.naturalWidth>0)img.hidden=false};img.addEventListener('load',show);img.addEventListener('error',()=>img.hidden=true);if(img.complete)show()});})();
+(()=>{let mode;try{mode=localStorage.getItem('sphilatz-theme')}catch(e){}if(!mode)mode=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';function theme(m){document.documentElement.dataset.theme=m;document.querySelectorAll('[data-theme-toggle]').forEach(b=>{b.textContent=m==='dark'?'☀ 라이트':'◐ 다크';b.setAttribute('aria-pressed',String(m==='dark'))});try{localStorage.setItem('sphilatz-theme',m)}catch(e){}}theme(mode);document.querySelectorAll('[data-theme-toggle]').forEach(b=>b.addEventListener('click',()=>theme(document.documentElement.dataset.theme==='dark'?'light':'dark')));const q=document.querySelector('#album-search'),sort=document.querySelector('#album-sort'),list=document.querySelector('#album-list');if(q&&sort&&list){const cards=[...list.children];function apply(){const term=q.value.trim().toLowerCase();cards.sort((a,b)=>sort.value==='old'?+a.dataset.n-+b.dataset.n:+b.dataset.n-+a.dataset.n);let count=0;cards.forEach(c=>{c.hidden=!c.dataset.search.toLowerCase().includes(term);if(!c.hidden)count++;list.append(c)});document.querySelector('#result-count').textContent=count+' / '+cards.length+' albums';}q.addEventListener('input',apply);sort.addEventListener('change',apply);apply()}})();
 
 /* SPHILATZ navigation v4 — keep original page content unchanged. */
 (()=>{
@@ -32,7 +32,7 @@
     '05':{year:'2024',name:'空の飛び方',image:'https://spitz-web.com/wp/wp-content/uploads/spz_soratobi_Hcase_cover.jpg',source:'https://spitz-web.com/news/7498/'},
     '06':{year:'2025',name:'ハチミツ',image:'https://spitz-web.com/wp/wp-content/uploads/spz_hachimitsu_CD_cover_A.jpg',source:'https://spitz-web.com/discography/album-19/'}
   };
-  const n=hero.querySelector('.eyebrow')?.textContent.match(/ORIGINAL ALBUM\s+(\d+)/i)?.[1];
+  const n=hero.querySelector('.eyebrow')?.textContent.match(/(?:ORIGINAL|STUDIO) ALBUM\s+(\d+)/i)?.[1];
   const ed=editions[n?.padStart(2,'0')];const cover=hero.querySelector(':scope > .cover');
   if(!ed||!cover)return;
   const stack=el('div','album-cover-stack');cover.before(stack);stack.append(cover);
@@ -46,4 +46,28 @@
   img.addEventListener('load',()=>{img.hidden=false;status.hidden=true});img.addEventListener('error',()=>{img.hidden=true;status.hidden=false;status.textContent='이미지를 불러오지 못했습니다. 아래 공식 링크에서 확인할 수 있습니다.'});
   fig.append(img,status,cap);detail.append(fig);stack.append(detail);
   detail.addEventListener('toggle',()=>{detail.querySelector('summary').textContent=detail.open?'30주년 기념반 재킷 닫기':'30주년 기념반 재킷 보기';if(detail.open&&!img.hasAttribute('src')){status.hidden=false;status.textContent='공식 이미지를 불러오는 중…';img.src=ed.image}});
+})();
+
+/* SPHILATZ v4.1 — shared album artwork + Studio Album labels. */
+(()=>{
+  const script=document.currentScript;
+  if(!script||!script.src)return;
+  const root=new URL('covers/',script.src);
+  document.querySelectorAll('.cover .covertext small, .album-hero .eyebrow').forEach(el=>{
+    el.textContent=el.textContent.replace(/\bORIGINAL ALBUM(S?)\b/gi,(_,s)=>'STUDIO ALBUM'+s.toUpperCase());
+  });
+  document.querySelectorAll('#album-list .card .cover, .album-hero .cover').forEach(cover=>{
+    const label=cover.querySelector('.covertext small')?.textContent||'';
+    const raw=cover.closest('[data-n]')?.dataset.n || label.match(/(?:ORIGINAL|STUDIO) ALBUM\s*\/\s*(\d+)/i)?.[1] || document.querySelector('.album-hero .eyebrow')?.textContent.match(/(?:ORIGINAL|STUDIO) ALBUM\s+(\d+)/i)?.[1];
+    if(!raw||!/^\d{1,2}$/.test(raw)||+raw<1||+raw>18)return;
+    const number=String(raw).padStart(2,'0');
+    let img=cover.querySelector('img[data-cover]');
+    if(!img){img=document.createElement('img');img.dataset.cover='';cover.append(img);}
+    img.alt=(cover.querySelector('.covertext span')?.textContent.trim()||'SPITZ '+number)+' 앨범 재킷';
+    img.hidden=true;img.loading='eager';img.decoding='async';
+    const show=()=>{img.hidden=!(img.complete&&img.naturalWidth>0)};
+    img.addEventListener('load',show);img.addEventListener('error',()=>{img.hidden=true});
+    img.src=new URL(number+'.jpg',root).href;
+    show();
+  });
 })();
