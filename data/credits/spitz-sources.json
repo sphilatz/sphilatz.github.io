@@ -1,0 +1,387 @@
+{
+ "about": "곡별 크레딧(작사·작곡·편곡) 보충 자료. tools/credits_build.py가 기존 페이지 표기(우선)와 이 파일을 합쳐 data/credits/spitz.json을 만든다. 출처에 없는 값은 넣지 않는다.",
+ "nameMap": {
+  "쿠사노 마사무네": "草野正宗",
+  "스핏츠": "スピッツ",
+  "사사지 마사노리": "笹路正徳",
+  "이시다 쇼키치": "石田小吉",
+  "카메다 세이지": "亀田誠治",
+  "타나야 유이치": "棚谷祐一",
+  "쿠지 히로코": "クジヒロコ",
+  "미와 테츠야": "三輪徹也",
+  "타무라 아키히로": "田村明浩",
+  "히지카타 타카유키": "土方隆行",
+  "칸켄민": "甘健民",
+  "시오노야 사토루": "塩谷哲"
+ },
+ "albums": {
+  "spitz": {
+   "source": "ja.wikipedia 「スピッツ (アルバム)」 収録曲 표(프로젝트 문서 「01 wikipedia.txt」)",
+   "default": {
+    "lyrics": [
+     "草野正宗"
+    ],
+    "music": [
+     "草野正宗"
+    ],
+    "arrangement": [
+     "スピッツ"
+    ]
+   },
+   "tracks": {
+    "05": {
+     "music": [
+      "三輪徹也"
+     ]
+    },
+    "08": {
+     "music": [
+      "三輪徹也"
+     ]
+    },
+    "11": {
+     "arrangement": [
+      "塩谷哲"
+     ]
+    }
+   },
+   "notes": {
+    "11": "jawiki 「全編曲: スピッツ（#11,編曲：塩谷哲）」 — 기존 페이지 곡 상세(편곡: 塩谷哲)·수록곡 표(11: 塩谷哲)와 일치"
+   }
+  },
+  "crispy": {
+   "source": "ja.wikipedia 「Crispy!」 収録曲 CD 「全作詞・作曲: 草野正宗、全編曲: 笹路正徳 & スピッツ」(「04 wikipedia.txt」)",
+   "default": {
+    "lyrics": [
+     "草野正宗"
+    ],
+    "music": [
+     "草野正宗"
+    ],
+    "arrangement": [
+     "笹路正徳",
+     "スピッツ"
+    ]
+   },
+   "tracks": {},
+   "notes": {}
+  },
+  "sora-no-tobikata": {
+   "source": "ja.wikipedia 「空の飛び方」 収録曲 표(「05 wikipedia.txt」)",
+   "default": {
+    "lyrics": [
+     "草野正宗"
+    ],
+    "music": [
+     "草野正宗"
+    ],
+    "arrangement": [
+     "笹路正徳",
+     "スピッツ"
+    ]
+   },
+   "tracks": {
+    "03": {
+     "arrangement": [
+      "土方隆行",
+      "スピッツ"
+     ]
+    },
+    "10": {
+     "arrangement": [
+      "土方隆行",
+      "スピッツ"
+     ]
+    }
+   },
+   "notes": {}
+  },
+  "hayabusa": {
+   "source": "ja.wikipedia 「ハヤブサ」 収録曲 표(「09집 wikipedia.txt」)",
+   "default": {
+    "lyrics": [
+     "草野正宗"
+    ],
+    "music": [
+     "草野正宗"
+    ],
+    "arrangement": [
+     "スピッツ",
+     "石田小吉"
+    ]
+   },
+   "tracks": {
+    "06": {
+     "arrangement": [
+      "スピッツ",
+      "石田小吉",
+      "クジヒロコ"
+     ]
+    },
+    "08": {
+     "lyrics": [],
+     "music": [
+      "三輪徹也"
+     ]
+    },
+    "11": {
+     "music": [
+      "草野正宗",
+      "石田小吉"
+     ]
+    },
+    "12": {
+     "music": [
+      "田村明浩"
+     ]
+    },
+    "13": {
+     "arrangement": [
+      "スピッツ",
+      "石田小吉",
+      "甘健民"
+     ]
+    }
+   },
+   "notes": {}
+  },
+  "mikazuki-rock": {
+   "source": "ja.wikipedia 「三日月ロック」 収録曲 표(「10집 wiki.txt」)",
+   "default": {
+    "lyrics": [
+     "草野正宗"
+    ],
+    "music": [
+     "草野正宗"
+    ],
+    "arrangement": [
+     "スピッツ",
+     "亀田誠治"
+    ]
+   },
+   "tracks": {
+    "03": {
+     "arrangement": [
+      "スピッツ",
+      "クジヒロコ",
+      "亀田誠治"
+     ]
+    },
+    "10": {
+     "arrangement": [
+      "スピッツ",
+      "石田小吉"
+     ]
+    }
+   },
+   "notes": {}
+  },
+  "souvenir": {
+   "source": "ja.wikipedia 「スーベニア」 収録曲 「全作詞・作曲: 草野正宗、全編曲: スピッツ & 亀田誠治」(「11집 스베니아 wiki.txt」)",
+   "default": {
+    "lyrics": [
+     "草野正宗"
+    ],
+    "music": [
+     "草野正宗"
+    ],
+    "arrangement": [
+     "スピッツ",
+     "亀田誠治"
+    ]
+   },
+   "tracks": {},
+   "notes": {}
+  },
+  "sazanami-cd": {
+   "source": "ja.wikipedia 「さざなみCD」 収録曲 「全作詞・作曲: 草野正宗、全編曲: スピッツ & 亀田誠治」(「12 사자나미CD wikipedia.txt」)",
+   "default": {
+    "lyrics": [
+     "草野正宗"
+    ],
+    "music": [
+     "草野正宗"
+    ],
+    "arrangement": [
+     "スピッツ",
+     "亀田誠治"
+    ]
+   },
+   "tracks": {},
+   "notes": {}
+  },
+  "togemaru": {
+   "source": "ja.wikipedia 「とげまる」 収録曲 표(「13 wikipedia 원어.txt」)",
+   "default": {
+    "lyrics": [
+     "草野正宗"
+    ],
+    "music": [
+     "草野正宗"
+    ],
+    "arrangement": [
+     "スピッツ",
+     "亀田誠治"
+    ]
+   },
+   "tracks": {
+    "02": {
+     "arrangement": [
+      "スピッツ"
+     ]
+    },
+    "13": {
+     "arrangement": [
+      "スピッツ"
+     ]
+    }
+   },
+   "notes": {}
+  },
+  "chiisana-ikimono": {
+   "source": "ja.wikipedia 「小さな生き物」 収録曲 표(「14 치이사나 이키모노 wikipedia 글.txt」)",
+   "default": {
+    "lyrics": [
+     "草野正宗"
+    ],
+    "music": [
+     "草野正宗"
+    ],
+    "arrangement": [
+     "スピッツ",
+     "亀田誠治"
+    ]
+   },
+   "tracks": {
+    "08": {
+     "lyrics": [],
+     "arrangement": [
+      "スピッツ"
+     ]
+    },
+    "10": {
+     "arrangement": [
+      "スピッツ"
+     ]
+    },
+    "14": {
+     "arrangement": [
+      "スピッツ"
+     ]
+    }
+   },
+   "notes": {
+    "08": "가사 없는 스캣 곡 — 「全作詞」 표기와 별개로 작사 칸은 두지 않음"
+   }
+  },
+  "samenai": {
+   "source": "ja.wikipedia 「醒めない」 収録曲 표(「15 사메나이 wikipedia 원문.txt」)",
+   "default": {
+    "lyrics": [
+     "草野正宗"
+    ],
+    "music": [
+     "草野正宗"
+    ],
+    "arrangement": [
+     "スピッツ",
+     "亀田誠治"
+    ]
+   },
+   "tracks": {
+    "12": {
+     "arrangement": [
+      "スピッツ",
+      "クジヒロコ"
+     ]
+    },
+    "14": {
+     "arrangement": [
+      "スピッツ"
+     ]
+    }
+   },
+   "notes": {}
+  },
+  "mikke": {
+   "source": "ja.wikipedia 「見っけ」 収録内容 DISC 1 표(「16집 wikipedia.txt」)",
+   "default": {
+    "lyrics": [
+     "草野正宗"
+    ],
+    "music": [
+     "草野正宗"
+    ],
+    "arrangement": [
+     "スピッツ",
+     "亀田誠治"
+    ]
+   },
+   "tracks": {
+    "12": {
+     "arrangement": [
+      "スピッツ",
+      "クジヒロコ"
+     ]
+    },
+    "13": {
+     "arrangement": [
+      "スピッツ"
+     ]
+    }
+   },
+   "notes": {}
+  },
+  "himitsu-studio": {
+   "source": "ja.wikipedia 「ひみつスタジオ」 収録内容 「全作詞・作曲：草野正宗 / プロデュース・編曲：スピッツ & 亀田誠治（特記除く）」(「17 집 wikipedia 일본어 원문 내용.txt」)",
+   "default": {
+    "lyrics": [
+     "草野正宗"
+    ],
+    "music": [
+     "草野正宗"
+    ],
+    "arrangement": [
+     "スピッツ",
+     "亀田誠治"
+    ]
+   },
+   "tracks": {
+    "02": {
+     "arrangement": [
+      "スピッツ"
+     ]
+    },
+    "13": {
+     "arrangement": [
+      "スピッツ"
+     ]
+    }
+   },
+   "notes": {}
+  },
+  "kettle": {
+   "source": "나무위키 「kettle」 트랙 리스트 표(「kettle_나무위키_최종편집코드.txt」: 작사·작곡 쿠사노 마사무네, 편곡 스핏츠·카메다 세이지 / 13번 스핏츠)",
+   "default": {
+    "lyrics": [
+     "草野正宗"
+    ],
+    "music": [
+     "草野正宗"
+    ],
+    "arrangement": [
+     "スピッツ",
+     "亀田誠治"
+    ]
+   },
+   "tracks": {
+    "13": {
+     "arrangement": [
+      "スピッツ"
+     ]
+    }
+   },
+   "notes": {}
+  }
+ }
+}

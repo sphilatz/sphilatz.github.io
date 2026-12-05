@@ -1,0 +1,7205 @@
+{
+ "about": "곡별 크레딧(작사·작곡·편곡). tools/credits_build.py 생성 — 기존 페이지 표기 우선, 없는 값만 프로젝트 자료로 보충. 표시 형식: 작사·작곡 / 작사 / 작곡 / 편곡 순, 이름은 원어 표기.",
+ "generatedBy": "tools/credits_build.py",
+ "albums": [
+  {
+   "no": 1,
+   "slug": "spitz",
+   "title": "スピッツ",
+   "tracks": [
+    {
+     "track": "track-01",
+     "no": 1,
+     "title": "ニノウデの世界",
+     "roles": {
+      "lyrics": [
+       "草野正宗"
+      ],
+      "music": [
+       "草野正宗"
+      ],
+      "arrangement": [
+       "スピッツ"
+      ]
+     },
+     "from": {
+      "lyrics": "legacy-song",
+      "music": "legacy-song",
+      "arrangement": "legacy-song"
+     },
+     "conflicts": [],
+     "legacyText": [
+      "작사: 草野正宗 · 작곡: 草野正宗 · 편곡: スピッツ"
+     ],
+     "flags": [],
+     "status": "complete",
+     "origin": "legacy",
+     "sources": [
+      "기존 페이지 spitz/albums/spitz/ 곡 상세 크레딧",
+      "ja.wikipedia 「スピッツ (アルバム)」 収録曲 표(프로젝트 문서 「01 wikipedia.txt」)"
+     ]
+    },
+    {
+     "track": "track-02",
+     "no": 2,
+     "title": "海とピンク",
+     "roles": {
+      "lyrics": [
+       "草野正宗"
+      ],
+      "music": [
+       "草野正宗"
+      ],
+      "arrangement": [
+       "スピッツ"
+      ]
+     },
+     "from": {
+      "lyrics": "legacy-song",
+      "music": "legacy-song",
+      "arrangement": "legacy-song"
+     },
+     "conflicts": [],
+     "legacyText": [
+      "작사: 草野正宗 · 작곡: 草野正宗 · 편곡: スピッツ"
+     ],
+     "flags": [],
+     "status": "complete",
+     "origin": "legacy",
+     "sources": [
+      "기존 페이지 spitz/albums/spitz/ 곡 상세 크레딧",
+      "ja.wikipedia 「スピッツ (アルバム)」 収録曲 표(프로젝트 문서 「01 wikipedia.txt」)"
+     ]
+    },
+    {
+     "track": "track-03",
+     "no": 3,
+     "title": "ビー玉",
+     "roles": {
+      "lyrics": [
+       "草野正宗"
+      ],
+      "music": [
+       "草野正宗"
+      ],
+      "arrangement": [
+       "スピッツ"
+      ]
+     },
+     "from": {
+      "lyrics": "legacy-song",
+      "music": "legacy-song",
+      "arrangement": "legacy-song"
+     },
+     "conflicts": [],
+     "legacyText": [
+      "작사: 草野正宗 · 작곡: 草野正宗 · 편곡: スピッツ"
+     ],
+     "flags": [],
+     "status": "complete",
+     "origin": "legacy",
+     "sources": [
+      "기존 페이지 spitz/albums/spitz/ 곡 상세 크레딧",
+      "ja.wikipedia 「スピッツ (アルバム)」 収録曲 표(프로젝트 문서 「01 wikipedia.txt」)"
+     ]
+    },
+    {
+     "track": "track-04",
+     "no": 4,
+     "title": "五千光年の夢",
+     "roles": {
+      "lyrics": [
+       "草野正宗"
+      ],
+      "music": [
+       "草野正宗"
+      ],
+      "arrangement": [
+       "スピッツ"
+      ]
+     },
+     "from": {
+      "lyrics": "legacy-song",
+      "music": "legacy-song",
+      "arrangement": "legacy-song"
+     },
+     "conflicts": [],
+     "legacyText": [
+      "작사: 草野正宗 · 작곡: 草野正宗 · 편곡: スピッツ"
+     ],
+     "flags": [],
+     "status": "complete",
+     "origin": "legacy",
+     "sources": [
+      "기존 페이지 spitz/albums/spitz/ 곡 상세 크레딧",
+      "ja.wikipedia 「スピッツ (アルバム)」 収録曲 표(프로젝트 문서 「01 wikipedia.txt」)"
+     ]
+    },
+    {
+     "track": "track-05",
+     "no": 5,
+     "title": "月に帰る",
+     "roles": {
+      "lyrics": [
+       "草野正宗"
+      ],
+      "music": [
+       "三輪徹也"
+      ],
+      "arrangement": [
+       "スピッツ"
+      ]
+     },
+     "from": {
+      "lyrics": "legacy-song",
+      "music": "legacy-song",
+      "arrangement": "legacy-song"
+     },
+     "conflicts": [],
+     "legacyText": [
+      "작사: 草野正宗 · 작곡: 三輪徹也 · 편곡: スピッツ"
+     ],
+     "flags": [],
+     "status": "complete",
+     "origin": "legacy",
+     "sources": [
+      "기존 페이지 spitz/albums/spitz/ 곡 상세 크레딧",
+      "ja.wikipedia 「スピッツ (アルバム)」 収録曲 표(프로젝트 문서 「01 wikipedia.txt」)"
+     ]
+    },
+    {
+     "track": "track-06",
+     "no": 6,
+     "title": "テレビ",
+     "roles": {
+      "lyrics": [
+       "草野正宗"
+      ],
+      "music": [
+       "草野正宗"
+      ],
+      "arrangement": [
+       "スピッツ"
+      ]
+     },
+     "from": {
+      "lyrics": "legacy-song",
+      "music": "legacy-song",
+      "arrangement": "legacy-song"
+     },
+     "conflicts": [],
+     "legacyText": [
+      "작사: 草野正宗 · 작곡: 草野正宗 · 편곡: スピッツ"
+     ],
+     "flags": [],
+     "status": "complete",
+     "origin": "legacy",
+     "sources": [
+      "기존 페이지 spitz/albums/spitz/ 곡 상세 크레딧",
+      "ja.wikipedia 「スピッツ (アルバム)」 収録曲 표(프로젝트 문서 「01 wikipedia.txt」)"
+     ]
+    },
+    {
+     "track": "track-07",
+     "no": 7,
+     "title": "タンポポ",
+     "roles": {
+      "lyrics": [
+       "草野正宗"
+      ],
+      "music": [
+       "草野正宗"
+      ],
+      "arrangement": [
+       "スピッツ"
+      ]
+     },
+     "from": {
+      "lyrics": "legacy-song",
+      "music": "legacy-song",
+      "arrangement": "legacy-song"
+     },
+     "conflicts": [],
+     "legacyText": [
+      "작사: 草野正宗 · 작곡: 草野正宗 · 편곡: スピッツ"
+     ],
+     "flags": [],
+     "status": "complete",
+     "origin": "legacy",
+     "sources": [
+      "기존 페이지 spitz/albums/spitz/ 곡 상세 크레딧",
+      "ja.wikipedia 「スピッツ (アルバム)」 収録曲 표(프로젝트 문서 「01 wikipedia.txt」)"
+     ]
+    },
+    {
+     "track": "track-08",
+     "no": 8,
+     "title": "死神の岬へ",
+     "roles": {
+      "lyrics": [
+       "草野正宗"
+      ],
+      "music": [
+       "三輪徹也"
+      ],
+      "arrangement": [
+       "スピッツ"
+      ]
+     },
+     "from": {
+      "lyrics": "legacy-song",
+      "music": "legacy-song",
+      "arrangement": "legacy-song"
+     },
+     "conflicts": [],
+     "legacyText": [
+      "작사: 草野正宗 · 작곡: 三輪徹也 · 편곡: スピッツ"
+     ],
+     "flags": [],
+     "status": "complete",
+     "origin": "legacy",
+     "sources": [
+      "기존 페이지 spitz/albums/spitz/ 곡 상세 크레딧",
+      "ja.wikipedia 「スピッツ (アルバム)」 収録曲 표(프로젝트 문서 「01 wikipedia.txt」)"
+     ]
+    },
+    {
+     "track": "track-09",
+     "no": 9,
+     "title": "トンビ飛べなかった",
+     "roles": {
+      "lyrics": [
+       "草野正宗"
+      ],
+      "music": [
+       "草野正宗"
+      ],
+      "arrangement": [
+       "スピッツ"
+      ]
+     },
+     "from": {
+      "lyrics": "legacy-song",
+      "music": "legacy-song",
+      "arrangement": "legacy-song"
+     },
+     "conflicts": [],
+     "legacyText": [
+      "작사: 草野正宗 · 작곡: 草野正宗 · 편곡: スピッツ"
+     ],
+     "flags": [],
+     "status": "complete",
+     "origin": "legacy",
+     "sources": [
+      "기존 페이지 spitz/albums/spitz/ 곡 상세 크레딧",
+      "ja.wikipedia 「スピッツ (アルバム)」 収録曲 표(프로젝트 문서 「01 wikipedia.txt」)"
+     ]
+    },
+    {
+     "track": "track-10",
+     "no": 10,
+     "title": "夏の魔物",
+     "roles": {
+      "lyrics": [
+       "草野正宗"
+      ],
+      "music": [
+       "草野正宗"
+      ],
+      "arrangement": [
+       "スピッツ"
+      ]
+     },
+     "from": {
+      "lyrics": "legacy-song",
+      "music": "legacy-song",
+      "arrangement": "legacy-song"
+     },
+     "conflicts": [],
+     "legacyText": [
+      "작사: 草野正宗 · 작곡: 草野正宗 · 편곡: スピッツ"
+     ],
+     "flags": [],
+     "status": "complete",
+     "origin": "legacy",
+     "sources": [
+      "기존 페이지 spitz/albums/spitz/ 곡 상세 크레딧",
+      "ja.wikipedia 「スピッツ (アルバム)」 収録曲 표(프로젝트 문서 「01 wikipedia.txt」)"
+     ]
+    },
+    {
+     "track": "track-11",
+     "no": 11,
+     "title": "うめぼし",
+     "roles": {
+      "lyrics": [
+       "草野正宗"
+      ],
+      "music": [
+       "草野正宗"
+      ],
+      "arrangement": [
+       "塩谷哲"
+      ]
+     },
+     "from": {
+      "lyrics": "legacy-song",
+      "music": "legacy-song",
+      "arrangement": "legacy-song"
+     },
+     "conflicts": [],
+     "legacyText": [
+      "작사: 草野正宗 · 작곡: 草野正宗 · 편곡: 塩谷哲"
+     ],
+     "flags": [],
+     "status": "complete",
+     "origin": "legacy",
+     "sources": [
+      "기존 페이지 spitz/albums/spitz/ 곡 상세 크레딧",
+      "ja.wikipedia 「スピッツ (アルバム)」 収録曲 표(프로젝트 문서 「01 wikipedia.txt」)"
+     ],
+     "note": "jawiki 「全編曲: スピッツ（#11,編曲：塩谷哲）」 — 기존 페이지 곡 상세(편곡: 塩谷哲)·수록곡 표(11: 塩谷哲)와 일치"
+    },
+    {
+     "track": "track-12",
+     "no": 12,
+     "title": "ヒバリのこころ",
+     "roles": {
+      "lyrics": [
+       "草野正宗"
+      ],
+      "music": [
+       "草野正宗"
+      ],
+      "arrangement": [
+       "スピッツ"
+      ]
+     },
+     "from": {
+      "lyrics": "legacy-song",
+      "music": "legacy-song",
+      "arrangement": "legacy-song"
+     },
+     "conflicts": [],
+     "legacyText": [
+      "작사: 草野正宗 · 작곡: 草野正宗 · 편곡: スピッツ"
+     ],
+     "flags": [],
+     "status": "complete",
+     "origin": "legacy",
+     "sources": [
+      "기존 페이지 spitz/albums/spitz/ 곡 상세 크레딧",
+      "ja.wikipedia 「スピッツ (アルバム)」 収録曲 표(프로젝트 문서 「01 wikipedia.txt」)"
+     ]
+    }
+   ]
+  },
+  {
+   "no": 2,
+   "slug": "namae-wo-tsukete-yaru",
+   "title": "名前をつけてやる",
+   "tracks": [
+    {
+     "track": "track-01",
+     "no": 1,
+     "title": "ウサギのバイク",
+     "roles": {
+      "lyrics": [
+       "草野正宗"
+      ],
+      "music": [
+       "草野正宗"
+      ],
+      "arrangement": [
+       "スピッツ"
+      ]
+     },
+     "from": {
+      "lyrics": "legacy-song",
+      "music": "legacy-song",
+      "arrangement": "legacy-song"
+     },
+     "conflicts": [],
+     "legacyText": [
+      "작사: 草野正宗 · 작곡: 草野正宗 · 편곡: スピッツ"
+     ],
+     "flags": [],
+     "status": "complete",
+     "origin": "legacy",
+     "sources": [
+      "기존 페이지 spitz/albums/namae-wo-tsukete-yaru/ 곡 상세 크레딧",
+      "기존 페이지 수록곡 표"
+     ]
+    },
+    {
+     "track": "track-02",
+     "no": 2,
+     "title": "日曜日",
+     "roles": {
+      "lyrics": [
+       "草野正宗"
+      ],
+      "music": [
+       "草野正宗"
+      ],
+      "arrangement": [
+       "スピッツ"
+      ]
+     },
+     "from": {
+      "lyrics": "legacy-song",
+      "music": "legacy-song",
+      "arrangement": "legacy-song"
+     },
+     "conflicts": [],
+     "legacyText": [
+      "작사: 草野正宗 · 작곡: 草野正宗 · 편곡: スピッツ"
+     ],
+     "flags": [],
+     "status": "complete",
+     "origin": "legacy",
+     "sources": [
+      "기존 페이지 spitz/albums/namae-wo-tsukete-yaru/ 곡 상세 크레딧",
+      "기존 페이지 수록곡 표"
+     ]
+    },
+    {
+     "track": "track-03",
+     "no": 3,
+     "title": "名前をつけてやる",
+     "roles": {
+      "lyrics": [
+       "草野正宗"
+      ],
+      "music": [
+       "草野正宗"
+      ],
+      "arrangement": [
+       "スピッツ"
+      ]
+     },
+     "from": {
+      "lyrics": "legacy-song",
+      "music": "legacy-song",
+      "arrangement": "legacy-song"
+     },
+     "conflicts": [],
+     "legacyText": [
+      "작사: 草野正宗 · 작곡: 草野正宗 · 편곡: スピッツ"
+     ],
+     "flags": [],
+     "status": "complete",
+     "origin": "legacy",
+     "sources": [
+      "기존 페이지 spitz/albums/namae-wo-tsukete-yaru/ 곡 상세 크레딧",
+      "기존 페이지 수록곡 표"
+     ]
+    },
+    {
+     "track": "track-04",
+     "no": 4,
+     "title": "鈴虫を飼う",
+     "roles": {
+      "lyrics": [
+       "草野正宗"
+      ],
+      "music": [
+       "三輪徹也"
+      ],
+      "arrangement": [
+       "スピッツ"
+      ]
+     },
+     "from": {
+      "lyrics": "legacy-song",
+      "music": "legacy-song",
+      "arrangement": "legacy-song"
+     },
+     "conflicts": [],
+     "legacyText": [
+      "작사: 草野正宗 · 작곡: 三輪徹也 · 편곡: スピッツ"
+     ],
+     "flags": [],
+     "status": "complete",
+     "origin": "legacy",
+     "sources": [
+      "기존 페이지 spitz/albums/namae-wo-tsukete-yaru/ 곡 상세 크레딧",
+      "기존 페이지 수록곡 표"
+     ]
+    },
+    {
+     "track": "track-05",
+     "no": 5,
+     "title": "ミーコとギター",
+     "roles": {
+      "lyrics": [
+       "草野正宗"
+      ],
+      "music": [
+       "草野正宗"
+      ],
+      "arrangement": [
+       "スピッツ"
+      ]
+     },
+     "from": {
+      "lyrics": "legacy-song",
+      "music": "legacy-song",
+      "arrangement": "legacy-song"
+     },
+     "conflicts": [],
+     "legacyText": [
+      "작사: 草野正宗 · 작곡: 草野正宗 · 편곡: スピッツ"
+     ],
+     "flags": [],
+     "status": "complete",
+     "origin": "legacy",
+     "sources": [
+      "기존 페이지 spitz/albums/namae-wo-tsukete-yaru/ 곡 상세 크레딧",
+      "기존 페이지 수록곡 표"
+     ]
+    },
+    {
+     "track": "track-06",
+     "no": 6,
+     "title": "プール",
+     "roles": {
+      "lyrics": [
+       "草野正宗"
+      ],
+      "music": [
+       "草野正宗"
+      ],
+      "arrangement": [
+       "スピッツ"
+      ]
+     },
+     "from": {
+      "lyrics": "legacy-song",
+      "music": "legacy-song",
+      "arrangement": "legacy-song"
+     },
+     "conflicts": [],
+     "legacyText": [
+      "작사: 草野正宗 · 작곡: 草野正宗 · 편곡: スピッツ"
+     ],
+     "flags": [],
+     "status": "complete",
+     "origin": "legacy",
+     "sources": [
+      "기존 페이지 spitz/albums/namae-wo-tsukete-yaru/ 곡 상세 크레딧",
+      "기존 페이지 수록곡 표"
+     ]
+    },
+    {
+     "track": "track-07",
+     "no": 7,
+     "title": "胸に咲いた黄色い花",
+     "roles": {
+      "lyrics": [
+       "草野正宗"
+      ],
+      "music": [
+       "草野正宗"
+      ],
+      "arrangement": [
+       "スピッツ"
+      ]
+     },
+     "from": {
+      "lyrics": "legacy-song",
+      "music": "legacy-song",
+      "arrangement": "legacy-song"
+     },
+     "conflicts": [],
+     "legacyText": [
+      "작사: 草野正宗 · 작곡: 草野正宗 · 편곡: スピッツ"
+     ],
+     "flags": [],
+     "status": "complete",
+     "origin": "legacy",
+     "sources": [
+      "기존 페이지 spitz/albums/namae-wo-tsukete-yaru/ 곡 상세 크레딧",
+      "기존 페이지 수록곡 표"
+     ]
+    },
+    {
+     "track": "track-08",
+     "no": 8,
+     "title": "待ちあわせ",
+     "roles": {
+      "lyrics": [
+       "草野正宗"
+      ],
+      "music": [
+       "草野正宗"
+      ],
+      "arrangement": [
+       "スピッツ"
+      ]
+     },
+     "from": {
+      "lyrics": "legacy-song",
+      "music": "legacy-song",
+      "arrangement": "legacy-song"
+     },
+     "conflicts": [],
+     "legacyText": [
+      "작사: 草野正宗 · 작곡: 草野正宗 · 편곡: スピッツ"
+     ],
+     "flags": [],
+     "status": "complete",
+     "origin": "legacy",
+     "sources": [
+      "기존 페이지 spitz/albums/namae-wo-tsukete-yaru/ 곡 상세 크레딧",
+      "기존 페이지 수록곡 표"
+     ]
+    },
+    {
+     "track": "track-09",
+     "no": 9,
+     "title": "あわ",
+     "roles": {
+      "lyrics": [
+       "草野正宗"
+      ],
+      "music": [
+       "草野正宗"
+      ],
+      "arrangement": [
+       "スピッツ"
+      ]
+     },
+     "from": {
+      "lyrics": "legacy-song",
+      "music": "legacy-song",
+      "arrangement": "legacy-song"
+     },
+     "conflicts": [],
+     "legacyText": [
+      "작사: 草野正宗 · 작곡: 草野正宗 · 편곡: スピッツ"
+     ],
+     "flags": [],
+     "status": "complete",
+     "origin": "legacy",
+     "sources": [
+      "기존 페이지 spitz/albums/namae-wo-tsukete-yaru/ 곡 상세 크레딧",
+      "기존 페이지 수록곡 표"
+     ]
+    },
+    {
+     "track": "track-10",
+     "no": 10,
+     "title": "恋のうた",
+     "roles": {
+      "lyrics": [
+       "草野正宗"
+      ],
+      "music": [
+       "草野正宗"
+      ],
+      "arrangement": [
+       "スピッツ"
+      ]
+     },
+     "from": {
+      "lyrics": "legacy-song",
+      "music": "legacy-song",
+      "arrangement": "legacy-song"
+     },
+     "conflicts": [],
+     "legacyText": [
+      "작사: 草野正宗 · 작곡: 草野正宗 · 편곡: スピッツ"
+     ],
+     "flags": [],
+     "status": "complete",
+     "origin": "legacy",
+     "sources": [
+      "기존 페이지 spitz/albums/namae-wo-tsukete-yaru/ 곡 상세 크레딧",
+      "기존 페이지 수록곡 표"
+     ]
+    },
+    {
+     "track": "track-11",
+     "no": 11,
+     "title": "魔女旅に出る",
+     "roles": {
+      "lyrics": [
+       "草野正宗"
+      ],
+      "music": [
+       "草野正宗"
+      ],
+      "arrangement": [
+       "スピッツ"
+      ],
+      "orchestration": [
+       "長谷川智樹"
+      ]
+     },
+     "from": {
+      "lyrics": "legacy-song",
+      "music": "legacy-song",
+      "arrangement": "legacy-song",
+      "orchestration": "legacy-song"
+     },
+     "conflicts": [],
+     "legacyText": [
+      "작사: 草野正宗 · 작곡: 草野正宗 · 편곡: スピッツ · 오케스트레이션: 長谷川智樹"
+     ],
+     "flags": [],
+     "status": "complete",
+     "origin": "legacy",
+     "sources": [
+      "기존 페이지 spitz/albums/namae-wo-tsukete-yaru/ 곡 상세 크레딧",
+      "기존 페이지 수록곡 표"
+     ]
+    }
+   ]
+  },
+  {
+   "no": 3,
+   "slug": "hoshi-no-kakera",
+   "title": "惑星のかけら",
+   "tracks": [
+    {
+     "track": "track-01",
+     "no": 1,
+     "title": "惑星のかけら",
+     "roles": {
+      "lyrics": [
+       "草野正宗"
+      ],
+      "music": [
+       "草野正宗"
+      ],
+      "arrangement": [
+       "スピッツ"
+      ]
+     },
+     "from": {
+      "lyrics": "legacy-song",
+      "music": "legacy-song",
+      "arrangement": "legacy-song"
+     },
+     "conflicts": [],
+     "legacyText": [
+      "작사 · 작곡: 草野正宗 · 편곡: スピッツ"
+     ],
+     "flags": [],
+     "status": "complete",
+     "origin": "legacy",
+     "sources": [
+      "기존 페이지 spitz/albums/hoshi-no-kakera/ 곡 상세 크레딧",
+      "기존 페이지 수록곡 표"
+     ]
+    },
+    {
+     "track": "track-02",
+     "no": 2,
+     "title": "ハニーハニー",
+     "roles": {
+      "lyrics": [
+       "草野正宗"
+      ],
+      "music": [
+       "草野正宗"
+      ],
+      "arrangement": [
+       "スピッツ"
+      ]
+     },
+     "from": {
+      "lyrics": "legacy-song",
+      "music": "legacy-song",
+      "arrangement": "legacy-song"
+     },
+     "conflicts": [],
+     "legacyText": [
+      "작사 · 작곡: 草野正宗 · 편곡: スピッツ"
+     ],
+     "flags": [],
+     "status": "complete",
+     "origin": "legacy",
+     "sources": [
+      "기존 페이지 spitz/albums/hoshi-no-kakera/ 곡 상세 크레딧",
+      "기존 페이지 수록곡 표"
+     ]
+    },
+    {
+     "track": "track-03",
+     "no": 3,
+     "title": "僕の天使マリ",
+     "roles": {
+      "lyrics": [
+       "草野正宗"
+      ],
+      "music": [
+       "草野正宗"
+      ],
+      "arrangement": [
+       "スピッツ"
+      ]
+     },
+     "from": {
+      "lyrics": "legacy-song",
+      "music": "legacy-song",
+      "arrangement": "legacy-song"
+     },
+     "conflicts": [],
+     "legacyText": [
+      "작사 · 작곡: 草野正宗 · 편곡: スピッツ"
+     ],
+     "flags": [],
+     "status": "complete",
+     "origin": "legacy",
+     "sources": [
+      "기존 페이지 spitz/albums/hoshi-no-kakera/ 곡 상세 크레딧",
+      "기존 페이지 수록곡 표"
+     ]
+    },
+    {
+     "track": "track-04",
+     "no": 4,
+     "title": "オーバードライブ",
+     "roles": {
+      "lyrics": [
+       "草野正宗"
+      ],
+      "music": [
+       "草野正宗"
+      ],
+      "arrangement": [
+       "スピッツ"
+      ]
+     },
+     "from": {
+      "lyrics": "legacy-song",
+      "music": "legacy-song",
+      "arrangement": "legacy-song"
+     },
+     "conflicts": [],
+     "legacyText": [
+      "작사 · 작곡: 草野正宗 · 편곡: スピッツ"
+     ],
+     "flags": [],
+     "status": "complete",
+     "origin": "legacy",
+     "sources": [
+      "기존 페이지 spitz/albums/hoshi-no-kakera/ 곡 상세 크레딧",
+      "기존 페이지 수록곡 표"
+     ]
+    },
+    {
+     "track": "track-05",
+     "no": 5,
+     "title": "アパート",
+     "roles": {
+      "lyrics": [
+       "草野正宗"
+      ],
+      "music": [
+       "草野正宗"
+      ],
+      "arrangement": [
+       "スピッツ"
+      ]
+     },
+     "from": {
+      "lyrics": "legacy-song",
+      "music": "legacy-song",
+      "arrangement": "legacy-song"
+     },
+     "conflicts": [],
+     "legacyText": [
+      "작사 · 작곡: 草野正宗 · 편곡: スピッツ"
+     ],
+     "flags": [],
+     "status": "complete",
+     "origin": "legacy",
+     "sources": [
+      "기존 페이지 spitz/albums/hoshi-no-kakera/ 곡 상세 크레딧",
+      "기존 페이지 수록곡 표"
+     ]
+    },
+    {
+     "track": "track-06",
+     "no": 6,
+     "title": "シュラフ",
+     "roles": {
+      "lyrics": [
+       "草野正宗"
+      ],
+      "music": [
+       "草野正宗"
+      ],
+      "arrangement": [
+       "スピッツ",
+       "長谷川智樹"
+      ]
+     },
+     "from": {
+      "lyrics": "legacy-song",
+      "music": "legacy-song",
+      "arrangement": "legacy-song"
+     },
+     "conflicts": [],
+     "legacyText": [
+      "작사 · 작곡: 草野正宗 · 편곡: スピッツ · 長谷川智樹"
+     ],
+     "flags": [],
+     "status": "complete",
+     "origin": "legacy",
+     "sources": [
+      "기존 페이지 spitz/albums/hoshi-no-kakera/ 곡 상세 크레딧",
+      "기존 페이지 수록곡 표"
+     ]
+    },
+    {
+     "track": "track-07",
+     "no": 7,
+     "title": "白い炎",
+     "roles": {
+      "lyrics": [
+       "草野正宗"
+      ],
+      "music": [
+       "草野正宗"
+      ],
+      "arrangement": [
+       "スピッツ"
+      ]
+     },
+     "from": {
+      "lyrics": "legacy-song",
+      "music": "legacy-song",
+      "arrangement": "legacy-song"
+     },
+     "conflicts": [],
+     "legacyText": [
+      "작사 · 작곡: 草野正宗 · 편곡: スピッツ"
+     ],
+     "flags": [],
+     "status": "complete",
+     "origin": "legacy",
+     "sources": [
+      "기존 페이지 spitz/albums/hoshi-no-kakera/ 곡 상세 크레딧",
+      "기존 페이지 수록곡 표"
+     ]
+    },
+    {
+     "track": "track-08",
+     "no": 8,
+     "title": "波のり",
+     "roles": {
+      "lyrics": [
+       "草野正宗"
+      ],
+      "music": [
+       "草野正宗"
+      ],
+      "arrangement": [
+       "スピッツ"
+      ]
+     },
+     "from": {
+      "lyrics": "legacy-song",
+      "music": "legacy-song",
+      "arrangement": "legacy-song"
+     },
+     "conflicts": [],
+     "legacyText": [
+      "작사 · 작곡: 草野正宗 · 편곡: スピッツ"
+     ],
+     "flags": [],
+     "status": "complete",
+     "origin": "legacy",
+     "sources": [
+      "기존 페이지 spitz/albums/hoshi-no-kakera/ 곡 상세 크레딧",
+      "기존 페이지 수록곡 표"
+     ]
+    },
+    {
+     "track": "track-09",
+     "no": 9,
+     "title": "日なたの窓に憧れて",
+     "roles": {
+      "lyrics": [
+       "草野正宗"
+      ],
+      "music": [
+       "草野正宗"
+      ],
+      "arrangement": [
+       "スピッツ"
+      ]
+     },
+     "from": {
+      "lyrics": "legacy-song",
+      "music": "legacy-song",
+      "arrangement": "legacy-song"
+     },
+     "conflicts": [],
+     "legacyText": [
+      "작사 · 작곡: 草野正宗 · 편곡: スピッツ"
+     ],
+     "flags": [],
+     "status": "complete",
+     "origin": "legacy",
+     "sources": [
+      "기존 페이지 spitz/albums/hoshi-no-kakera/ 곡 상세 크레딧",
+      "기존 페이지 수록곡 표"
+     ]
+    },
+    {
+     "track": "track-10",
+     "no": 10,
+     "title": "ローランダー、空へ",
+     "roles": {
+      "lyrics": [
+       "草野正宗"
+      ],
+      "music": [
+       "草野正宗"
+      ],
+      "arrangement": [
+       "スピッツ"
+      ]
+     },
+     "from": {
+      "lyrics": "legacy-song",
+      "music": "legacy-song",
+      "arrangement": "legacy-song"
+     },
+     "conflicts": [],
+     "legacyText": [
+      "작사 · 작곡: 草野正宗 · 편곡: スピッツ"
+     ],
+     "flags": [],
+     "status": "complete",
+     "origin": "legacy",
+     "sources": [
+      "기존 페이지 spitz/albums/hoshi-no-kakera/ 곡 상세 크레딧",
+      "기존 페이지 수록곡 표"
+     ]
+    },
+    {
+     "track": "track-11",
+     "no": 11,
+     "title": "リコシェ号",
+     "roles": {
+      "lyrics": [],
+      "music": [
+       "三輪徹也"
+      ],
+      "arrangement": [
+       "スピッツ"
+      ]
+     },
+     "from": {
+      "lyrics": "가사 없는 곡(연주곡)",
+      "music": "legacy-song",
+      "arrangement": "legacy-song"
+     },
+     "conflicts": [],
+     "legacyText": [
+      "연주곡 · 작곡: 三輪徹也 · 편곡: スピッツ"
+     ],
+     "flags": [
+      "연주곡"
+     ],
+     "status": "complete",
+     "origin": "legacy",
+     "sources": [
+      "기존 페이지 spitz/albums/hoshi-no-kakera/ 곡 상세 크레딧",
+      "기존 페이지 수록곡 표"
+     ]
+    }
+   ]
+  },
+  {
+   "no": 4,
+   "slug": "crispy",
+   "title": "Crispy!",
+   "tracks": [
+    {
+     "track": "track-01",
+     "no": 1,
+     "title": "クリスピー",
+     "roles": {
+      "lyrics": [
+       "草野正宗"
+      ],
+      "music": [
+       "草野正宗"
+      ],
+      "arrangement": [
+       "笹路正徳",
+       "スピッツ"
+      ]
+     },
+     "from": {
+      "lyrics": "legacy-song",
+      "music": "legacy-song",
+      "arrangement": "source"
+     },
+     "conflicts": [],
+     "legacyText": [
+      "작사 · 작곡 : 草野正宗"
+     ],
+     "flags": [],
+     "status": "complete",
+     "origin": "legacy",
+     "sources": [
+      "기존 페이지 spitz/albums/crispy/ 곡 상세 크레딧",
+      "ja.wikipedia 「Crispy!」 収録曲 CD 「全作詞・作曲: 草野正宗、全編曲: 笹路正徳 & スピッツ」(「04 wikipedia.txt」)"
+     ]
+    },
+    {
+     "track": "track-02",
+     "no": 2,
+     "title": "夏が終わる",
+     "roles": {
+      "lyrics": [
+       "草野正宗"
+      ],
+      "music": [
+       "草野正宗"
+      ],
+      "arrangement": [
+       "笹路正徳",
+       "スピッツ"
+      ]
+     },
+     "from": {
+      "lyrics": "legacy-song",
+      "music": "legacy-song",
+      "arrangement": "source"
+     },
+     "conflicts": [],
+     "legacyText": [
+      "작사 · 작곡 : 草野正宗"
+     ],
+     "flags": [],
+     "status": "complete",
+     "origin": "legacy",
+     "sources": [
+      "기존 페이지 spitz/albums/crispy/ 곡 상세 크레딧",
+      "ja.wikipedia 「Crispy!」 収録曲 CD 「全作詞・作曲: 草野正宗、全編曲: 笹路正徳 & スピッツ」(「04 wikipedia.txt」)"
+     ]
+    },
+    {
+     "track": "track-03",
+     "no": 3,
+     "title": "裸のままで",
+     "roles": {
+      "lyrics": [
+       "草野正宗"
+      ],
+      "music": [
+       "草野正宗"
+      ],
+      "arrangement": [
+       "笹路正徳",
+       "スピッツ"
+      ]
+     },
+     "from": {
+      "lyrics": "legacy-song",
+      "music": "legacy-song",
+      "arrangement": "source"
+     },
+     "conflicts": [],
+     "legacyText": [
+      "작사 · 작곡 : 草野正宗"
+     ],
+     "flags": [],
+     "status": "complete",
+     "origin": "legacy",
+     "sources": [
+      "기존 페이지 spitz/albums/crispy/ 곡 상세 크레딧",
+      "ja.wikipedia 「Crispy!」 収録曲 CD 「全作詞・作曲: 草野正宗、全編曲: 笹路正徳 & スピッツ」(「04 wikipedia.txt」)"
+     ]
+    },
+    {
+     "track": "track-04",
+     "no": 4,
+     "title": "君が思い出になる前に",
+     "roles": {
+      "lyrics": [
+       "草野正宗"
+      ],
+      "music": [
+       "草野正宗"
+      ],
+      "arrangement": [
+       "笹路正徳",
+       "スピッツ"
+      ]
+     },
+     "from": {
+      "lyrics": "legacy-song",
+      "music": "legacy-song",
+      "arrangement": "source"
+     },
+     "conflicts": [],
+     "legacyText": [
+      "작사 · 작곡 : 草野正宗"
+     ],
+     "flags": [],
+     "status": "complete",
+     "origin": "legacy",
+     "sources": [
+      "기존 페이지 spitz/albums/crispy/ 곡 상세 크레딧",
+      "ja.wikipedia 「Crispy!」 収録曲 CD 「全作詞・作曲: 草野正宗、全編曲: 笹路正徳 & スピッツ」(「04 wikipedia.txt」)"
+     ]
+    },
+    {
+     "track": "track-05",
+     "no": 5,
+     "title": "ドルフィン・ラヴ",
+     "roles": {
+      "lyrics": [
+       "草野正宗"
+      ],
+      "music": [
+       "草野正宗"
+      ],
+      "arrangement": [
+       "笹路正徳",
+       "スピッツ"
+      ]
+     },
+     "from": {
+      "lyrics": "legacy-song",
+      "music": "legacy-song",
+      "arrangement": "source"
+     },
+     "conflicts": [],
+     "legacyText": [
+      "작사 · 작곡 : 草野正宗"
+     ],
+     "flags": [],
+     "status": "complete",
+     "origin": "legacy",
+     "sources": [
+      "기존 페이지 spitz/albums/crispy/ 곡 상세 크레딧",
+      "ja.wikipedia 「Crispy!」 収録曲 CD 「全作詞・作曲: 草野正宗、全編曲: 笹路正徳 & スピッツ」(「04 wikipedia.txt」)"
+     ]
+    },
+    {
+     "track": "track-06",
+     "no": 6,
+     "title": "夢じゃない",
+     "roles": {
+      "lyrics": [
+       "草野正宗"
+      ],
+      "music": [
+       "草野正宗"
+      ],
+      "arrangement": [
+       "笹路正徳",
+       "スピッツ"
+      ]
+     },
+     "from": {
+      "lyrics": "legacy-song",
+      "music": "legacy-song",
+      "arrangement": "source"
+     },
+     "conflicts": [],
+     "legacyText": [
+      "작사 · 작곡 : 草野正宗"
+     ],
+     "flags": [],
+     "status": "complete",
+     "origin": "legacy",
+     "sources": [
+      "기존 페이지 spitz/albums/crispy/ 곡 상세 크레딧",
+      "ja.wikipedia 「Crispy!」 収録曲 CD 「全作詞・作曲: 草野正宗、全編曲: 笹路正徳 & スピッツ」(「04 wikipedia.txt」)"
+     ]
+    },
+    {
+     "track": "track-07",
+     "no": 7,
+     "title": "君だけを",
+     "roles": {
+      "lyrics": [
+       "草野正宗"
+      ],
+      "music": [
+       "草野正宗"
+      ],
+      "arrangement": [
+       "笹路正徳",
+       "スピッツ"
+      ]
+     },
+     "from": {
+      "lyrics": "legacy-song",
+      "music": "legacy-song",
+      "arrangement": "source"
+     },
+     "conflicts": [],
+     "legacyText": [
+      "작사 · 작곡 : 草野正宗"
+     ],
+     "flags": [],
+     "status": "complete",
+     "origin": "legacy",
+     "sources": [
+      "기존 페이지 spitz/albums/crispy/ 곡 상세 크레딧",
+      "ja.wikipedia 「Crispy!」 収録曲 CD 「全作詞・作曲: 草野正宗、全編曲: 笹路正徳 & スピッツ」(「04 wikipedia.txt」)"
+     ]
+    },
+    {
+     "track": "track-08",
+     "no": 8,
+     "title": "タイムトラベラー",
+     "roles": {
+      "lyrics": [
+       "草野正宗"
+      ],
+      "music": [
+       "草野正宗"
+      ],
+      "arrangement": [
+       "笹路正徳",
+       "スピッツ"
+      ]
+     },
+     "from": {
+      "lyrics": "legacy-song",
+      "music": "legacy-song",
+      "arrangement": "source"
+     },
+     "conflicts": [],
+     "legacyText": [
+      "작사 · 작곡 : 草野正宗"
+     ],
+     "flags": [],
+     "status": "complete",
+     "origin": "legacy",
+     "sources": [
+      "기존 페이지 spitz/albums/crispy/ 곡 상세 크레딧",
+      "ja.wikipedia 「Crispy!」 収録曲 CD 「全作詞・作曲: 草野正宗、全編曲: 笹路正徳 & スピッツ」(「04 wikipedia.txt」)"
+     ]
+    },
+    {
+     "track": "track-09",
+     "no": 9,
+     "title": "多摩川",
+     "roles": {
+      "lyrics": [
+       "草野正宗"
+      ],
+      "music": [
+       "草野正宗"
+      ],
+      "arrangement": [
+       "笹路正徳",
+       "スピッツ"
+      ]
+     },
+     "from": {
+      "lyrics": "legacy-song",
+      "music": "legacy-song",
+      "arrangement": "source"
+     },
+     "conflicts": [],
+     "legacyText": [
+      "작사 · 작곡 : 草野正宗"
+     ],
+     "flags": [],
+     "status": "complete",
+     "origin": "legacy",
+     "sources": [
+      "기존 페이지 spitz/albums/crispy/ 곡 상세 크레딧",
+      "ja.wikipedia 「Crispy!」 収録曲 CD 「全作詞・作曲: 草野正宗、全編曲: 笹路正徳 & スピッツ」(「04 wikipedia.txt」)"
+     ]
+    },
+    {
+     "track": "track-10",
+     "no": 10,
+     "title": "黒い翼",
+     "roles": {
+      "lyrics": [
+       "草野正宗"
+      ],
+      "music": [
+       "草野正宗"
+      ],
+      "arrangement": [
+       "笹路正徳",
+       "スピッツ"
+      ]
+     },
+     "from": {
+      "lyrics": "legacy-song",
+      "music": "legacy-song",
+      "arrangement": "source"
+     },
+     "conflicts": [],
+     "legacyText": [
+      "작사 · 작곡 : 草野正宗"
+     ],
+     "flags": [],
+     "status": "complete",
+     "origin": "legacy",
+     "sources": [
+      "기존 페이지 spitz/albums/crispy/ 곡 상세 크레딧",
+      "ja.wikipedia 「Crispy!」 収録曲 CD 「全作詞・作曲: 草野正宗、全編曲: 笹路正徳 & スピッツ」(「04 wikipedia.txt」)"
+     ]
+    }
+   ]
+  },
+  {
+   "no": 5,
+   "slug": "sora-no-tobikata",
+   "title": "空の飛び方",
+   "tracks": [
+    {
+     "track": "track-01",
+     "no": 1,
+     "title": "たまご",
+     "roles": {
+      "lyrics": [
+       "草野正宗"
+      ],
+      "music": [
+       "草野正宗"
+      ],
+      "arrangement": [
+       "笹路正徳",
+       "スピッツ"
+      ]
+     },
+     "from": {
+      "lyrics": "legacy-song",
+      "music": "legacy-song",
+      "arrangement": "legacy-table"
+     },
+     "conflicts": [],
+     "legacyText": [
+      "작사 · 작곡 : 草野正宗"
+     ],
+     "flags": [],
+     "status": "complete",
+     "origin": "legacy",
+     "sources": [
+      "기존 페이지 spitz/albums/sora-no-tobikata/ 곡 상세 크레딧",
+      "기존 페이지 수록곡 표",
+      "ja.wikipedia 「空の飛び方」 収録曲 표(「05 wikipedia.txt」)"
+     ]
+    },
+    {
+     "track": "track-02",
+     "no": 2,
+     "title": "スパイダー",
+     "roles": {
+      "lyrics": [
+       "草野正宗"
+      ],
+      "music": [
+       "草野正宗"
+      ],
+      "arrangement": [
+       "笹路正徳",
+       "スピッツ"
+      ]
+     },
+     "from": {
+      "lyrics": "legacy-song",
+      "music": "legacy-song",
+      "arrangement": "legacy-table"
+     },
+     "conflicts": [],
+     "legacyText": [
+      "작사 · 작곡 : 草野正宗"
+     ],
+     "flags": [],
+     "status": "complete",
+     "origin": "legacy",
+     "sources": [
+      "기존 페이지 spitz/albums/sora-no-tobikata/ 곡 상세 크레딧",
+      "기존 페이지 수록곡 표",
+      "ja.wikipedia 「空の飛び方」 収録曲 표(「05 wikipedia.txt」)"
+     ]
+    },
+    {
+     "track": "track-03",
+     "no": 3,
+     "title": "空も飛べるはず (Album Version)",
+     "roles": {
+      "lyrics": [
+       "草野正宗"
+      ],
+      "music": [
+       "草野正宗"
+      ],
+      "arrangement": [
+       "土方隆行",
+       "スピッツ"
+      ]
+     },
+     "from": {
+      "lyrics": "legacy-song",
+      "music": "legacy-song",
+      "arrangement": "legacy-table"
+     },
+     "conflicts": [],
+     "legacyText": [
+      "작사 · 작곡 : 草野正宗"
+     ],
+     "flags": [],
+     "status": "complete",
+     "origin": "legacy",
+     "sources": [
+      "기존 페이지 spitz/albums/sora-no-tobikata/ 곡 상세 크레딧",
+      "기존 페이지 수록곡 표",
+      "ja.wikipedia 「空の飛び方」 収録曲 표(「05 wikipedia.txt」)"
+     ]
+    },
+    {
+     "track": "track-04",
+     "no": 4,
+     "title": "迷子の兵隊",
+     "roles": {
+      "lyrics": [
+       "草野正宗"
+      ],
+      "music": [
+       "草野正宗"
+      ],
+      "arrangement": [
+       "笹路正徳",
+       "スピッツ"
+      ]
+     },
+     "from": {
+      "lyrics": "legacy-song",
+      "music": "legacy-song",
+      "arrangement": "legacy-table"
+     },
+     "conflicts": [],
+     "legacyText": [
+      "작사 · 작곡 : 草野正宗"
+     ],
+     "flags": [],
+     "status": "complete",
+     "origin": "legacy",
+     "sources": [
+      "기존 페이지 spitz/albums/sora-no-tobikata/ 곡 상세 크레딧",
+      "기존 페이지 수록곡 표",
+      "ja.wikipedia 「空の飛び方」 収録曲 표(「05 wikipedia.txt」)"
+     ]
+    },
+    {
+     "track": "track-05",
+     "no": 5,
+     "title": "恋は夕暮れ",
+     "roles": {
+      "lyrics": [
+       "草野正宗"
+      ],
+      "music": [
+       "草野正宗"
+      ],
+      "arrangement": [
+       "笹路正徳",
+       "スピッツ"
+      ]
+     },
+     "from": {
+      "lyrics": "legacy-song",
+      "music": "legacy-song",
+      "arrangement": "legacy-table"
+     },
+     "conflicts": [],
+     "legacyText": [
+      "작사 · 작곡 : 草野正宗"
+     ],
+     "flags": [],
+     "status": "complete",
+     "origin": "legacy",
+     "sources": [
+      "기존 페이지 spitz/albums/sora-no-tobikata/ 곡 상세 크레딧",
+      "기존 페이지 수록곡 표",
+      "ja.wikipedia 「空の飛び方」 収録曲 표(「05 wikipedia.txt」)"
+     ]
+    },
+    {
+     "track": "track-06",
+     "no": 6,
+     "title": "不死身のビーナス",
+     "roles": {
+      "lyrics": [
+       "草野正宗"
+      ],
+      "music": [
+       "草野正宗"
+      ],
+      "arrangement": [
+       "笹路正徳",
+       "スピッツ"
+      ]
+     },
+     "from": {
+      "lyrics": "legacy-song",
+      "music": "legacy-song",
+      "arrangement": "legacy-table"
+     },
+     "conflicts": [],
+     "legacyText": [
+      "작사 · 작곡 : 草野正宗"
+     ],
+     "flags": [],
+     "status": "complete",
+     "origin": "legacy",
+     "sources": [
+      "기존 페이지 spitz/albums/sora-no-tobikata/ 곡 상세 크레딧",
+      "기존 페이지 수록곡 표",
+      "ja.wikipedia 「空の飛び方」 収録曲 표(「05 wikipedia.txt」)"
+     ]
+    },
+    {
+     "track": "track-07",
+     "no": 7,
+     "title": "ラズベリー",
+     "roles": {
+      "lyrics": [
+       "草野正宗"
+      ],
+      "music": [
+       "草野正宗"
+      ],
+      "arrangement": [
+       "笹路正徳",
+       "スピッツ"
+      ]
+     },
+     "from": {
+      "lyrics": "legacy-song",
+      "music": "legacy-song",
+      "arrangement": "legacy-table"
+     },
+     "conflicts": [],
+     "legacyText": [
+      "작사 · 작곡 : 草野正宗"
+     ],
+     "flags": [],
+     "status": "complete",
+     "origin": "legacy",
+     "sources": [
+      "기존 페이지 spitz/albums/sora-no-tobikata/ 곡 상세 크레딧",
+      "기존 페이지 수록곡 표",
+      "ja.wikipedia 「空の飛び方」 収録曲 표(「05 wikipedia.txt」)"
+     ]
+    },
+    {
+     "track": "track-08",
+     "no": 8,
+     "title": "ヘチマの花",
+     "roles": {
+      "lyrics": [
+       "草野正宗"
+      ],
+      "music": [
+       "草野正宗"
+      ],
+      "arrangement": [
+       "笹路正徳",
+       "スピッツ"
+      ]
+     },
+     "from": {
+      "lyrics": "legacy-song",
+      "music": "legacy-song",
+      "arrangement": "legacy-table"
+     },
+     "conflicts": [],
+     "legacyText": [
+      "작사 · 작곡 : 草野正宗"
+     ],
+     "flags": [],
+     "status": "complete",
+     "origin": "legacy",
+     "sources": [
+      "기존 페이지 spitz/albums/sora-no-tobikata/ 곡 상세 크레딧",
+      "기존 페이지 수록곡 표",
+      "ja.wikipedia 「空の飛び方」 収録曲 표(「05 wikipedia.txt」)"
+     ]
+    },
+    {
+     "track": "track-09",
+     "no": 9,
+     "title": "ベビーフェイス (Album Version)",
+     "roles": {
+      "lyrics": [
+       "草野正宗"
+      ],
+      "music": [
+       "草野正宗"
+      ],
+      "arrangement": [
+       "笹路正徳",
+       "スピッツ"
+      ]
+     },
+     "from": {
+      "lyrics": "legacy-song",
+      "music": "legacy-song",
+      "arrangement": "legacy-table"
+     },
+     "conflicts": [],
+     "legacyText": [
+      "작사 · 작곡 : 草野正宗"
+     ],
+     "flags": [],
+     "status": "complete",
+     "origin": "legacy",
+     "sources": [
+      "기존 페이지 spitz/albums/sora-no-tobikata/ 곡 상세 크레딧",
+      "기존 페이지 수록곡 표",
+      "ja.wikipedia 「空の飛び方」 収録曲 표(「05 wikipedia.txt」)"
+     ]
+    },
+    {
+     "track": "track-10",
+     "no": 10,
+     "title": "青い車 (Album Version)",
+     "roles": {
+      "lyrics": [
+       "草野正宗"
+      ],
+      "music": [
+       "草野正宗"
+      ],
+      "arrangement": [
+       "土方隆行",
+       "スピッツ"
+      ]
+     },
+     "from": {
+      "lyrics": "legacy-song",
+      "music": "legacy-song",
+      "arrangement": "legacy-table"
+     },
+     "conflicts": [],
+     "legacyText": [
+      "작사 · 작곡 : 草野正宗"
+     ],
+     "flags": [],
+     "status": "complete",
+     "origin": "legacy",
+     "sources": [
+      "기존 페이지 spitz/albums/sora-no-tobikata/ 곡 상세 크레딧",
+      "기존 페이지 수록곡 표",
+      "ja.wikipedia 「空の飛び方」 収録曲 표(「05 wikipedia.txt」)"
+     ]
+    },
+    {
+     "track": "track-11",
+     "no": 11,
+     "title": "サンシャイン",
+     "roles": {
+      "lyrics": [
+       "草野正宗"
+      ],
+      "music": [
+       "草野正宗"
+      ],
+      "arrangement": [
+       "笹路正徳",
+       "スピッツ"
+      ]
+     },
+     "from": {
+      "lyrics": "legacy-song",
+      "music": "legacy-song",
+      "arrangement": "legacy-table"
+     },
+     "conflicts": [],
+     "legacyText": [
+      "작사 · 작곡 : 草野正宗"
+     ],
+     "flags": [],
+     "status": "complete",
+     "origin": "legacy",
+     "sources": [
+      "기존 페이지 spitz/albums/sora-no-tobikata/ 곡 상세 크레딧",
+      "기존 페이지 수록곡 표",
+      "ja.wikipedia 「空の飛び方」 収録曲 표(「05 wikipedia.txt」)"
+     ]
+    }
+   ]
+  },
+  {
+   "no": 6,
+   "slug": "hachimitsu",
+   "title": "ハチミツ",
+   "tracks": [
+    {
+     "track": "track-01",
+     "no": 1,
+     "title": "ハチミツ",
+     "roles": {
+      "lyrics": [
+       "草野正宗"
+      ],
+      "music": [
+       "草野正宗"
+      ],
+      "arrangement": [
+       "笹路正徳",
+       "スピッツ"
+      ]
+     },
+     "from": {
+      "lyrics": "legacy-song",
+      "music": "legacy-song",
+      "arrangement": "legacy-table"
+     },
+     "conflicts": [],
+     "legacyText": [
+      "작사 · 작곡 : 草野正宗"
+     ],
+     "flags": [],
+     "status": "complete",
+     "origin": "legacy",
+     "sources": [
+      "기존 페이지 spitz/albums/hachimitsu/ 곡 상세 크레딧",
+      "기존 페이지 수록곡 표"
+     ]
+    },
+    {
+     "track": "track-02",
+     "no": 2,
+     "title": "涙がキラリ☆",
+     "roles": {
+      "lyrics": [
+       "草野正宗"
+      ],
+      "music": [
+       "草野正宗"
+      ],
+      "arrangement": [
+       "笹路正徳",
+       "スピッツ"
+      ]
+     },
+     "from": {
+      "lyrics": "legacy-song",
+      "music": "legacy-song",
+      "arrangement": "legacy-table"
+     },
+     "conflicts": [],
+     "legacyText": [
+      "작사 · 작곡 : 草野正宗"
+     ],
+     "flags": [],
+     "status": "complete",
+     "origin": "legacy",
+     "sources": [
+      "기존 페이지 spitz/albums/hachimitsu/ 곡 상세 크레딧",
+      "기존 페이지 수록곡 표"
+     ]
+    },
+    {
+     "track": "track-03",
+     "no": 3,
+     "title": "歩き出せ、クローバー",
+     "roles": {
+      "lyrics": [
+       "草野正宗"
+      ],
+      "music": [
+       "草野正宗"
+      ],
+      "arrangement": [
+       "笹路正徳",
+       "スピッツ"
+      ]
+     },
+     "from": {
+      "lyrics": "legacy-song",
+      "music": "legacy-song",
+      "arrangement": "legacy-table"
+     },
+     "conflicts": [],
+     "legacyText": [
+      "작사 · 작곡 : 草野正宗"
+     ],
+     "flags": [],
+     "status": "complete",
+     "origin": "legacy",
+     "sources": [
+      "기존 페이지 spitz/albums/hachimitsu/ 곡 상세 크레딧",
+      "기존 페이지 수록곡 표"
+     ]
+    },
+    {
+     "track": "track-04",
+     "no": 4,
+     "title": "ルナルナ",
+     "roles": {
+      "lyrics": [
+       "草野正宗"
+      ],
+      "music": [
+       "草野正宗"
+      ],
+      "arrangement": [
+       "笹路正徳",
+       "スピッツ"
+      ]
+     },
+     "from": {
+      "lyrics": "legacy-song",
+      "music": "legacy-song",
+      "arrangement": "legacy-table"
+     },
+     "conflicts": [],
+     "legacyText": [
+      "작사 · 작곡 : 草野正宗"
+     ],
+     "flags": [],
+     "status": "complete",
+     "origin": "legacy",
+     "sources": [
+      "기존 페이지 spitz/albums/hachimitsu/ 곡 상세 크레딧",
+      "기존 페이지 수록곡 표"
+     ]
+    },
+    {
+     "track": "track-05",
+     "no": 5,
+     "title": "愛のことば",
+     "roles": {
+      "lyrics": [
+       "草野正宗"
+      ],
+      "music": [
+       "草野正宗"
+      ],
+      "arrangement": [
+       "笹路正徳",
+       "スピッツ"
+      ]
+     },
+     "from": {
+      "lyrics": "legacy-song",
+      "music": "legacy-song",
+      "arrangement": "legacy-table"
+     },
+     "conflicts": [],
+     "legacyText": [
+      "작사 · 작곡 : 草野正宗"
+     ],
+     "flags": [],
+     "status": "complete",
+     "origin": "legacy",
+     "sources": [
+      "기존 페이지 spitz/albums/hachimitsu/ 곡 상세 크레딧",
+      "기존 페이지 수록곡 표"
+     ]
+    },
+    {
+     "track": "track-06",
+     "no": 6,
+     "title": "トンガリ'95",
+     "roles": {
+      "lyrics": [
+       "草野正宗"
+      ],
+      "music": [
+       "草野正宗"
+      ],
+      "arrangement": [
+       "笹路正徳",
+       "スピッツ"
+      ]
+     },
+     "from": {
+      "lyrics": "legacy-song",
+      "music": "legacy-song",
+      "arrangement": "legacy-table"
+     },
+     "conflicts": [],
+     "legacyText": [
+      "작사 · 작곡 : 草野正宗"
+     ],
+     "flags": [],
+     "status": "complete",
+     "origin": "legacy",
+     "sources": [
+      "기존 페이지 spitz/albums/hachimitsu/ 곡 상세 크레딧",
+      "기존 페이지 수록곡 표"
+     ]
+    },
+    {
+     "track": "track-07",
+     "no": 7,
+     "title": "あじさい通り",
+     "roles": {
+      "lyrics": [
+       "草野正宗"
+      ],
+      "music": [
+       "草野正宗"
+      ],
+      "arrangement": [
+       "笹路正徳",
+       "スピッツ"
+      ]
+     },
+     "from": {
+      "lyrics": "legacy-song",
+      "music": "legacy-song",
+      "arrangement": "legacy-table"
+     },
+     "conflicts": [],
+     "legacyText": [
+      "작사 · 작곡 : 草野正宗"
+     ],
+     "flags": [],
+     "status": "complete",
+     "origin": "legacy",
+     "sources": [
+      "기존 페이지 spitz/albums/hachimitsu/ 곡 상세 크레딧",
+      "기존 페이지 수록곡 표"
+     ]
+    },
+    {
+     "track": "track-08",
+     "no": 8,
+     "title": "ロビンソン",
+     "roles": {
+      "lyrics": [
+       "草野正宗"
+      ],
+      "music": [
+       "草野正宗"
+      ],
+      "arrangement": [
+       "笹路正徳",
+       "スピッツ"
+      ]
+     },
+     "from": {
+      "lyrics": "legacy-song",
+      "music": "legacy-song",
+      "arrangement": "legacy-table"
+     },
+     "conflicts": [],
+     "legacyText": [
+      "작사 · 작곡 : 草野正宗"
+     ],
+     "flags": [],
+     "status": "complete",
+     "origin": "legacy",
+     "sources": [
+      "기존 페이지 spitz/albums/hachimitsu/ 곡 상세 크레딧",
+      "기존 페이지 수록곡 표"
+     ]
+    },
+    {
+     "track": "track-09",
+     "no": 9,
+     "title": "Y",
+     "roles": {
+      "lyrics": [
+       "草野正宗"
+      ],
+      "music": [
+       "草野正宗"
+      ],
+      "arrangement": [
+       "笹路正徳",
+       "スピッツ"
+      ]
+     },
+     "from": {
+      "lyrics": "legacy-song",
+      "music": "legacy-song",
+      "arrangement": "legacy-table"
+     },
+     "conflicts": [],
+     "legacyText": [
+      "작사 · 작곡 : 草野正宗"
+     ],
+     "flags": [],
+     "status": "complete",
+     "origin": "legacy",
+     "sources": [
+      "기존 페이지 spitz/albums/hachimitsu/ 곡 상세 크레딧",
+      "기존 페이지 수록곡 표"
+     ]
+    },
+    {
+     "track": "track-10",
+     "no": 10,
+     "title": "グラスホッパー",
+     "roles": {
+      "lyrics": [
+       "草野正宗"
+      ],
+      "music": [
+       "草野正宗"
+      ],
+      "arrangement": [
+       "笹路正徳",
+       "スピッツ"
+      ]
+     },
+     "from": {
+      "lyrics": "legacy-song",
+      "music": "legacy-song",
+      "arrangement": "legacy-table"
+     },
+     "conflicts": [],
+     "legacyText": [
+      "작사 · 작곡 : 草野正宗"
+     ],
+     "flags": [],
+     "status": "complete",
+     "origin": "legacy",
+     "sources": [
+      "기존 페이지 spitz/albums/hachimitsu/ 곡 상세 크레딧",
+      "기존 페이지 수록곡 표"
+     ]
+    },
+    {
+     "track": "track-11",
+     "no": 11,
+     "title": "君と暮らせたら",
+     "roles": {
+      "lyrics": [
+       "草野正宗"
+      ],
+      "music": [
+       "草野正宗"
+      ],
+      "arrangement": [
+       "笹路正徳",
+       "スピッツ"
+      ]
+     },
+     "from": {
+      "lyrics": "legacy-song",
+      "music": "legacy-song",
+      "arrangement": "legacy-table"
+     },
+     "conflicts": [],
+     "legacyText": [
+      "작사 · 작곡 : 草野正宗"
+     ],
+     "flags": [],
+     "status": "complete",
+     "origin": "legacy",
+     "sources": [
+      "기존 페이지 spitz/albums/hachimitsu/ 곡 상세 크레딧",
+      "기존 페이지 수록곡 표"
+     ]
+    }
+   ]
+  },
+  {
+   "no": 7,
+   "slug": "indigo-chiheisen",
+   "title": "インディゴ地平線",
+   "tracks": [
+    {
+     "track": "track-01",
+     "no": 1,
+     "title": "花泥棒",
+     "roles": {
+      "lyrics": [
+       "草野正宗"
+      ],
+      "music": [
+       "三輪徹也"
+      ],
+      "arrangement": [
+       "笹路正徳",
+       "スピッツ"
+      ]
+     },
+     "from": {
+      "lyrics": "legacy-song",
+      "music": "legacy-song",
+      "arrangement": "legacy-table"
+     },
+     "conflicts": [],
+     "legacyText": [
+      "작사 : 草野正宗 · 작곡 : 三輪徹也"
+     ],
+     "flags": [],
+     "status": "complete",
+     "origin": "legacy",
+     "sources": [
+      "기존 페이지 spitz/albums/indigo-chiheisen/ 곡 상세 크레딧",
+      "기존 페이지 수록곡 표"
+     ]
+    },
+    {
+     "track": "track-02",
+     "no": 2,
+     "title": "初恋クレイジー",
+     "roles": {
+      "lyrics": [
+       "草野正宗"
+      ],
+      "music": [
+       "草野正宗"
+      ],
+      "arrangement": [
+       "笹路正徳",
+       "スピッツ"
+      ]
+     },
+     "from": {
+      "lyrics": "legacy-song",
+      "music": "legacy-song",
+      "arrangement": "legacy-table"
+     },
+     "conflicts": [],
+     "legacyText": [
+      "작사 : 草野正宗 · 작곡 : 草野正宗"
+     ],
+     "flags": [],
+     "status": "complete",
+     "origin": "legacy",
+     "sources": [
+      "기존 페이지 spitz/albums/indigo-chiheisen/ 곡 상세 크레딧",
+      "기존 페이지 수록곡 표"
+     ]
+    },
+    {
+     "track": "track-03",
+     "no": 3,
+     "title": "インディゴ地平線",
+     "roles": {
+      "lyrics": [
+       "草野正宗"
+      ],
+      "music": [
+       "草野正宗"
+      ],
+      "arrangement": [
+       "笹路正徳",
+       "スピッツ"
+      ]
+     },
+     "from": {
+      "lyrics": "legacy-song",
+      "music": "legacy-song",
+      "arrangement": "legacy-table"
+     },
+     "conflicts": [],
+     "legacyText": [
+      "작사 : 草野正宗 · 작곡 : 草野正宗"
+     ],
+     "flags": [],
+     "status": "complete",
+     "origin": "legacy",
+     "sources": [
+      "기존 페이지 spitz/albums/indigo-chiheisen/ 곡 상세 크레딧",
+      "기존 페이지 수록곡 표"
+     ]
+    },
+    {
+     "track": "track-04",
+     "no": 4,
+     "title": "渚 (Album Version)",
+     "roles": {
+      "lyrics": [
+       "草野正宗"
+      ],
+      "music": [
+       "草野正宗"
+      ],
+      "arrangement": [
+       "笹路正徳",
+       "スピッツ"
+      ]
+     },
+     "from": {
+      "lyrics": "legacy-song",
+      "music": "legacy-song",
+      "arrangement": "legacy-table"
+     },
+     "conflicts": [],
+     "legacyText": [
+      "작사 : 草野正宗 · 작곡 : 草野正宗"
+     ],
+     "flags": [],
+     "status": "complete",
+     "origin": "legacy",
+     "sources": [
+      "기존 페이지 spitz/albums/indigo-chiheisen/ 곡 상세 크레딧",
+      "기존 페이지 수록곡 표"
+     ]
+    },
+    {
+     "track": "track-05",
+     "no": 5,
+     "title": "ハヤテ",
+     "roles": {
+      "lyrics": [
+       "草野正宗"
+      ],
+      "music": [
+       "草野正宗"
+      ],
+      "arrangement": [
+       "笹路正徳",
+       "スピッツ"
+      ]
+     },
+     "from": {
+      "lyrics": "legacy-song",
+      "music": "legacy-song",
+      "arrangement": "legacy-table"
+     },
+     "conflicts": [],
+     "legacyText": [
+      "작사 : 草野正宗 · 작곡 : 草野正宗"
+     ],
+     "flags": [],
+     "status": "complete",
+     "origin": "legacy",
+     "sources": [
+      "기존 페이지 spitz/albums/indigo-chiheisen/ 곡 상세 크레딧",
+      "기존 페이지 수록곡 표"
+     ]
+    },
+    {
+     "track": "track-06",
+     "no": 6,
+     "title": "ナナへの気持ち",
+     "roles": {
+      "lyrics": [
+       "草野正宗"
+      ],
+      "music": [
+       "草野正宗"
+      ],
+      "arrangement": [
+       "笹路正徳",
+       "スピッツ"
+      ]
+     },
+     "from": {
+      "lyrics": "legacy-song",
+      "music": "legacy-song",
+      "arrangement": "legacy-table"
+     },
+     "conflicts": [],
+     "legacyText": [
+      "작사 : 草野正宗 · 작곡 : 草野正宗"
+     ],
+     "flags": [],
+     "status": "complete",
+     "origin": "legacy",
+     "sources": [
+      "기존 페이지 spitz/albums/indigo-chiheisen/ 곡 상세 크레딧",
+      "기존 페이지 수록곡 표"
+     ]
+    },
+    {
+     "track": "track-07",
+     "no": 7,
+     "title": "虹を越えて",
+     "roles": {
+      "lyrics": [
+       "草野正宗"
+      ],
+      "music": [
+       "草野正宗"
+      ],
+      "arrangement": [
+       "笹路正徳",
+       "スピッツ"
+      ]
+     },
+     "from": {
+      "lyrics": "legacy-song",
+      "music": "legacy-song",
+      "arrangement": "legacy-table"
+     },
+     "conflicts": [],
+     "legacyText": [
+      "작사 : 草野正宗 · 작곡 : 草野正宗"
+     ],
+     "flags": [],
+     "status": "complete",
+     "origin": "legacy",
+     "sources": [
+      "기존 페이지 spitz/albums/indigo-chiheisen/ 곡 상세 크레딧",
+      "기존 페이지 수록곡 표"
+     ]
+    },
+    {
+     "track": "track-08",
+     "no": 8,
+     "title": "バニーガール",
+     "roles": {
+      "lyrics": [
+       "草野正宗"
+      ],
+      "music": [
+       "草野正宗"
+      ],
+      "arrangement": [
+       "笹路正徳",
+       "スピッツ"
+      ]
+     },
+     "from": {
+      "lyrics": "legacy-song",
+      "music": "legacy-song",
+      "arrangement": "legacy-table"
+     },
+     "conflicts": [],
+     "legacyText": [
+      "작사 : 草野正宗 · 작곡 : 草野正宗"
+     ],
+     "flags": [],
+     "status": "complete",
+     "origin": "legacy",
+     "sources": [
+      "기존 페이지 spitz/albums/indigo-chiheisen/ 곡 상세 크레딧",
+      "기존 페이지 수록곡 표"
+     ]
+    },
+    {
+     "track": "track-09",
+     "no": 9,
+     "title": "ほうき星",
+     "roles": {
+      "lyrics": [
+       "草野正宗"
+      ],
+      "music": [
+       "田村明浩"
+      ],
+      "arrangement": [
+       "笹路正徳",
+       "スピッツ"
+      ]
+     },
+     "from": {
+      "lyrics": "legacy-song",
+      "music": "legacy-song",
+      "arrangement": "legacy-table"
+     },
+     "conflicts": [],
+     "legacyText": [
+      "작사 : 草野正宗 · 작곡 : 田村明浩"
+     ],
+     "flags": [],
+     "status": "complete",
+     "origin": "legacy",
+     "sources": [
+      "기존 페이지 spitz/albums/indigo-chiheisen/ 곡 상세 크레딧",
+      "기존 페이지 수록곡 표"
+     ]
+    },
+    {
+     "track": "track-10",
+     "no": 10,
+     "title": "マフラーマン",
+     "roles": {
+      "lyrics": [
+       "草野正宗"
+      ],
+      "music": [
+       "草野正宗"
+      ],
+      "arrangement": [
+       "笹路正徳",
+       "スピッツ"
+      ]
+     },
+     "from": {
+      "lyrics": "legacy-song",
+      "music": "legacy-song",
+      "arrangement": "legacy-table"
+     },
+     "conflicts": [],
+     "legacyText": [
+      "작사 : 草野正宗 · 작곡 : 草野正宗"
+     ],
+     "flags": [],
+     "status": "complete",
+     "origin": "legacy",
+     "sources": [
+      "기존 페이지 spitz/albums/indigo-chiheisen/ 곡 상세 크레딧",
+      "기존 페이지 수록곡 표"
+     ]
+    },
+    {
+     "track": "track-11",
+     "no": 11,
+     "title": "夕陽が笑う、君も笑う",
+     "roles": {
+      "lyrics": [
+       "草野正宗"
+      ],
+      "music": [
+       "草野正宗"
+      ],
+      "arrangement": [
+       "笹路正徳",
+       "スピッツ"
+      ]
+     },
+     "from": {
+      "lyrics": "legacy-song",
+      "music": "legacy-song",
+      "arrangement": "legacy-table"
+     },
+     "conflicts": [],
+     "legacyText": [
+      "작사 : 草野正宗 · 작곡 : 草野正宗"
+     ],
+     "flags": [],
+     "status": "complete",
+     "origin": "legacy",
+     "sources": [
+      "기존 페이지 spitz/albums/indigo-chiheisen/ 곡 상세 크레딧",
+      "기존 페이지 수록곡 표"
+     ]
+    },
+    {
+     "track": "track-12",
+     "no": 12,
+     "title": "チェリー",
+     "roles": {
+      "lyrics": [
+       "草野正宗"
+      ],
+      "music": [
+       "草野正宗"
+      ],
+      "arrangement": [
+       "笹路正徳",
+       "スピッツ"
+      ]
+     },
+     "from": {
+      "lyrics": "legacy-song",
+      "music": "legacy-song",
+      "arrangement": "legacy-table"
+     },
+     "conflicts": [],
+     "legacyText": [
+      "작사 : 草野正宗 · 작곡 : 草野正宗"
+     ],
+     "flags": [],
+     "status": "complete",
+     "origin": "legacy",
+     "sources": [
+      "기존 페이지 spitz/albums/indigo-chiheisen/ 곡 상세 크레딧",
+      "기존 페이지 수록곡 표"
+     ]
+    }
+   ]
+  },
+  {
+   "no": 8,
+   "slug": "fake-fur",
+   "title": "フェイクファー",
+   "tracks": [
+    {
+     "track": "track-01",
+     "no": 1,
+     "title": "エトランゼ",
+     "roles": {
+      "lyrics": [
+       "草野正宗"
+      ],
+      "music": [
+       "草野正宗"
+      ],
+      "arrangement": [
+       "スピッツ",
+       "棚谷祐一"
+      ]
+     },
+     "from": {
+      "lyrics": "legacy-song",
+      "music": "legacy-song",
+      "arrangement": "legacy-table"
+     },
+     "conflicts": [],
+     "legacyText": [
+      "작사 · 작곡 : 草野正宗"
+     ],
+     "flags": [],
+     "status": "complete",
+     "origin": "legacy",
+     "sources": [
+      "기존 페이지 spitz/albums/fake-fur/ 곡 상세 크레딧",
+      "기존 페이지 수록곡 표"
+     ]
+    },
+    {
+     "track": "track-02",
+     "no": 2,
+     "title": "センチメンタル",
+     "roles": {
+      "lyrics": [
+       "草野正宗"
+      ],
+      "music": [
+       "草野正宗"
+      ],
+      "arrangement": [
+       "スピッツ",
+       "棚谷祐一"
+      ]
+     },
+     "from": {
+      "lyrics": "legacy-song",
+      "music": "legacy-song",
+      "arrangement": "legacy-table"
+     },
+     "conflicts": [],
+     "legacyText": [
+      "작사 · 작곡 : 草野正宗"
+     ],
+     "flags": [],
+     "status": "complete",
+     "origin": "legacy",
+     "sources": [
+      "기존 페이지 spitz/albums/fake-fur/ 곡 상세 크레딧",
+      "기존 페이지 수록곡 표"
+     ]
+    },
+    {
+     "track": "track-03",
+     "no": 3,
+     "title": "冷たい頬",
+     "roles": {
+      "lyrics": [
+       "草野正宗"
+      ],
+      "music": [
+       "草野正宗"
+      ],
+      "arrangement": [
+       "スピッツ",
+       "棚谷祐一"
+      ]
+     },
+     "from": {
+      "lyrics": "legacy-song",
+      "music": "legacy-song",
+      "arrangement": "legacy-table"
+     },
+     "conflicts": [],
+     "legacyText": [
+      "작사 · 작곡 : 草野正宗"
+     ],
+     "flags": [],
+     "status": "complete",
+     "origin": "legacy",
+     "sources": [
+      "기존 페이지 spitz/albums/fake-fur/ 곡 상세 크레딧",
+      "기존 페이지 수록곡 표"
+     ]
+    },
+    {
+     "track": "track-04",
+     "no": 4,
+     "title": "運命の人 (Album Version)",
+     "roles": {
+      "lyrics": [
+       "草野正宗"
+      ],
+      "music": [
+       "草野正宗"
+      ],
+      "arrangement": [
+       "スピッツ",
+       "棚谷祐一"
+      ]
+     },
+     "from": {
+      "lyrics": "legacy-song",
+      "music": "legacy-song",
+      "arrangement": "legacy-table"
+     },
+     "conflicts": [],
+     "legacyText": [
+      "작사 · 작곡 : 草野正宗"
+     ],
+     "flags": [],
+     "status": "complete",
+     "origin": "legacy",
+     "sources": [
+      "기존 페이지 spitz/albums/fake-fur/ 곡 상세 크레딧",
+      "기존 페이지 수록곡 표"
+     ]
+    },
+    {
+     "track": "track-05",
+     "no": 5,
+     "title": "仲良し",
+     "roles": {
+      "lyrics": [
+       "草野正宗"
+      ],
+      "music": [
+       "草野正宗"
+      ],
+      "arrangement": [
+       "スピッツ",
+       "棚谷祐一"
+      ]
+     },
+     "from": {
+      "lyrics": "legacy-song",
+      "music": "legacy-song",
+      "arrangement": "legacy-table"
+     },
+     "conflicts": [],
+     "legacyText": [
+      "작사 · 작곡 : 草野正宗"
+     ],
+     "flags": [],
+     "status": "complete",
+     "origin": "legacy",
+     "sources": [
+      "기존 페이지 spitz/albums/fake-fur/ 곡 상세 크레딧",
+      "기존 페이지 수록곡 표"
+     ]
+    },
+    {
+     "track": "track-06",
+     "no": 6,
+     "title": "楓",
+     "roles": {
+      "lyrics": [
+       "草野正宗"
+      ],
+      "music": [
+       "草野正宗"
+      ],
+      "arrangement": [
+       "スピッツ",
+       "棚谷祐一"
+      ]
+     },
+     "from": {
+      "lyrics": "legacy-song",
+      "music": "legacy-song",
+      "arrangement": "legacy-table"
+     },
+     "conflicts": [],
+     "legacyText": [
+      "작사 · 작곡 : 草野正宗"
+     ],
+     "flags": [],
+     "status": "complete",
+     "origin": "legacy",
+     "sources": [
+      "기존 페이지 spitz/albums/fake-fur/ 곡 상세 크레딧",
+      "기존 페이지 수록곡 표"
+     ]
+    },
+    {
+     "track": "track-07",
+     "no": 7,
+     "title": "スーパーノヴァ",
+     "roles": {
+      "lyrics": [
+       "草野正宗"
+      ],
+      "music": [
+       "草野正宗"
+      ],
+      "arrangement": [
+       "スピッツ",
+       "棚谷祐一"
+      ]
+     },
+     "from": {
+      "lyrics": "legacy-song",
+      "music": "legacy-song",
+      "arrangement": "legacy-table"
+     },
+     "conflicts": [],
+     "legacyText": [
+      "작사 · 작곡 : 草野正宗"
+     ],
+     "flags": [],
+     "status": "complete",
+     "origin": "legacy",
+     "sources": [
+      "기존 페이지 spitz/albums/fake-fur/ 곡 상세 크레딧",
+      "기존 페이지 수록곡 표"
+     ]
+    },
+    {
+     "track": "track-08",
+     "no": 8,
+     "title": "ただ春を待つ",
+     "roles": {
+      "lyrics": [
+       "草野正宗"
+      ],
+      "music": [
+       "草野正宗"
+      ],
+      "arrangement": [
+       "スピッツ",
+       "棚谷祐一"
+      ]
+     },
+     "from": {
+      "lyrics": "legacy-song",
+      "music": "legacy-song",
+      "arrangement": "legacy-table"
+     },
+     "conflicts": [],
+     "legacyText": [
+      "작사 · 작곡 : 草野正宗"
+     ],
+     "flags": [],
+     "status": "complete",
+     "origin": "legacy",
+     "sources": [
+      "기존 페이지 spitz/albums/fake-fur/ 곡 상세 크레딧",
+      "기존 페이지 수록곡 표"
+     ]
+    },
+    {
+     "track": "track-09",
+     "no": 9,
+     "title": "謝々!",
+     "roles": {
+      "lyrics": [
+       "草野正宗"
+      ],
+      "music": [
+       "草野正宗"
+      ],
+      "arrangement": [
+       "スピッツ",
+       "棚谷祐一"
+      ]
+     },
+     "from": {
+      "lyrics": "legacy-song",
+      "music": "legacy-song",
+      "arrangement": "legacy-table"
+     },
+     "conflicts": [],
+     "legacyText": [
+      "작사 · 작곡 : 草野正宗"
+     ],
+     "flags": [],
+     "status": "complete",
+     "origin": "legacy",
+     "sources": [
+      "기존 페이지 spitz/albums/fake-fur/ 곡 상세 크레딧",
+      "기존 페이지 수록곡 표"
+     ]
+    },
+    {
+     "track": "track-10",
+     "no": 10,
+     "title": "ウィリー",
+     "roles": {
+      "lyrics": [
+       "草野正宗"
+      ],
+      "music": [
+       "草野正宗"
+      ],
+      "arrangement": [
+       "スピッツ",
+       "棚谷祐一"
+      ]
+     },
+     "from": {
+      "lyrics": "legacy-song",
+      "music": "legacy-song",
+      "arrangement": "legacy-table"
+     },
+     "conflicts": [],
+     "legacyText": [
+      "작사 · 작곡 : 草野正宗"
+     ],
+     "flags": [],
+     "status": "complete",
+     "origin": "legacy",
+     "sources": [
+      "기존 페이지 spitz/albums/fake-fur/ 곡 상세 크레딧",
+      "기존 페이지 수록곡 표"
+     ]
+    },
+    {
+     "track": "track-11",
+     "no": 11,
+     "title": "スカーレット (Album Mix)",
+     "roles": {
+      "lyrics": [
+       "草野正宗"
+      ],
+      "music": [
+       "草野正宗"
+      ],
+      "arrangement": [
+       "笹路正徳",
+       "スピッツ"
+      ]
+     },
+     "from": {
+      "lyrics": "legacy-song",
+      "music": "legacy-song",
+      "arrangement": "legacy-table"
+     },
+     "conflicts": [],
+     "legacyText": [
+      "작사 · 작곡 : 草野正宗"
+     ],
+     "flags": [],
+     "status": "complete",
+     "origin": "legacy",
+     "sources": [
+      "기존 페이지 spitz/albums/fake-fur/ 곡 상세 크레딧",
+      "기존 페이지 수록곡 표"
+     ]
+    },
+    {
+     "track": "track-12",
+     "no": 12,
+     "title": "フェイクファー",
+     "roles": {
+      "lyrics": [
+       "草野正宗"
+      ],
+      "music": [
+       "草野正宗"
+      ],
+      "arrangement": [
+       "スピッツ",
+       "棚谷祐一"
+      ]
+     },
+     "from": {
+      "lyrics": "legacy-song",
+      "music": "legacy-song",
+      "arrangement": "legacy-table"
+     },
+     "conflicts": [],
+     "legacyText": [
+      "작사 · 작곡 : 草野正宗"
+     ],
+     "flags": [],
+     "status": "complete",
+     "origin": "legacy",
+     "sources": [
+      "기존 페이지 spitz/albums/fake-fur/ 곡 상세 크레딧",
+      "기존 페이지 수록곡 표"
+     ]
+    }
+   ]
+  },
+  {
+   "no": 9,
+   "slug": "hayabusa",
+   "title": "ハヤブサ",
+   "tracks": [
+    {
+     "track": "track-01",
+     "no": 1,
+     "title": "今",
+     "roles": {
+      "lyrics": [
+       "草野正宗"
+      ],
+      "music": [
+       "草野正宗"
+      ],
+      "arrangement": [
+       "スピッツ",
+       "石田小吉"
+      ]
+     },
+     "from": {
+      "lyrics": "legacy-song",
+      "music": "legacy-song",
+      "arrangement": "legacy-table"
+     },
+     "conflicts": [],
+     "legacyText": [
+      "작사 · 작곡 : 草野正宗"
+     ],
+     "flags": [],
+     "status": "complete",
+     "origin": "legacy",
+     "sources": [
+      "기존 페이지 spitz/albums/hayabusa/ 곡 상세 크레딧",
+      "기존 페이지 수록곡 표",
+      "ja.wikipedia 「ハヤブサ」 収録曲 표(「09집 wikipedia.txt」)"
+     ]
+    },
+    {
+     "track": "track-02",
+     "no": 2,
+     "title": "放浪カモメはどこまでも (Album Mix)",
+     "roles": {
+      "lyrics": [
+       "草野正宗"
+      ],
+      "music": [
+       "草野正宗"
+      ],
+      "arrangement": [
+       "スピッツ",
+       "石田小吉"
+      ]
+     },
+     "from": {
+      "lyrics": "legacy-song",
+      "music": "legacy-song",
+      "arrangement": "legacy-table"
+     },
+     "conflicts": [],
+     "legacyText": [
+      "작사 · 작곡 : 草野正宗"
+     ],
+     "flags": [],
+     "status": "complete",
+     "origin": "legacy",
+     "sources": [
+      "기존 페이지 spitz/albums/hayabusa/ 곡 상세 크레딧",
+      "기존 페이지 수록곡 표",
+      "ja.wikipedia 「ハヤブサ」 収録曲 표(「09집 wikipedia.txt」)"
+     ]
+    },
+    {
+     "track": "track-03",
+     "no": 3,
+     "title": "いろは",
+     "roles": {
+      "lyrics": [
+       "草野正宗"
+      ],
+      "music": [
+       "草野正宗"
+      ],
+      "arrangement": [
+       "スピッツ",
+       "石田小吉"
+      ]
+     },
+     "from": {
+      "lyrics": "legacy-song",
+      "music": "legacy-song",
+      "arrangement": "legacy-table"
+     },
+     "conflicts": [],
+     "legacyText": [
+      "작사 · 작곡 : 草野正宗"
+     ],
+     "flags": [],
+     "status": "complete",
+     "origin": "legacy",
+     "sources": [
+      "기존 페이지 spitz/albums/hayabusa/ 곡 상세 크레딧",
+      "기존 페이지 수록곡 표",
+      "ja.wikipedia 「ハヤブサ」 収録曲 표(「09집 wikipedia.txt」)"
+     ]
+    },
+    {
+     "track": "track-04",
+     "no": 4,
+     "title": "さらばユニヴァース",
+     "roles": {
+      "lyrics": [
+       "草野正宗"
+      ],
+      "music": [
+       "草野正宗"
+      ],
+      "arrangement": [
+       "スピッツ",
+       "石田小吉"
+      ]
+     },
+     "from": {
+      "lyrics": "legacy-song",
+      "music": "legacy-song",
+      "arrangement": "legacy-table"
+     },
+     "conflicts": [],
+     "legacyText": [
+      "작사 · 작곡 : 草野正宗"
+     ],
+     "flags": [],
+     "status": "complete",
+     "origin": "legacy",
+     "sources": [
+      "기존 페이지 spitz/albums/hayabusa/ 곡 상세 크레딧",
+      "기존 페이지 수록곡 표",
+      "ja.wikipedia 「ハヤブサ」 収録曲 표(「09집 wikipedia.txt」)"
+     ]
+    },
+    {
+     "track": "track-05",
+     "no": 5,
+     "title": "甘い手",
+     "roles": {
+      "lyrics": [
+       "草野正宗"
+      ],
+      "music": [
+       "草野正宗"
+      ],
+      "arrangement": [
+       "スピッツ",
+       "石田小吉"
+      ]
+     },
+     "from": {
+      "lyrics": "legacy-song",
+      "music": "legacy-song",
+      "arrangement": "legacy-table"
+     },
+     "conflicts": [],
+     "legacyText": [
+      "작사 · 작곡 : 草野正宗"
+     ],
+     "flags": [],
+     "status": "complete",
+     "origin": "legacy",
+     "sources": [
+      "기존 페이지 spitz/albums/hayabusa/ 곡 상세 크레딧",
+      "기존 페이지 수록곡 표",
+      "ja.wikipedia 「ハヤブサ」 収録曲 표(「09집 wikipedia.txt」)"
+     ]
+    },
+    {
+     "track": "track-06",
+     "no": 6,
+     "title": "HOLIDAY",
+     "roles": {
+      "lyrics": [
+       "草野正宗"
+      ],
+      "music": [
+       "草野正宗"
+      ],
+      "arrangement": [
+       "スピッツ",
+       "石田小吉",
+       "クジヒロコ"
+      ]
+     },
+     "from": {
+      "lyrics": "legacy-song",
+      "music": "legacy-song",
+      "arrangement": "legacy-table"
+     },
+     "conflicts": [],
+     "legacyText": [
+      "작사 · 작곡 : 草野正宗"
+     ],
+     "flags": [],
+     "status": "complete",
+     "origin": "legacy",
+     "sources": [
+      "기존 페이지 spitz/albums/hayabusa/ 곡 상세 크레딧",
+      "기존 페이지 수록곡 표",
+      "ja.wikipedia 「ハヤブサ」 収録曲 표(「09집 wikipedia.txt」)"
+     ]
+    },
+    {
+     "track": "track-07",
+     "no": 7,
+     "title": "8823",
+     "roles": {
+      "lyrics": [
+       "草野正宗"
+      ],
+      "music": [
+       "草野正宗"
+      ],
+      "arrangement": [
+       "スピッツ",
+       "石田小吉"
+      ]
+     },
+     "from": {
+      "lyrics": "legacy-song",
+      "music": "legacy-song",
+      "arrangement": "legacy-table"
+     },
+     "conflicts": [],
+     "legacyText": [
+      "작사 · 작곡 : 草野正宗"
+     ],
+     "flags": [],
+     "status": "complete",
+     "origin": "legacy",
+     "sources": [
+      "기존 페이지 spitz/albums/hayabusa/ 곡 상세 크레딧",
+      "기존 페이지 수록곡 표",
+      "ja.wikipedia 「ハヤブサ」 収録曲 표(「09집 wikipedia.txt」)"
+     ]
+    },
+    {
+     "track": "track-08",
+     "no": 8,
+     "title": "宇宙虫",
+     "roles": {
+      "lyrics": [],
+      "music": [
+       "三輪徹也"
+      ],
+      "arrangement": [
+       "スピッツ",
+       "石田小吉"
+      ]
+     },
+     "from": {
+      "lyrics": "가사 없는 곡(연주곡)",
+      "music": "legacy-table",
+      "arrangement": "legacy-table"
+     },
+     "conflicts": [],
+     "legacyText": [],
+     "flags": [],
+     "status": "complete",
+     "origin": "legacy-table+source",
+     "sources": [
+      "기존 페이지 수록곡 표",
+      "ja.wikipedia 「ハヤブサ」 収録曲 표(「09집 wikipedia.txt」)"
+     ]
+    },
+    {
+     "track": "track-09",
+     "no": 9,
+     "title": "ハートが帰らない",
+     "roles": {
+      "lyrics": [
+       "草野正宗"
+      ],
+      "music": [
+       "草野正宗"
+      ],
+      "arrangement": [
+       "スピッツ",
+       "石田小吉"
+      ]
+     },
+     "from": {
+      "lyrics": "legacy-song",
+      "music": "legacy-song",
+      "arrangement": "legacy-table"
+     },
+     "conflicts": [],
+     "legacyText": [
+      "작사 · 작곡 : 草野正宗"
+     ],
+     "flags": [],
+     "status": "complete",
+     "origin": "legacy",
+     "sources": [
+      "기존 페이지 spitz/albums/hayabusa/ 곡 상세 크레딧",
+      "기존 페이지 수록곡 표",
+      "ja.wikipedia 「ハヤブサ」 収録曲 표(「09집 wikipedia.txt」)"
+     ]
+    },
+    {
+     "track": "track-10",
+     "no": 10,
+     "title": "ホタル",
+     "roles": {
+      "lyrics": [
+       "草野正宗"
+      ],
+      "music": [
+       "草野正宗"
+      ],
+      "arrangement": [
+       "スピッツ",
+       "石田小吉"
+      ]
+     },
+     "from": {
+      "lyrics": "legacy-song",
+      "music": "legacy-song",
+      "arrangement": "legacy-table"
+     },
+     "conflicts": [],
+     "legacyText": [
+      "작사 · 작곡 : 草野正宗"
+     ],
+     "flags": [],
+     "status": "complete",
+     "origin": "legacy",
+     "sources": [
+      "기존 페이지 spitz/albums/hayabusa/ 곡 상세 크레딧",
+      "기존 페이지 수록곡 표",
+      "ja.wikipedia 「ハヤブサ」 収録曲 표(「09집 wikipedia.txt」)"
+     ]
+    },
+    {
+     "track": "track-11",
+     "no": 11,
+     "title": "メモリーズ・カスタム",
+     "roles": {
+      "lyrics": [
+       "草野正宗"
+      ],
+      "music": [
+       "草野正宗",
+       "石田小吉"
+      ],
+      "arrangement": [
+       "スピッツ",
+       "石田小吉"
+      ]
+     },
+     "from": {
+      "lyrics": "legacy-song",
+      "music": "legacy-song",
+      "arrangement": "legacy-table"
+     },
+     "conflicts": [],
+     "legacyText": [
+      "작사 : 草野正宗 / 작곡 : 草野正宗 · 石田小吉"
+     ],
+     "flags": [],
+     "status": "complete",
+     "origin": "legacy",
+     "sources": [
+      "기존 페이지 spitz/albums/hayabusa/ 곡 상세 크레딧",
+      "기존 페이지 수록곡 표",
+      "ja.wikipedia 「ハヤブサ」 収録曲 표(「09집 wikipedia.txt」)"
+     ]
+    },
+    {
+     "track": "track-12",
+     "no": 12,
+     "title": "俺の赤い星",
+     "roles": {
+      "lyrics": [
+       "草野正宗"
+      ],
+      "music": [
+       "田村明浩"
+      ],
+      "arrangement": [
+       "スピッツ",
+       "石田小吉"
+      ]
+     },
+     "from": {
+      "lyrics": "legacy-song",
+      "music": "legacy-song",
+      "arrangement": "legacy-table"
+     },
+     "conflicts": [],
+     "legacyText": [
+      "작사 : 草野正宗 / 작곡 : 田村明浩"
+     ],
+     "flags": [],
+     "status": "complete",
+     "origin": "legacy",
+     "sources": [
+      "기존 페이지 spitz/albums/hayabusa/ 곡 상세 크레딧",
+      "기존 페이지 수록곡 표",
+      "ja.wikipedia 「ハヤブサ」 収録曲 표(「09집 wikipedia.txt」)"
+     ]
+    },
+    {
+     "track": "track-13",
+     "no": 13,
+     "title": "ジュテーム?",
+     "roles": {
+      "lyrics": [
+       "草野正宗"
+      ],
+      "music": [
+       "草野正宗"
+      ],
+      "arrangement": [
+       "スピッツ",
+       "石田小吉",
+       "甘健民"
+      ]
+     },
+     "from": {
+      "lyrics": "legacy-song",
+      "music": "legacy-song",
+      "arrangement": "legacy-table"
+     },
+     "conflicts": [],
+     "legacyText": [
+      "작사 · 작곡 : 草野正宗"
+     ],
+     "flags": [],
+     "status": "complete",
+     "origin": "legacy",
+     "sources": [
+      "기존 페이지 spitz/albums/hayabusa/ 곡 상세 크레딧",
+      "기존 페이지 수록곡 표",
+      "ja.wikipedia 「ハヤブサ」 収録曲 표(「09집 wikipedia.txt」)"
+     ]
+    },
+    {
+     "track": "track-14",
+     "no": 14,
+     "title": "アカネ",
+     "roles": {
+      "lyrics": [
+       "草野正宗"
+      ],
+      "music": [
+       "草野正宗"
+      ],
+      "arrangement": [
+       "スピッツ",
+       "石田小吉"
+      ]
+     },
+     "from": {
+      "lyrics": "legacy-song",
+      "music": "legacy-song",
+      "arrangement": "legacy-table"
+     },
+     "conflicts": [],
+     "legacyText": [
+      "작사 · 작곡 : 草野正宗"
+     ],
+     "flags": [],
+     "status": "complete",
+     "origin": "legacy",
+     "sources": [
+      "기존 페이지 spitz/albums/hayabusa/ 곡 상세 크레딧",
+      "기존 페이지 수록곡 표",
+      "ja.wikipedia 「ハヤブサ」 収録曲 표(「09집 wikipedia.txt」)"
+     ]
+    }
+   ]
+  },
+  {
+   "no": 10,
+   "slug": "mikazuki-rock",
+   "title": "三日月ロック",
+   "tracks": [
+    {
+     "track": "track-01",
+     "no": 1,
+     "title": "夜を駆ける",
+     "roles": {
+      "lyrics": [
+       "草野正宗"
+      ],
+      "music": [
+       "草野正宗"
+      ],
+      "arrangement": [
+       "スピッツ",
+       "亀田誠治"
+      ]
+     },
+     "from": {
+      "lyrics": "legacy-song",
+      "music": "legacy-song",
+      "arrangement": "legacy-table"
+     },
+     "conflicts": [],
+     "legacyText": [
+      "작사 · 작곡 : 草野正宗"
+     ],
+     "flags": [],
+     "status": "complete",
+     "origin": "legacy",
+     "sources": [
+      "기존 페이지 spitz/albums/mikazuki-rock/ 곡 상세 크레딧",
+      "기존 페이지 수록곡 표",
+      "ja.wikipedia 「三日月ロック」 収録曲 표(「10집 wiki.txt」)"
+     ]
+    },
+    {
+     "track": "track-02",
+     "no": 2,
+     "title": "水色の街",
+     "roles": {
+      "lyrics": [
+       "草野正宗"
+      ],
+      "music": [
+       "草野正宗"
+      ],
+      "arrangement": [
+       "スピッツ",
+       "亀田誠治"
+      ]
+     },
+     "from": {
+      "lyrics": "legacy-song",
+      "music": "legacy-song",
+      "arrangement": "legacy-table"
+     },
+     "conflicts": [],
+     "legacyText": [
+      "작사 · 작곡 : 草野正宗"
+     ],
+     "flags": [],
+     "status": "complete",
+     "origin": "legacy",
+     "sources": [
+      "기존 페이지 spitz/albums/mikazuki-rock/ 곡 상세 크레딧",
+      "기존 페이지 수록곡 표",
+      "ja.wikipedia 「三日月ロック」 収録曲 표(「10집 wiki.txt」)"
+     ]
+    },
+    {
+     "track": "track-03",
+     "no": 3,
+     "title": "さわって・変わって",
+     "roles": {
+      "lyrics": [
+       "草野正宗"
+      ],
+      "music": [
+       "草野正宗"
+      ],
+      "arrangement": [
+       "スピッツ",
+       "クジヒロコ",
+       "亀田誠治"
+      ]
+     },
+     "from": {
+      "lyrics": "legacy-song",
+      "music": "legacy-song",
+      "arrangement": "legacy-table"
+     },
+     "conflicts": [],
+     "legacyText": [
+      "작사 · 작곡 : 草野正宗"
+     ],
+     "flags": [],
+     "status": "complete",
+     "origin": "legacy",
+     "sources": [
+      "기존 페이지 spitz/albums/mikazuki-rock/ 곡 상세 크레딧",
+      "기존 페이지 수록곡 표",
+      "ja.wikipedia 「三日月ロック」 収録曲 표(「10집 wiki.txt」)"
+     ]
+    },
+    {
+     "track": "track-04",
+     "no": 4,
+     "title": "ミカンズのテーマ",
+     "roles": {
+      "lyrics": [
+       "草野正宗"
+      ],
+      "music": [
+       "草野正宗"
+      ],
+      "arrangement": [
+       "スピッツ",
+       "亀田誠治"
+      ]
+     },
+     "from": {
+      "lyrics": "legacy-song",
+      "music": "legacy-song",
+      "arrangement": "legacy-table"
+     },
+     "conflicts": [],
+     "legacyText": [
+      "작사 · 작곡 : 草野正宗"
+     ],
+     "flags": [],
+     "status": "complete",
+     "origin": "legacy",
+     "sources": [
+      "기존 페이지 spitz/albums/mikazuki-rock/ 곡 상세 크레딧",
+      "기존 페이지 수록곡 표",
+      "ja.wikipedia 「三日月ロック」 収録曲 표(「10집 wiki.txt」)"
+     ]
+    },
+    {
+     "track": "track-05",
+     "no": 5,
+     "title": "ババロア",
+     "roles": {
+      "lyrics": [
+       "草野正宗"
+      ],
+      "music": [
+       "草野正宗"
+      ],
+      "arrangement": [
+       "スピッツ",
+       "亀田誠治"
+      ]
+     },
+     "from": {
+      "lyrics": "legacy-song",
+      "music": "legacy-song",
+      "arrangement": "legacy-table"
+     },
+     "conflicts": [],
+     "legacyText": [
+      "작사 · 작곡 : 草野正宗"
+     ],
+     "flags": [],
+     "status": "complete",
+     "origin": "legacy",
+     "sources": [
+      "기존 페이지 spitz/albums/mikazuki-rock/ 곡 상세 크레딧",
+      "기존 페이지 수록곡 표",
+      "ja.wikipedia 「三日月ロック」 収録曲 표(「10집 wiki.txt」)"
+     ]
+    },
+    {
+     "track": "track-06",
+     "no": 6,
+     "title": "ローテク・ロマンティカ",
+     "roles": {
+      "lyrics": [
+       "草野正宗"
+      ],
+      "music": [
+       "草野正宗"
+      ],
+      "arrangement": [
+       "スピッツ",
+       "亀田誠治"
+      ]
+     },
+     "from": {
+      "lyrics": "legacy-song",
+      "music": "legacy-song",
+      "arrangement": "legacy-table"
+     },
+     "conflicts": [],
+     "legacyText": [
+      "작사 · 작곡 : 草野正宗"
+     ],
+     "flags": [],
+     "status": "complete",
+     "origin": "legacy",
+     "sources": [
+      "기존 페이지 spitz/albums/mikazuki-rock/ 곡 상세 크레딧",
+      "기존 페이지 수록곡 표",
+      "ja.wikipedia 「三日月ロック」 収録曲 표(「10집 wiki.txt」)"
+     ]
+    },
+    {
+     "track": "track-07",
+     "no": 7,
+     "title": "ハネモノ",
+     "roles": {
+      "lyrics": [
+       "草野正宗"
+      ],
+      "music": [
+       "草野正宗"
+      ],
+      "arrangement": [
+       "スピッツ",
+       "亀田誠治"
+      ]
+     },
+     "from": {
+      "lyrics": "legacy-song",
+      "music": "legacy-song",
+      "arrangement": "legacy-table"
+     },
+     "conflicts": [],
+     "legacyText": [
+      "작사 · 작곡 : 草野正宗"
+     ],
+     "flags": [],
+     "status": "complete",
+     "origin": "legacy",
+     "sources": [
+      "기존 페이지 spitz/albums/mikazuki-rock/ 곡 상세 크레딧",
+      "기존 페이지 수록곡 표",
+      "ja.wikipedia 「三日月ロック」 収録曲 표(「10집 wiki.txt」)"
+     ]
+    },
+    {
+     "track": "track-08",
+     "no": 8,
+     "title": "海を見に行こう",
+     "roles": {
+      "lyrics": [
+       "草野正宗"
+      ],
+      "music": [
+       "草野正宗"
+      ],
+      "arrangement": [
+       "スピッツ",
+       "亀田誠治"
+      ]
+     },
+     "from": {
+      "lyrics": "legacy-song",
+      "music": "legacy-song",
+      "arrangement": "legacy-table"
+     },
+     "conflicts": [],
+     "legacyText": [
+      "작사 · 작곡 : 草野正宗"
+     ],
+     "flags": [],
+     "status": "complete",
+     "origin": "legacy",
+     "sources": [
+      "기존 페이지 spitz/albums/mikazuki-rock/ 곡 상세 크레딧",
+      "기존 페이지 수록곡 표",
+      "ja.wikipedia 「三日月ロック」 収録曲 표(「10집 wiki.txt」)"
+     ]
+    },
+    {
+     "track": "track-09",
+     "no": 9,
+     "title": "エスカルゴ",
+     "roles": {
+      "lyrics": [
+       "草野正宗"
+      ],
+      "music": [
+       "草野正宗"
+      ],
+      "arrangement": [
+       "スピッツ",
+       "亀田誠治"
+      ]
+     },
+     "from": {
+      "lyrics": "legacy-song",
+      "music": "legacy-song",
+      "arrangement": "legacy-table"
+     },
+     "conflicts": [],
+     "legacyText": [
+      "작사 · 작곡 : 草野正宗"
+     ],
+     "flags": [],
+     "status": "complete",
+     "origin": "legacy",
+     "sources": [
+      "기존 페이지 spitz/albums/mikazuki-rock/ 곡 상세 크레딧",
+      "기존 페이지 수록곡 표",
+      "ja.wikipedia 「三日月ロック」 収録曲 표(「10집 wiki.txt」)"
+     ]
+    },
+    {
+     "track": "track-10",
+     "no": 10,
+     "title": "遥か (album mix)",
+     "roles": {
+      "lyrics": [
+       "草野正宗"
+      ],
+      "music": [
+       "草野正宗"
+      ],
+      "arrangement": [
+       "スピッツ",
+       "石田小吉"
+      ]
+     },
+     "from": {
+      "lyrics": "legacy-song",
+      "music": "legacy-song",
+      "arrangement": "legacy-table"
+     },
+     "conflicts": [],
+     "legacyText": [
+      "작사 · 작곡 : 草野正宗"
+     ],
+     "flags": [],
+     "status": "complete",
+     "origin": "legacy",
+     "sources": [
+      "기존 페이지 spitz/albums/mikazuki-rock/ 곡 상세 크레딧",
+      "기존 페이지 수록곡 표",
+      "ja.wikipedia 「三日月ロック」 収録曲 표(「10집 wiki.txt」)"
+     ]
+    },
+    {
+     "track": "track-11",
+     "no": 11,
+     "title": "ガーベラ",
+     "roles": {
+      "lyrics": [
+       "草野正宗"
+      ],
+      "music": [
+       "草野正宗"
+      ],
+      "arrangement": [
+       "スピッツ",
+       "亀田誠治"
+      ]
+     },
+     "from": {
+      "lyrics": "legacy-song",
+      "music": "legacy-song",
+      "arrangement": "legacy-table"
+     },
+     "conflicts": [],
+     "legacyText": [
+      "작사 · 작곡 : 草野正宗"
+     ],
+     "flags": [],
+     "status": "complete",
+     "origin": "legacy",
+     "sources": [
+      "기존 페이지 spitz/albums/mikazuki-rock/ 곡 상세 크레딧",
+      "기존 페이지 수록곡 표",
+      "ja.wikipedia 「三日月ロック」 収録曲 표(「10집 wiki.txt」)"
+     ]
+    },
+    {
+     "track": "track-12",
+     "no": 12,
+     "title": "旅の途中",
+     "roles": {
+      "lyrics": [
+       "草野正宗"
+      ],
+      "music": [
+       "草野正宗"
+      ],
+      "arrangement": [
+       "スピッツ",
+       "亀田誠治"
+      ]
+     },
+     "from": {
+      "lyrics": "legacy-song",
+      "music": "legacy-song",
+      "arrangement": "legacy-table"
+     },
+     "conflicts": [],
+     "legacyText": [
+      "작사 · 작곡 : 草野正宗"
+     ],
+     "flags": [],
+     "status": "complete",
+     "origin": "legacy",
+     "sources": [
+      "기존 페이지 spitz/albums/mikazuki-rock/ 곡 상세 크레딧",
+      "기존 페이지 수록곡 표",
+      "ja.wikipedia 「三日月ロック」 収録曲 표(「10집 wiki.txt」)"
+     ]
+    },
+    {
+     "track": "track-13",
+     "no": 13,
+     "title": "けもの道",
+     "roles": {
+      "lyrics": [
+       "草野正宗"
+      ],
+      "music": [
+       "草野正宗"
+      ],
+      "arrangement": [
+       "スピッツ",
+       "亀田誠治"
+      ]
+     },
+     "from": {
+      "lyrics": "legacy-song",
+      "music": "legacy-song",
+      "arrangement": "legacy-table"
+     },
+     "conflicts": [],
+     "legacyText": [
+      "작사 · 작곡 : 草野正宗"
+     ],
+     "flags": [],
+     "status": "complete",
+     "origin": "legacy",
+     "sources": [
+      "기존 페이지 spitz/albums/mikazuki-rock/ 곡 상세 크레딧",
+      "기존 페이지 수록곡 표",
+      "ja.wikipedia 「三日月ロック」 収録曲 표(「10집 wiki.txt」)"
+     ]
+    }
+   ]
+  },
+  {
+   "no": 11,
+   "slug": "souvenir",
+   "title": "スーベニア",
+   "tracks": [
+    {
+     "track": "track-01",
+     "no": 1,
+     "title": "春の歌",
+     "roles": {
+      "lyrics": [
+       "草野正宗"
+      ],
+      "music": [
+       "草野正宗"
+      ],
+      "arrangement": [
+       "スピッツ",
+       "亀田誠治"
+      ]
+     },
+     "from": {
+      "lyrics": "source",
+      "music": "source",
+      "arrangement": "source"
+     },
+     "conflicts": [],
+     "legacyText": [],
+     "flags": [],
+     "status": "complete",
+     "origin": "source",
+     "sources": [
+      "ja.wikipedia 「スーベニア」 収録曲 「全作詞・作曲: 草野正宗、全編曲: スピッツ & 亀田誠治」(「11집 스베니아 wiki.txt」)"
+     ]
+    },
+    {
+     "track": "track-02",
+     "no": 2,
+     "title": "ありふれた人生",
+     "roles": {
+      "lyrics": [
+       "草野正宗"
+      ],
+      "music": [
+       "草野正宗"
+      ],
+      "arrangement": [
+       "スピッツ",
+       "亀田誠治"
+      ]
+     },
+     "from": {
+      "lyrics": "source",
+      "music": "source",
+      "arrangement": "source"
+     },
+     "conflicts": [],
+     "legacyText": [],
+     "flags": [],
+     "status": "complete",
+     "origin": "source",
+     "sources": [
+      "ja.wikipedia 「スーベニア」 収録曲 「全作詞・作曲: 草野正宗、全編曲: スピッツ & 亀田誠治」(「11집 스베니아 wiki.txt」)"
+     ]
+    },
+    {
+     "track": "track-03",
+     "no": 3,
+     "title": "甘ったれクリーチャー",
+     "roles": {
+      "lyrics": [
+       "草野正宗"
+      ],
+      "music": [
+       "草野正宗"
+      ],
+      "arrangement": [
+       "スピッツ",
+       "亀田誠治"
+      ]
+     },
+     "from": {
+      "lyrics": "source",
+      "music": "source",
+      "arrangement": "source"
+     },
+     "conflicts": [],
+     "legacyText": [],
+     "flags": [],
+     "status": "complete",
+     "origin": "source",
+     "sources": [
+      "ja.wikipedia 「スーベニア」 収録曲 「全作詞・作曲: 草野正宗、全編曲: スピッツ & 亀田誠治」(「11집 스베니아 wiki.txt」)"
+     ]
+    },
+    {
+     "track": "track-04",
+     "no": 4,
+     "title": "優しくなりたいな",
+     "roles": {
+      "lyrics": [
+       "草野正宗"
+      ],
+      "music": [
+       "草野正宗"
+      ],
+      "arrangement": [
+       "スピッツ",
+       "亀田誠治"
+      ]
+     },
+     "from": {
+      "lyrics": "source",
+      "music": "source",
+      "arrangement": "source"
+     },
+     "conflicts": [],
+     "legacyText": [],
+     "flags": [],
+     "status": "complete",
+     "origin": "source",
+     "sources": [
+      "ja.wikipedia 「スーベニア」 収録曲 「全作詞・作曲: 草野正宗、全編曲: スピッツ & 亀田誠治」(「11집 스베니아 wiki.txt」)"
+     ]
+    },
+    {
+     "track": "track-05",
+     "no": 5,
+     "title": "ナンプラー日和",
+     "roles": {
+      "lyrics": [
+       "草野正宗"
+      ],
+      "music": [
+       "草野正宗"
+      ],
+      "arrangement": [
+       "スピッツ",
+       "亀田誠治"
+      ]
+     },
+     "from": {
+      "lyrics": "source",
+      "music": "source",
+      "arrangement": "source"
+     },
+     "conflicts": [],
+     "legacyText": [],
+     "flags": [],
+     "status": "complete",
+     "origin": "source",
+     "sources": [
+      "ja.wikipedia 「スーベニア」 収録曲 「全作詞・作曲: 草野正宗、全編曲: スピッツ & 亀田誠治」(「11집 스베니아 wiki.txt」)"
+     ]
+    },
+    {
+     "track": "track-06",
+     "no": 6,
+     "title": "正夢",
+     "roles": {
+      "lyrics": [
+       "草野正宗"
+      ],
+      "music": [
+       "草野正宗"
+      ],
+      "arrangement": [
+       "スピッツ",
+       "亀田誠治"
+      ]
+     },
+     "from": {
+      "lyrics": "source",
+      "music": "source",
+      "arrangement": "source"
+     },
+     "conflicts": [],
+     "legacyText": [],
+     "flags": [],
+     "status": "complete",
+     "origin": "source",
+     "sources": [
+      "ja.wikipedia 「スーベニア」 収録曲 「全作詞・作曲: 草野正宗、全編曲: スピッツ & 亀田誠治」(「11집 스베니아 wiki.txt」)"
+     ]
+    },
+    {
+     "track": "track-07",
+     "no": 7,
+     "title": "ほのほ",
+     "roles": {
+      "lyrics": [
+       "草野正宗"
+      ],
+      "music": [
+       "草野正宗"
+      ],
+      "arrangement": [
+       "スピッツ",
+       "亀田誠治"
+      ]
+     },
+     "from": {
+      "lyrics": "source",
+      "music": "source",
+      "arrangement": "source"
+     },
+     "conflicts": [],
+     "legacyText": [],
+     "flags": [],
+     "status": "complete",
+     "origin": "source",
+     "sources": [
+      "ja.wikipedia 「スーベニア」 収録曲 「全作詞・作曲: 草野正宗、全編曲: スピッツ & 亀田誠治」(「11집 스베니아 wiki.txt」)"
+     ]
+    },
+    {
+     "track": "track-08",
+     "no": 8,
+     "title": "ワタリ",
+     "roles": {
+      "lyrics": [
+       "草野正宗"
+      ],
+      "music": [
+       "草野正宗"
+      ],
+      "arrangement": [
+       "スピッツ",
+       "亀田誠治"
+      ]
+     },
+     "from": {
+      "lyrics": "source",
+      "music": "source",
+      "arrangement": "source"
+     },
+     "conflicts": [],
+     "legacyText": [],
+     "flags": [],
+     "status": "complete",
+     "origin": "source",
+     "sources": [
+      "ja.wikipedia 「スーベニア」 収録曲 「全作詞・作曲: 草野正宗、全編曲: スピッツ & 亀田誠治」(「11집 스베니아 wiki.txt」)"
+     ]
+    },
+    {
+     "track": "track-09",
+     "no": 9,
+     "title": "恋のはじまり",
+     "roles": {
+      "lyrics": [
+       "草野正宗"
+      ],
+      "music": [
+       "草野正宗"
+      ],
+      "arrangement": [
+       "スピッツ",
+       "亀田誠治"
+      ]
+     },
+     "from": {
+      "lyrics": "source",
+      "music": "source",
+      "arrangement": "source"
+     },
+     "conflicts": [],
+     "legacyText": [],
+     "flags": [],
+     "status": "complete",
+     "origin": "source",
+     "sources": [
+      "ja.wikipedia 「スーベニア」 収録曲 「全作詞・作曲: 草野正宗、全編曲: スピッツ & 亀田誠治」(「11집 스베니아 wiki.txt」)"
+     ]
+    },
+    {
+     "track": "track-10",
+     "no": 10,
+     "title": "自転車",
+     "roles": {
+      "lyrics": [
+       "草野正宗"
+      ],
+      "music": [
+       "草野正宗"
+      ],
+      "arrangement": [
+       "スピッツ",
+       "亀田誠治"
+      ]
+     },
+     "from": {
+      "lyrics": "source",
+      "music": "source",
+      "arrangement": "source"
+     },
+     "conflicts": [],
+     "legacyText": [],
+     "flags": [],
+     "status": "complete",
+     "origin": "source",
+     "sources": [
+      "ja.wikipedia 「スーベニア」 収録曲 「全作詞・作曲: 草野正宗、全編曲: スピッツ & 亀田誠治」(「11집 스베니아 wiki.txt」)"
+     ]
+    },
+    {
+     "track": "track-11",
+     "no": 11,
+     "title": "テイタム・オニール",
+     "roles": {
+      "lyrics": [
+       "草野正宗"
+      ],
+      "music": [
+       "草野正宗"
+      ],
+      "arrangement": [
+       "スピッツ",
+       "亀田誠治"
+      ]
+     },
+     "from": {
+      "lyrics": "source",
+      "music": "source",
+      "arrangement": "source"
+     },
+     "conflicts": [],
+     "legacyText": [],
+     "flags": [],
+     "status": "complete",
+     "origin": "source",
+     "sources": [
+      "ja.wikipedia 「スーベニア」 収録曲 「全作詞・作曲: 草野正宗、全編曲: スピッツ & 亀田誠治」(「11집 스베니아 wiki.txt」)"
+     ]
+    },
+    {
+     "track": "track-12",
+     "no": 12,
+     "title": "会いに行くよ",
+     "roles": {
+      "lyrics": [
+       "草野正宗"
+      ],
+      "music": [
+       "草野正宗"
+      ],
+      "arrangement": [
+       "スピッツ",
+       "亀田誠治"
+      ]
+     },
+     "from": {
+      "lyrics": "source",
+      "music": "source",
+      "arrangement": "source"
+     },
+     "conflicts": [],
+     "legacyText": [],
+     "flags": [],
+     "status": "complete",
+     "origin": "source",
+     "sources": [
+      "ja.wikipedia 「スーベニア」 収録曲 「全作詞・作曲: 草野正宗、全編曲: スピッツ & 亀田誠治」(「11집 스베니아 wiki.txt」)"
+     ]
+    },
+    {
+     "track": "track-13",
+     "no": 13,
+     "title": "みそか",
+     "roles": {
+      "lyrics": [
+       "草野正宗"
+      ],
+      "music": [
+       "草野正宗"
+      ],
+      "arrangement": [
+       "スピッツ",
+       "亀田誠治"
+      ]
+     },
+     "from": {
+      "lyrics": "source",
+      "music": "source",
+      "arrangement": "source"
+     },
+     "conflicts": [],
+     "legacyText": [],
+     "flags": [],
+     "status": "complete",
+     "origin": "source",
+     "sources": [
+      "ja.wikipedia 「スーベニア」 収録曲 「全作詞・作曲: 草野正宗、全編曲: スピッツ & 亀田誠治」(「11집 스베니아 wiki.txt」)"
+     ]
+    }
+   ]
+  },
+  {
+   "no": 12,
+   "slug": "sazanami-cd",
+   "title": "さざなみCD",
+   "tracks": [
+    {
+     "track": "track-01",
+     "no": 1,
+     "title": "僕のギター",
+     "roles": {
+      "lyrics": [
+       "草野正宗"
+      ],
+      "music": [
+       "草野正宗"
+      ],
+      "arrangement": [
+       "スピッツ",
+       "亀田誠治"
+      ]
+     },
+     "from": {
+      "lyrics": "source",
+      "music": "source",
+      "arrangement": "source"
+     },
+     "conflicts": [],
+     "legacyText": [],
+     "flags": [],
+     "status": "complete",
+     "origin": "source",
+     "sources": [
+      "ja.wikipedia 「さざなみCD」 収録曲 「全作詞・作曲: 草野正宗、全編曲: スピッツ & 亀田誠治」(「12 사자나미CD wikipedia.txt」)"
+     ]
+    },
+    {
+     "track": "track-02",
+     "no": 2,
+     "title": "桃",
+     "roles": {
+      "lyrics": [
+       "草野正宗"
+      ],
+      "music": [
+       "草野正宗"
+      ],
+      "arrangement": [
+       "スピッツ",
+       "亀田誠治"
+      ]
+     },
+     "from": {
+      "lyrics": "source",
+      "music": "source",
+      "arrangement": "source"
+     },
+     "conflicts": [],
+     "legacyText": [],
+     "flags": [],
+     "status": "complete",
+     "origin": "source",
+     "sources": [
+      "ja.wikipedia 「さざなみCD」 収録曲 「全作詞・作曲: 草野正宗、全編曲: スピッツ & 亀田誠治」(「12 사자나미CD wikipedia.txt」)"
+     ]
+    },
+    {
+     "track": "track-03",
+     "no": 3,
+     "title": "群青",
+     "roles": {
+      "lyrics": [
+       "草野正宗"
+      ],
+      "music": [
+       "草野正宗"
+      ],
+      "arrangement": [
+       "スピッツ",
+       "亀田誠治"
+      ]
+     },
+     "from": {
+      "lyrics": "source",
+      "music": "source",
+      "arrangement": "source"
+     },
+     "conflicts": [],
+     "legacyText": [],
+     "flags": [],
+     "status": "complete",
+     "origin": "source",
+     "sources": [
+      "ja.wikipedia 「さざなみCD」 収録曲 「全作詞・作曲: 草野正宗、全編曲: スピッツ & 亀田誠治」(「12 사자나미CD wikipedia.txt」)"
+     ]
+    },
+    {
+     "track": "track-04",
+     "no": 4,
+     "title": "Na・de・Na・de ボーイ",
+     "roles": {
+      "lyrics": [
+       "草野正宗"
+      ],
+      "music": [
+       "草野正宗"
+      ],
+      "arrangement": [
+       "スピッツ",
+       "亀田誠治"
+      ]
+     },
+     "from": {
+      "lyrics": "source",
+      "music": "source",
+      "arrangement": "source"
+     },
+     "conflicts": [],
+     "legacyText": [],
+     "flags": [],
+     "status": "complete",
+     "origin": "source",
+     "sources": [
+      "ja.wikipedia 「さざなみCD」 収録曲 「全作詞・作曲: 草野正宗、全編曲: スピッツ & 亀田誠治」(「12 사자나미CD wikipedia.txt」)"
+     ]
+    },
+    {
+     "track": "track-05",
+     "no": 5,
+     "title": "ルキンフォー",
+     "roles": {
+      "lyrics": [
+       "草野正宗"
+      ],
+      "music": [
+       "草野正宗"
+      ],
+      "arrangement": [
+       "スピッツ",
+       "亀田誠治"
+      ]
+     },
+     "from": {
+      "lyrics": "source",
+      "music": "source",
+      "arrangement": "source"
+     },
+     "conflicts": [],
+     "legacyText": [],
+     "flags": [],
+     "status": "complete",
+     "origin": "source",
+     "sources": [
+      "ja.wikipedia 「さざなみCD」 収録曲 「全作詞・作曲: 草野正宗、全編曲: スピッツ & 亀田誠治」(「12 사자나미CD wikipedia.txt」)"
+     ]
+    },
+    {
+     "track": "track-06",
+     "no": 6,
+     "title": "不思議",
+     "roles": {
+      "lyrics": [
+       "草野正宗"
+      ],
+      "music": [
+       "草野正宗"
+      ],
+      "arrangement": [
+       "スピッツ",
+       "亀田誠治"
+      ]
+     },
+     "from": {
+      "lyrics": "source",
+      "music": "source",
+      "arrangement": "source"
+     },
+     "conflicts": [],
+     "legacyText": [],
+     "flags": [],
+     "status": "complete",
+     "origin": "source",
+     "sources": [
+      "ja.wikipedia 「さざなみCD」 収録曲 「全作詞・作曲: 草野正宗、全編曲: スピッツ & 亀田誠治」(「12 사자나미CD wikipedia.txt」)"
+     ]
+    },
+    {
+     "track": "track-07",
+     "no": 7,
+     "title": "点と点",
+     "roles": {
+      "lyrics": [
+       "草野正宗"
+      ],
+      "music": [
+       "草野正宗"
+      ],
+      "arrangement": [
+       "スピッツ",
+       "亀田誠治"
+      ]
+     },
+     "from": {
+      "lyrics": "source",
+      "music": "source",
+      "arrangement": "source"
+     },
+     "conflicts": [],
+     "legacyText": [],
+     "flags": [],
+     "status": "complete",
+     "origin": "source",
+     "sources": [
+      "ja.wikipedia 「さざなみCD」 収録曲 「全作詞・作曲: 草野正宗、全編曲: スピッツ & 亀田誠治」(「12 사자나미CD wikipedia.txt」)"
+     ]
+    },
+    {
+     "track": "track-08",
+     "no": 8,
+     "title": "P",
+     "roles": {
+      "lyrics": [
+       "草野正宗"
+      ],
+      "music": [
+       "草野正宗"
+      ],
+      "arrangement": [
+       "スピッツ",
+       "亀田誠治"
+      ]
+     },
+     "from": {
+      "lyrics": "source",
+      "music": "source",
+      "arrangement": "source"
+     },
+     "conflicts": [],
+     "legacyText": [],
+     "flags": [],
+     "status": "complete",
+     "origin": "source",
+     "sources": [
+      "ja.wikipedia 「さざなみCD」 収録曲 「全作詞・作曲: 草野正宗、全編曲: スピッツ & 亀田誠治」(「12 사자나미CD wikipedia.txt」)"
+     ]
+    },
+    {
+     "track": "track-09",
+     "no": 9,
+     "title": "魔法のコトバ",
+     "roles": {
+      "lyrics": [
+       "草野正宗"
+      ],
+      "music": [
+       "草野正宗"
+      ],
+      "arrangement": [
+       "スピッツ",
+       "亀田誠治"
+      ]
+     },
+     "from": {
+      "lyrics": "source",
+      "music": "source",
+      "arrangement": "source"
+     },
+     "conflicts": [],
+     "legacyText": [],
+     "flags": [],
+     "status": "complete",
+     "origin": "source",
+     "sources": [
+      "ja.wikipedia 「さざなみCD」 収録曲 「全作詞・作曲: 草野正宗、全編曲: スピッツ & 亀田誠治」(「12 사자나미CD wikipedia.txt」)"
+     ]
+    },
+    {
+     "track": "track-10",
+     "no": 10,
+     "title": "トビウオ",
+     "roles": {
+      "lyrics": [
+       "草野正宗"
+      ],
+      "music": [
+       "草野正宗"
+      ],
+      "arrangement": [
+       "スピッツ",
+       "亀田誠治"
+      ]
+     },
+     "from": {
+      "lyrics": "source",
+      "music": "source",
+      "arrangement": "source"
+     },
+     "conflicts": [],
+     "legacyText": [],
+     "flags": [],
+     "status": "complete",
+     "origin": "source",
+     "sources": [
+      "ja.wikipedia 「さざなみCD」 収録曲 「全作詞・作曲: 草野正宗、全編曲: スピッツ & 亀田誠治」(「12 사자나미CD wikipedia.txt」)"
+     ]
+    },
+    {
+     "track": "track-11",
+     "no": 11,
+     "title": "ネズミの進化",
+     "roles": {
+      "lyrics": [
+       "草野正宗"
+      ],
+      "music": [
+       "草野正宗"
+      ],
+      "arrangement": [
+       "スピッツ",
+       "亀田誠治"
+      ]
+     },
+     "from": {
+      "lyrics": "source",
+      "music": "source",
+      "arrangement": "source"
+     },
+     "conflicts": [],
+     "legacyText": [],
+     "flags": [],
+     "status": "complete",
+     "origin": "source",
+     "sources": [
+      "ja.wikipedia 「さざなみCD」 収録曲 「全作詞・作曲: 草野正宗、全編曲: スピッツ & 亀田誠治」(「12 사자나미CD wikipedia.txt」)"
+     ]
+    },
+    {
+     "track": "track-12",
+     "no": 12,
+     "title": "漣",
+     "roles": {
+      "lyrics": [
+       "草野正宗"
+      ],
+      "music": [
+       "草野正宗"
+      ],
+      "arrangement": [
+       "スピッツ",
+       "亀田誠治"
+      ]
+     },
+     "from": {
+      "lyrics": "source",
+      "music": "source",
+      "arrangement": "source"
+     },
+     "conflicts": [],
+     "legacyText": [],
+     "flags": [],
+     "status": "complete",
+     "origin": "source",
+     "sources": [
+      "ja.wikipedia 「さざなみCD」 収録曲 「全作詞・作曲: 草野正宗、全編曲: スピッツ & 亀田誠治」(「12 사자나미CD wikipedia.txt」)"
+     ]
+    },
+    {
+     "track": "track-13",
+     "no": 13,
+     "title": "砂漠の花",
+     "roles": {
+      "lyrics": [
+       "草野正宗"
+      ],
+      "music": [
+       "草野正宗"
+      ],
+      "arrangement": [
+       "スピッツ",
+       "亀田誠治"
+      ]
+     },
+     "from": {
+      "lyrics": "source",
+      "music": "source",
+      "arrangement": "source"
+     },
+     "conflicts": [],
+     "legacyText": [],
+     "flags": [],
+     "status": "complete",
+     "origin": "source",
+     "sources": [
+      "ja.wikipedia 「さざなみCD」 収録曲 「全作詞・作曲: 草野正宗、全編曲: スピッツ & 亀田誠治」(「12 사자나미CD wikipedia.txt」)"
+     ]
+    }
+   ]
+  },
+  {
+   "no": 13,
+   "slug": "togemaru",
+   "title": "とげまる",
+   "tracks": [
+    {
+     "track": "track-01",
+     "no": 1,
+     "title": "ビギナー",
+     "roles": {
+      "lyrics": [
+       "草野正宗"
+      ],
+      "music": [
+       "草野正宗"
+      ],
+      "arrangement": [
+       "スピッツ",
+       "亀田誠治"
+      ]
+     },
+     "from": {
+      "lyrics": "source",
+      "music": "source",
+      "arrangement": "source"
+     },
+     "conflicts": [],
+     "legacyText": [],
+     "flags": [],
+     "status": "complete",
+     "origin": "source",
+     "sources": [
+      "ja.wikipedia 「とげまる」 収録曲 표(「13 wikipedia 원어.txt」)"
+     ]
+    },
+    {
+     "track": "track-02",
+     "no": 2,
+     "title": "探検隊",
+     "roles": {
+      "lyrics": [
+       "草野正宗"
+      ],
+      "music": [
+       "草野正宗"
+      ],
+      "arrangement": [
+       "スピッツ"
+      ]
+     },
+     "from": {
+      "lyrics": "source",
+      "music": "source",
+      "arrangement": "source"
+     },
+     "conflicts": [],
+     "legacyText": [],
+     "flags": [],
+     "status": "complete",
+     "origin": "source",
+     "sources": [
+      "ja.wikipedia 「とげまる」 収録曲 표(「13 wikipedia 원어.txt」)"
+     ]
+    },
+    {
+     "track": "track-03",
+     "no": 3,
+     "title": "シロクマ",
+     "roles": {
+      "lyrics": [
+       "草野正宗"
+      ],
+      "music": [
+       "草野正宗"
+      ],
+      "arrangement": [
+       "スピッツ",
+       "亀田誠治"
+      ]
+     },
+     "from": {
+      "lyrics": "source",
+      "music": "source",
+      "arrangement": "source"
+     },
+     "conflicts": [],
+     "legacyText": [],
+     "flags": [],
+     "status": "complete",
+     "origin": "source",
+     "sources": [
+      "ja.wikipedia 「とげまる」 収録曲 표(「13 wikipedia 원어.txt」)"
+     ]
+    },
+    {
+     "track": "track-04",
+     "no": 4,
+     "title": "恋する凡人",
+     "roles": {
+      "lyrics": [
+       "草野正宗"
+      ],
+      "music": [
+       "草野正宗"
+      ],
+      "arrangement": [
+       "スピッツ",
+       "亀田誠治"
+      ]
+     },
+     "from": {
+      "lyrics": "source",
+      "music": "source",
+      "arrangement": "source"
+     },
+     "conflicts": [],
+     "legacyText": [],
+     "flags": [],
+     "status": "complete",
+     "origin": "source",
+     "sources": [
+      "ja.wikipedia 「とげまる」 収録曲 표(「13 wikipedia 원어.txt」)"
+     ]
+    },
+    {
+     "track": "track-05",
+     "no": 5,
+     "title": "つぐみ",
+     "roles": {
+      "lyrics": [
+       "草野正宗"
+      ],
+      "music": [
+       "草野正宗"
+      ],
+      "arrangement": [
+       "スピッツ",
+       "亀田誠治"
+      ]
+     },
+     "from": {
+      "lyrics": "source",
+      "music": "source",
+      "arrangement": "source"
+     },
+     "conflicts": [],
+     "legacyText": [],
+     "flags": [],
+     "status": "complete",
+     "origin": "source",
+     "sources": [
+      "ja.wikipedia 「とげまる」 収録曲 표(「13 wikipedia 원어.txt」)"
+     ]
+    },
+    {
+     "track": "track-06",
+     "no": 6,
+     "title": "新月",
+     "roles": {
+      "lyrics": [
+       "草野正宗"
+      ],
+      "music": [
+       "草野正宗"
+      ],
+      "arrangement": [
+       "スピッツ",
+       "亀田誠治"
+      ]
+     },
+     "from": {
+      "lyrics": "source",
+      "music": "source",
+      "arrangement": "source"
+     },
+     "conflicts": [],
+     "legacyText": [],
+     "flags": [],
+     "status": "complete",
+     "origin": "source",
+     "sources": [
+      "ja.wikipedia 「とげまる」 収録曲 표(「13 wikipedia 원어.txt」)"
+     ]
+    },
+    {
+     "track": "track-07",
+     "no": 7,
+     "title": "花の写真",
+     "roles": {
+      "lyrics": [
+       "草野正宗"
+      ],
+      "music": [
+       "草野正宗"
+      ],
+      "arrangement": [
+       "スピッツ",
+       "亀田誠治"
+      ]
+     },
+     "from": {
+      "lyrics": "source",
+      "music": "source",
+      "arrangement": "source"
+     },
+     "conflicts": [],
+     "legacyText": [],
+     "flags": [],
+     "status": "complete",
+     "origin": "source",
+     "sources": [
+      "ja.wikipedia 「とげまる」 収録曲 표(「13 wikipedia 원어.txt」)"
+     ]
+    },
+    {
+     "track": "track-08",
+     "no": 8,
+     "title": "幻のドラゴン",
+     "roles": {
+      "lyrics": [
+       "草野正宗"
+      ],
+      "music": [
+       "草野正宗"
+      ],
+      "arrangement": [
+       "スピッツ",
+       "亀田誠治"
+      ]
+     },
+     "from": {
+      "lyrics": "source",
+      "music": "source",
+      "arrangement": "source"
+     },
+     "conflicts": [],
+     "legacyText": [],
+     "flags": [],
+     "status": "complete",
+     "origin": "source",
+     "sources": [
+      "ja.wikipedia 「とげまる」 収録曲 표(「13 wikipedia 원어.txt」)"
+     ]
+    },
+    {
+     "track": "track-09",
+     "no": 9,
+     "title": "TRABANT",
+     "roles": {
+      "lyrics": [
+       "草野正宗"
+      ],
+      "music": [
+       "草野正宗"
+      ],
+      "arrangement": [
+       "スピッツ",
+       "亀田誠治"
+      ]
+     },
+     "from": {
+      "lyrics": "source",
+      "music": "source",
+      "arrangement": "source"
+     },
+     "conflicts": [],
+     "legacyText": [],
+     "flags": [],
+     "status": "complete",
+     "origin": "source",
+     "sources": [
+      "ja.wikipedia 「とげまる」 収録曲 표(「13 wikipedia 원어.txt」)"
+     ]
+    },
+    {
+     "track": "track-10",
+     "no": 10,
+     "title": "聞かせてよ",
+     "roles": {
+      "lyrics": [
+       "草野正宗"
+      ],
+      "music": [
+       "草野正宗"
+      ],
+      "arrangement": [
+       "スピッツ",
+       "亀田誠治"
+      ]
+     },
+     "from": {
+      "lyrics": "source",
+      "music": "source",
+      "arrangement": "source"
+     },
+     "conflicts": [],
+     "legacyText": [],
+     "flags": [],
+     "status": "complete",
+     "origin": "source",
+     "sources": [
+      "ja.wikipedia 「とげまる」 収録曲 표(「13 wikipedia 원어.txt」)"
+     ]
+    },
+    {
+     "track": "track-11",
+     "no": 11,
+     "title": "えにし",
+     "roles": {
+      "lyrics": [
+       "草野正宗"
+      ],
+      "music": [
+       "草野正宗"
+      ],
+      "arrangement": [
+       "スピッツ",
+       "亀田誠治"
+      ]
+     },
+     "from": {
+      "lyrics": "source",
+      "music": "source",
+      "arrangement": "source"
+     },
+     "conflicts": [],
+     "legacyText": [],
+     "flags": [],
+     "status": "complete",
+     "origin": "source",
+     "sources": [
+      "ja.wikipedia 「とげまる」 収録曲 표(「13 wikipedia 원어.txt」)"
+     ]
+    },
+    {
+     "track": "track-12",
+     "no": 12,
+     "title": "若葉",
+     "roles": {
+      "lyrics": [
+       "草野正宗"
+      ],
+      "music": [
+       "草野正宗"
+      ],
+      "arrangement": [
+       "スピッツ",
+       "亀田誠治"
+      ]
+     },
+     "from": {
+      "lyrics": "source",
+      "music": "source",
+      "arrangement": "source"
+     },
+     "conflicts": [],
+     "legacyText": [],
+     "flags": [],
+     "status": "complete",
+     "origin": "source",
+     "sources": [
+      "ja.wikipedia 「とげまる」 収録曲 표(「13 wikipedia 원어.txt」)"
+     ]
+    },
+    {
+     "track": "track-13",
+     "no": 13,
+     "title": "どんどどん",
+     "roles": {
+      "lyrics": [
+       "草野正宗"
+      ],
+      "music": [
+       "草野正宗"
+      ],
+      "arrangement": [
+       "スピッツ"
+      ]
+     },
+     "from": {
+      "lyrics": "source",
+      "music": "source",
+      "arrangement": "source"
+     },
+     "conflicts": [],
+     "legacyText": [],
+     "flags": [],
+     "status": "complete",
+     "origin": "source",
+     "sources": [
+      "ja.wikipedia 「とげまる」 収録曲 표(「13 wikipedia 원어.txt」)"
+     ]
+    },
+    {
+     "track": "track-14",
+     "no": 14,
+     "title": "君は太陽",
+     "roles": {
+      "lyrics": [
+       "草野正宗"
+      ],
+      "music": [
+       "草野正宗"
+      ],
+      "arrangement": [
+       "スピッツ",
+       "亀田誠治"
+      ]
+     },
+     "from": {
+      "lyrics": "source",
+      "music": "source",
+      "arrangement": "source"
+     },
+     "conflicts": [],
+     "legacyText": [],
+     "flags": [],
+     "status": "complete",
+     "origin": "source",
+     "sources": [
+      "ja.wikipedia 「とげまる」 収録曲 표(「13 wikipedia 원어.txt」)"
+     ]
+    }
+   ]
+  },
+  {
+   "no": 14,
+   "slug": "chiisana-ikimono",
+   "title": "小さな生き物",
+   "tracks": [
+    {
+     "track": "track-01",
+     "no": 1,
+     "title": "未来コオロギ",
+     "roles": {
+      "lyrics": [
+       "草野正宗"
+      ],
+      "music": [
+       "草野正宗"
+      ],
+      "arrangement": [
+       "スピッツ",
+       "亀田誠治"
+      ]
+     },
+     "from": {
+      "lyrics": "source",
+      "music": "source",
+      "arrangement": "source"
+     },
+     "conflicts": [],
+     "legacyText": [],
+     "flags": [],
+     "status": "complete",
+     "origin": "source",
+     "sources": [
+      "ja.wikipedia 「小さな生き物」 収録曲 표(「14 치이사나 이키모노 wikipedia 글.txt」)"
+     ]
+    },
+    {
+     "track": "track-02",
+     "no": 2,
+     "title": "小さな生き物",
+     "roles": {
+      "lyrics": [
+       "草野正宗"
+      ],
+      "music": [
+       "草野正宗"
+      ],
+      "arrangement": [
+       "スピッツ",
+       "亀田誠治"
+      ]
+     },
+     "from": {
+      "lyrics": "source",
+      "music": "source",
+      "arrangement": "source"
+     },
+     "conflicts": [],
+     "legacyText": [],
+     "flags": [],
+     "status": "complete",
+     "origin": "source",
+     "sources": [
+      "ja.wikipedia 「小さな生き物」 収録曲 표(「14 치이사나 이키모노 wikipedia 글.txt」)"
+     ]
+    },
+    {
+     "track": "track-03",
+     "no": 3,
+     "title": "りありてぃ",
+     "roles": {
+      "lyrics": [
+       "草野正宗"
+      ],
+      "music": [
+       "草野正宗"
+      ],
+      "arrangement": [
+       "スピッツ",
+       "亀田誠治"
+      ]
+     },
+     "from": {
+      "lyrics": "source",
+      "music": "source",
+      "arrangement": "source"
+     },
+     "conflicts": [],
+     "legacyText": [],
+     "flags": [],
+     "status": "complete",
+     "origin": "source",
+     "sources": [
+      "ja.wikipedia 「小さな生き物」 収録曲 표(「14 치이사나 이키모노 wikipedia 글.txt」)"
+     ]
+    },
+    {
+     "track": "track-04",
+     "no": 4,
+     "title": "ランプ",
+     "roles": {
+      "lyrics": [
+       "草野正宗"
+      ],
+      "music": [
+       "草野正宗"
+      ],
+      "arrangement": [
+       "スピッツ",
+       "亀田誠治"
+      ]
+     },
+     "from": {
+      "lyrics": "source",
+      "music": "source",
+      "arrangement": "source"
+     },
+     "conflicts": [],
+     "legacyText": [],
+     "flags": [],
+     "status": "complete",
+     "origin": "source",
+     "sources": [
+      "ja.wikipedia 「小さな生き物」 収録曲 표(「14 치이사나 이키모노 wikipedia 글.txt」)"
+     ]
+    },
+    {
+     "track": "track-05",
+     "no": 5,
+     "title": "オパビニア",
+     "roles": {
+      "lyrics": [
+       "草野正宗"
+      ],
+      "music": [
+       "草野正宗"
+      ],
+      "arrangement": [
+       "スピッツ",
+       "亀田誠治"
+      ]
+     },
+     "from": {
+      "lyrics": "source",
+      "music": "source",
+      "arrangement": "source"
+     },
+     "conflicts": [],
+     "legacyText": [],
+     "flags": [],
+     "status": "complete",
+     "origin": "source",
+     "sources": [
+      "ja.wikipedia 「小さな生き物」 収録曲 표(「14 치이사나 이키모노 wikipedia 글.txt」)"
+     ]
+    },
+    {
+     "track": "track-06",
+     "no": 6,
+     "title": "さらさら",
+     "roles": {
+      "lyrics": [
+       "草野正宗"
+      ],
+      "music": [
+       "草野正宗"
+      ],
+      "arrangement": [
+       "スピッツ",
+       "亀田誠治"
+      ]
+     },
+     "from": {
+      "lyrics": "source",
+      "music": "source",
+      "arrangement": "source"
+     },
+     "conflicts": [],
+     "legacyText": [],
+     "flags": [],
+     "status": "complete",
+     "origin": "source",
+     "sources": [
+      "ja.wikipedia 「小さな生き物」 収録曲 표(「14 치이사나 이키모노 wikipedia 글.txt」)"
+     ]
+    },
+    {
+     "track": "track-07",
+     "no": 7,
+     "title": "野生のポルカ",
+     "roles": {
+      "lyrics": [
+       "草野正宗"
+      ],
+      "music": [
+       "草野正宗"
+      ],
+      "arrangement": [
+       "スピッツ",
+       "亀田誠治"
+      ]
+     },
+     "from": {
+      "lyrics": "source",
+      "music": "source",
+      "arrangement": "source"
+     },
+     "conflicts": [],
+     "legacyText": [],
+     "flags": [],
+     "status": "complete",
+     "origin": "source",
+     "sources": [
+      "ja.wikipedia 「小さな生き物」 収録曲 표(「14 치이사나 이키모노 wikipedia 글.txt」)"
+     ]
+    },
+    {
+     "track": "track-08",
+     "no": 8,
+     "title": "scat",
+     "roles": {
+      "lyrics": [],
+      "music": [
+       "草野正宗"
+      ],
+      "arrangement": [
+       "スピッツ"
+      ]
+     },
+     "from": {
+      "lyrics": "가사 없는 곡(스캣)",
+      "music": "source",
+      "arrangement": "source"
+     },
+     "conflicts": [],
+     "legacyText": [],
+     "flags": [],
+     "status": "complete",
+     "origin": "source",
+     "sources": [
+      "ja.wikipedia 「小さな生き物」 収録曲 표(「14 치이사나 이키모노 wikipedia 글.txt」)"
+     ],
+     "note": "가사 없는 스캣 곡 — 「全作詞」 표기와 별개로 작사 칸은 두지 않음"
+    },
+    {
+     "track": "track-09",
+     "no": 9,
+     "title": "エンドロールには早すぎる",
+     "roles": {
+      "lyrics": [
+       "草野正宗"
+      ],
+      "music": [
+       "草野正宗"
+      ],
+      "arrangement": [
+       "スピッツ",
+       "亀田誠治"
+      ]
+     },
+     "from": {
+      "lyrics": "source",
+      "music": "source",
+      "arrangement": "source"
+     },
+     "conflicts": [],
+     "legacyText": [],
+     "flags": [],
+     "status": "complete",
+     "origin": "source",
+     "sources": [
+      "ja.wikipedia 「小さな生き物」 収録曲 표(「14 치이사나 이키모노 wikipedia 글.txt」)"
+     ]
+    },
+    {
+     "track": "track-10",
+     "no": 10,
+     "title": "遠吠えシャッフル",
+     "roles": {
+      "lyrics": [
+       "草野正宗"
+      ],
+      "music": [
+       "草野正宗"
+      ],
+      "arrangement": [
+       "スピッツ"
+      ]
+     },
+     "from": {
+      "lyrics": "source",
+      "music": "source",
+      "arrangement": "source"
+     },
+     "conflicts": [],
+     "legacyText": [],
+     "flags": [],
+     "status": "complete",
+     "origin": "source",
+     "sources": [
+      "ja.wikipedia 「小さな生き物」 収録曲 표(「14 치이사나 이키모노 wikipedia 글.txt」)"
+     ]
+    },
+    {
+     "track": "track-11",
+     "no": 11,
+     "title": "スワン",
+     "roles": {
+      "lyrics": [
+       "草野正宗"
+      ],
+      "music": [
+       "草野正宗"
+      ],
+      "arrangement": [
+       "スピッツ",
+       "亀田誠治"
+      ]
+     },
+     "from": {
+      "lyrics": "source",
+      "music": "source",
+      "arrangement": "source"
+     },
+     "conflicts": [],
+     "legacyText": [],
+     "flags": [],
+     "status": "complete",
+     "origin": "source",
+     "sources": [
+      "ja.wikipedia 「小さな生き物」 収録曲 표(「14 치이사나 이키모노 wikipedia 글.txt」)"
+     ]
+    },
+    {
+     "track": "track-12",
+     "no": 12,
+     "title": "潮騒ちゃん",
+     "roles": {
+      "lyrics": [
+       "草野正宗"
+      ],
+      "music": [
+       "草野正宗"
+      ],
+      "arrangement": [
+       "スピッツ",
+       "亀田誠治"
+      ]
+     },
+     "from": {
+      "lyrics": "source",
+      "music": "source",
+      "arrangement": "source"
+     },
+     "conflicts": [],
+     "legacyText": [],
+     "flags": [],
+     "status": "complete",
+     "origin": "source",
+     "sources": [
+      "ja.wikipedia 「小さな生き物」 収録曲 표(「14 치이사나 이키모노 wikipedia 글.txt」)"
+     ]
+    },
+    {
+     "track": "track-13",
+     "no": 13,
+     "title": "僕はきっと旅に出る",
+     "roles": {
+      "lyrics": [
+       "草野正宗"
+      ],
+      "music": [
+       "草野正宗"
+      ],
+      "arrangement": [
+       "スピッツ",
+       "亀田誠治"
+      ]
+     },
+     "from": {
+      "lyrics": "source",
+      "music": "source",
+      "arrangement": "source"
+     },
+     "conflicts": [],
+     "legacyText": [],
+     "flags": [],
+     "status": "complete",
+     "origin": "source",
+     "sources": [
+      "ja.wikipedia 「小さな生き物」 収録曲 표(「14 치이사나 이키모노 wikipedia 글.txt」)"
+     ]
+    },
+    {
+     "track": "track-14",
+     "no": 14,
+     "title": "エスペランサ Bonus track",
+     "roles": {
+      "lyrics": [
+       "草野正宗"
+      ],
+      "music": [
+       "草野正宗"
+      ],
+      "arrangement": [
+       "スピッツ"
+      ]
+     },
+     "from": {
+      "lyrics": "source",
+      "music": "source",
+      "arrangement": "source"
+     },
+     "conflicts": [],
+     "legacyText": [],
+     "flags": [],
+     "status": "complete",
+     "origin": "source",
+     "sources": [
+      "ja.wikipedia 「小さな生き物」 収録曲 표(「14 치이사나 이키모노 wikipedia 글.txt」)"
+     ]
+    }
+   ]
+  },
+  {
+   "no": 15,
+   "slug": "samenai",
+   "title": "醒めない",
+   "tracks": [
+    {
+     "track": "track-01",
+     "no": 1,
+     "title": "醒めない",
+     "roles": {
+      "lyrics": [
+       "草野正宗"
+      ],
+      "music": [
+       "草野正宗"
+      ],
+      "arrangement": [
+       "スピッツ",
+       "亀田誠治"
+      ]
+     },
+     "from": {
+      "lyrics": "source",
+      "music": "source",
+      "arrangement": "source"
+     },
+     "conflicts": [],
+     "legacyText": [],
+     "flags": [],
+     "status": "complete",
+     "origin": "source",
+     "sources": [
+      "ja.wikipedia 「醒めない」 収録曲 표(「15 사메나이 wikipedia 원문.txt」)"
+     ]
+    },
+    {
+     "track": "track-02",
+     "no": 2,
+     "title": "みなと",
+     "roles": {
+      "lyrics": [
+       "草野正宗"
+      ],
+      "music": [
+       "草野正宗"
+      ],
+      "arrangement": [
+       "スピッツ",
+       "亀田誠治"
+      ]
+     },
+     "from": {
+      "lyrics": "source",
+      "music": "source",
+      "arrangement": "source"
+     },
+     "conflicts": [],
+     "legacyText": [],
+     "flags": [],
+     "status": "complete",
+     "origin": "source",
+     "sources": [
+      "ja.wikipedia 「醒めない」 収録曲 표(「15 사메나이 wikipedia 원문.txt」)"
+     ]
+    },
+    {
+     "track": "track-03",
+     "no": 3,
+     "title": "子グマ！子グマ！",
+     "roles": {
+      "lyrics": [
+       "草野正宗"
+      ],
+      "music": [
+       "草野正宗"
+      ],
+      "arrangement": [
+       "スピッツ",
+       "亀田誠治"
+      ]
+     },
+     "from": {
+      "lyrics": "source",
+      "music": "source",
+      "arrangement": "source"
+     },
+     "conflicts": [],
+     "legacyText": [],
+     "flags": [],
+     "status": "complete",
+     "origin": "source",
+     "sources": [
+      "ja.wikipedia 「醒めない」 収録曲 표(「15 사메나이 wikipedia 원문.txt」)"
+     ]
+    },
+    {
+     "track": "track-04",
+     "no": 4,
+     "title": "コメット",
+     "roles": {
+      "lyrics": [
+       "草野正宗"
+      ],
+      "music": [
+       "草野正宗"
+      ],
+      "arrangement": [
+       "スピッツ",
+       "亀田誠治"
+      ]
+     },
+     "from": {
+      "lyrics": "source",
+      "music": "source",
+      "arrangement": "source"
+     },
+     "conflicts": [],
+     "legacyText": [],
+     "flags": [],
+     "status": "complete",
+     "origin": "source",
+     "sources": [
+      "ja.wikipedia 「醒めない」 収録曲 표(「15 사메나이 wikipedia 원문.txt」)"
+     ]
+    },
+    {
+     "track": "track-05",
+     "no": 5,
+     "title": "ナサケモノ",
+     "roles": {
+      "lyrics": [
+       "草野正宗"
+      ],
+      "music": [
+       "草野正宗"
+      ],
+      "arrangement": [
+       "スピッツ",
+       "亀田誠治"
+      ]
+     },
+     "from": {
+      "lyrics": "source",
+      "music": "source",
+      "arrangement": "source"
+     },
+     "conflicts": [],
+     "legacyText": [],
+     "flags": [],
+     "status": "complete",
+     "origin": "source",
+     "sources": [
+      "ja.wikipedia 「醒めない」 収録曲 표(「15 사메나이 wikipedia 원문.txt」)"
+     ]
+    },
+    {
+     "track": "track-06",
+     "no": 6,
+     "title": "グリーン",
+     "roles": {
+      "lyrics": [
+       "草野正宗"
+      ],
+      "music": [
+       "草野正宗"
+      ],
+      "arrangement": [
+       "スピッツ",
+       "亀田誠治"
+      ]
+     },
+     "from": {
+      "lyrics": "source",
+      "music": "source",
+      "arrangement": "source"
+     },
+     "conflicts": [],
+     "legacyText": [],
+     "flags": [],
+     "status": "complete",
+     "origin": "source",
+     "sources": [
+      "ja.wikipedia 「醒めない」 収録曲 표(「15 사메나이 wikipedia 원문.txt」)"
+     ]
+    },
+    {
+     "track": "track-07",
+     "no": 7,
+     "title": "SJ",
+     "roles": {
+      "lyrics": [
+       "草野正宗"
+      ],
+      "music": [
+       "草野正宗"
+      ],
+      "arrangement": [
+       "スピッツ",
+       "亀田誠治"
+      ]
+     },
+     "from": {
+      "lyrics": "source",
+      "music": "source",
+      "arrangement": "source"
+     },
+     "conflicts": [],
+     "legacyText": [],
+     "flags": [],
+     "status": "complete",
+     "origin": "source",
+     "sources": [
+      "ja.wikipedia 「醒めない」 収録曲 표(「15 사메나이 wikipedia 원문.txt」)"
+     ]
+    },
+    {
+     "track": "track-08",
+     "no": 8,
+     "title": "ハチの針",
+     "roles": {
+      "lyrics": [
+       "草野正宗"
+      ],
+      "music": [
+       "草野正宗"
+      ],
+      "arrangement": [
+       "スピッツ",
+       "亀田誠治"
+      ]
+     },
+     "from": {
+      "lyrics": "source",
+      "music": "source",
+      "arrangement": "source"
+     },
+     "conflicts": [],
+     "legacyText": [],
+     "flags": [],
+     "status": "complete",
+     "origin": "source",
+     "sources": [
+      "ja.wikipedia 「醒めない」 収録曲 표(「15 사메나이 wikipedia 원문.txt」)"
+     ]
+    },
+    {
+     "track": "track-09",
+     "no": 9,
+     "title": "モニャモニャ",
+     "roles": {
+      "lyrics": [
+       "草野正宗"
+      ],
+      "music": [
+       "草野正宗"
+      ],
+      "arrangement": [
+       "スピッツ",
+       "亀田誠治"
+      ]
+     },
+     "from": {
+      "lyrics": "source",
+      "music": "source",
+      "arrangement": "source"
+     },
+     "conflicts": [],
+     "legacyText": [],
+     "flags": [],
+     "status": "complete",
+     "origin": "source",
+     "sources": [
+      "ja.wikipedia 「醒めない」 収録曲 표(「15 사메나이 wikipedia 원문.txt」)"
+     ]
+    },
+    {
+     "track": "track-10",
+     "no": 10,
+     "title": "ガラクタ",
+     "roles": {
+      "lyrics": [
+       "草野正宗"
+      ],
+      "music": [
+       "草野正宗"
+      ],
+      "arrangement": [
+       "スピッツ",
+       "亀田誠治"
+      ]
+     },
+     "from": {
+      "lyrics": "source",
+      "music": "source",
+      "arrangement": "source"
+     },
+     "conflicts": [],
+     "legacyText": [],
+     "flags": [],
+     "status": "complete",
+     "origin": "source",
+     "sources": [
+      "ja.wikipedia 「醒めない」 収録曲 표(「15 사메나이 wikipedia 원문.txt」)"
+     ]
+    },
+    {
+     "track": "track-11",
+     "no": 11,
+     "title": "ヒビスクス",
+     "roles": {
+      "lyrics": [
+       "草野正宗"
+      ],
+      "music": [
+       "草野正宗"
+      ],
+      "arrangement": [
+       "スピッツ",
+       "亀田誠治"
+      ]
+     },
+     "from": {
+      "lyrics": "source",
+      "music": "source",
+      "arrangement": "source"
+     },
+     "conflicts": [],
+     "legacyText": [],
+     "flags": [],
+     "status": "complete",
+     "origin": "source",
+     "sources": [
+      "ja.wikipedia 「醒めない」 収録曲 표(「15 사메나이 wikipedia 원문.txt」)"
+     ]
+    },
+    {
+     "track": "track-12",
+     "no": 12,
+     "title": "ブチ",
+     "roles": {
+      "lyrics": [
+       "草野正宗"
+      ],
+      "music": [
+       "草野正宗"
+      ],
+      "arrangement": [
+       "スピッツ",
+       "クジヒロコ"
+      ]
+     },
+     "from": {
+      "lyrics": "source",
+      "music": "source",
+      "arrangement": "source"
+     },
+     "conflicts": [],
+     "legacyText": [],
+     "flags": [],
+     "status": "complete",
+     "origin": "source",
+     "sources": [
+      "ja.wikipedia 「醒めない」 収録曲 표(「15 사메나이 wikipedia 원문.txt」)"
+     ]
+    },
+    {
+     "track": "track-13",
+     "no": 13,
+     "title": "雪風",
+     "roles": {
+      "lyrics": [
+       "草野正宗"
+      ],
+      "music": [
+       "草野正宗"
+      ],
+      "arrangement": [
+       "スピッツ",
+       "亀田誠治"
+      ]
+     },
+     "from": {
+      "lyrics": "source",
+      "music": "source",
+      "arrangement": "source"
+     },
+     "conflicts": [],
+     "legacyText": [],
+     "flags": [],
+     "status": "complete",
+     "origin": "source",
+     "sources": [
+      "ja.wikipedia 「醒めない」 収録曲 표(「15 사메나이 wikipedia 원문.txt」)"
+     ]
+    },
+    {
+     "track": "track-14",
+     "no": 14,
+     "title": "こんにちは",
+     "roles": {
+      "lyrics": [
+       "草野正宗"
+      ],
+      "music": [
+       "草野正宗"
+      ],
+      "arrangement": [
+       "スピッツ"
+      ]
+     },
+     "from": {
+      "lyrics": "source",
+      "music": "source",
+      "arrangement": "source"
+     },
+     "conflicts": [],
+     "legacyText": [],
+     "flags": [],
+     "status": "complete",
+     "origin": "source",
+     "sources": [
+      "ja.wikipedia 「醒めない」 収録曲 표(「15 사메나이 wikipedia 원문.txt」)"
+     ]
+    }
+   ]
+  },
+  {
+   "no": 16,
+   "slug": "mikke",
+   "title": "見っけ",
+   "tracks": [
+    {
+     "track": "track-01",
+     "no": 1,
+     "title": "見っけ",
+     "roles": {
+      "lyrics": [
+       "草野正宗"
+      ],
+      "music": [
+       "草野正宗"
+      ],
+      "arrangement": [
+       "スピッツ",
+       "亀田誠治"
+      ]
+     },
+     "from": {
+      "lyrics": "source",
+      "music": "source",
+      "arrangement": "source"
+     },
+     "conflicts": [],
+     "legacyText": [],
+     "flags": [],
+     "status": "complete",
+     "origin": "source",
+     "sources": [
+      "ja.wikipedia 「見っけ」 収録内容 DISC 1 표(「16집 wikipedia.txt」)"
+     ]
+    },
+    {
+     "track": "track-02",
+     "no": 2,
+     "title": "優しいあの子",
+     "roles": {
+      "lyrics": [
+       "草野正宗"
+      ],
+      "music": [
+       "草野正宗"
+      ],
+      "arrangement": [
+       "スピッツ",
+       "亀田誠治"
+      ]
+     },
+     "from": {
+      "lyrics": "source",
+      "music": "source",
+      "arrangement": "source"
+     },
+     "conflicts": [],
+     "legacyText": [],
+     "flags": [],
+     "status": "complete",
+     "origin": "source",
+     "sources": [
+      "ja.wikipedia 「見っけ」 収録内容 DISC 1 표(「16집 wikipedia.txt」)"
+     ]
+    },
+    {
+     "track": "track-03",
+     "no": 3,
+     "title": "ありがとさん",
+     "roles": {
+      "lyrics": [
+       "草野正宗"
+      ],
+      "music": [
+       "草野正宗"
+      ],
+      "arrangement": [
+       "スピッツ",
+       "亀田誠治"
+      ]
+     },
+     "from": {
+      "lyrics": "source",
+      "music": "source",
+      "arrangement": "source"
+     },
+     "conflicts": [],
+     "legacyText": [],
+     "flags": [],
+     "status": "complete",
+     "origin": "source",
+     "sources": [
+      "ja.wikipedia 「見っけ」 収録内容 DISC 1 표(「16집 wikipedia.txt」)"
+     ]
+    },
+    {
+     "track": "track-04",
+     "no": 4,
+     "title": "ラジオデイズ",
+     "roles": {
+      "lyrics": [
+       "草野正宗"
+      ],
+      "music": [
+       "草野正宗"
+      ],
+      "arrangement": [
+       "スピッツ",
+       "亀田誠治"
+      ]
+     },
+     "from": {
+      "lyrics": "source",
+      "music": "source",
+      "arrangement": "source"
+     },
+     "conflicts": [],
+     "legacyText": [],
+     "flags": [],
+     "status": "complete",
+     "origin": "source",
+     "sources": [
+      "ja.wikipedia 「見っけ」 収録内容 DISC 1 표(「16집 wikipedia.txt」)"
+     ]
+    },
+    {
+     "track": "track-05",
+     "no": 5,
+     "title": "花と虫",
+     "roles": {
+      "lyrics": [
+       "草野正宗"
+      ],
+      "music": [
+       "草野正宗"
+      ],
+      "arrangement": [
+       "スピッツ",
+       "亀田誠治"
+      ]
+     },
+     "from": {
+      "lyrics": "source",
+      "music": "source",
+      "arrangement": "source"
+     },
+     "conflicts": [],
+     "legacyText": [],
+     "flags": [],
+     "status": "complete",
+     "origin": "source",
+     "sources": [
+      "ja.wikipedia 「見っけ」 収録内容 DISC 1 표(「16집 wikipedia.txt」)"
+     ]
+    },
+    {
+     "track": "track-06",
+     "no": 6,
+     "title": "ブービー",
+     "roles": {
+      "lyrics": [
+       "草野正宗"
+      ],
+      "music": [
+       "草野正宗"
+      ],
+      "arrangement": [
+       "スピッツ",
+       "亀田誠治"
+      ]
+     },
+     "from": {
+      "lyrics": "source",
+      "music": "source",
+      "arrangement": "source"
+     },
+     "conflicts": [],
+     "legacyText": [],
+     "flags": [],
+     "status": "complete",
+     "origin": "source",
+     "sources": [
+      "ja.wikipedia 「見っけ」 収録内容 DISC 1 표(「16집 wikipedia.txt」)"
+     ]
+    },
+    {
+     "track": "track-07",
+     "no": 7,
+     "title": "快速",
+     "roles": {
+      "lyrics": [
+       "草野正宗"
+      ],
+      "music": [
+       "草野正宗"
+      ],
+      "arrangement": [
+       "スピッツ",
+       "亀田誠治"
+      ]
+     },
+     "from": {
+      "lyrics": "source",
+      "music": "source",
+      "arrangement": "source"
+     },
+     "conflicts": [],
+     "legacyText": [],
+     "flags": [],
+     "status": "complete",
+     "origin": "source",
+     "sources": [
+      "ja.wikipedia 「見っけ」 収録内容 DISC 1 표(「16집 wikipedia.txt」)"
+     ]
+    },
+    {
+     "track": "track-08",
+     "no": 8,
+     "title": "YM71D",
+     "roles": {
+      "lyrics": [
+       "草野正宗"
+      ],
+      "music": [
+       "草野正宗"
+      ],
+      "arrangement": [
+       "スピッツ",
+       "亀田誠治"
+      ]
+     },
+     "from": {
+      "lyrics": "source",
+      "music": "source",
+      "arrangement": "source"
+     },
+     "conflicts": [],
+     "legacyText": [],
+     "flags": [],
+     "status": "complete",
+     "origin": "source",
+     "sources": [
+      "ja.wikipedia 「見っけ」 収録内容 DISC 1 표(「16집 wikipedia.txt」)"
+     ]
+    },
+    {
+     "track": "track-09",
+     "no": 9,
+     "title": "はぐれ狼",
+     "roles": {
+      "lyrics": [
+       "草野正宗"
+      ],
+      "music": [
+       "草野正宗"
+      ],
+      "arrangement": [
+       "スピッツ",
+       "亀田誠治"
+      ]
+     },
+     "from": {
+      "lyrics": "source",
+      "music": "source",
+      "arrangement": "source"
+     },
+     "conflicts": [],
+     "legacyText": [],
+     "flags": [],
+     "status": "complete",
+     "origin": "source",
+     "sources": [
+      "ja.wikipedia 「見っけ」 収録内容 DISC 1 표(「16집 wikipedia.txt」)"
+     ]
+    },
+    {
+     "track": "track-10",
+     "no": 10,
+     "title": "まがった僕のしっぽ",
+     "roles": {
+      "lyrics": [
+       "草野正宗"
+      ],
+      "music": [
+       "草野正宗"
+      ],
+      "arrangement": [
+       "スピッツ",
+       "亀田誠治"
+      ]
+     },
+     "from": {
+      "lyrics": "source",
+      "music": "source",
+      "arrangement": "source"
+     },
+     "conflicts": [],
+     "legacyText": [],
+     "flags": [],
+     "status": "complete",
+     "origin": "source",
+     "sources": [
+      "ja.wikipedia 「見っけ」 収録内容 DISC 1 표(「16집 wikipedia.txt」)"
+     ]
+    },
+    {
+     "track": "track-11",
+     "no": 11,
+     "title": "初夏の日",
+     "roles": {
+      "lyrics": [
+       "草野正宗"
+      ],
+      "music": [
+       "草野正宗"
+      ],
+      "arrangement": [
+       "スピッツ",
+       "亀田誠治"
+      ]
+     },
+     "from": {
+      "lyrics": "source",
+      "music": "source",
+      "arrangement": "source"
+     },
+     "conflicts": [],
+     "legacyText": [],
+     "flags": [],
+     "status": "complete",
+     "origin": "source",
+     "sources": [
+      "ja.wikipedia 「見っけ」 収録内容 DISC 1 표(「16집 wikipedia.txt」)"
+     ]
+    },
+    {
+     "track": "track-12",
+     "no": 12,
+     "title": "ヤマブキ",
+     "roles": {
+      "lyrics": [
+       "草野正宗"
+      ],
+      "music": [
+       "草野正宗"
+      ],
+      "arrangement": [
+       "スピッツ",
+       "クジヒロコ"
+      ]
+     },
+     "from": {
+      "lyrics": "source",
+      "music": "source",
+      "arrangement": "source"
+     },
+     "conflicts": [],
+     "legacyText": [],
+     "flags": [],
+     "status": "complete",
+     "origin": "source",
+     "sources": [
+      "ja.wikipedia 「見っけ」 収録内容 DISC 1 표(「16집 wikipedia.txt」)"
+     ]
+    },
+    {
+     "track": "track-13",
+     "no": 13,
+     "title": "ブランケット Bonus track",
+     "roles": {
+      "lyrics": [
+       "草野正宗"
+      ],
+      "music": [
+       "草野正宗"
+      ],
+      "arrangement": [
+       "スピッツ"
+      ]
+     },
+     "from": {
+      "lyrics": "source",
+      "music": "source",
+      "arrangement": "source"
+     },
+     "conflicts": [],
+     "legacyText": [],
+     "flags": [],
+     "status": "complete",
+     "origin": "source",
+     "sources": [
+      "ja.wikipedia 「見っけ」 収録内容 DISC 1 표(「16집 wikipedia.txt」)"
+     ]
+    }
+   ]
+  },
+  {
+   "no": 17,
+   "slug": "himitsu-studio",
+   "title": "ひみつスタジオ",
+   "tracks": [
+    {
+     "track": "track-01",
+     "no": 1,
+     "title": "i-O(修理のうた)",
+     "roles": {
+      "lyrics": [
+       "草野正宗"
+      ],
+      "music": [
+       "草野正宗"
+      ],
+      "arrangement": [
+       "スピッツ",
+       "亀田誠治"
+      ]
+     },
+     "from": {
+      "lyrics": "source",
+      "music": "source",
+      "arrangement": "source"
+     },
+     "conflicts": [],
+     "legacyText": [],
+     "flags": [],
+     "status": "complete",
+     "origin": "source",
+     "sources": [
+      "ja.wikipedia 「ひみつスタジオ」 収録内容 「全作詞・作曲：草野正宗 / プロデュース・編曲：スピッツ & 亀田誠治（特記除く）」(「17 집 wikipedia 일본어 원문 내용.txt」)"
+     ]
+    },
+    {
+     "track": "track-02",
+     "no": 2,
+     "title": "跳べ",
+     "roles": {
+      "lyrics": [
+       "草野正宗"
+      ],
+      "music": [
+       "草野正宗"
+      ],
+      "arrangement": [
+       "スピッツ"
+      ]
+     },
+     "from": {
+      "lyrics": "source",
+      "music": "source",
+      "arrangement": "source"
+     },
+     "conflicts": [],
+     "legacyText": [],
+     "flags": [],
+     "status": "complete",
+     "origin": "source",
+     "sources": [
+      "ja.wikipedia 「ひみつスタジオ」 収録内容 「全作詞・作曲：草野正宗 / プロデュース・編曲：スピッツ & 亀田誠治（特記除く）」(「17 집 wikipedia 일본어 원문 내용.txt」)"
+     ]
+    },
+    {
+     "track": "track-03",
+     "no": 3,
+     "title": "大好物",
+     "roles": {
+      "lyrics": [
+       "草野正宗"
+      ],
+      "music": [
+       "草野正宗"
+      ],
+      "arrangement": [
+       "スピッツ",
+       "亀田誠治"
+      ]
+     },
+     "from": {
+      "lyrics": "source",
+      "music": "source",
+      "arrangement": "source"
+     },
+     "conflicts": [],
+     "legacyText": [],
+     "flags": [],
+     "status": "complete",
+     "origin": "source",
+     "sources": [
+      "ja.wikipedia 「ひみつスタジオ」 収録内容 「全作詞・作曲：草野正宗 / プロデュース・編曲：スピッツ & 亀田誠治（特記除く）」(「17 집 wikipedia 일본어 원문 내용.txt」)"
+     ]
+    },
+    {
+     "track": "track-04",
+     "no": 4,
+     "title": "美しい鰭",
+     "roles": {
+      "lyrics": [
+       "草野正宗"
+      ],
+      "music": [
+       "草野正宗"
+      ],
+      "arrangement": [
+       "スピッツ",
+       "亀田誠治"
+      ]
+     },
+     "from": {
+      "lyrics": "source",
+      "music": "source",
+      "arrangement": "source"
+     },
+     "conflicts": [],
+     "legacyText": [],
+     "flags": [],
+     "status": "complete",
+     "origin": "source",
+     "sources": [
+      "ja.wikipedia 「ひみつスタジオ」 収録内容 「全作詞・作曲：草野正宗 / プロデュース・編曲：スピッツ & 亀田誠治（特記除く）」(「17 집 wikipedia 일본어 원문 내용.txt」)"
+     ]
+    },
+    {
+     "track": "track-05",
+     "no": 5,
+     "title": "さびしくなかった",
+     "roles": {
+      "lyrics": [
+       "草野正宗"
+      ],
+      "music": [
+       "草野正宗"
+      ],
+      "arrangement": [
+       "スピッツ",
+       "亀田誠治"
+      ]
+     },
+     "from": {
+      "lyrics": "source",
+      "music": "source",
+      "arrangement": "source"
+     },
+     "conflicts": [],
+     "legacyText": [],
+     "flags": [],
+     "status": "complete",
+     "origin": "source",
+     "sources": [
+      "ja.wikipedia 「ひみつスタジオ」 収録内容 「全作詞・作曲：草野正宗 / プロデュース・編曲：スピッツ & 亀田誠治（特記除く）」(「17 집 wikipedia 일본어 원문 내용.txt」)"
+     ]
+    },
+    {
+     "track": "track-06",
+     "no": 6,
+     "title": "オバケのロックバンド",
+     "roles": {
+      "lyrics": [
+       "草野正宗"
+      ],
+      "music": [
+       "草野正宗"
+      ],
+      "arrangement": [
+       "スピッツ",
+       "亀田誠治"
+      ]
+     },
+     "from": {
+      "lyrics": "source",
+      "music": "source",
+      "arrangement": "source"
+     },
+     "conflicts": [],
+     "legacyText": [],
+     "flags": [],
+     "status": "complete",
+     "origin": "source",
+     "sources": [
+      "ja.wikipedia 「ひみつスタジオ」 収録内容 「全作詞・作曲：草野正宗 / プロデュース・編曲：スピッツ & 亀田誠治（特記除く）」(「17 집 wikipedia 일본어 원문 내용.txt」)"
+     ]
+    },
+    {
+     "track": "track-07",
+     "no": 7,
+     "title": "手鞠",
+     "roles": {
+      "lyrics": [
+       "草野正宗"
+      ],
+      "music": [
+       "草野正宗"
+      ],
+      "arrangement": [
+       "スピッツ",
+       "亀田誠治"
+      ]
+     },
+     "from": {
+      "lyrics": "source",
+      "music": "source",
+      "arrangement": "source"
+     },
+     "conflicts": [],
+     "legacyText": [],
+     "flags": [],
+     "status": "complete",
+     "origin": "source",
+     "sources": [
+      "ja.wikipedia 「ひみつスタジオ」 収録内容 「全作詞・作曲：草野正宗 / プロデュース・編曲：スピッツ & 亀田誠治（特記除く）」(「17 집 wikipedia 일본어 원문 내용.txt」)"
+     ]
+    },
+    {
+     "track": "track-08",
+     "no": 8,
+     "title": "未来未来",
+     "roles": {
+      "lyrics": [
+       "草野正宗"
+      ],
+      "music": [
+       "草野正宗"
+      ],
+      "arrangement": [
+       "スピッツ",
+       "亀田誠治"
+      ]
+     },
+     "from": {
+      "lyrics": "source",
+      "music": "source",
+      "arrangement": "source"
+     },
+     "conflicts": [],
+     "legacyText": [],
+     "flags": [],
+     "status": "complete",
+     "origin": "source",
+     "sources": [
+      "ja.wikipedia 「ひみつスタジオ」 収録内容 「全作詞・作曲：草野正宗 / プロデュース・編曲：スピッツ & 亀田誠治（特記除く）」(「17 집 wikipedia 일본어 원문 내용.txt」)"
+     ]
+    },
+    {
+     "track": "track-09",
+     "no": 9,
+     "title": "紫の夜を越えて",
+     "roles": {
+      "lyrics": [
+       "草野正宗"
+      ],
+      "music": [
+       "草野正宗"
+      ],
+      "arrangement": [
+       "スピッツ",
+       "亀田誠治"
+      ]
+     },
+     "from": {
+      "lyrics": "source",
+      "music": "source",
+      "arrangement": "source"
+     },
+     "conflicts": [],
+     "legacyText": [],
+     "flags": [],
+     "status": "complete",
+     "origin": "source",
+     "sources": [
+      "ja.wikipedia 「ひみつスタジオ」 収録内容 「全作詞・作曲：草野正宗 / プロデュース・編曲：スピッツ & 亀田誠治（特記除く）」(「17 집 wikipedia 일본어 원문 내용.txt」)"
+     ]
+    },
+    {
+     "track": "track-10",
+     "no": 10,
+     "title": "Sandie",
+     "roles": {
+      "lyrics": [
+       "草野正宗"
+      ],
+      "music": [
+       "草野正宗"
+      ],
+      "arrangement": [
+       "スピッツ",
+       "亀田誠治"
+      ]
+     },
+     "from": {
+      "lyrics": "source",
+      "music": "source",
+      "arrangement": "source"
+     },
+     "conflicts": [],
+     "legacyText": [],
+     "flags": [],
+     "status": "complete",
+     "origin": "source",
+     "sources": [
+      "ja.wikipedia 「ひみつスタジオ」 収録内容 「全作詞・作曲：草野正宗 / プロデュース・編曲：スピッツ & 亀田誠治（特記除く）」(「17 집 wikipedia 일본어 원문 내용.txt」)"
+     ]
+    },
+    {
+     "track": "track-11",
+     "no": 11,
+     "title": "ときめきpart1",
+     "roles": {
+      "lyrics": [
+       "草野正宗"
+      ],
+      "music": [
+       "草野正宗"
+      ],
+      "arrangement": [
+       "スピッツ",
+       "亀田誠治"
+      ]
+     },
+     "from": {
+      "lyrics": "source",
+      "music": "source",
+      "arrangement": "source"
+     },
+     "conflicts": [],
+     "legacyText": [],
+     "flags": [],
+     "status": "complete",
+     "origin": "source",
+     "sources": [
+      "ja.wikipedia 「ひみつスタジオ」 収録内容 「全作詞・作曲：草野正宗 / プロデュース・編曲：スピッツ & 亀田誠治（特記除く）」(「17 집 wikipedia 일본어 원문 내용.txt」)"
+     ]
+    },
+    {
+     "track": "track-12",
+     "no": 12,
+     "title": "讃歌",
+     "roles": {
+      "lyrics": [
+       "草野正宗"
+      ],
+      "music": [
+       "草野正宗"
+      ],
+      "arrangement": [
+       "スピッツ",
+       "亀田誠治"
+      ]
+     },
+     "from": {
+      "lyrics": "source",
+      "music": "source",
+      "arrangement": "source"
+     },
+     "conflicts": [],
+     "legacyText": [],
+     "flags": [],
+     "status": "complete",
+     "origin": "source",
+     "sources": [
+      "ja.wikipedia 「ひみつスタジオ」 収録内容 「全作詞・作曲：草野正宗 / プロデュース・編曲：スピッツ & 亀田誠治（特記除く）」(「17 집 wikipedia 일본어 원문 내용.txt」)"
+     ]
+    },
+    {
+     "track": "track-13",
+     "no": 13,
+     "title": "めぐりめぐって",
+     "roles": {
+      "lyrics": [
+       "草野正宗"
+      ],
+      "music": [
+       "草野正宗"
+      ],
+      "arrangement": [
+       "スピッツ"
+      ]
+     },
+     "from": {
+      "lyrics": "source",
+      "music": "source",
+      "arrangement": "source"
+     },
+     "conflicts": [],
+     "legacyText": [],
+     "flags": [],
+     "status": "complete",
+     "origin": "source",
+     "sources": [
+      "ja.wikipedia 「ひみつスタジオ」 収録内容 「全作詞・作曲：草野正宗 / プロデュース・編曲：スピッツ & 亀田誠治（特記除く）」(「17 집 wikipedia 일본어 원문 내용.txt」)"
+     ]
+    }
+   ]
+  },
+  {
+   "no": 18,
+   "slug": "kettle",
+   "title": "kettle",
+   "tracks": [
+    {
+     "track": "track-01",
+     "no": 1,
+     "title": "ちっちゃな無敵",
+     "roles": {
+      "lyrics": [
+       "草野正宗"
+      ],
+      "music": [
+       "草野正宗"
+      ],
+      "arrangement": [
+       "スピッツ",
+       "亀田誠治"
+      ]
+     },
+     "from": {
+      "lyrics": "source",
+      "music": "source",
+      "arrangement": "source"
+     },
+     "conflicts": [],
+     "legacyText": [],
+     "flags": [],
+     "status": "complete",
+     "origin": "source",
+     "sources": [
+      "나무위키 「kettle」 트랙 리스트 표(「kettle_나무위키_최종편집코드.txt」: 작사·작곡 쿠사노 마사무네, 편곡 스핏츠·카메다 세이지 / 13번 스핏츠)"
+     ]
+    },
+    {
+     "track": "track-02",
+     "no": 2,
+     "title": "サプール",
+     "roles": {
+      "lyrics": [
+       "草野正宗"
+      ],
+      "music": [
+       "草野正宗"
+      ],
+      "arrangement": [
+       "スピッツ",
+       "亀田誠治"
+      ]
+     },
+     "from": {
+      "lyrics": "source",
+      "music": "source",
+      "arrangement": "source"
+     },
+     "conflicts": [],
+     "legacyText": [],
+     "flags": [],
+     "status": "complete",
+     "origin": "source",
+     "sources": [
+      "나무위키 「kettle」 트랙 리스트 표(「kettle_나무위키_최종편집코드.txt」: 작사·작곡 쿠사노 마사무네, 편곡 스핏츠·카메다 세이지 / 13번 스핏츠)"
+     ]
+    },
+    {
+     "track": "track-03",
+     "no": 3,
+     "title": "見知らぬ糸",
+     "roles": {
+      "lyrics": [
+       "草野正宗"
+      ],
+      "music": [
+       "草野正宗"
+      ],
+      "arrangement": [
+       "スピッツ",
+       "亀田誠治"
+      ]
+     },
+     "from": {
+      "lyrics": "source",
+      "music": "source",
+      "arrangement": "source"
+     },
+     "conflicts": [],
+     "legacyText": [],
+     "flags": [],
+     "status": "complete",
+     "origin": "source",
+     "sources": [
+      "나무위키 「kettle」 트랙 리스트 표(「kettle_나무위키_최종편집코드.txt」: 작사·작곡 쿠사노 마사무네, 편곡 스핏츠·카메다 세이지 / 13번 스핏츠)"
+     ]
+    },
+    {
+     "track": "track-04",
+     "no": 4,
+     "title": "夢でも会おうね",
+     "roles": {
+      "lyrics": [
+       "草野正宗"
+      ],
+      "music": [
+       "草野正宗"
+      ],
+      "arrangement": [
+       "スピッツ",
+       "亀田誠治"
+      ]
+     },
+     "from": {
+      "lyrics": "source",
+      "music": "source",
+      "arrangement": "source"
+     },
+     "conflicts": [],
+     "legacyText": [],
+     "flags": [],
+     "status": "complete",
+     "origin": "source",
+     "sources": [
+      "나무위키 「kettle」 트랙 리스트 표(「kettle_나무위키_최종편집코드.txt」: 작사·작곡 쿠사노 마사무네, 편곡 스핏츠·카메다 세이지 / 13번 스핏츠)"
+     ]
+    },
+    {
+     "track": "track-05",
+     "no": 5,
+     "title": "変なトモダチ",
+     "roles": {
+      "lyrics": [
+       "草野正宗"
+      ],
+      "music": [
+       "草野正宗"
+      ],
+      "arrangement": [
+       "スピッツ",
+       "亀田誠治"
+      ]
+     },
+     "from": {
+      "lyrics": "source",
+      "music": "source",
+      "arrangement": "source"
+     },
+     "conflicts": [],
+     "legacyText": [],
+     "flags": [],
+     "status": "complete",
+     "origin": "source",
+     "sources": [
+      "나무위키 「kettle」 트랙 리스트 표(「kettle_나무위키_최종편집코드.txt」: 작사·작곡 쿠사노 마사무네, 편곡 스핏츠·카메다 세이지 / 13번 스핏츠)"
+     ]
+    },
+    {
+     "track": "track-06",
+     "no": 6,
+     "title": "カラフル",
+     "roles": {
+      "lyrics": [
+       "草野正宗"
+      ],
+      "music": [
+       "草野正宗"
+      ],
+      "arrangement": [
+       "スピッツ",
+       "亀田誠治"
+      ]
+     },
+     "from": {
+      "lyrics": "source",
+      "music": "source",
+      "arrangement": "source"
+     },
+     "conflicts": [],
+     "legacyText": [],
+     "flags": [],
+     "status": "complete",
+     "origin": "source",
+     "sources": [
+      "나무위키 「kettle」 트랙 리스트 표(「kettle_나무위키_최종편집코드.txt」: 작사·작곡 쿠사노 마사무네, 편곡 스핏츠·카메다 세이지 / 13번 스핏츠)"
+     ]
+    },
+    {
+     "track": "track-07",
+     "no": 7,
+     "title": "破る歌",
+     "roles": {
+      "lyrics": [
+       "草野正宗"
+      ],
+      "music": [
+       "草野正宗"
+      ],
+      "arrangement": [
+       "スピッツ",
+       "亀田誠治"
+      ]
+     },
+     "from": {
+      "lyrics": "source",
+      "music": "source",
+      "arrangement": "source"
+     },
+     "conflicts": [],
+     "legacyText": [],
+     "flags": [],
+     "status": "complete",
+     "origin": "source",
+     "sources": [
+      "나무위키 「kettle」 트랙 리스트 표(「kettle_나무위키_최종편집코드.txt」: 작사·작곡 쿠사노 마사무네, 편곡 스핏츠·카메다 세이지 / 13번 스핏츠)"
+     ]
+    },
+    {
+     "track": "track-08",
+     "no": 8,
+     "title": "逸脱希望サバイバー",
+     "roles": {
+      "lyrics": [
+       "草野正宗"
+      ],
+      "music": [
+       "草野正宗"
+      ],
+      "arrangement": [
+       "スピッツ",
+       "亀田誠治"
+      ]
+     },
+     "from": {
+      "lyrics": "source",
+      "music": "source",
+      "arrangement": "source"
+     },
+     "conflicts": [],
+     "legacyText": [],
+     "flags": [],
+     "status": "complete",
+     "origin": "source",
+     "sources": [
+      "나무위키 「kettle」 트랙 리스트 표(「kettle_나무위키_최종편집코드.txt」: 작사·작곡 쿠사노 마사무네, 편곡 스핏츠·카메다 세이지 / 13번 스핏츠)"
+     ]
+    },
+    {
+     "track": "track-09",
+     "no": 9,
+     "title": "キツネノボタン",
+     "roles": {
+      "lyrics": [
+       "草野正宗"
+      ],
+      "music": [
+       "草野正宗"
+      ],
+      "arrangement": [
+       "スピッツ",
+       "亀田誠治"
+      ]
+     },
+     "from": {
+      "lyrics": "source",
+      "music": "source",
+      "arrangement": "source"
+     },
+     "conflicts": [],
+     "legacyText": [],
+     "flags": [],
+     "status": "complete",
+     "origin": "source",
+     "sources": [
+      "나무위키 「kettle」 트랙 리스트 표(「kettle_나무위키_최종편집코드.txt」: 작사·작곡 쿠사노 마사무네, 편곡 스핏츠·카메다 세이지 / 13번 스핏츠)"
+     ]
+    },
+    {
+     "track": "track-10",
+     "no": 10,
+     "title": "パンゲア",
+     "roles": {
+      "lyrics": [
+       "草野正宗"
+      ],
+      "music": [
+       "草野正宗"
+      ],
+      "arrangement": [
+       "スピッツ",
+       "亀田誠治"
+      ]
+     },
+     "from": {
+      "lyrics": "source",
+      "music": "source",
+      "arrangement": "source"
+     },
+     "conflicts": [],
+     "legacyText": [],
+     "flags": [],
+     "status": "complete",
+     "origin": "source",
+     "sources": [
+      "나무위키 「kettle」 트랙 리스트 표(「kettle_나무위키_최종편집코드.txt」: 작사·작곡 쿠사노 마사무네, 편곡 스핏츠·카메다 세이지 / 13번 스핏츠)"
+     ]
+    },
+    {
+     "track": "track-11",
+     "no": 11,
+     "title": "灯を護る",
+     "roles": {
+      "lyrics": [
+       "草野正宗"
+      ],
+      "music": [
+       "草野正宗"
+      ],
+      "arrangement": [
+       "スピッツ",
+       "亀田誠治"
+      ]
+     },
+     "from": {
+      "lyrics": "source",
+      "music": "source",
+      "arrangement": "source"
+     },
+     "conflicts": [],
+     "legacyText": [],
+     "flags": [],
+     "status": "complete",
+     "origin": "source",
+     "sources": [
+      "나무위키 「kettle」 트랙 리스트 표(「kettle_나무위키_최종편집코드.txt」: 작사·작곡 쿠사노 마사무네, 편곡 스핏츠·카메다 세이지 / 13번 스핏츠)"
+     ]
+    },
+    {
+     "track": "track-12",
+     "no": 12,
+     "title": "kettle",
+     "roles": {
+      "lyrics": [
+       "草野正宗"
+      ],
+      "music": [
+       "草野正宗"
+      ],
+      "arrangement": [
+       "スピッツ",
+       "亀田誠治"
+      ]
+     },
+     "from": {
+      "lyrics": "source",
+      "music": "source",
+      "arrangement": "source"
+     },
+     "conflicts": [],
+     "legacyText": [],
+     "flags": [],
+     "status": "complete",
+     "origin": "source",
+     "sources": [
+      "나무위키 「kettle」 트랙 리스트 표(「kettle_나무위키_최종편집코드.txt」: 작사·작곡 쿠사노 마사무네, 편곡 스핏츠·카메다 세이지 / 13번 스핏츠)"
+     ]
+    },
+    {
+     "track": "track-13",
+     "no": 13,
+     "title": "萌黄色",
+     "roles": {
+      "lyrics": [
+       "草野正宗"
+      ],
+      "music": [
+       "草野正宗"
+      ],
+      "arrangement": [
+       "スピッツ"
+      ]
+     },
+     "from": {
+      "lyrics": "source",
+      "music": "source",
+      "arrangement": "source"
+     },
+     "conflicts": [],
+     "legacyText": [],
+     "flags": [],
+     "status": "complete",
+     "origin": "source",
+     "sources": [
+      "나무위키 「kettle」 트랙 리스트 표(「kettle_나무위키_최종편집코드.txt」: 작사·작곡 쿠사노 마사무네, 편곡 스핏츠·카메다 세이지 / 13번 스핏츠)"
+     ]
+    }
+   ]
+  }
+ ],
+ "summary": {
+  "complete": 224,
+  "legacy": 116
+ }
+}

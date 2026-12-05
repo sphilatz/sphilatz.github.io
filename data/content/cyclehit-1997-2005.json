@@ -1,0 +1,96 @@
+{
+  "intro": [
+    "『CYCLE HIT 1997-2005 Spitz Complete Single Collection』은 2006년 3월 『1991-1997』과 함께 나온 싱글 컬렉션이다. 16th 「夢じゃない」부터 30th 「春の歌」까지 표제곡 15곡을 실었다. 양A면 싱글은 첫 곡만 실려 「謝々！」, 「スピカ」, 「放浪カモメはどこまでも」, 「テクテク」는 빠졌다."
+  ],
+  "introRefs": [
+    "off_ch9705_2006",
+    "jawiki_cyclehit"
+  ],
+  "story": {
+    "title": "발매 이야기",
+    "chapters": [
+      {
+        "id": "ch-bonus",
+        "h": "초회반 보너스 CD 「夢追い虫 (early version)」",
+        "body": [
+          "2006년 초회반(UPCH-9232) 보너스 CD에는 24th 싱글 「夢追い虫」의 초기 버전이 실렸다. 일본어 위키백과에 따르면 ヒックスヴィル의 真城めぐみ가 코러스로 참여했다.",
+          "이 아카이브의 가사 자료로 보면 초기 버전은 『色色衣』에 실린 정식판과 거의 같지만 한 줄이 다르다. 녹음 시기와 셀프 프로듀스 여부는 이번 조사에서 확인하지 못했다."
+        ],
+        "refs": [
+          "jawiki_cyclehit"
+        ]
+      },
+      {
+        "id": "ch-tracks",
+        "h": "수록 음원",
+        "body": [
+          "일본어 위키백과에 따르면 「遥か」는 싱글 버전으로 실렸고, 이 버전은 이 음반이 첫 앨범 수록이다. 오리콘 주간 3위와 2006년 연간 19위로 적혀 있으나 위키백과가 인용한 오리콘 기사 제목과 엇갈려 순위는 보류한다."
+        ],
+        "refs": [
+          "jawiki_cyclehit"
+        ]
+      },
+      {
+        "id": "ch-2017",
+        "h": "2017년 리마스터",
+        "body": [
+          "2017년 7월 5일 Marcussen Mastering 리마스터로 다시 나왔다(UPCH-2130). 보너스 CD는 없다."
+        ],
+        "refs": [
+          "utaten_10231",
+          "off_ch9705_2017"
+        ]
+      }
+    ]
+  },
+  "songs": {
+    "bonus-01": {
+      "body": [
+        "24th 싱글 「夢追い虫」의 초기 버전으로, 2006년 초회반 보너스 CD에만 실렸다. 일본어 위키백과에 따르면 真城めぐみ(ヒックスヴィル)가 코러스로 참여했다. 가사 자료로는 정식판과 한 줄이 다르며, 편곡·믹스 차이는 확인하지 못했다."
+      ],
+      "refs": [
+        "jawiki_cyclehit"
+      ]
+    }
+  },
+  "holds": [
+    {
+      "where": "차트",
+      "text": "오리콘 최고 순위",
+      "reason": "자료 간 상충"
+    }
+  ],
+  "slug": "cyclehit-1997-2005",
+  "about": "v5.6 신규 음반 해설(비정규 음반). 외부 기사 문장은 옮기지 않고 한국어로 요약. 출처 키는 refs 참조.",
+  "refs": {
+    "off_ch9705_2006": {
+      "title": "CYCLE HIT 1997-2005 (2006) (공식 디스코그래피)",
+      "pub": "スピッツ公式サイト",
+      "kind": "공식 자료",
+      "url": "https://spitz-web.com/discography/album-cyclehit-1997-2005/",
+      "note": "페이지 열람 · 열람 2026.12.05"
+    },
+    "jawiki_cyclehit": {
+      "title": "CYCLE HIT 1991-1997 Spitz Complete Single Collection (외 시리즈 통합 문서)",
+      "pub": "Wikipedia日本語版",
+      "kind": "2차 자료",
+      "url": "https://ja.wikipedia.org/wiki/CYCLE_HIT_1991-1997_Spitz_Complete_Single_Collection",
+      "note": "페이지 열람 · 열람 2026.12.05"
+    },
+    "utaten_10231": {
+      "title": "CYCLE HIT 30th BOX·2006-2017 발매 발표(멤버 코멘트)",
+      "pub": "UtaTen",
+      "kind": "음악 매체(보도자료 재게재)",
+      "url": "https://utaten.com/news/index/10231",
+      "note": "페이지 열람 · 열람 2026.12.05",
+      "date": "2017.04.14"
+    },
+    "off_ch9705_2017": {
+      "title": "CYCLE HIT 1997-2005 (2017) (공식 디스코그래피)",
+      "pub": "スピッツ公式サイト",
+      "kind": "공식 자료",
+      "url": "https://spitz-web.com/discography/cycle-hit-1997-2005-spitz-complete-single-collection/",
+      "note": "페이지 열람 · 열람 2026.12.05"
+    }
+  }
+}

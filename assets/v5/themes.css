@@ -1,0 +1,203 @@
+/* 자동 생성: tools/build.py ← spitz-discography.json. 직접 수정하지 말 것. */
+[data-album="spitz"]{--al:#53679C;--al-soft:#E9D6DD;--al-on:#FFFFFF;--al-fill:#53679C;--al-bg:#F6EEF1;--al-surface:#FBF8F9;--al-ink:#53679C;--al-line:#D2D0DE}
+:root[data-theme="dark"] [data-album="spitz"],:root[data-theme="dark"][data-album="spitz"]{--al-bg:#1F2232;--al-surface:#242535;--al-ink:#808FB6;--al-line:#364162}
+[data-album="namae-wo-tsukete-yaru"]{--al:#A92E25;--al-soft:#F4C5A1;--al-on:#FFFFFF;--al-fill:#A92E25;--al-bg:#FAE7D8;--al-surface:#FDF5EE;--al-ink:#A92E25;--al-line:#E8BEB1}
+:root[data-theme="dark"] [data-album="namae-wo-tsukete-yaru"],:root[data-theme="dark"][data-album="namae-wo-tsukete-yaru"]{--al-bg:#331415;--al-surface:#351A1D;--al-ink:#C6756F;--al-line:#68201C}
+[data-album="hoshi-no-kakera"]{--al:#306C49;--al-soft:#D9EBE8;--al-on:#FFFFFF;--al-fill:#306C49;--al-bg:#EFF7F5;--al-surface:#F8FBFB;--al-ink:#306C49;--al-line:#C5D8CF}
+:root[data-theme="dark"] [data-album="hoshi-no-kakera"],:root[data-theme="dark"][data-album="hoshi-no-kakera"]{--al-bg:#16231E;--al-surface:#1D2624;--al-ink:#6E9880;--al-line:#224431}
+[data-album="crispy"]{--al:#B73120;--al-soft:#FBE2A4;--al-on:#FFFFFF;--al-fill:#B73120;--al-bg:#FDF3D9;--al-surface:#FEFAEF;--al-ink:#B73120;--al-line:#EEC8B0}
+:root[data-theme="dark"] [data-album="crispy"],:root[data-theme="dark"][data-album="crispy"]{--al-bg:#371514;--al-surface:#381B1C;--al-ink:#CE7367;--al-line:#712219}
+[data-album="sora-no-tobikata"]{--al:#563D63;--al-soft:#F7D36D;--al-on:#FFFFFF;--al-fill:#563D63;--al-bg:#FCEDC2;--al-surface:#FEF7E5;--al-ink:#563D63;--al-line:#D7C6AD}
+:root[data-theme="dark"] [data-album="sora-no-tobikata"],:root[data-theme="dark"][data-album="sora-no-tobikata"]{--al-bg:#1F1824;--al-surface:#241D29;--al-ink:#93839B;--al-line:#382940}
+[data-album="hachimitsu"]{--al:#50672E;--al-soft:#F2ECCF;--al-on:#FFFFFF;--al-fill:#50672E;--al-bg:#FAF7EB;--al-surface:#FDFCF6;--al-ink:#50672E;--al-line:#D5D7C1}
+:root[data-theme="dark"] [data-album="hachimitsu"],:root[data-theme="dark"][data-album="hachimitsu"]{--al-bg:#1E2217;--al-surface:#23251F;--al-ink:#819269;--al-line:#344121}
+[data-album="indigo-chiheisen"]{--al:#286C9A;--al-soft:#F6D69C;--al-on:#FFFFFF;--al-fill:#286C9A;--al-bg:#FBEED5;--al-surface:#FDF8ED;--al-ink:#286C9A;--al-line:#CDD1C8}
+:root[data-theme="dark"] [data-album="indigo-chiheisen"],:root[data-theme="dark"][data-album="indigo-chiheisen"]{--al-bg:#142331;--al-surface:#1B2634;--al-ink:#6495B6;--al-line:#1D4460}
+[data-album="fake-fur"]{--al:#87536C;--al-soft:#F5DDE7;--al-on:#FFFFFF;--al-fill:#87536C;--al-bg:#FBF1F5;--al-surface:#FDF9FB;--al-ink:#87536C;--al-line:#E1CED7}
+:root[data-theme="dark"] [data-album="fake-fur"],:root[data-theme="dark"][data-album="fake-fur"]{--al-bg:#2B1D26;--al-surface:#2E212B;--al-ink:#A98395;--al-line:#543546}
+[data-album="hayabusa"]{--al:#30212D;--al-soft:#E8B0CB;--al-on:#FFFFFF;--al-fill:#30212D;--al-bg:#F5DEE9;--al-surface:#FBF1F6;--al-ink:#30212D;--al-line:#CAB4C0}
+:root[data-theme="dark"] [data-album="hayabusa"],:root[data-theme="dark"][data-album="hayabusa"]{--al-bg:#161117;--al-surface:#1D171F;--al-ink:#8B8389;--al-line:#221821}
+[data-album="mikazuki-rock"]{--al:#795037;--al-soft:#EAD6BA;--al-on:#FFFFFF;--al-fill:#795037;--al-bg:#F6EEE2;--al-surface:#FBF8F3;--al-ink:#795037;--al-line:#DACBBC}
+:root[data-theme="dark"] [data-album="mikazuki-rock"],:root[data-theme="dark"][data-album="mikazuki-rock"]{--al-bg:#281C19;--al-surface:#2B2121;--al-ink:#A48877;--al-line:#4C3326}
+[data-album="souvenir"]{--al:#9E3026;--al-soft:#EED8BB;--al-on:#FFFFFF;--al-fill:#9E3026;--al-bg:#F8EFE2;--al-surface:#FCF8F3;--al-ink:#9E3026;--al-line:#E4C5B9}
+:root[data-theme="dark"] [data-album="souvenir"],:root[data-theme="dark"][data-album="souvenir"]{--al-bg:#311515;--al-surface:#331A1D;--al-ink:#BF7670;--al-line:#62211D}
+[data-album="sazanami-cd"]{--al:#28798B;--al-soft:#F0E4A3;--al-on:#FFFFFF;--al-fill:#28798B;--al-bg:#F9F4D8;--al-surface:#FCFAEE;--al-ink:#277788;--al-line:#CBD9C7}
+:root[data-theme="dark"] [data-album="sazanami-cd"],:root[data-theme="dark"][data-album="sazanami-cd"]{--al-bg:#14262E;--al-surface:#1B2931;--al-ink:#5C99A7;--al-line:#1D4B58}
+[data-album="togemaru"]{--al:#465D7D;--al-soft:#E3E7EE;--al-on:#FFFFFF;--al-fill:#465D7D;--al-bg:#F3F5F8;--al-surface:#FAFBFC;--al-ink:#465D7D;--al-line:#CDD4DD}
+:root[data-theme="dark"] [data-album="togemaru"],:root[data-theme="dark"][data-album="togemaru"]{--al-bg:#1B1F2A;--al-surface:#21232F;--al-ink:#7E8EA4;--al-line:#2E3B4F}
+[data-album="chiisana-ikimono"]{--al:#727B60;--al-soft:#E5E8DA;--al-on:#FFFFFF;--al-fill:#6D765C;--al-bg:#F4F5EF;--al-surface:#FAFBF8;--al-ink:#697158;--al-line:#D7DAD0}
+:root[data-theme="dark"] [data-album="chiisana-ikimono"],:root[data-theme="dark"][data-album="chiisana-ikimono"]{--al-bg:#262723;--al-surface:#2A2929;--al-ink:#8E9580;--al-line:#484D3E}
+[data-album="samenai"]{--al:#85584E;--al-soft:#FCF0F4;--al-on:#FFFFFF;--al-fill:#85584E;--al-bg:#FEF9FA;--al-surface:#FEFCFD;--al-ink:#85584E;--al-line:#E3D6D4}
+:root[data-theme="dark"] [data-album="samenai"],:root[data-theme="dark"][data-album="samenai"]{--al-bg:#2B1E1F;--al-surface:#2E2225;--al-ink:#A78780;--al-line:#543834}
+[data-album="mikke"]{--al:#79513B;--al-soft:#D2C1A7;--al-on:#FFFFFF;--al-fill:#79513B;--al-bg:#ECE5DA;--al-surface:#F7F4EF;--al-ink:#79513B;--al-line:#D3C4B7}
+:root[data-theme="dark"] [data-album="mikke"],:root[data-theme="dark"][data-album="mikke"]{--al-bg:#281D1A;--al-surface:#2B2121;--al-ink:#A4897A;--al-line:#4C3429}
+[data-album="himitsu-studio"]{--al:#E8D36F;--al-soft:#ECDEC5;--al-on:#1C1A1E;--al-fill:#E8D36F;--al-bg:#F7F1E7;--al-surface:#FCF9F5;--al-ink:#746A38;--al-line:#F4EACD}
+:root[data-theme="dark"] [data-album="himitsu-studio"],:root[data-theme="dark"][data-album="himitsu-studio"]{--al-bg:#423C27;--al-surface:#423B2C;--al-ink:#E8D36F;--al-line:#8D8047}
+[data-album="kettle"]{--al:#89608F;--al-soft:#DDB6C9;--al-on:#FFFFFF;--al-fill:#89608F;--al-bg:#F1E0E8;--al-surface:#F9F2F5;--al-ink:#7B5681;--al-line:#DAC4D4}
+:root[data-theme="dark"] [data-album="kettle"],:root[data-theme="dark"][data-album="kettle"]{--al-bg:#2C202E;--al-surface:#2F2432;--al-ink:#A586AA;--al-line:#563D5A}
+[data-album="kachofugetsu"]{--al:#8E3D30;--al-soft:#EBD0CB;--al-on:#FFFFFF;--al-fill:#8E3D30;--al-bg:#F7EBE9;--al-surface:#FBF7F6;--al-ink:#8E3D30;--al-line:#E0C5C0}
+:root[data-theme="dark"] [data-album="kachofugetsu"],:root[data-theme="dark"][data-album="kachofugetsu"]{--al-bg:#2D1818;--al-surface:#301D1F;--al-ink:#B47F76;--al-line:#592923}
+[data-album="iroirogoromo"]{--al:#3D5A8C;--al-soft:#E2E8F1;--al-on:#FFFFFF;--al-fill:#3D5A8C;--al-bg:#F3F5F9;--al-surface:#FAFBFC;--al-ink:#3D5A8C;--al-line:#CBD3E1}
+:root[data-theme="dark"] [data-album="iroirogoromo"],:root[data-theme="dark"][data-album="iroirogoromo"]{--al-bg:#191F2E;--al-surface:#1F2332;--al-ink:#7B8FB1;--al-line:#293A58}
+[data-album="orutana"]{--al:#975E4E;--al-soft:#E7D5D0;--al-on:#FFFFFF;--al-fill:#975E4E;--al-bg:#F5EDEB;--al-surface:#FBF7F7;--al-ink:#945C4C;--al-line:#E0CEC8}
+:root[data-theme="dark"] [data-album="orutana"],:root[data-theme="dark"][data-album="orutana"]{--al-bg:#2F201F;--al-surface:#312425;--al-ink:#B2887C;--al-line:#5E3C34}
+[data-album="kachofugetsu-plus"]{--al:#772722;--al-soft:#EBCDCB;--al-on:#FFFFFF;--al-fill:#772722;--al-bg:#F7EAE9;--al-surface:#FBF6F6;--al-ink:#772722;--al-line:#DBBFBD}
+:root[data-theme="dark"] [data-album="kachofugetsu-plus"],:root[data-theme="dark"][data-album="kachofugetsu-plus"]{--al-bg:#271214;--al-surface:#2B191C;--al-ink:#AD7D7A;--al-line:#4B1B1A}
+[data-album="cyclehit-1991-1997"]{--al:#326071;--al-soft:#CEE2E9;--al-on:#FFFFFF;--al-fill:#326071;--al-bg:#EAF3F6;--al-surface:#F6FAFB;--al-ink:#326071;--al-line:#C2D3D9}
+:root[data-theme="dark"] [data-album="cyclehit-1991-1997"],:root[data-theme="dark"][data-album="cyclehit-1991-1997"]{--al-bg:#172027;--al-surface:#1D242C;--al-ink:#74939E;--al-line:#233D48}
+[data-album="cyclehit-1997-2005"]{--al:#8C745A;--al-soft:#E3DCD4;--al-on:#FFFFFF;--al-fill:#866F56;--al-bg:#F3F0ED;--al-surface:#FAF9F7;--al-ink:#7E6851;--al-line:#DCD5CD}
+:root[data-theme="dark"] [data-album="cyclehit-1997-2005"],:root[data-theme="dark"][data-album="cyclehit-1997-2005"]{--al-bg:#2C2522;--al-surface:#2F2828;--al-ink:#A3907B;--al-line:#57493B}
+[data-album="cyclehit-2006-2017"]{--al:#B29E34;--al-soft:#EBE6CB;--al-on:#1C1A1E;--al-fill:#B29E34;--al-bg:#F7F4E9;--al-surface:#FBFAF6;--al-ink:#796B23;--al-line:#E8E1C1}
+:root[data-theme="dark"] [data-album="cyclehit-2006-2017"],:root[data-theme="dark"][data-album="cyclehit-2006-2017"]{--al-bg:#352F19;--al-surface:#373020;--al-ink:#B29E34;--al-line:#6D6125}
+[data-album="cyclehit-box-1991-2017"]{--al:#A14844;--al-soft:#EACECD;--al-on:#FFFFFF;--al-fill:#A14844;--al-bg:#F6EAEA;--al-surface:#FBF6F6;--al-ink:#A14844;--al-line:#E3C6C5}
+:root[data-theme="dark"] [data-album="cyclehit-box-1991-2017"],:root[data-theme="dark"][data-album="cyclehit-box-1991-2017"]{--al-bg:#311A1C;--al-surface:#331F23;--al-ink:#BD7F7C;--al-line:#632F2E}
+[data-album="cyclehit-playlist-2025-1991"]{--al:#3496B2;--al-soft:#CBE4EB;--al-on:#1C1A1E;--al-fill:#3496B2;--al-bg:#E9F4F7;--al-surface:#F6FAFB;--al-ink:#29758B;--al-line:#C1DFE8}
+:root[data-theme="dark"] [data-album="cyclehit-playlist-2025-1991"],:root[data-theme="dark"][data-album="cyclehit-playlist-2025-1991"]{--al-bg:#172D37;--al-surface:#1E2F39;--al-ink:#48A0BA;--al-line:#245C6E}
+[data-album="aurora"]{--al:#B5612A;--al-soft:#F7E3C4;--al-on:#FFFFFF;--al-fill:#B15F29;--al-bg:#FCF3E6;--al-surface:#FEFAF4;--al-ink:#A75927;--al-line:#ECD3BD}
+:root[data-theme="dark"] [data-album="aurora"],:root[data-theme="dark"][data-album="aurora"]{--al-bg:#362016;--al-surface:#37241E;--al-ink:#C48155;--al-line:#6F3D1F}
+[data-album="99ep"]{--al:#B27C34;--al-soft:#EBDECB;--al-on:#1C1A1E;--al-fill:#B27C34;--al-bg:#F7F1E9;--al-surface:#FBF9F6;--al-ink:#8E632A;--al-line:#E8D7C1}
+:root[data-theme="dark"] [data-album="99ep"],:root[data-theme="dark"][data-album="99ep"]{--al-bg:#352719;--al-surface:#372A20;--al-ink:#BB8C4C;--al-line:#6D4D25}
+[data-album="shm-cd-collection"]{--al:#A1352F;--al-soft:#EBCDCB;--al-on:#FFFFFF;--al-fill:#A1352F;--al-bg:#F7EAE9;--al-surface:#FBF6F6;--al-ink:#A1352F;--al-line:#E4C2C0}
+:root[data-theme="dark"] [data-album="shm-cd-collection"],:root[data-theme="dark"][data-album="shm-cd-collection"]{--al-bg:#311617;--al-surface:#331B1F;--al-ink:#C17A76;--al-line:#632422}
+[data-album="hibari-no-kokoro-indies"]{--al:#3B5A96;--al-soft:#E9E3D6;--al-on:#FFFFFF;--al-fill:#3B5A96;--al-bg:#F6F3EE;--al-surface:#FBFAF8;--al-ink:#3B5A96;--al-line:#CDD1DB}
+:root[data-theme="dark"] [data-album="hibari-no-kokoro-indies"],:root[data-theme="dark"][data-album="hibari-no-kokoro-indies"]{--al-bg:#191F30;--al-surface:#1F2334;--al-ink:#7A8FB8;--al-line:#283A5E}
+[data-album="recycle-greatest-hits"]{--al:#C23B2A;--al-soft:#FBE3D6;--al-on:#FFFFFF;--al-fill:#C23B2A;--al-bg:#FDF3EE;--al-surface:#FEFAF8;--al-ink:#C23B2A;--al-line:#F0CBC3}
+:root[data-theme="dark"] [data-album="recycle-greatest-hits"],:root[data-theme="dark"][data-album="recycle-greatest-hits"]{--al-bg:#391716;--al-surface:#3A1D1E;--al-ink:#D37266;--al-line:#77271F}
+[data-album="single-01"]{--al:#488FAD;--al-soft:#DEEBF0;--al-on:#1C1A1E;--al-fill:#488FAD;--al-bg:#F1F7F9;--al-surface:#F9FBFC;--al-ink:#3B758E;--al-line:#CCE0E8}
+:root[data-theme="dark"] [data-album="single-01"],:root[data-theme="dark"][data-album="single-01"]{--al-bg:#1C2B36;--al-surface:#222D38;--al-ink:#5E9CB7;--al-line:#30586C}
+[data-album="single-02"]{--al:#369CBF;--al-soft:#DBEDF4;--al-on:#1C1A1E;--al-fill:#369CBF;--al-bg:#F0F7FA;--al-surface:#F9FCFD;--al-ink:#297791;--al-line:#C7E3ED}
+:root[data-theme="dark"] [data-album="single-02"],:root[data-theme="dark"][data-album="single-02"]{--al-bg:#182F3A;--al-surface:#1E303C;--al-ink:#42A2C3;--al-line:#266076}
+[data-album="single-03"]{--al:#4E76A7;--al-soft:#DFE6EF;--al-on:#FFFFFF;--al-fill:#4E76A7;--al-bg:#F2F4F8;--al-surface:#F9FAFC;--al-ink:#496F9D;--al-line:#CED8E6}
+:root[data-theme="dark"] [data-album="single-03"],:root[data-theme="dark"][data-album="single-03"]{--al-bg:#1D2534;--al-surface:#232837;--al-ink:#7594BA;--al-line:#334968}
+[data-album="single-04"]{--al:#655E97;--al-soft:#E3E2EC;--al-on:#FFFFFF;--al-fill:#655E97;--al-bg:#F3F3F7;--al-surface:#FAFAFC;--al-ink:#655E97;--al-line:#D4D2E2}
+:root[data-theme="dark"] [data-album="single-04"],:root[data-theme="dark"][data-album="single-04"]{--al-bg:#232030;--al-surface:#272434;--al-ink:#908BB4;--al-line:#413C5E}
+[data-album="single-05"]{--al:#A0557C;--al-soft:#EEE0E7;--al-on:#FFFFFF;--al-fill:#A0557C;--al-bg:#F8F2F5;--al-surface:#FCF9FB;--al-ink:#A0557C;--al-line:#E5CFDA}
+:root[data-theme="dark"] [data-album="single-05"],:root[data-theme="dark"][data-album="single-05"]{--al-bg:#311E2A;--al-surface:#33222E;--al-ink:#B9819E;--al-line:#63374F}
+[data-album="single-06"]{--al:#B04B44;--al-soft:#F1DFDD;--al-on:#FFFFFF;--al-fill:#B04B44;--al-bg:#F9F2F1;--al-surface:#FCF9F9;--al-ink:#B04B44;--al-line:#E9CDCB}
+:root[data-theme="dark"] [data-album="single-06"],:root[data-theme="dark"][data-album="single-06"]{--al-bg:#351B1C;--al-surface:#362023;--al-ink:#C57A75;--al-line:#6C312E}
+[data-album="single-07"]{--al:#C23733;--al-soft:#F4DBDA;--al-on:#FFFFFF;--al-fill:#C23733;--al-bg:#FAF0EF;--al-surface:#FDF9F8;--al-ink:#C23733;--al-line:#EEC7C6}
+:root[data-theme="dark"] [data-album="single-07"],:root[data-theme="dark"][data-album="single-07"]{--al-bg:#391618;--al-surface:#3A1C20;--al-ink:#D47370;--al-line:#772524}
+[data-album="single-08"]{--al:#D04525;--al-soft:#F7DED8;--al-on:#FFFFFF;--al-fill:#D04525;--al-bg:#FCF1EF;--al-surface:#FEF9F8;--al-ink:#BF3F22;--al-line:#F2CBC3}
+:root[data-theme="dark"] [data-album="single-08"],:root[data-theme="dark"][data-album="single-08"]{--al-bg:#3D1A15;--al-surface:#3D1F1D;--al-ink:#DB7259;--al-line:#7F2D1C}
+[data-album="single-09"]{--al:#D09325;--al-soft:#F7ECD8;--al-on:#1C1A1E;--al-fill:#D09325;--al-bg:#FCF7EF;--al-surface:#FEFCF8;--al-ink:#8D6419;--al-line:#F2E1C3}
+:root[data-theme="dark"] [data-album="single-09"],:root[data-theme="dark"][data-album="single-09"]{--al-bg:#3D2C15;--al-surface:#3D2E1D;--al-ink:#D09325;--al-line:#7F5A1C}
+[data-album="single-10"]{--al:#D0AE25;--al-soft:#F7F0D8;--al-on:#1C1A1E;--al-fill:#D0AE25;--al-bg:#FCF9EF;--al-surface:#FEFCF8;--al-ink:#816C17;--al-line:#F2E8C3}
+:root[data-theme="dark"] [data-album="single-10"],:root[data-theme="dark"][data-album="single-10"]{--al-bg:#3D3315;--al-surface:#3D341D;--al-ink:#D0AE25;--al-line:#7F6A1C}
+[data-album="single-11"]{--al:#C4C431;--al-soft:#F4F4DA;--al-on:#1C1A1E;--al-fill:#C4C431;--al-bg:#FAFAEF;--al-surface:#FDFDF8;--al-ink:#72721C;--al-line:#EEEEC5}
+:root[data-theme="dark"] [data-album="single-11"],:root[data-theme="dark"][data-album="single-11"]{--al-bg:#3A3818;--al-surface:#3A381F;--al-ink:#C4C431;--al-line:#787723}
+[data-album="single-12"]{--al:#68A252;--al-soft:#E4EEE0;--al-on:#1C1A1E;--al-fill:#68A252;--al-bg:#F4F8F2;--al-surface:#FAFCF9;--al-ink:#4D783D;--al-line:#D5E5CF}
+:root[data-theme="dark"] [data-album="single-12"],:root[data-theme="dark"][data-album="single-12"]{--al-bg:#243020;--al-surface:#283126;--al-ink:#6EA659;--al-line:#436336}
+[data-album="single-13"]{--al:#67826B;--al-soft:#E4E8E4;--al-on:#FFFFFF;--al-fill:#617A65;--al-bg:#F4F5F4;--al-surface:#FAFBFA;--al-ink:#5B725E;--al-line:#D5DCD6}
+:root[data-theme="dark"] [data-album="single-13"],:root[data-theme="dark"][data-album="single-13"]{--al-bg:#232826;--al-surface:#282B2B;--al-ink:#829886;--al-line:#425045}
+[data-album="single-14"]{--al:#174385;--al-soft:#D5DDE9;--al-on:#FFFFFF;--al-fill:#174385;--al-bg:#EDF1F6;--al-surface:#F7F9FB;--al-ink:#174385;--al-line:#BECBDD}
+:root[data-theme="dark"] [data-album="single-14"],:root[data-theme="dark"][data-album="single-14"]{--al-bg:#10192C;--al-surface:#181E30;--al-ink:#6F8AB3;--al-line:#132C54}
+[data-album="single-15"]{--al:#AC1F26;--al-soft:#F0D7D8;--al-on:#FFFFFF;--al-fill:#AC1F26;--al-bg:#F9EEEF;--al-surface:#FCF8F8;--al-ink:#AC1F26;--al-line:#E8C0C3}
+:root[data-theme="dark"] [data-album="single-15"],:root[data-theme="dark"][data-album="single-15"]{--al-bg:#341115;--al-surface:#36171D;--al-ink:#CA7074;--al-line:#6A171D}
+[data-album="single-16"]{--al:#C18E33;--al-soft:#F4EBDA;--al-on:#1C1A1E;--al-fill:#C18E33;--al-bg:#FAF7EF;--al-surface:#FDFBF8;--al-ink:#8B6625;--al-line:#EDE0C6}
+:root[data-theme="dark"] [data-album="single-16"],:root[data-theme="dark"][data-album="single-16"]{--al-bg:#392B18;--al-surface:#3A2D20;--al-ink:#C29037;--al-line:#765824}
+[data-album="single-17"]{--al:#CE5827;--al-soft:#F6E1D8;--al-on:#FFFFFF;--al-fill:#C25325;--al-bg:#FBF2EF;--al-surface:#FDFAF8;--al-ink:#B54D22;--al-line:#F1D0C3}
+:root[data-theme="dark"] [data-album="single-17"],:root[data-theme="dark"][data-album="single-17"]{--al-bg:#3C1E16;--al-surface:#3C221D;--al-ink:#D87952;--al-line:#7E381E}
+[data-album="single-18"]{--al:#A66B4F;--al-soft:#EFE4DF;--al-on:#FFFFFF;--al-fill:#9F674C;--al-bg:#F8F4F2;--al-surface:#FCFAF9;--al-ink:#956047;--al-line:#E6D6CE}
+:root[data-theme="dark"] [data-album="single-18"],:root[data-theme="dark"][data-album="single-18"]{--al-bg:#32231F;--al-surface:#342625;--al-ink:#B88972;--al-line:#664335}
+[data-album="single-19"]{--al:#BF4936;--al-soft:#F3DEDB;--al-on:#FFFFFF;--al-fill:#BF4936;--al-bg:#FAF1F0;--al-surface:#FDF9F9;--al-ink:#BB4835;--al-line:#EDCCC7}
+:root[data-theme="dark"] [data-album="single-19"],:root[data-theme="dark"][data-album="single-19"]{--al-bg:#381B19;--al-surface:#391F20;--al-ink:#D0786A;--al-line:#753026}
+[data-album="single-20"]{--al:#575152;--al-soft:#E1E0E0;--al-on:#FFFFFF;--al-fill:#575152;--al-bg:#F2F2F2;--al-surface:#FAF9F9;--al-ink:#575152;--al-line:#D0CFCF}
+:root[data-theme="dark"] [data-album="single-20"],:root[data-theme="dark"][data-album="single-20"]{--al-bg:#201D20;--al-surface:#252126;--al-ink:#908C8D;--al-line:#393436}
+[data-album="single-21"]{--al:#7A9065;--al-soft:#E7EBE3;--al-on:#1C1A1E;--al-fill:#7A9065;--al-bg:#F5F7F3;--al-surface:#FBFBFA;--al-ink:#627351;--al-line:#DAE0D4}
+:root[data-theme="dark"] [data-album="single-21"],:root[data-theme="dark"][data-album="single-21"]{--al-bg:#282C24;--al-surface:#2C2E2A;--al-ink:#8A9D77;--al-line:#4D5941}
+[data-album="single-22"]{--al:#894943;--al-soft:#EADEDD;--al-on:#FFFFFF;--al-fill:#894943;--al-bg:#F6F1F1;--al-surface:#FBF9F9;--al-ink:#894943;--al-line:#DECCCB}
+:root[data-theme="dark"] [data-album="single-22"],:root[data-theme="dark"][data-album="single-22"]{--al-bg:#2C1B1C;--al-surface:#2F1F23;--al-ink:#AF837F;--al-line:#56302E}
+[data-album="single-23"]{--al:#4681AA;--al-soft:#DEE8F0;--al-on:#FFFFFF;--al-fill:#4279A0;--al-bg:#F1F5F9;--al-surface:#F9FBFC;--al-ink:#3E7296;--al-line:#CBDBE8}
+:root[data-theme="dark"] [data-album="single-23"],:root[data-theme="dark"][data-album="single-23"]{--al-bg:#1B2835;--al-surface:#212B38;--al-ink:#6798B9;--al-line:#2E506A}
+[data-album="single-24"]{--al:#D0256E;--al-soft:#F7D8E5;--al-on:#FFFFFF;--al-fill:#D0256E;--al-bg:#FCEFF4;--al-surface:#FEF8FA;--al-ink:#CC246C;--al-line:#F2C3D7}
+:root[data-theme="dark"] [data-album="single-24"],:root[data-theme="dark"][data-album="single-24"]{--al-bg:#3D1227;--al-surface:#3D182C;--al-ink:#DE669A;--al-line:#7F1B47}
+[data-album="single-25"]{--al:#B58940;--al-soft:#F2EADD;--al-on:#1C1A1E;--al-fill:#B58940;--al-bg:#FAF6F1;--al-surface:#FDFBF9;--al-ink:#8A6831;--al-line:#EBDECA}
+:root[data-theme="dark"] [data-album="single-25"],:root[data-theme="dark"][data-album="single-25"]{--al-bg:#362A1C;--al-surface:#372C22;--al-ink:#B9904B;--al-line:#6F552C}
+[data-album="single-26"]{--al:#5B3459;--al-soft:#E1DAE1;--al-on:#FFFFFF;--al-fill:#5B3459;--al-bg:#F2EFF2;--al-surface:#FAF8FA;--al-ink:#5B3459;--al-line:#D1C6D0}
+:root[data-theme="dark"] [data-album="single-26"],:root[data-theme="dark"][data-album="single-26"]{--al-bg:#201622;--al-surface:#251B27;--al-ink:#998198;--al-line:#3B243B}
+[data-album="single-27"]{--al:#496293;--al-soft:#DEE3EC;--al-on:#FFFFFF;--al-fill:#496293;--al-bg:#F1F3F7;--al-surface:#F9FAFC;--al-ink:#496293;--al-line:#CCD3E1}
+:root[data-theme="dark"] [data-album="single-27"],:root[data-theme="dark"][data-album="single-27"]{--al-bg:#1C212F;--al-surface:#222433;--al-ink:#7C8EB1;--al-line:#303E5C}
+[data-album="single-28"]{--al:#A85A4D;--al-soft:#EFE1DF;--al-on:#FFFFFF;--al-fill:#A85A4D;--al-bg:#F8F2F2;--al-surface:#FCFAF9;--al-ink:#A5584B;--al-line:#E6D1CE}
+:root[data-theme="dark"] [data-album="single-28"],:root[data-theme="dark"][data-album="single-28"]{--al-bg:#331F1F;--al-surface:#352325;--al-ink:#BD8278;--al-line:#683A34}
+[data-album="single-29"]{--al:#CA802B;--al-soft:#F5E8D9;--al-on:#1C1A1E;--al-fill:#CA802B;--al-bg:#FBF5EF;--al-surface:#FDFBF8;--al-ink:#9A6121;--al-line:#F0DBC4}
+:root[data-theme="dark"] [data-album="single-29"],:root[data-theme="dark"][data-album="single-29"]{--al-bg:#3B2816;--al-surface:#3C2A1E;--al-ink:#CD8838;--al-line:#7B501F}
+[data-album="single-30"]{--al:#975E7B;--al-soft:#ECE2E7;--al-on:#FFFFFF;--al-fill:#975E7B;--al-bg:#F7F3F5;--al-surface:#FCFAFB;--al-ink:#945C79;--al-line:#E2D2DA}
+:root[data-theme="dark"] [data-album="single-30"],:root[data-theme="dark"][data-album="single-30"]{--al-bg:#2F202A;--al-surface:#31242E;--al-ink:#B0859B;--al-line:#5E3C4E}
+[data-album="single-31"]{--al:#6F9262;--al-soft:#E5EBE3;--al-on:#1C1A1E;--al-fill:#6F9262;--al-bg:#F4F7F3;--al-surface:#FAFBFA;--al-ink:#59754E;--al-line:#D7E1D3}
+:root[data-theme="dark"] [data-album="single-31"],:root[data-theme="dark"][data-album="single-31"]{--al-bg:#252C24;--al-surface:#292E29;--al-ink:#809F75;--al-line:#465A40}
+[data-album="single-32"]{--al:#CFA625;--al-soft:#F6EFD8;--al-on:#1C1A1E;--al-fill:#CFA625;--al-bg:#FBF8EF;--al-surface:#FDFCF8;--al-ink:#846A18;--al-line:#F1E6C3}
+:root[data-theme="dark"] [data-album="single-32"],:root[data-theme="dark"][data-album="single-32"]{--al-bg:#3C3115;--al-surface:#3D321D;--al-ink:#CFA625;--al-line:#7E661C}
+[data-album="single-33"]{--al:#27437C;--al-soft:#D8DDE7;--al-on:#FFFFFF;--al-fill:#27437C;--al-bg:#EFF1F5;--al-surface:#F8F9FB;--al-ink:#27437C;--al-line:#C3CBDA}
+:root[data-theme="dark"] [data-album="single-33"],:root[data-theme="dark"][data-album="single-33"]{--al-bg:#14192A;--al-surface:#1B1E2E;--al-ink:#798AAE;--al-line:#1D2C4F}
+[data-album="single-34"]{--al:#A49E51;--al-soft:#EFEEE0;--al-on:#1C1A1E;--al-fill:#A49E51;--al-bg:#F8F8F2;--al-surface:#FCFCF9;--al-ink:#736F39;--al-line:#E6E4CF}
+:root[data-theme="dark"] [data-album="single-34"],:root[data-theme="dark"][data-album="single-34"]{--al-bg:#322F20;--al-surface:#343026;--al-ink:#A49E51;--al-line:#656136}
+[data-album="single-35"]{--al:#658B8F;--al-soft:#E3EAEB;--al-on:#1C1A1E;--al-fill:#658B8F;--al-bg:#F3F6F7;--al-surface:#FAFBFB;--al-ink:#537275;--al-line:#D4DEE0}
+:root[data-theme="dark"] [data-album="single-35"],:root[data-theme="dark"][data-album="single-35"]{--al-bg:#232A2E;--al-surface:#272D32;--al-ink:#7B9B9F;--al-line:#41565A}
+[data-album="single-36"]{--al:#748174;--al-soft:#E6E8E6;--al-on:#1C1A1E;--al-fill:#7C897C;--al-bg:#F4F5F4;--al-surface:#FAFBFA;--al-ink:#667266;--al-line:#D8DBD8}
+:root[data-theme="dark"] [data-album="single-36"],:root[data-theme="dark"][data-album="single-36"]{--al-bg:#262828;--al-surface:#2A2B2D;--al-ink:#8D988D;--al-line:#49504A}
+[data-album="single-37"]{--al:#8B9163;--al-soft:#EAEBE3;--al-on:#1C1A1E;--al-fill:#8B9163;--al-bg:#F6F7F3;--al-surface:#FBFBFA;--al-ink:#6C714D;--al-line:#DEE1D3}
+:root[data-theme="dark"] [data-album="single-37"],:root[data-theme="dark"][data-album="single-37"]{--al-bg:#2C2C24;--al-surface:#2F2E29;--al-ink:#949A6F;--al-line:#575940}
+[data-album="single-38"]{--al:#639640;--al-soft:#E3ECDD;--al-on:#1C1A1E;--al-fill:#639640;--al-bg:#F3F7F1;--al-surface:#FAFCF9;--al-ink:#4F7833;--al-line:#D3E2CA}
+:root[data-theme="dark"] [data-album="single-38"],:root[data-theme="dark"][data-album="single-38"]{--al-bg:#222D1C;--al-surface:#272F22;--al-ink:#76A357;--al-line:#3F5C2C}
+[data-album="single-39"]{--al:#C42330;--al-soft:#F4D7DA;--al-on:#FFFFFF;--al-fill:#C42330;--al-bg:#FAEEEF;--al-surface:#FDF8F8;--al-ink:#C42330;--al-line:#EEC1C5}
+:root[data-theme="dark"] [data-album="single-39"],:root[data-theme="dark"][data-album="single-39"]{--al-bg:#3A1218;--al-surface:#3A181F;--al-ink:#D76972;--al-line:#781A23}
+[data-album="single-40"]{--al:#174385;--al-soft:#D5DDE9;--al-on:#FFFFFF;--al-fill:#174385;--al-bg:#EDF1F6;--al-surface:#F7F9FB;--al-ink:#174385;--al-line:#BECBDD}
+:root[data-theme="dark"] [data-album="single-40"],:root[data-theme="dark"][data-album="single-40"]{--al-bg:#10192C;--al-surface:#181E30;--al-ink:#6F8AB3;--al-line:#132C54}
+[data-album="single-41"]{--al:#965F6F;--al-soft:#ECE2E5;--al-on:#FFFFFF;--al-fill:#965F6F;--al-bg:#F7F3F4;--al-surface:#FCFAFA;--al-ink:#935D6D;--al-line:#E2D2D7}
+:root[data-theme="dark"] [data-album="single-41"],:root[data-theme="dark"][data-album="single-41"]{--al-bg:#2F2027;--al-surface:#31242C;--al-ink:#AF8592;--al-line:#5D3C47}
+[data-album="single-42"]{--al:#907765;--al-soft:#EBE6E3;--al-on:#FFFFFF;--al-fill:#87705F;--al-bg:#F7F4F3;--al-surface:#FBFAFA;--al-ink:#7F6959;--al-line:#E0D8D4}
+:root[data-theme="dark"] [data-album="single-42"],:root[data-theme="dark"][data-album="single-42"]{--al-bg:#2D2624;--al-surface:#30292A;--al-ink:#A48F81;--al-line:#5A4A41}
+[data-album="single-43"]{--al:#99B53F;--al-soft:#EDF2DD;--al-on:#1C1A1E;--al-fill:#99B53F;--al-bg:#F7FAF1;--al-surface:#FCFDF9;--al-ink:#627428;--al-line:#E2EBCA}
+:root[data-theme="dark"] [data-album="single-43"],:root[data-theme="dark"][data-album="single-43"]{--al-bg:#2F351B;--al-surface:#323522;--al-ink:#99B53F;--al-line:#5F6F2B}
+[data-album="single-44"]{--al:#7A7A7A;--al-soft:#E7E7E7;--al-on:#FFFFFF;--al-fill:#757575;--al-bg:#F5F5F5;--al-surface:#FBFBFB;--al-ink:#6E6E6E;--al-line:#DADADA}
+:root[data-theme="dark"] [data-album="single-44"],:root[data-theme="dark"][data-album="single-44"]{--al-bg:#282629;--al-surface:#2C292E;--al-ink:#929292;--al-line:#4D4C4D}
+[data-album="single-45"]{--al:#B18E44;--al-soft:#F1EBDD;--al-on:#1C1A1E;--al-fill:#B18E44;--al-bg:#F9F7F1;--al-surface:#FCFBF9;--al-ink:#836932;--al-line:#E9E0CB}
+:root[data-theme="dark"] [data-album="single-45"],:root[data-theme="dark"][data-album="single-45"]{--al-bg:#352B1C;--al-surface:#372D23;--al-ink:#B4934B;--al-line:#6D582E}
+[data-album="single-46"]{--al:#2A8E98;--al-soft:#D9EBEC;--al-on:#1C1A1E;--al-fill:#33939C;--al-bg:#EFF7F7;--al-surface:#F8FBFC;--al-ink:#237780;--al-line:#C4E0E2}
+:root[data-theme="dark"] [data-album="single-46"],:root[data-theme="dark"][data-album="single-46"]{--al-bg:#152B31;--al-surface:#1C2D34;--al-ink:#4CA0A8;--al-line:#1E585F}
+[data-album="single-47"]{--al:#D04C25;--al-soft:#F7DFD8;--al-on:#FFFFFF;--al-fill:#C84924;--al-bg:#FCF2EF;--al-surface:#FEF9F8;--al-ink:#BF4622;--al-line:#F2CDC3}
+:root[data-theme="dark"] [data-album="single-47"],:root[data-theme="dark"][data-album="single-47"]{--al-bg:#3D1B15;--al-surface:#3D201D;--al-ink:#DA7355;--al-line:#7F311C}
+[data-album="single-48"]{--al:#1D52A6;--al-soft:#D6E0EF;--al-on:#FFFFFF;--al-fill:#1D52A6;--al-bg:#EEF2F8;--al-surface:#F8F9FC;--al-ink:#1D52A6;--al-line:#C0CFE6}
+:root[data-theme="dark"] [data-album="single-48"],:root[data-theme="dark"][data-album="single-48"]{--al-bg:#121D34;--al-surface:#192137;--al-ink:#6A8DC4;--al-line:#173567}
+[data-album="soratovideo"]{--al:#B99D5F;--al-soft:#F0E9DB;--al-on:#1C1A1E;--al-fill:#B99D5F;--al-bg:#F9F6F0;--al-surface:#FCFBF9;--al-ink:#7E6B41;--al-line:#EBE2D0}
+:root[data-theme="dark"] [data-album="soratovideo"],:root[data-theme="dark"][data-album="soratovideo"]{--al-bg:#372F23;--al-surface:#383029;--al-ink:#B99D5F;--al-line:#72603E}
+[data-album="jamboree-1"]{--al:#E79A1D;--al-soft:#F2E9D9;--al-on:#1C1A1E;--al-fill:#E79A1D;--al-bg:#FAF6EF;--al-surface:#FDFBF8;--al-ink:#946313;--al-line:#F6E2C1}
+:root[data-theme="dark"] [data-album="jamboree-1"],:root[data-theme="dark"][data-album="jamboree-1"]{--al-bg:#422E13;--al-surface:#41301B;--al-ink:#E79A1D;--al-line:#8C5F18}
+[data-album="soratovideo-2"]{--al:#ED942B;--al-soft:#F2E6D9;--al-on:#1C1A1E;--al-fill:#ED942B;--al-bg:#FAF4EF;--al-surface:#FDFAF8;--al-ink:#985F1C;--al-line:#F7DFC4}
+:root[data-theme="dark"] [data-album="soratovideo-2"],:root[data-theme="dark"][data-album="soratovideo-2"]{--al-bg:#442D16;--al-surface:#432E1E;--al-ink:#ED942B;--al-line:#905B1F}
+[data-album="jamboree-2"]{--al:#EB622D;--al-soft:#F2E0D9;--al-on:#1C1A1E;--al-fill:#EB622D;--al-bg:#FAF2EF;--al-surface:#FDF9F8;--al-ink:#B74C23;--al-line:#F7D2C4}
+:root[data-theme="dark"] [data-album="jamboree-2"],:root[data-theme="dark"][data-album="jamboree-2"]{--al-bg:#432117;--al-surface:#42241F;--al-ink:#ED6F3E;--al-line:#8F3E21}
+[data-album="soratovideo-3"]{--al:#E3CD35;--al-soft:#F2EFD9;--al-on:#1C1A1E;--al-fill:#E3CD35;--al-bg:#FAF8EF;--al-surface:#FDFCF8;--al-ink:#7B6F1D;--al-line:#F5EFC6}
+:root[data-theme="dark"] [data-album="soratovideo-3"],:root[data-theme="dark"][data-album="soratovideo-3"]{--al-bg:#413A19;--al-surface:#413A20;--al-ink:#E3CD35;--al-line:#8A7C26}
+[data-album="soratovideo-custom"]{--al:#8BB068;--al-soft:#E5EEDD;--al-on:#1C1A1E;--al-fill:#8BB068;--al-bg:#F4F8F1;--al-surface:#FAFCF9;--al-ink:#5C7445;--al-line:#DDE8D3}
+:root[data-theme="dark"] [data-album="soratovideo-custom"],:root[data-theme="dark"][data-album="soratovideo-custom"]{--al-bg:#2C3325;--al-surface:#2F342A;--al-ink:#8BB068;--al-line:#576B43}
+[data-album="jamboree-deluxe"]{--al:#BD492D;--al-soft:#F2DED9;--al-on:#FFFFFF;--al-fill:#BD492D;--al-bg:#FAF1EF;--al-surface:#FDF9F8;--al-ink:#B9482C;--al-line:#EDCCC4}
+:root[data-theme="dark"] [data-album="jamboree-deluxe"],:root[data-theme="dark"][data-album="jamboree-deluxe"]{--al-bg:#381B17;--al-surface:#391F1F;--al-ink:#CE7864;--al-line:#743021}
+[data-album="hourou-hayabusa"]{--al:#70A9A4;--al-soft:#DFECEB;--al-on:#1C1A1E;--al-fill:#70A9A4;--al-bg:#F2F7F7;--al-surface:#F9FCFB;--al-ink:#4E7673;--al-line:#D5E6E5}
+:root[data-theme="dark"] [data-album="hourou-hayabusa"],:root[data-theme="dark"][data-album="hourou-hayabusa"]{--al-bg:#263234;--al-surface:#2A3336;--al-ink:#70A9A4;--al-line:#476866}
+[data-album="soratovideo-4"]{--al:#116288;--al-soft:#D9EAF2;--al-on:#FFFFFF;--al-fill:#116288;--al-bg:#EFF6FA;--al-surface:#F8FBFD;--al-ink:#116288;--al-line:#BED5E1}
+:root[data-theme="dark"] [data-album="soratovideo-4"],:root[data-theme="dark"][data-album="soratovideo-4"]{--al-bg:#0F212D;--al-surface:#172431;--al-ink:#5D94AE;--al-line:#103E56}
+[data-album="jamboree-2009"]{--al:#265973;--al-soft:#D9EAF2;--al-on:#FFFFFF;--al-fill:#265973;--al-bg:#EFF6FA;--al-surface:#F8FBFD;--al-ink:#265973;--al-line:#C3D3DC}
+:root[data-theme="dark"] [data-album="jamboree-2009"],:root[data-theme="dark"][data-album="jamboree-2009"]{--al-bg:#141E28;--al-surface:#1B232D;--al-ink:#7091A3;--al-line:#1C394A}
+[data-album="soratovideo-complete"]{--al:#02A7B6;--al-soft:#D9F0F2;--al-on:#1C1A1E;--al-fill:#02A7B6;--al-bg:#EFF9FA;--al-surface:#F8FCFD;--al-ink:#017883;--al-line:#BBE7EB}
+:root[data-theme="dark"] [data-album="soratovideo-complete"],:root[data-theme="dark"][data-album="soratovideo-complete"]{--al-bg:#0B3138;--al-surface:#14323A;--al-ink:#02A7B6;--al-line:#076671}
+[data-album="togemaru-20102011"]{--al:#A9A970;--al-soft:#ECECDF;--al-on:#1C1A1E;--al-fill:#A9A970;--al-bg:#F7F7F2;--al-surface:#FCFCF9;--al-ink:#70704A;--al-line:#E6E6D5}
+:root[data-theme="dark"] [data-album="togemaru-20102011"],:root[data-theme="dark"][data-album="togemaru-20102011"]{--al-bg:#333227;--al-surface:#35332C;--al-ink:#A9A970;--al-line:#686848}
+[data-album="yokohama-sunset-2013"]{--al:#6B3B2E;--al-soft:#F0E0DB;--al-on:#FFFFFF;--al-fill:#6B3B2E;--al-bg:#F9F2F0;--al-surface:#FCF9F9;--al-ink:#6B3B2E;--al-line:#DACAC5}
+:root[data-theme="dark"] [data-album="yokohama-sunset-2013"],:root[data-theme="dark"][data-album="yokohama-sunset-2013"]{--al-bg:#241717;--al-surface:#291D1F;--al-ink:#A08279;--al-line:#442721}
+[data-album="jamboree-3"]{--al:#A03008;--al-soft:#F2DFD9;--al-on:#FFFFFF;--al-fill:#A03008;--al-bg:#FAF2EF;--al-surface:#FDF9F8;--al-ink:#A03008;--al-line:#E6C7BC}
+:root[data-theme="dark"] [data-album="jamboree-3"],:root[data-theme="dark"][data-album="jamboree-3"]{--al-bg:#31150E;--al-surface:#331A17;--al-ink:#C0765C;--al-line:#63210B}
+[data-album="festivarena-2014"]{--al:#8E2726;--al-soft:#F2D9D9;--al-on:#FFFFFF;--al-fill:#8E2726;--al-bg:#FAEFEF;--al-surface:#FDF8F8;--al-ink:#8E2726;--al-line:#E2C3C3}
+:root[data-theme="dark"] [data-album="festivarena-2014"],:root[data-theme="dark"][data-album="festivarena-2014"]{--al-bg:#2D1215;--al-surface:#30191D;--al-ink:#B97978;--al-line:#591B1D}
+[data-album="samenai-2016"]{--al:#2C77A4;--al-soft:#D9E9F2;--al-on:#FFFFFF;--al-fill:#2C77A4;--al-bg:#EFF6FA;--al-surface:#F8FBFD;--al-ink:#2B75A1;--al-line:#C4DAE7}
+:root[data-theme="dark"] [data-album="samenai-2016"],:root[data-theme="dark"][data-album="samenai-2016"]{--al-bg:#152634;--al-surface:#1C2936;--al-ink:#5F98BA;--al-line:#1F4A66}
+[data-album="thirty30fifty50"]{--al:#025397;--al-soft:#D9E7F2;--al-on:#FFFFFF;--al-fill:#025397;--al-bg:#EFF5FA;--al-surface:#F8FBFD;--al-ink:#025397;--al-line:#BBD1E4}
+:root[data-theme="dark"] [data-album="thirty30fifty50"],:root[data-theme="dark"][data-album="thirty30fifty50"]{--al-bg:#0B1D30;--al-surface:#142134;--al-ink:#5D91BC;--al-line:#07355E}
+[data-album="nekochigura-2020"]{--al:#FFD11A;--al-soft:#F2EDD9;--al-on:#1C1A1E;--al-fill:#FFD11A;--al-bg:#FAF7EF;--al-surface:#FDFCF8;--al-ink:#80680D;--al-line:#FBEFC0}
+:root[data-theme="dark"] [data-album="nekochigura-2020"],:root[data-theme="dark"][data-album="nekochigura-2020"]{--al-bg:#483B12;--al-surface:#463B1B;--al-ink:#FFD11A;--al-line:#9A7E16}
+[data-album="new-mikke-2021"]{--al:#D74B3D;--al-soft:#F2DBD9;--al-on:#FFFFFF;--al-fill:#CA4639;--al-bg:#FAF0EF;--al-surface:#FDF9F8;--al-ink:#BD4236;--al-line:#F2CCC8}
+:root[data-theme="dark"] [data-album="new-mikke-2021"],:root[data-theme="dark"][data-album="new-mikke-2021"]{--al-bg:#3E1B1B;--al-surface:#3E2022;--al-ink:#E07368;--al-line:#83312A}
+[data-album="go-go-scandinavia-8"]{--al:#B069A8;--al-soft:#EDDEEC;--al-on:#1C1A1E;--al-fill:#B26CAA;--al-bg:#F7F1F7;--al-surface:#FCF9FC;--al-ink:#94588D;--al-line:#E7D3E6}
+:root[data-theme="dark"] [data-album="go-go-scandinavia-8"],:root[data-theme="dark"][data-album="go-go-scandinavia-8"]{--al-bg:#352234;--al-surface:#362637;--al-ink:#BD81B6;--al-line:#6C4268}
+[data-album="yasashii-spitz-obihiro"]{--al:#C29656;--al-soft:#F2E8D9;--al-on:#1C1A1E;--al-fill:#C29656;--al-bg:#FAF5EF;--al-surface:#FDFBF8;--al-ink:#88693C;--al-line:#EEE0CD}
+:root[data-theme="dark"] [data-album="yasashii-spitz-obihiro"],:root[data-theme="dark"][data-album="yasashii-spitz-obihiro"]{--al-bg:#392D21;--al-surface:#3A2F27;--al-ink:#C29656;--al-line:#775C39}

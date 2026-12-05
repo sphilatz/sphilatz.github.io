@@ -1,0 +1,64 @@
+{
+  "intro": [
+    "결성 30주년인 2017년 7월 5일 나온 3CD BOX다. 2006년의 『CYCLE HIT』 두 장을 리마스터한 판과 새로 엮은 『2006-2017』을 한 상자에 담아, 데뷔 싱글 「ヒバリのこころ」부터 「みなと」까지의 싱글과 배신 싱글, 신곡 3곡을 포함한 45곡을 실었다. 2017년 안에만 출하된 기간 한정 상품이다.",
+    "세 장의 CD는 같은 날 각각 따로도 발매되었다. 2006년 초회반에만 있던 보너스 음원 「めざめ」와 「夢追い虫 (early version)」은 BOX의 45곡에 들어 있지 않다."
+  ],
+  "introRefs": [
+    "off_box",
+    "utaten_10231"
+  ],
+  "story": {
+    "title": "BOX 구성",
+    "chapters": [
+      {
+        "id": "ch-box",
+        "h": "세 장의 디스크",
+        "body": [
+          "DISC 1은 『1991-1997』, DISC 2는 『1997-2005』, DISC 3은 『2006-2017』이며 품번은 UPCH-7329부터 7331까지다. 음반사 발표문에 따르면 앞의 두 장은 2017년 최신 마스터링(Marcussen Mastering)으로 다시 다듬었다. 가격은 3,900엔(세금 별도)."
+        ],
+        "refs": [
+          "off_box",
+          "utaten_10231"
+        ]
+      },
+      {
+        "id": "ch-lp",
+        "h": "아날로그",
+        "body": [
+          "일본어 위키백과에 따르면 2017년 12월 27일 같은 제목으로 세 작품 6장 세트의 중량반 LP가 한정 발매되었다."
+        ],
+        "refs": [
+          "jawiki_cyclehit"
+        ]
+      }
+    ]
+  },
+  "songs": {},
+  "holds": [],
+  "slug": "cyclehit-box-1991-2017",
+  "about": "v5.6 신규 음반 해설(비정규 음반). 외부 기사 문장은 옮기지 않고 한국어로 요약. 출처 키는 refs 참조.",
+  "refs": {
+    "off_box": {
+      "title": "CYCLE HIT 1991-2017 -30th Anniversary BOX- (공식 디스코그래피)",
+      "pub": "スピッツ公式サイト",
+      "kind": "공식 자료",
+      "url": "https://spitz-web.com/discography/cycle-hit-1991-2017-spitz-complete-single-collection-30th-anniversary-box/",
+      "note": "페이지 열람 · 열람 2026.12.05"
+    },
+    "utaten_10231": {
+      "title": "CYCLE HIT 30th BOX·2006-2017 발매 발표(멤버 코멘트)",
+      "pub": "UtaTen",
+      "kind": "음악 매체(보도자료 재게재)",
+      "url": "https://utaten.com/news/index/10231",
+      "note": "페이지 열람 · 열람 2026.12.05",
+      "date": "2017.04.14"
+    },
+    "jawiki_cyclehit": {
+      "title": "CYCLE HIT 1991-1997 Spitz Complete Single Collection (외 시리즈 통합 문서)",
+      "pub": "Wikipedia日本語版",
+      "kind": "2차 자료",
+      "url": "https://ja.wikipedia.org/wiki/CYCLE_HIT_1991-1997_Spitz_Complete_Single_Collection",
+      "note": "페이지 열람 · 열람 2026.12.05"
+    }
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "id": "producers",
+  "title": "공동 프로듀서의 변화 · 1991–2026",
+  "lede": "스핏츠는 정규 앨범마다 외부 프로듀서와 함께 작업해 왔다. 각 음반 기본 정보 표의 프로듀서 항목을 시기별로 묶었다.",
+  "anchor": "overview",
+  "steps": [
+    {
+      "members": [
+        "spitz",
+        "namae-wo-tsukete-yaru",
+        "hoshi-no-kakera"
+      ],
+      "year": "1991–1992",
+      "label": "1~3집",
+      "line": "타카하시 노부히코(高橋信彦)"
+    },
+    {
+      "members": [
+        "crispy",
+        "sora-no-tobikata",
+        "hachimitsu",
+        "indigo-chiheisen"
+      ],
+      "year": "1993–1996",
+      "label": "4~7집",
+      "line": "사사지 마사노리(笹路正徳)"
+    },
+    {
+      "members": [
+        "fake-fur"
+      ],
+      "year": "1998",
+      "label": "8집",
+      "line": "타나야 유이치(棚谷祐一)"
+    },
+    {
+      "members": [
+        "hayabusa"
+      ],
+      "year": "2000",
+      "label": "9집",
+      "line": "이시다 쇼키치(石田小吉)"
+    },
+    {
+      "members": [
+        "mikazuki-rock",
+        "souvenir",
+        "sazanami-cd",
+        "togemaru",
+        "chiisana-ikimono",
+        "samenai",
+        "mikke",
+        "himitsu-studio",
+        "kettle"
+      ],
+      "year": "2002–2026",
+      "label": "10~18집",
+      "line": "카메다 세이지(亀田誠治)"
+    }
+  ],
+  "note": "곡 단위로 다른 프로듀서가 참여한 경우(5집 일부 곡의 히지카타 타카유키 등)는 각 음반의 기본 정보 표에 적었다."
+}

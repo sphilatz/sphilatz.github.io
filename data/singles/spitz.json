@@ -1,0 +1,2044 @@
+{
+ "about": "스핏츠 싱글 1~48 (공식 사이트 DISCOGRAPHY — SINGLE 기준 번호). 커버는 data/covers/spitz-covers.json 참조.",
+ "viewed": "2026-12-05",
+ "singles": [
+  {
+   "no": 1,
+   "id": "single-01",
+   "title": "ヒバリのこころ",
+   "date": "1991-03-25",
+   "format": "CD",
+   "digitalOnly": false,
+   "catalog": "POCH-1973",
+   "catalogNote": "공식 사이트 표기 품번. 최초 발매(8cm CD) 품번과 같은지는 확인하지 못함",
+   "tracks": [
+    {
+     "no": 1,
+     "title": "ヒバリのこころ",
+     "song": "ヒバリのこころ",
+     "version": null,
+     "role": "title"
+    },
+    {
+     "no": 2,
+     "title": "ビー玉",
+     "song": "ビー玉",
+     "version": null,
+     "role": "coupling"
+    }
+   ],
+   "tieup": null,
+   "official": "https://spitz-web.com/discography/single-01/",
+   "cover": "list/single-01.webp",
+   "coverNote": "Single Archives 재킷과 오리지널 재킷이 함께 담긴 복합 이미지(원본 그대로 표시)",
+   "sources": [
+    "off_singles",
+    "off_single_pages"
+   ],
+   "coverLarge": "hd/single-01.webp",
+   "coverAsset": "single-01",
+   "theme": {
+    "accent": "#488FAD",
+    "soft": "#DEEBF0",
+    "on": "#FFFFFF"
+   },
+   "themeSource": "auto (재킷 대표색)"
+  },
+  {
+   "no": 2,
+   "id": "single-02",
+   "title": "夏の魔物",
+   "date": "1991-06-25",
+   "format": "CD",
+   "digitalOnly": false,
+   "catalog": "POCH-1974",
+   "catalogNote": "공식 사이트 표기 품번. 최초 발매(8cm CD) 품번과 같은지는 확인하지 못함",
+   "tracks": [
+    {
+     "no": 1,
+     "title": "夏の魔物",
+     "song": "夏の魔物",
+     "version": null,
+     "role": "title"
+    },
+    {
+     "no": 2,
+     "title": "ニノウデの世界",
+     "song": "ニノウデの世界",
+     "version": null,
+     "role": "coupling"
+    }
+   ],
+   "tieup": null,
+   "official": "https://spitz-web.com/discography/single-02/",
+   "cover": "list/single-02.webp",
+   "coverNote": "Single Archives 재킷과 오리지널 재킷이 함께 담긴 복합 이미지(원본 그대로 표시)",
+   "sources": [
+    "off_singles",
+    "off_single_pages"
+   ],
+   "coverLarge": "hd/single-02.webp",
+   "coverAsset": "single-02",
+   "theme": {
+    "accent": "#369CBF",
+    "soft": "#DBEDF4",
+    "on": "#FFFFFF"
+   },
+   "themeSource": "auto (재킷 대표색)"
+  },
+  {
+   "no": 3,
+   "id": "single-03",
+   "title": "魔女旅に出る",
+   "date": "1991-10-25",
+   "format": "CD",
+   "digitalOnly": false,
+   "catalog": "POCH-1975",
+   "catalogNote": "공식 사이트 표기 품번. 최초 발매(8cm CD) 품번과 같은지는 확인하지 못함",
+   "tracks": [
+    {
+     "no": 1,
+     "title": "魔女旅に出る",
+     "song": "魔女旅に出る",
+     "version": null,
+     "role": "title"
+    },
+    {
+     "no": 2,
+     "title": "鳥になって",
+     "song": "鳥になって",
+     "version": null,
+     "role": "coupling"
+    }
+   ],
+   "tieup": null,
+   "official": "https://spitz-web.com/discography/single-03/",
+   "cover": "list/single-03.webp",
+   "coverNote": "Single Archives 재킷과 오리지널 재킷이 함께 담긴 복합 이미지(원본 그대로 표시)",
+   "sources": [
+    "off_singles",
+    "off_single_pages"
+   ],
+   "coverLarge": "hd/single-03.webp",
+   "coverAsset": "single-03",
+   "theme": {
+    "accent": "#4E76A7",
+    "soft": "#DFE6EF",
+    "on": "#FFFFFF"
+   },
+   "themeSource": "auto (재킷 대표색)"
+  },
+  {
+   "no": 4,
+   "id": "single-04",
+   "title": "惑星のかけら",
+   "date": "1992-08-26",
+   "format": "CD",
+   "digitalOnly": false,
+   "catalog": "POCH-1976",
+   "catalogNote": "공식 사이트 표기 품번. 최초 발매(8cm CD) 품번과 같은지는 확인하지 못함",
+   "tracks": [
+    {
+     "no": 1,
+     "title": "惑星(ほし)のかけら",
+     "song": "惑星のかけら",
+     "version": null,
+     "role": "title"
+    },
+    {
+     "no": 2,
+     "title": "マーメイド",
+     "song": "マーメイド",
+     "version": null,
+     "role": "coupling"
+    }
+   ],
+   "tieup": null,
+   "official": "https://spitz-web.com/discography/single-04/",
+   "cover": "list/single-04.webp",
+   "coverNote": "Single Archives 재킷과 오리지널 재킷이 함께 담긴 복합 이미지(원본 그대로 표시)",
+   "sources": [
+    "off_singles",
+    "off_single_pages"
+   ],
+   "coverLarge": "hd/single-04.webp",
+   "coverAsset": "single-04",
+   "theme": {
+    "accent": "#655E97",
+    "soft": "#E3E2EC",
+    "on": "#FFFFFF"
+   },
+   "themeSource": "auto (재킷 대표색)"
+  },
+  {
+   "no": 5,
+   "id": "single-05",
+   "title": "日なたの窓に憧れて",
+   "date": "1992-11-26",
+   "format": "CD",
+   "digitalOnly": false,
+   "catalog": "POCH-1977",
+   "catalogNote": "공식 사이트 표기 품번. 최초 발매(8cm CD) 품번과 같은지는 확인하지 못함",
+   "tracks": [
+    {
+     "no": 1,
+     "title": "日なたの窓に憧れて",
+     "song": "日なたの窓に憧れて",
+     "version": null,
+     "role": "title"
+    },
+    {
+     "no": 2,
+     "title": "コスモス",
+     "song": "コスモス",
+     "version": null,
+     "role": "coupling"
+    }
+   ],
+   "tieup": null,
+   "official": "https://spitz-web.com/discography/single-05/",
+   "cover": "list/single-05.webp",
+   "coverNote": "Single Archives 재킷과 오리지널 재킷이 함께 담긴 복합 이미지(원본 그대로 표시)",
+   "sources": [
+    "off_singles",
+    "off_single_pages"
+   ],
+   "coverLarge": "hd/single-05.webp",
+   "coverAsset": "single-05",
+   "theme": {
+    "accent": "#A0557C",
+    "soft": "#EEE0E7",
+    "on": "#FFFFFF"
+   },
+   "themeSource": "auto (재킷 대표색)"
+  },
+  {
+   "no": 6,
+   "id": "single-06",
+   "title": "裸のままで",
+   "date": "1993-07-25",
+   "format": "CD",
+   "digitalOnly": false,
+   "catalog": "POCH-1978",
+   "catalogNote": "공식 사이트 표기 품번. 최초 발매(8cm CD) 품번과 같은지는 확인하지 못함",
+   "tracks": [
+    {
+     "no": 1,
+     "title": "裸のままで",
+     "song": "裸のままで",
+     "version": null,
+     "role": "title"
+    },
+    {
+     "no": 2,
+     "title": "心の底から",
+     "song": "心の底から",
+     "version": null,
+     "role": "coupling"
+    }
+   ],
+   "tieup": null,
+   "official": "https://spitz-web.com/discography/single-06/",
+   "cover": "list/single-06.webp",
+   "coverNote": "Single Archives 재킷과 오리지널 재킷이 함께 담긴 복합 이미지(원본 그대로 표시)",
+   "sources": [
+    "off_singles",
+    "off_single_pages"
+   ],
+   "coverLarge": "hd/single-06.webp",
+   "coverAsset": "single-06",
+   "theme": {
+    "accent": "#B04B44",
+    "soft": "#F1DFDD",
+    "on": "#FFFFFF"
+   },
+   "themeSource": "auto (재킷 대표색)"
+  },
+  {
+   "no": 7,
+   "id": "single-07",
+   "title": "君が思い出になる前に",
+   "date": "1993-10-25",
+   "format": "CD",
+   "digitalOnly": false,
+   "catalog": "POCH-1979",
+   "catalogNote": "공식 사이트 표기 품번. 최초 발매(8cm CD) 품번과 같은지는 확인하지 못함",
+   "tracks": [
+    {
+     "no": 1,
+     "title": "君が思い出になる前に",
+     "song": "君が思い出になる前に",
+     "version": null,
+     "role": "title"
+    },
+    {
+     "no": 2,
+     "title": "夏が終わる",
+     "song": "夏が終わる",
+     "version": null,
+     "role": "coupling"
+    }
+   ],
+   "tieup": null,
+   "official": "https://spitz-web.com/discography/single-07/",
+   "cover": "list/single-07.webp",
+   "coverNote": "Single Archives 재킷과 오리지널 재킷이 함께 담긴 복합 이미지(원본 그대로 표시)",
+   "sources": [
+    "off_singles",
+    "off_single_pages"
+   ],
+   "coverLarge": "hd/single-07.webp",
+   "coverAsset": "single-07",
+   "theme": {
+    "accent": "#C23733",
+    "soft": "#F4DBDA",
+    "on": "#FFFFFF"
+   },
+   "themeSource": "auto (재킷 대표색)"
+  },
+  {
+   "no": 8,
+   "id": "single-08",
+   "title": "空も飛べるはず",
+   "date": "1994-04-25",
+   "format": "CD",
+   "digitalOnly": false,
+   "catalog": "POCH-1980",
+   "catalogNote": "공식 사이트 표기 품번. 최초 발매(8cm CD) 품번과 같은지는 확인하지 못함",
+   "tracks": [
+    {
+     "no": 1,
+     "title": "空も飛べるはず",
+     "song": "空も飛べるはず",
+     "version": null,
+     "role": "title"
+    },
+    {
+     "no": 2,
+     "title": "ベビーフェイス",
+     "song": "ベビーフェイス",
+     "version": null,
+     "role": "coupling"
+    }
+   ],
+   "tieup": null,
+   "official": "https://spitz-web.com/discography/single-08/",
+   "cover": "list/single-08.webp",
+   "coverNote": "Single Archives 재킷과 오리지널 재킷이 함께 담긴 복합 이미지(원본 그대로 표시)",
+   "sources": [
+    "off_singles",
+    "off_single_pages"
+   ],
+   "coverLarge": "hd/single-08.webp",
+   "coverAsset": "single-08",
+   "theme": {
+    "accent": "#D04525",
+    "soft": "#F7DED8",
+    "on": "#FFFFFF"
+   },
+   "themeSource": "auto (재킷 대표색)"
+  },
+  {
+   "no": 9,
+   "id": "single-09",
+   "title": "青い車",
+   "date": "1994-07-20",
+   "format": "CD",
+   "digitalOnly": false,
+   "catalog": "POCH-1981",
+   "catalogNote": "공식 사이트 표기 품번. 최초 발매(8cm CD) 품번과 같은지는 확인하지 못함",
+   "tracks": [
+    {
+     "no": 1,
+     "title": "青い車",
+     "song": "青い車",
+     "version": null,
+     "role": "title"
+    },
+    {
+     "no": 2,
+     "title": "猫になりたい",
+     "song": "猫になりたい",
+     "version": null,
+     "role": "coupling"
+    }
+   ],
+   "tieup": null,
+   "official": "https://spitz-web.com/discography/single-09/",
+   "cover": "list/single-09.webp",
+   "coverNote": "Single Archives 재킷과 오리지널 재킷이 함께 담긴 복합 이미지(원본 그대로 표시)",
+   "sources": [
+    "off_singles",
+    "off_single_pages"
+   ],
+   "coverLarge": "hd/single-09.webp",
+   "coverAsset": "single-09",
+   "theme": {
+    "accent": "#D09325",
+    "soft": "#F7ECD8",
+    "on": "#FFFFFF"
+   },
+   "themeSource": "auto (재킷 대표색)"
+  },
+  {
+   "no": 10,
+   "id": "single-10",
+   "title": "スパイダー",
+   "date": "1994-10-26",
+   "format": "CD",
+   "digitalOnly": false,
+   "catalog": "POCH-1982",
+   "catalogNote": "공식 사이트 표기 품번. 최초 발매(8cm CD) 품번과 같은지는 확인하지 못함",
+   "tracks": [
+    {
+     "no": 1,
+     "title": "スパイダー",
+     "song": "スパイダー",
+     "version": null,
+     "role": "title"
+    },
+    {
+     "no": 2,
+     "title": "恋は夕暮れ",
+     "song": "恋は夕暮れ",
+     "version": null,
+     "role": "coupling"
+    }
+   ],
+   "tieup": null,
+   "official": "https://spitz-web.com/discography/single-10/",
+   "cover": "list/single-10.webp",
+   "coverNote": "Single Archives 재킷과 오리지널 재킷이 함께 담긴 복합 이미지(원본 그대로 표시)",
+   "sources": [
+    "off_singles",
+    "off_single_pages"
+   ],
+   "coverLarge": "hd/single-10.webp",
+   "coverAsset": "single-10",
+   "theme": {
+    "accent": "#D0AE25",
+    "soft": "#F7F0D8",
+    "on": "#FFFFFF"
+   },
+   "themeSource": "auto (재킷 대표색)"
+  },
+  {
+   "no": 11,
+   "id": "single-11",
+   "title": "ロビンソン",
+   "date": "1995-04-05",
+   "format": "CD",
+   "digitalOnly": false,
+   "catalog": "POCH-1983",
+   "catalogNote": "공식 사이트 표기 품번. 최초 발매(8cm CD) 품번과 같은지는 확인하지 못함",
+   "tracks": [
+    {
+     "no": 1,
+     "title": "ロビンソン",
+     "song": "ロビンソン",
+     "version": null,
+     "role": "title"
+    },
+    {
+     "no": 2,
+     "title": "俺のすべて",
+     "song": "俺のすべて",
+     "version": null,
+     "role": "coupling"
+    }
+   ],
+   "tieup": null,
+   "official": "https://spitz-web.com/discography/single-11/",
+   "cover": "list/single-11.webp",
+   "coverNote": "Single Archives 재킷과 오리지널 재킷이 함께 담긴 복합 이미지(원본 그대로 표시)",
+   "sources": [
+    "off_singles",
+    "off_single_pages"
+   ],
+   "coverLarge": "hd/single-11.webp",
+   "coverAsset": "single-11",
+   "theme": {
+    "accent": "#C4C431",
+    "soft": "#F4F4DA",
+    "on": "#FFFFFF"
+   },
+   "themeSource": "auto (재킷 대표색)"
+  },
+  {
+   "no": 12,
+   "id": "single-12",
+   "title": "涙がキラリ☆",
+   "date": "1995-07-07",
+   "format": "CD",
+   "digitalOnly": false,
+   "catalog": "POCH-1984",
+   "catalogNote": "공식 사이트 표기 품번. 최초 발매(8cm CD) 품번과 같은지는 확인하지 못함",
+   "tracks": [
+    {
+     "no": 1,
+     "title": "涙がキラリ☆",
+     "song": "涙がキラリ☆",
+     "version": null,
+     "role": "title"
+    },
+    {
+     "no": 2,
+     "title": "ルナルナ",
+     "song": "ルナルナ",
+     "version": null,
+     "role": "coupling"
+    }
+   ],
+   "tieup": null,
+   "official": "https://spitz-web.com/discography/single-12/",
+   "cover": "list/single-12.webp",
+   "coverNote": "Single Archives 재킷과 오리지널 재킷이 함께 담긴 복합 이미지(원본 그대로 표시)",
+   "sources": [
+    "off_singles",
+    "off_single_pages"
+   ],
+   "coverLarge": "hd/single-12.webp",
+   "coverAsset": "single-12",
+   "theme": {
+    "accent": "#68A252",
+    "soft": "#E4EEE0",
+    "on": "#FFFFFF"
+   },
+   "themeSource": "auto (재킷 대표색)"
+  },
+  {
+   "no": 13,
+   "id": "single-13",
+   "title": "チェリー",
+   "date": "1996-04-10",
+   "format": "CD",
+   "digitalOnly": false,
+   "catalog": "POCH-1985",
+   "catalogNote": "공식 사이트 표기 품번. 최초 발매(8cm CD) 품번과 같은지는 확인하지 못함",
+   "tracks": [
+    {
+     "no": 1,
+     "title": "チェリー",
+     "song": "チェリー",
+     "version": null,
+     "role": "title"
+    },
+    {
+     "no": 2,
+     "title": "バニーガール",
+     "song": "バニーガール",
+     "version": null,
+     "role": "coupling"
+    }
+   ],
+   "tieup": null,
+   "official": "https://spitz-web.com/discography/single-13/",
+   "cover": "list/single-13.webp",
+   "coverNote": "Single Archives 재킷과 오리지널 재킷이 함께 담긴 복합 이미지(원본 그대로 표시)",
+   "sources": [
+    "off_singles",
+    "off_single_pages"
+   ],
+   "coverLarge": "hd/single-13.webp",
+   "coverAsset": "single-13",
+   "theme": {
+    "accent": "#67826B",
+    "soft": "#E4E8E4",
+    "on": "#FFFFFF"
+   },
+   "themeSource": "auto (재킷 대표색)"
+  },
+  {
+   "no": 14,
+   "id": "single-14",
+   "title": "渚",
+   "date": "1996-09-09",
+   "format": "CD",
+   "digitalOnly": false,
+   "catalog": "POCH-1986",
+   "catalogNote": "공식 사이트 표기 품번. 최초 발매(8cm CD) 품번과 같은지는 확인하지 못함",
+   "tracks": [
+    {
+     "no": 1,
+     "title": "渚",
+     "song": "渚",
+     "version": null,
+     "role": "title"
+    },
+    {
+     "no": 2,
+     "title": "旅人",
+     "song": "旅人",
+     "version": null,
+     "role": "coupling"
+    }
+   ],
+   "tieup": null,
+   "official": "https://spitz-web.com/discography/single-14/",
+   "cover": "list/single-14.webp",
+   "coverNote": "Single Archives 재킷과 오리지널 재킷이 함께 담긴 복합 이미지(원본 그대로 표시)",
+   "sources": [
+    "off_singles",
+    "off_single_pages"
+   ],
+   "coverLarge": "hd/single-14.webp",
+   "coverAsset": "single-14",
+   "theme": {
+    "accent": "#174385",
+    "soft": "#D5DDE9",
+    "on": "#FFFFFF"
+   },
+   "themeSource": "auto (재킷 대표색)"
+  },
+  {
+   "no": 15,
+   "id": "single-15",
+   "title": "スカーレット",
+   "date": "1997-01-29",
+   "format": "CD",
+   "digitalOnly": false,
+   "catalog": "POCH-1987",
+   "catalogNote": "공식 사이트 표기 품번. 최초 발매(8cm CD) 품번과 같은지는 확인하지 못함",
+   "tracks": [
+    {
+     "no": 1,
+     "title": "スカーレット",
+     "song": "スカーレット",
+     "version": null,
+     "role": "title"
+    },
+    {
+     "no": 2,
+     "title": "うめぼし(Live Version)",
+     "song": "うめぼし",
+     "version": "Live Version",
+     "role": "coupling"
+    }
+   ],
+   "tieup": null,
+   "official": "https://spitz-web.com/discography/single-15/",
+   "cover": "list/single-15.webp",
+   "coverNote": "Single Archives 재킷과 오리지널 재킷이 함께 담긴 복합 이미지(원본 그대로 표시)",
+   "sources": [
+    "off_singles",
+    "off_single_pages"
+   ],
+   "coverLarge": "hd/single-15.webp",
+   "coverAsset": "single-15",
+   "theme": {
+    "accent": "#AC1F26",
+    "soft": "#F0D7D8",
+    "on": "#FFFFFF"
+   },
+   "themeSource": "auto (재킷 대표색)"
+  },
+  {
+   "no": 16,
+   "id": "single-16",
+   "title": "夢じゃない",
+   "date": "1997-04-23",
+   "format": "CD",
+   "digitalOnly": false,
+   "catalog": "POCH-1988",
+   "catalogNote": "공식 사이트 표기 품번. 최초 발매(8cm CD) 품번과 같은지는 확인하지 못함",
+   "tracks": [
+    {
+     "no": 1,
+     "title": "夢じゃない",
+     "song": "夢じゃない",
+     "version": null,
+     "role": "title"
+    },
+    {
+     "no": 2,
+     "title": "君だけを",
+     "song": "君だけを",
+     "version": null,
+     "role": "coupling"
+    }
+   ],
+   "tieup": null,
+   "official": "https://spitz-web.com/discography/single-16/",
+   "cover": "list/single-16.webp",
+   "coverNote": "Single Archives 재킷과 오리지널 재킷이 함께 담긴 복합 이미지(원본 그대로 표시)",
+   "sources": [
+    "off_singles",
+    "off_single_pages"
+   ],
+   "coverLarge": "hd/single-16.webp",
+   "coverAsset": "single-16",
+   "theme": {
+    "accent": "#C18E33",
+    "soft": "#F4EBDA",
+    "on": "#FFFFFF"
+   },
+   "themeSource": "auto (재킷 대표색)"
+  },
+  {
+   "no": 17,
+   "id": "single-17",
+   "title": "運命の人",
+   "date": "1997-11-27",
+   "format": "CD",
+   "digitalOnly": false,
+   "catalog": "POCH-1989",
+   "catalogNote": "공식 사이트 표기 품번. 최초 발매(8cm CD) 품번과 같은지는 확인하지 못함",
+   "tracks": [
+    {
+     "no": 1,
+     "title": "運命の人",
+     "song": "運命の人",
+     "version": null,
+     "role": "title"
+    },
+    {
+     "no": 2,
+     "title": "仲良し",
+     "song": "仲良し",
+     "version": null,
+     "role": "coupling"
+    }
+   ],
+   "tieup": null,
+   "official": "https://spitz-web.com/discography/single-17/",
+   "cover": "list/single-17.webp",
+   "coverNote": "Single Archives 재킷과 오리지널 재킷이 함께 담긴 복합 이미지(원본 그대로 표시)",
+   "sources": [
+    "off_singles",
+    "off_single_pages"
+   ],
+   "coverLarge": "hd/single-17.webp",
+   "coverAsset": "single-17",
+   "theme": {
+    "accent": "#CE5827",
+    "soft": "#F6E1D8",
+    "on": "#FFFFFF"
+   },
+   "themeSource": "auto (재킷 대표색)"
+  },
+  {
+   "no": 18,
+   "id": "single-18",
+   "title": "冷たい頬／謝々！",
+   "date": "1998-03-18",
+   "format": "CD",
+   "digitalOnly": false,
+   "catalog": "POCH-1990",
+   "catalogNote": "공식 사이트 표기 품번. 최초 발매(8cm CD) 품번과 같은지는 확인하지 못함",
+   "tracks": [
+    {
+     "no": 1,
+     "title": "冷たい頬",
+     "song": "冷たい頬",
+     "version": null,
+     "role": "title"
+    },
+    {
+     "no": 2,
+     "title": "謝々！",
+     "song": "謝々！",
+     "version": null,
+     "role": "double-a"
+    }
+   ],
+   "tieup": null,
+   "official": "https://spitz-web.com/discography/single-18/",
+   "cover": "list/single-18.webp",
+   "coverNote": "Single Archives 재킷과 오리지널 재킷이 함께 담긴 복합 이미지(원본 그대로 표시)",
+   "sources": [
+    "off_singles",
+    "off_single_pages"
+   ],
+   "coverLarge": "hd/single-18.webp",
+   "coverAsset": "single-18",
+   "theme": {
+    "accent": "#A66B4F",
+    "soft": "#EFE4DF",
+    "on": "#FFFFFF"
+   },
+   "themeSource": "auto (재킷 대표색)"
+  },
+  {
+   "no": 19,
+   "id": "single-19",
+   "title": "楓／スピカ",
+   "date": "1998-07-07",
+   "format": "CD",
+   "digitalOnly": false,
+   "catalog": "POCH-1991",
+   "catalogNote": "공식 사이트 표기 품번. 최초 발매(8cm CD) 품번과 같은지는 확인하지 못함",
+   "tracks": [
+    {
+     "no": 1,
+     "title": "楓",
+     "song": "楓",
+     "version": null,
+     "role": "title"
+    },
+    {
+     "no": 2,
+     "title": "スピカ",
+     "song": "スピカ",
+     "version": null,
+     "role": "double-a"
+    }
+   ],
+   "tieup": null,
+   "official": "https://spitz-web.com/discography/single-19/",
+   "cover": "list/single-19.webp",
+   "coverNote": "Single Archives 재킷과 오리지널 재킷이 함께 담긴 복합 이미지(원본 그대로 표시)",
+   "sources": [
+    "off_singles",
+    "off_single_pages"
+   ],
+   "coverLarge": "hd/single-19.webp",
+   "coverAsset": "single-19",
+   "theme": {
+    "accent": "#BF4936",
+    "soft": "#F3DEDB",
+    "on": "#FFFFFF"
+   },
+   "themeSource": "auto (재킷 대표색)"
+  },
+  {
+   "no": 20,
+   "id": "single-20",
+   "title": "流れ星",
+   "date": "1999-04-28",
+   "format": "CD",
+   "digitalOnly": false,
+   "catalog": "POCH-1992",
+   "catalogNote": "공식 사이트 표기 품번. 최초 발매(8cm CD) 품번과 같은지는 확인하지 못함",
+   "tracks": [
+    {
+     "no": 1,
+     "title": "流れ星",
+     "song": "流れ星",
+     "version": null,
+     "role": "title"
+    },
+    {
+     "no": 2,
+     "title": "エトランゼ（TANAYAMIX）",
+     "song": "エトランゼ",
+     "version": "TANAYAMIX",
+     "role": "coupling"
+    },
+    {
+     "no": 3,
+     "title": "愛のしるし（LIVE'98 version）",
+     "song": "愛のしるし",
+     "version": "LIVE'98 version",
+     "role": "coupling"
+    }
+   ],
+   "tieup": null,
+   "official": "https://spitz-web.com/discography/single-20/",
+   "cover": "list/single-20.webp",
+   "coverNote": "Single Archives 재킷과 오리지널 재킷이 함께 담긴 복합 이미지(원본 그대로 표시)",
+   "sources": [
+    "off_singles",
+    "off_single_pages"
+   ],
+   "coverLarge": "hd/single-20.webp",
+   "coverAsset": "single-20",
+   "theme": {
+    "accent": "#575152",
+    "soft": "#E1E0E0",
+    "on": "#FFFFFF"
+   },
+   "themeSource": "auto (재킷 대표색)"
+  },
+  {
+   "no": 21,
+   "id": "single-21",
+   "title": "ホタル",
+   "date": "2000-04-26",
+   "format": "CD",
+   "digitalOnly": false,
+   "catalog": "POCH-1934",
+   "catalogNote": null,
+   "tracks": [
+    {
+     "no": 1,
+     "title": "ホタル",
+     "song": "ホタル",
+     "version": null,
+     "role": "title"
+    },
+    {
+     "no": 2,
+     "title": "ムーンライト",
+     "song": "ムーンライト",
+     "version": null,
+     "role": "coupling"
+    },
+    {
+     "no": 3,
+     "title": "春夏ロケット",
+     "song": "春夏ロケット",
+     "version": null,
+     "role": "coupling"
+    }
+   ],
+   "tieup": null,
+   "official": "https://spitz-web.com/discography/single-21/",
+   "cover": "list/single-21.webp",
+   "coverNote": null,
+   "sources": [
+    "off_singles",
+    "off_single_pages"
+   ],
+   "coverLarge": "hd/single-21.webp",
+   "coverAsset": "single-21",
+   "theme": {
+    "accent": "#7A9065",
+    "soft": "#E7EBE3",
+    "on": "#FFFFFF"
+   },
+   "themeSource": "auto (재킷 대표색)"
+  },
+  {
+   "no": 22,
+   "id": "single-22",
+   "title": "メモリーズ／放浪カモメはどこまでも",
+   "date": "2000-06-21",
+   "format": "CD",
+   "digitalOnly": false,
+   "catalog": "POCH-1962",
+   "catalogNote": null,
+   "tracks": [
+    {
+     "no": 1,
+     "title": "メモリーズ",
+     "song": "メモリーズ",
+     "version": null,
+     "role": "title"
+    },
+    {
+     "no": 2,
+     "title": "放浪カモメはどこまでも",
+     "song": "放浪カモメはどこまでも",
+     "version": null,
+     "role": "double-a"
+    }
+   ],
+   "tieup": null,
+   "official": "https://spitz-web.com/discography/single-22/",
+   "cover": "list/single-22.webp",
+   "coverNote": null,
+   "sources": [
+    "off_singles",
+    "off_single_pages"
+   ],
+   "coverLarge": "hd/single-22.webp",
+   "coverAsset": "single-22",
+   "theme": {
+    "accent": "#894943",
+    "soft": "#EADEDD",
+    "on": "#FFFFFF"
+   },
+   "themeSource": "auto (재킷 대표색)"
+  },
+  {
+   "no": 23,
+   "id": "single-23",
+   "title": "遥か",
+   "date": "2001-05-16",
+   "format": "CD",
+   "digitalOnly": false,
+   "catalog": "UPCH-5055",
+   "catalogNote": null,
+   "tracks": [
+    {
+     "no": 1,
+     "title": "遥か",
+     "song": "遥か",
+     "version": null,
+     "role": "title"
+    },
+    {
+     "no": 2,
+     "title": "船乗り",
+     "song": "船乗り",
+     "version": null,
+     "role": "coupling"
+    }
+   ],
+   "tieup": null,
+   "official": "https://spitz-web.com/discography/single-23/",
+   "cover": "list/single-23.webp",
+   "coverNote": null,
+   "sources": [
+    "off_singles",
+    "off_single_pages"
+   ],
+   "coverLarge": "hd/single-23.webp",
+   "coverAsset": "single-23",
+   "theme": {
+    "accent": "#4681AA",
+    "soft": "#DEE8F0",
+    "on": "#FFFFFF"
+   },
+   "themeSource": "auto (재킷 대표색)"
+  },
+  {
+   "no": 24,
+   "id": "single-24",
+   "title": "夢追い虫",
+   "date": "2001-10-11",
+   "format": "CD",
+   "digitalOnly": false,
+   "catalog": "UPCH-5070",
+   "catalogNote": null,
+   "tracks": [
+    {
+     "no": 1,
+     "title": "夢追い虫",
+     "song": "夢追い虫",
+     "version": null,
+     "role": "title"
+    },
+    {
+     "no": 2,
+     "title": "大宮サンセット",
+     "song": "大宮サンセット",
+     "version": null,
+     "role": "coupling"
+    }
+   ],
+   "tieup": null,
+   "official": "https://spitz-web.com/discography/single-24/",
+   "cover": "list/single-24.webp",
+   "coverNote": null,
+   "sources": [
+    "off_singles",
+    "off_single_pages"
+   ],
+   "coverLarge": "hd/single-24.webp",
+   "coverAsset": "single-24",
+   "theme": {
+    "accent": "#D0256E",
+    "soft": "#F7D8E5",
+    "on": "#FFFFFF"
+   },
+   "themeSource": "auto (재킷 대표색)"
+  },
+  {
+   "no": 25,
+   "id": "single-25",
+   "title": "さわって・変わって",
+   "date": "2001-12-12",
+   "format": "CD",
+   "digitalOnly": false,
+   "catalog": "UPCH-5075",
+   "catalogNote": null,
+   "tracks": [
+    {
+     "no": 1,
+     "title": "さわって・変わって",
+     "song": "さわって・変わって",
+     "version": null,
+     "role": "title"
+    },
+    {
+     "no": 2,
+     "title": "ガーベラ",
+     "song": "ガーベラ",
+     "version": null,
+     "role": "coupling"
+    },
+    {
+     "no": 3,
+     "title": "放浪カモメはどこまでも（Live）",
+     "song": "放浪カモメはどこまでも",
+     "version": "Live",
+     "role": "coupling"
+    },
+    {
+     "no": 4,
+     "title": "稲穂",
+     "song": "稲穂",
+     "version": null,
+     "role": "coupling"
+    }
+   ],
+   "tieup": null,
+   "official": "https://spitz-web.com/discography/single-25/",
+   "cover": "list/single-25.webp",
+   "coverNote": null,
+   "sources": [
+    "off_singles",
+    "off_single_pages"
+   ],
+   "coverLarge": "hd/single-25.webp",
+   "coverAsset": "single-25",
+   "theme": {
+    "accent": "#B58940",
+    "soft": "#F2EADD",
+    "on": "#FFFFFF"
+   },
+   "themeSource": "auto (재킷 대표색)"
+  },
+  {
+   "no": 26,
+   "id": "single-26",
+   "title": "ハネモノ",
+   "date": "2002-08-07",
+   "format": "CD",
+   "digitalOnly": false,
+   "catalog": "UPCH-5110",
+   "catalogNote": null,
+   "tracks": [
+    {
+     "no": 1,
+     "title": "ハネモノ",
+     "song": "ハネモノ",
+     "version": null,
+     "role": "title"
+    },
+    {
+     "no": 2,
+     "title": "SUGINAMI MELODY",
+     "song": "SUGINAMI MELODY",
+     "version": null,
+     "role": "coupling"
+    }
+   ],
+   "tieup": null,
+   "official": "https://spitz-web.com/discography/single-26/",
+   "cover": "list/single-26.webp",
+   "coverNote": null,
+   "sources": [
+    "off_singles",
+    "off_single_pages"
+   ],
+   "coverLarge": "hd/single-26.webp",
+   "coverAsset": "single-26",
+   "theme": {
+    "accent": "#5B3459",
+    "soft": "#E1DAE1",
+    "on": "#FFFFFF"
+   },
+   "themeSource": "auto (재킷 대표색)"
+  },
+  {
+   "no": 27,
+   "id": "single-27",
+   "title": "水色の街",
+   "date": "2002-08-07",
+   "format": "CD",
+   "digitalOnly": false,
+   "catalog": "UPCH-5111",
+   "catalogNote": null,
+   "tracks": [
+    {
+     "no": 1,
+     "title": "水色の街",
+     "song": "水色の街",
+     "version": null,
+     "role": "title"
+    },
+    {
+     "no": 2,
+     "title": "孫悟空",
+     "song": "孫悟空",
+     "version": null,
+     "role": "coupling"
+    }
+   ],
+   "tieup": null,
+   "official": "https://spitz-web.com/discography/single-27/",
+   "cover": "list/single-27.webp",
+   "coverNote": null,
+   "sources": [
+    "off_singles",
+    "off_single_pages"
+   ],
+   "coverLarge": "hd/single-27.webp",
+   "coverAsset": "single-27",
+   "theme": {
+    "accent": "#496293",
+    "soft": "#DEE3EC",
+    "on": "#FFFFFF"
+   },
+   "themeSource": "auto (재킷 대표색)"
+  },
+  {
+   "no": 28,
+   "id": "single-28",
+   "title": "スターゲイザー",
+   "date": "2004-01-21",
+   "format": "CD",
+   "digitalOnly": false,
+   "catalog": "UPCH-5230",
+   "catalogNote": null,
+   "tracks": [
+    {
+     "no": 1,
+     "title": "スターゲイザー",
+     "song": "スターゲイザー",
+     "version": null,
+     "role": "title"
+    },
+    {
+     "no": 2,
+     "title": "三日月ロック その3",
+     "song": "三日月ロック その3",
+     "version": null,
+     "role": "coupling"
+    }
+   ],
+   "tieup": null,
+   "official": "https://spitz-web.com/discography/single-28/",
+   "cover": "list/single-28.webp",
+   "coverNote": null,
+   "sources": [
+    "off_singles",
+    "off_single_pages"
+   ],
+   "coverLarge": "hd/single-28.webp",
+   "coverAsset": "single-28",
+   "theme": {
+    "accent": "#A85A4D",
+    "soft": "#EFE1DF",
+    "on": "#FFFFFF"
+   },
+   "themeSource": "auto (재킷 대표색)"
+  },
+  {
+   "no": 29,
+   "id": "single-29",
+   "title": "正夢",
+   "date": "2004-11-10",
+   "format": "CD",
+   "digitalOnly": false,
+   "catalog": "UPCH-5277",
+   "catalogNote": null,
+   "tracks": [
+    {
+     "no": 1,
+     "title": "正夢",
+     "song": "正夢",
+     "version": null,
+     "role": "title"
+    },
+    {
+     "no": 2,
+     "title": "リコリス",
+     "song": "リコリス",
+     "version": null,
+     "role": "coupling"
+    }
+   ],
+   "tieup": null,
+   "official": "https://spitz-web.com/discography/single-29/",
+   "cover": "list/single-29.webp",
+   "coverNote": null,
+   "sources": [
+    "off_singles",
+    "off_single_pages"
+   ],
+   "coverLarge": "hd/single-29.webp",
+   "coverAsset": "single-29",
+   "theme": {
+    "accent": "#CA802B",
+    "soft": "#F5E8D9",
+    "on": "#FFFFFF"
+   },
+   "themeSource": "auto (재킷 대표색)"
+  },
+  {
+   "no": 30,
+   "id": "single-30",
+   "title": "春の歌／テクテク",
+   "date": "2005-04-20",
+   "format": "CD",
+   "digitalOnly": false,
+   "catalog": "UPCH-5305",
+   "catalogNote": null,
+   "tracks": [
+    {
+     "no": 1,
+     "title": "春の歌",
+     "song": "春の歌",
+     "version": null,
+     "role": "title"
+    },
+    {
+     "no": 2,
+     "title": "テクテク",
+     "song": "テクテク",
+     "version": null,
+     "role": "double-a"
+    }
+   ],
+   "tieup": null,
+   "official": "https://spitz-web.com/discography/single-30/",
+   "cover": "list/single-30.webp",
+   "coverNote": null,
+   "sources": [
+    "off_singles",
+    "off_single_pages"
+   ],
+   "coverLarge": "hd/single-30.webp",
+   "coverAsset": "single-30",
+   "theme": {
+    "accent": "#975E7B",
+    "soft": "#ECE2E7",
+    "on": "#FFFFFF"
+   },
+   "themeSource": "auto (재킷 대표색)"
+  },
+  {
+   "no": 31,
+   "id": "single-31",
+   "title": "魔法のコトバ",
+   "date": "2006-07-12",
+   "format": "CD",
+   "digitalOnly": false,
+   "catalog": "UPCH-5405",
+   "catalogNote": null,
+   "tracks": [
+    {
+     "no": 1,
+     "title": "魔法のコトバ",
+     "song": "魔法のコトバ",
+     "version": null,
+     "role": "title"
+    },
+    {
+     "no": 2,
+     "title": "シャララ",
+     "song": "シャララ",
+     "version": null,
+     "role": "coupling"
+    }
+   ],
+   "tieup": null,
+   "official": "https://spitz-web.com/discography/single-31/",
+   "cover": "list/single-31.webp",
+   "coverNote": null,
+   "sources": [
+    "off_singles",
+    "off_single_pages"
+   ],
+   "coverLarge": "hd/single-31.webp",
+   "coverAsset": "single-31",
+   "theme": {
+    "accent": "#6F9262",
+    "soft": "#E5EBE3",
+    "on": "#FFFFFF"
+   },
+   "themeSource": "auto (재킷 대표색)"
+  },
+  {
+   "no": 32,
+   "id": "single-32",
+   "title": "ルキンフォー",
+   "date": "2007-04-18",
+   "format": "CD",
+   "digitalOnly": false,
+   "catalog": "UPCH-5455",
+   "catalogNote": null,
+   "tracks": [
+    {
+     "no": 1,
+     "title": "ルキンフォー",
+     "song": "ルキンフォー",
+     "version": null,
+     "role": "title"
+    },
+    {
+     "no": 2,
+     "title": "ラクガキ王国",
+     "song": "ラクガキ王国",
+     "version": null,
+     "role": "coupling"
+    }
+   ],
+   "tieup": null,
+   "official": "https://spitz-web.com/discography/single-32/",
+   "cover": "list/single-32.webp",
+   "coverNote": null,
+   "sources": [
+    "off_singles",
+    "off_single_pages"
+   ],
+   "coverLarge": "hd/single-32.webp",
+   "coverAsset": "single-32",
+   "theme": {
+    "accent": "#CFA625",
+    "soft": "#F6EFD8",
+    "on": "#FFFFFF"
+   },
+   "themeSource": "auto (재킷 대표색)"
+  },
+  {
+   "no": 33,
+   "id": "single-33",
+   "title": "群青",
+   "date": "2007-08-01",
+   "format": "CD",
+   "digitalOnly": false,
+   "catalog": "UPCH-5485",
+   "catalogNote": null,
+   "tracks": [
+    {
+     "no": 1,
+     "title": "群青",
+     "song": "群青",
+     "version": null,
+     "role": "title"
+    },
+    {
+     "no": 2,
+     "title": "夕焼け",
+     "song": "夕焼け",
+     "version": null,
+     "role": "coupling"
+    }
+   ],
+   "tieup": null,
+   "official": "https://spitz-web.com/discography/single-33/",
+   "cover": "list/single-33.webp",
+   "coverNote": null,
+   "sources": [
+    "off_singles",
+    "off_single_pages"
+   ],
+   "coverLarge": "hd/single-33.webp",
+   "coverAsset": "single-33",
+   "theme": {
+    "accent": "#27437C",
+    "soft": "#D8DDE7",
+    "on": "#FFFFFF"
+   },
+   "themeSource": "auto (재킷 대표색)"
+  },
+  {
+   "no": 34,
+   "id": "single-34",
+   "title": "若葉",
+   "date": "2008-11-05",
+   "format": "CD",
+   "digitalOnly": false,
+   "catalog": "UPCH-5565",
+   "catalogNote": null,
+   "tracks": [
+    {
+     "no": 1,
+     "title": "若葉",
+     "song": "若葉",
+     "version": null,
+     "role": "title"
+    },
+    {
+     "no": 2,
+     "title": "まもるさん",
+     "song": "まもるさん",
+     "version": null,
+     "role": "coupling"
+    }
+   ],
+   "tieup": null,
+   "official": "https://spitz-web.com/discography/single-34/",
+   "cover": "list/single-34.webp",
+   "coverNote": null,
+   "sources": [
+    "off_singles",
+    "off_single_pages"
+   ],
+   "coverLarge": "hd/single-34.webp",
+   "coverAsset": "single-34",
+   "theme": {
+    "accent": "#A49E51",
+    "soft": "#EFEEE0",
+    "on": "#FFFFFF"
+   },
+   "themeSource": "auto (재킷 대표색)"
+  },
+  {
+   "no": 35,
+   "id": "single-35",
+   "title": "君は太陽",
+   "date": "2009-08-26",
+   "format": "CD",
+   "digitalOnly": false,
+   "catalog": "UPCH-5620",
+   "catalogNote": null,
+   "tracks": [
+    {
+     "no": 1,
+     "title": "君は太陽",
+     "song": "君は太陽",
+     "version": null,
+     "role": "title"
+    },
+    {
+     "no": 2,
+     "title": "オケラ",
+     "song": "オケラ",
+     "version": null,
+     "role": "coupling"
+    }
+   ],
+   "tieup": null,
+   "official": "https://spitz-web.com/discography/single-35/",
+   "cover": "list/single-35.webp",
+   "coverNote": null,
+   "sources": [
+    "off_singles",
+    "off_single_pages"
+   ],
+   "coverLarge": "hd/single-35.webp",
+   "coverAsset": "single-35",
+   "theme": {
+    "accent": "#658B8F",
+    "soft": "#E3EAEB",
+    "on": "#FFFFFF"
+   },
+   "themeSource": "auto (재킷 대표색)"
+  },
+  {
+   "no": 36,
+   "id": "single-36",
+   "title": "つぐみ",
+   "date": "2010-06-23",
+   "format": "CD",
+   "digitalOnly": false,
+   "catalog": "UPCH-5659",
+   "catalogNote": null,
+   "tracks": [
+    {
+     "no": 1,
+     "title": "つぐみ",
+     "song": "つぐみ",
+     "version": null,
+     "role": "title"
+    },
+    {
+     "no": 2,
+     "title": "花の写真",
+     "song": "花の写真",
+     "version": null,
+     "role": "coupling"
+    },
+    {
+     "no": 3,
+     "title": "恋する凡人 (Live from SPITZ JAMBOREE TOUR 2010)",
+     "song": "恋する凡人",
+     "version": "Live from SPITZ JAMBOREE TOUR 2010",
+     "role": "coupling"
+    },
+    {
+     "no": 4,
+     "title": "つぐみ (Live from SPITZ JAMBOREE TOUR 2010)",
+     "song": "つぐみ",
+     "version": "Live from SPITZ JAMBOREE TOUR 2010",
+     "role": "coupling"
+    }
+   ],
+   "tieup": null,
+   "official": "https://spitz-web.com/discography/single-36/",
+   "cover": "list/single-36.webp",
+   "coverNote": null,
+   "sources": [
+    "off_singles",
+    "off_single_pages"
+   ],
+   "coverLarge": "hd/single-36.webp",
+   "coverAsset": "single-36",
+   "theme": {
+    "accent": "#748174",
+    "soft": "#E6E8E6",
+    "on": "#FFFFFF"
+   },
+   "themeSource": "auto (재킷 대표색)"
+  },
+  {
+   "no": 37,
+   "id": "single-37",
+   "title": "シロクマ／ビギナー",
+   "date": "2010-09-29",
+   "format": "CD",
+   "digitalOnly": false,
+   "catalog": "UPCH-5669",
+   "catalogNote": null,
+   "tracks": [
+    {
+     "no": 1,
+     "title": "シロクマ",
+     "song": "シロクマ",
+     "version": null,
+     "role": "title"
+    },
+    {
+     "no": 2,
+     "title": "ビギナー",
+     "song": "ビギナー",
+     "version": null,
+     "role": "double-a"
+    },
+    {
+     "no": 3,
+     "title": "ナイフ (Live from SPITZ JAMBOREE TOUR 2010)",
+     "song": "ナイフ",
+     "version": "Live from SPITZ JAMBOREE TOUR 2010",
+     "role": "coupling"
+    },
+    {
+     "no": 4,
+     "title": "シロクマ (Live from SPITZ JAMBOREE TOUR 2010)",
+     "song": "シロクマ",
+     "version": "Live from SPITZ JAMBOREE TOUR 2010",
+     "role": "coupling"
+    }
+   ],
+   "tieup": "01 メナード「イルネージュ」CM / 02 ゆうちょ銀行 TVCM",
+   "official": "https://spitz-web.com/discography/single-37/",
+   "cover": "list/single-37.webp",
+   "coverNote": null,
+   "sources": [
+    "off_singles",
+    "off_single_pages"
+   ],
+   "coverLarge": "hd/single-37.webp",
+   "coverAsset": "single-37",
+   "theme": {
+    "accent": "#8B9163",
+    "soft": "#EAEBE3",
+    "on": "#FFFFFF"
+   },
+   "themeSource": "auto (재킷 대표색)"
+  },
+  {
+   "no": 38,
+   "id": "single-38",
+   "title": "さらさら／僕はきっと旅に出る",
+   "date": "2013-05-15",
+   "format": "CD",
+   "digitalOnly": false,
+   "catalog": "UPCH-5798",
+   "catalogNote": null,
+   "tracks": [
+    {
+     "no": 1,
+     "title": "さらさら",
+     "song": "さらさら",
+     "version": null,
+     "role": "title"
+    },
+    {
+     "no": 2,
+     "title": "僕はきっと旅に出る",
+     "song": "僕はきっと旅に出る",
+     "version": null,
+     "role": "double-a"
+    }
+   ],
+   "tieup": "01 J-WAVE 春のキャンペーンソング / 02 「JTBの夏旅」CMソング",
+   "official": "https://spitz-web.com/discography/single-38/",
+   "cover": "list/single-38.webp",
+   "coverNote": null,
+   "sources": [
+    "off_singles",
+    "off_single_pages"
+   ],
+   "coverLarge": "hd/single-38.webp",
+   "coverAsset": "single-38",
+   "theme": {
+    "accent": "#639640",
+    "soft": "#E3ECDD",
+    "on": "#FFFFFF"
+   },
+   "themeSource": "auto (재킷 대표색)"
+  },
+  {
+   "no": 39,
+   "id": "single-39",
+   "title": "愛のことば -2014mix-",
+   "date": "2014-07-15",
+   "format": "디지털",
+   "digitalOnly": true,
+   "catalog": null,
+   "catalogNote": null,
+   "tracks": [
+    {
+     "no": 1,
+     "title": "愛のことば -2014mix-",
+     "song": "愛のことば",
+     "version": "-2014mix-",
+     "role": "title"
+    }
+   ],
+   "tieup": "フジテレビ系火曜9時ドラマ「あすなろ三三七拍子」主題歌",
+   "official": "https://spitz-web.com/discography/single-39/",
+   "cover": "list/single-39.webp",
+   "coverNote": null,
+   "sources": [
+    "off_singles",
+    "off_single_pages"
+   ],
+   "coverLarge": "hd/single-39.webp",
+   "coverAsset": "single-39",
+   "theme": {
+    "accent": "#C42330",
+    "soft": "#F4D7DA",
+    "on": "#FFFFFF"
+   },
+   "themeSource": "auto (재킷 대표색)"
+  },
+  {
+   "no": 40,
+   "id": "single-40",
+   "title": "雪風",
+   "date": "2015-04-15",
+   "format": "디지털",
+   "digitalOnly": true,
+   "catalog": null,
+   "catalogNote": null,
+   "tracks": [
+    {
+     "no": 1,
+     "title": "雪風",
+     "song": "雪風",
+     "version": null,
+     "role": "title"
+    }
+   ],
+   "tieup": "テレビ東京系「ドラマ24 不便な便利屋」エンディングテーマ",
+   "official": "https://spitz-web.com/discography/single-40/",
+   "cover": "list/single-40.webp",
+   "coverNote": null,
+   "sources": [
+    "off_singles",
+    "off_single_pages"
+   ],
+   "coverLarge": "hd/single-40.webp",
+   "coverAsset": "single-40",
+   "theme": {
+    "accent": "#174385",
+    "soft": "#D5DDE9",
+    "on": "#FFFFFF"
+   },
+   "themeSource": "auto (재킷 대표색)"
+  },
+  {
+   "no": 41,
+   "id": "single-41",
+   "title": "みなと",
+   "date": "2016-04-27",
+   "format": "CD",
+   "digitalOnly": false,
+   "catalog": "UPCH-5875",
+   "catalogNote": null,
+   "tracks": [
+    {
+     "no": 1,
+     "title": "みなと",
+     "song": "みなと",
+     "version": null,
+     "role": "title"
+    },
+    {
+     "no": 2,
+     "title": "ガラクタ",
+     "song": "ガラクタ",
+     "version": null,
+     "role": "coupling"
+    }
+   ],
+   "tieup": "01 NTT東日本 企業CMソング",
+   "official": "https://spitz-web.com/discography/single-41/",
+   "cover": "list/single-41.webp",
+   "coverNote": null,
+   "sources": [
+    "off_singles",
+    "off_single_pages"
+   ],
+   "coverLarge": "hd/single-41.webp",
+   "coverAsset": "single-41",
+   "theme": {
+    "accent": "#965F6F",
+    "soft": "#ECE2E5",
+    "on": "#FFFFFF"
+   },
+   "themeSource": "auto (재킷 대표색)"
+  },
+  {
+   "no": 42,
+   "id": "single-42",
+   "title": "優しいあの子",
+   "date": "2019-06-19",
+   "format": "CD",
+   "digitalOnly": false,
+   "catalog": "UPCH-5962",
+   "catalogNote": null,
+   "tracks": [
+    {
+     "no": 1,
+     "title": "優しいあの子",
+     "song": "優しいあの子",
+     "version": null,
+     "role": "title"
+    },
+    {
+     "no": 2,
+     "title": "悪役",
+     "song": "悪役",
+     "version": null,
+     "role": "coupling"
+    }
+   ],
+   "tieup": "01 NHK連続テレビ小説「なつぞら」主題歌",
+   "official": "https://spitz-web.com/discography/single-42/",
+   "cover": "list/single-42.webp",
+   "coverNote": null,
+   "sources": [
+    "off_singles",
+    "off_single_pages"
+   ],
+   "coverLarge": "hd/single-42.webp",
+   "coverAsset": "single-42",
+   "theme": {
+    "accent": "#907765",
+    "soft": "#EBE6E3",
+    "on": "#FFFFFF"
+   },
+   "themeSource": "auto (재킷 대표색)"
+  },
+  {
+   "no": 43,
+   "id": "single-43",
+   "title": "猫ちぐら",
+   "date": "2020-06-26",
+   "format": "디지털",
+   "digitalOnly": true,
+   "catalog": null,
+   "catalogNote": null,
+   "tracks": [
+    {
+     "no": 1,
+     "title": "猫ちぐら",
+     "song": "猫ちぐら",
+     "version": null,
+     "role": "title"
+    }
+   ],
+   "tieup": null,
+   "official": "https://spitz-web.com/discography/single-43/",
+   "cover": "list/single-43.webp",
+   "coverNote": null,
+   "sources": [
+    "off_singles",
+    "off_single_pages"
+   ],
+   "coverLarge": "hd/single-43.webp",
+   "coverAsset": "single-43",
+   "theme": {
+    "accent": "#99B53F",
+    "soft": "#EDF2DD",
+    "on": "#FFFFFF"
+   },
+   "themeSource": "auto (재킷 대표색)"
+  },
+  {
+   "no": 44,
+   "id": "single-44",
+   "title": "紫の夜を越えて",
+   "date": "2021-03-25",
+   "format": "디지털 · CD(아트 에디션)",
+   "digitalOnly": false,
+   "catalog": null,
+   "catalogNote": null,
+   "tracks": [
+    {
+     "no": 1,
+     "title": "紫の夜を越えて",
+     "song": "紫の夜を越えて",
+     "version": null,
+     "role": "title"
+    }
+   ],
+   "tieup": null,
+   "official": "https://spitz-web.com/discography/single-44/",
+   "cover": "list/single-44.webp",
+   "coverNote": null,
+   "sources": [
+    "off_singles",
+    "off_single_pages"
+   ],
+   "editions": [
+    {
+     "label": "UNIVERSAL MUSIC STORE 한정 아트 에디션(완전 수량 한정)",
+     "date": "2021-07-07",
+     "catalog": "PDCJ-5107"
+    }
+   ],
+   "formatNote": "공식 싱글 목록에는 배신 한정 표기가 없고, 상세 페이지 요약에 첫 발매 형태·품번이 나오지 않음",
+   "coverLarge": "hd/single-44.webp",
+   "coverAsset": "single-44",
+   "theme": {
+    "accent": "#7A7A7A",
+    "soft": "#E7E7E7",
+    "on": "#FFFFFF"
+   },
+   "themeSource": "auto (재킷 대표색)"
+  },
+  {
+   "no": 45,
+   "id": "single-45",
+   "title": "大好物",
+   "date": "2021-11-03",
+   "format": "디지털",
+   "digitalOnly": true,
+   "catalog": null,
+   "catalogNote": null,
+   "tracks": [
+    {
+     "no": 1,
+     "title": "大好物",
+     "song": "大好物",
+     "version": null,
+     "role": "title"
+    }
+   ],
+   "tieup": "劇場版『きのう何食べた？』主題歌",
+   "official": "https://spitz-web.com/discography/single-45/",
+   "cover": "list/single-45.webp",
+   "coverNote": null,
+   "sources": [
+    "off_singles",
+    "off_single_pages"
+   ],
+   "coverLarge": "hd/single-45.webp",
+   "coverAsset": "single-45",
+   "theme": {
+    "accent": "#B18E44",
+    "soft": "#F1EBDD",
+    "on": "#FFFFFF"
+   },
+   "themeSource": "auto (재킷 대표색)"
+  },
+  {
+   "no": 46,
+   "id": "single-46",
+   "title": "美しい鰭",
+   "date": "2023-04-12",
+   "format": "CD",
+   "digitalOnly": false,
+   "catalog": "UPCH-6001",
+   "catalogNote": null,
+   "tracks": [
+    {
+     "no": 1,
+     "title": "美しい鰭",
+     "song": "美しい鰭",
+     "version": null,
+     "role": "title"
+    },
+    {
+     "no": 2,
+     "title": "祈りはきっと",
+     "song": "祈りはきっと",
+     "version": null,
+     "role": "coupling"
+    },
+    {
+     "no": 3,
+     "title": "アケホノ",
+     "song": "アケホノ",
+     "version": null,
+     "role": "coupling"
+    }
+   ],
+   "tieup": "01 劇場版『名探偵コナン 黒鉄の魚影』主題歌",
+   "official": "https://spitz-web.com/discography/single-46/",
+   "cover": "list/single-46.webp",
+   "coverNote": null,
+   "sources": [
+    "off_singles",
+    "off_single_pages"
+   ],
+   "coverLarge": "hd/single-46.webp",
+   "coverAsset": "single-46",
+   "theme": {
+    "accent": "#2A8E98",
+    "soft": "#D9EBEC",
+    "on": "#FFFFFF"
+   },
+   "themeSource": "auto (재킷 대표색)"
+  },
+  {
+   "no": 47,
+   "id": "single-47",
+   "title": "灯を護る",
+   "date": "2025-10-06",
+   "format": "디지털",
+   "digitalOnly": true,
+   "catalog": null,
+   "catalogNote": null,
+   "tracks": [
+    {
+     "no": 1,
+     "title": "灯を護る",
+     "song": "灯を護る",
+     "version": null,
+     "role": "title"
+    }
+   ],
+   "tieup": "TVアニメ『SPY×FAMILY』Season 3 オープニング主題歌",
+   "official": "https://spitz-web.com/discography/single-47/",
+   "cover": "list/single-47.webp",
+   "coverNote": null,
+   "sources": [
+    "off_singles",
+    "off_single_pages"
+   ],
+   "coverLarge": "hd/single-47.webp",
+   "coverAsset": "single-47",
+   "theme": {
+    "accent": "#D04C25",
+    "soft": "#F7DFD8",
+    "on": "#FFFFFF"
+   },
+   "themeSource": "auto (재킷 대표색)"
+  },
+  {
+   "no": 48,
+   "id": "single-48",
+   "title": "見知らぬ糸",
+   "date": "2026-08-07",
+   "format": "디지털",
+   "digitalOnly": true,
+   "catalog": null,
+   "catalogNote": null,
+   "tracks": [
+    {
+     "no": 1,
+     "title": "見知らぬ糸",
+     "song": "見知らぬ糸",
+     "version": null,
+     "role": "title"
+    }
+   ],
+   "tieup": "TBS系 金曜ドラマ『Tシャツが乾くまで』主題歌",
+   "official": "https://spitz-web.com/discography/single-48/",
+   "cover": "list/single-48.webp",
+   "coverNote": null,
+   "sources": [
+    "off_singles",
+    "off_single_pages"
+   ],
+   "coverLarge": "hd/single-48.webp",
+   "coverAsset": "single-48",
+   "theme": {
+    "accent": "#1D52A6",
+    "soft": "#D6E0EF",
+    "on": "#FFFFFF"
+   },
+   "themeSource": "auto (재킷 대표색)"
+  }
+ ]
+}

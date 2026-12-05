@@ -1,0 +1,11 @@
+{
+ "about": "공개 권한이 확인된 가사 목록. 여기에 올린 곡만 공개용 빌드에 가사 카드가 들어간다. 권한 확인 근거(문서·날짜)를 함께 적는다.",
+ "format": {
+  "artist": "spitz",
+  "slug": "음반 slug",
+  "track": "track-NN",
+  "rightsBasis": "권한 확인 근거",
+  "confirmedOn": "YYYY-MM-DD"
+ },
+ "tracks": []
+}

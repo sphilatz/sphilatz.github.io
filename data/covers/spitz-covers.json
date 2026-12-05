@@ -1,0 +1,2731 @@
+{
+ "about": "재킷 이미지 자산 목록(v5.6 · v6.0 영상 재킷 21장 · v6.0.4 신규 4장·교체 2장). tools/covers_build.py가 hd(원본 그대로)·list(긴 변 480px 이하 WEBP, 확대 없음)를 만들고 데이터 경로를 맞춘다. 원본이 바뀌면 list를 다시 만든다(display.listFrom). 권리는 모두 미확인.",
+ "total": 86,
+ "notProvided": [
+  "shm-cd-collection",
+  "정규 앨범 1~18집 (기존 자산 유지)"
+ ],
+ "assets": [
+  {
+   "key": "sora-no-tobikata-30th",
+   "target": {
+    "type": "edition",
+    "id": "sora-no-tobikata",
+    "edition": "sora-no-tobikata-30th"
+   },
+   "title": "空の飛び方 30th Anniversary Edition",
+   "original": "v56/albums/spz_soratobi_Hcase_cover.webp",
+   "archive": "SPITZ_COVER_ASSETS_v5.6.zip",
+   "ext": "webp",
+   "format": "WEBP",
+   "size": [
+    800,
+    806
+   ],
+   "bytes": 180402,
+   "sha256": "8a7a47aa137815e9c009da9e9bc1b4e4f14abd3635d69cc76b2b8c47ca8dc157",
+   "oldResolution": "232×233",
+   "rights": "미확인 (아카이브 표시용 · 권리자에게 있음)",
+   "editionNote": null,
+   "verify": "이미지 대조(v5.5 저해상도와 평균제곱오차)",
+   "display": {
+    "hd": "hd/sora-no-tobikata-30th.webp",
+    "list": "list/sora-no-tobikata-30th.webp",
+    "listSize": [
+     476,
+     480
+    ],
+    "listFrom": "8a7a47aa137815e9c009da9e9bc1b4e4f14abd3635d69cc76b2b8c47ca8dc157"
+   }
+  },
+  {
+   "key": "hachimitsu-30th",
+   "target": {
+    "type": "edition",
+    "id": "hachimitsu",
+    "edition": "hachimitsu-30th"
+   },
+   "title": "ハチミツ 30th Anniversary Edition",
+   "original": "v56/albums/spz_hachimitsu_CD_cover_A.webp",
+   "archive": "SPITZ_COVER_ASSETS_v5.6.zip",
+   "ext": "webp",
+   "format": "WEBP",
+   "size": [
+    800,
+    806
+   ],
+   "bytes": 112710,
+   "sha256": "2a44082548aa65e86016330bb0e98359bcf3881786774cc3893df783ba0ce279",
+   "oldResolution": "229×231",
+   "rights": "미확인 (아카이브 표시용 · 권리자에게 있음)",
+   "editionNote": null,
+   "verify": "이미지 대조(v5.5 저해상도와 평균제곱오차)",
+   "display": {
+    "hd": "hd/hachimitsu-30th.webp",
+    "list": "list/hachimitsu-30th.webp",
+    "listSize": [
+     476,
+     480
+    ],
+    "listFrom": "2a44082548aa65e86016330bb0e98359bcf3881786774cc3893df783ba0ce279"
+   }
+  },
+  {
+   "key": "kachofugetsu",
+   "target": {
+    "type": "work",
+    "id": "kachofugetsu"
+   },
+   "title": "花鳥風月",
+   "original": "v56/albums/花鳥風月.webp",
+   "archive": "SPITZ_COVER_ASSETS_v5.6.zip",
+   "ext": "webp",
+   "format": "WEBP",
+   "size": [
+    600,
+    539
+   ],
+   "bytes": 33360,
+   "sha256": "8d42b7b6b1780c8a9dd1c8ee565d57bffe5201c0dcb4842ef61234c8031fccda",
+   "oldResolution": "232×208",
+   "rights": "미확인 (아카이브 표시용 · 권리자에게 있음)",
+   "editionNote": null,
+   "verify": "이미지 대조(v5.5 저해상도와 평균제곱오차)",
+   "display": {
+    "hd": "hd/kachofugetsu.webp",
+    "list": "list/kachofugetsu.webp",
+    "listSize": [
+     480,
+     431
+    ],
+    "listFrom": "8d42b7b6b1780c8a9dd1c8ee565d57bffe5201c0dcb4842ef61234c8031fccda"
+   }
+  },
+  {
+   "key": "iroirogoromo",
+   "target": {
+    "type": "work",
+    "id": "iroirogoromo"
+   },
+   "title": "色色衣",
+   "original": "v56/albums/色色衣.webp",
+   "archive": "SPITZ_COVER_ASSETS_v5.6.zip",
+   "ext": "webp",
+   "format": "WEBP",
+   "size": [
+    600,
+    550
+   ],
+   "bytes": 39116,
+   "sha256": "61ea21cf91f73d859e0adb7311258ecbe205e591f1bd57aa749deb2de47c9e30",
+   "oldResolution": "229×210",
+   "rights": "미확인 (아카이브 표시용 · 권리자에게 있음)",
+   "editionNote": null,
+   "verify": "이미지 대조(v5.5 저해상도와 평균제곱오차)",
+   "display": {
+    "hd": "hd/iroirogoromo.webp",
+    "list": "list/iroirogoromo.webp",
+    "listSize": [
+     480,
+     440
+    ],
+    "listFrom": "61ea21cf91f73d859e0adb7311258ecbe205e591f1bd57aa749deb2de47c9e30"
+   }
+  },
+  {
+   "key": "orutana",
+   "target": {
+    "type": "work",
+    "id": "orutana"
+   },
+   "title": "おるたな",
+   "original": "v56/albums/おるたな.webp",
+   "archive": "SPITZ_COVER_ASSETS_v5.6.zip",
+   "ext": "webp",
+   "format": "WEBP",
+   "size": [
+    600,
+    600
+   ],
+   "bytes": 59226,
+   "sha256": "1e55bb1a55dd5a1808783441a04f5900f4c9c01e3419692549f2a4afb1f23cb7",
+   "oldResolution": "229×229",
+   "rights": "미확인 (아카이브 표시용 · 권리자에게 있음)",
+   "editionNote": null,
+   "verify": "이미지 대조(v5.5 저해상도와 평균제곱오차)",
+   "display": {
+    "hd": "hd/orutana.webp",
+    "list": "list/orutana.webp",
+    "listSize": [
+     480,
+     480
+    ],
+    "listFrom": "1e55bb1a55dd5a1808783441a04f5900f4c9c01e3419692549f2a4afb1f23cb7"
+   }
+  },
+  {
+   "key": "kachofugetsu-plus",
+   "target": {
+    "type": "work",
+    "id": "kachofugetsu-plus"
+   },
+   "title": "花鳥風月+",
+   "original": "v56/albums/花鳥風月+.webp",
+   "archive": "SPITZ_COVER_ASSETS_v5.6.zip",
+   "ext": "webp",
+   "format": "WEBP",
+   "size": [
+    800,
+    800
+   ],
+   "bytes": 45476,
+   "sha256": "fbeffd2ffeec712de8ec5829d0d64367fb8236cc681a057096caa1d4218c9b6a",
+   "oldResolution": "229×231",
+   "rights": "미확인 (아카이브 표시용 · 권리자에게 있음)",
+   "editionNote": null,
+   "verify": "이미지 대조(v5.5 저해상도와 평균제곱오차)",
+   "display": {
+    "hd": "hd/kachofugetsu-plus.webp",
+    "list": "list/kachofugetsu-plus.webp",
+    "listSize": [
+     480,
+     480
+    ],
+    "listFrom": "fbeffd2ffeec712de8ec5829d0d64367fb8236cc681a057096caa1d4218c9b6a"
+   }
+  },
+  {
+   "key": "cyclehit-1991-1997",
+   "target": {
+    "type": "work",
+    "id": "cyclehit-1991-1997"
+   },
+   "title": "CYCLE HIT 1991-1997",
+   "original": "v604/CYCLE_HIT_1991-1997_Spitz_Complete_Single_Collection_2006.jpg",
+   "archive": "STEP 07.4 첨부 재킷 6장(2026-12-05)",
+   "ext": "jpg",
+   "format": "JPEG",
+   "size": [
+    600,
+    592
+   ],
+   "bytes": 114398,
+   "sha256": "834145c9326b85970bbd95d2a66faa4c3dc3ca3545d8afe32d7cedae3d7a9767",
+   "oldResolution": "229×226",
+   "rights": "미확인 (아카이브 표시용 · 권리자에게 있음)",
+   "editionNote": "2006년 초회판(오리지널) 재킷 — v6.0.4에서 첨부 JPEG 원본으로 교체(이전 v5.6 WEBP와 같은 이미지, 평균제곱오차 1.3 — 재압축을 한 번 덜 거친 원본). 2017 리마스터판은 별도 자산 cyclehit-1991-1997-2017",
+   "verify": "이미지 대조(이전 자산과 평균제곱오차)",
+   "replaced": [
+    {
+     "version": "v6.0.4",
+     "original": "v56/albums/CYCLE HIT 1991-1997 Spitz Complete Single Collection.webp",
+     "sha256": "69d1f9ed838ea75ccbac8ec8d115f9ae12ac6168b423fcf92d8bcec630cab3ad",
+     "size": [
+      600,
+      592
+     ],
+     "format": "WEBP",
+     "display": {
+      "hd": "hd/cyclehit-1991-1997.webp",
+      "list": "list/cyclehit-1991-1997.webp",
+      "listSize": [
+       480,
+       474
+      ]
+     }
+    }
+   ],
+   "uploadName": "CYCLE_HIT_1991-1997_Spitz_Complete_Single_Collection_____.jpg",
+   "edition": "2006 초회판",
+   "display": {
+    "hd": "hd/cyclehit-1991-1997.jpg",
+    "list": "list/cyclehit-1991-1997.webp",
+    "listSize": [
+     480,
+     474
+    ],
+    "listFrom": "834145c9326b85970bbd95d2a66faa4c3dc3ca3545d8afe32d7cedae3d7a9767"
+   }
+  },
+  {
+   "key": "cyclehit-1997-2005",
+   "target": {
+    "type": "work",
+    "id": "cyclehit-1997-2005"
+   },
+   "title": "CYCLE HIT 1997-2005",
+   "original": "v604/CYCLE_HIT_1997-2005_Spitz_Complete_Single_Collection_2006.jpg",
+   "archive": "STEP 07.4 첨부 재킷 6장(2026-12-05)",
+   "ext": "jpg",
+   "format": "JPEG",
+   "size": [
+    600,
+    591
+   ],
+   "bytes": 89865,
+   "sha256": "8f6358f8c306d43a786535151c155e003b9231dd6330124eda090b74b7ce6561",
+   "oldResolution": "229×226",
+   "rights": "미확인 (아카이브 표시용 · 권리자에게 있음)",
+   "editionNote": "2006년 초회판(오리지널) 재킷 — v6.0.4에서 첨부 JPEG 원본으로 교체(이전 v5.6 WEBP와 같은 이미지, 평균제곱오차 1.3 — 재압축을 한 번 덜 거친 원본). 2017 리마스터판은 별도 자산 cyclehit-1997-2005-2017",
+   "verify": "이미지 대조(이전 자산과 평균제곱오차)",
+   "replaced": [
+    {
+     "version": "v6.0.4",
+     "original": "v56/albums/CYCLE HIT 1997-2005 Spitz Complete Single Collection.webp",
+     "sha256": "959116368d18d9a1a9110b1d57e8dc552d69979b69ce2fef42072fdd40bf26b2",
+     "size": [
+      600,
+      591
+     ],
+     "format": "WEBP",
+     "display": {
+      "hd": "hd/cyclehit-1997-2005.webp",
+      "list": "list/cyclehit-1997-2005.webp",
+      "listSize": [
+       480,
+       473
+      ]
+     }
+    }
+   ],
+   "uploadName": "CYCLE_HIT_1997-2005_Spitz_Complete_Single_Collection_____.jpg",
+   "edition": "2006 초회판",
+   "display": {
+    "hd": "hd/cyclehit-1997-2005.jpg",
+    "list": "list/cyclehit-1997-2005.webp",
+    "listSize": [
+     480,
+     473
+    ],
+    "listFrom": "8f6358f8c306d43a786535151c155e003b9231dd6330124eda090b74b7ce6561"
+   }
+  },
+  {
+   "key": "cyclehit-2006-2017",
+   "target": {
+    "type": "work",
+    "id": "cyclehit-2006-2017"
+   },
+   "title": "CYCLE HIT 2006-2017",
+   "original": "v56/albums/CYCLE HIT 2006-2017 Spitz Complete Single Collection.webp",
+   "archive": "SPITZ_COVER_ASSETS_v5.6.zip",
+   "ext": "webp",
+   "format": "WEBP",
+   "size": [
+    800,
+    790
+   ],
+   "bytes": 181050,
+   "sha256": "7b0a2361a0fcfd9c90b48d96c5235aba4aae46f0856f68517603c88598366eb8",
+   "oldResolution": "229×227",
+   "rights": "미확인 (아카이브 표시용 · 권리자에게 있음)",
+   "editionNote": null,
+   "verify": "이미지 대조(v5.5 저해상도와 평균제곱오차)",
+   "display": {
+    "hd": "hd/cyclehit-2006-2017.webp",
+    "list": "list/cyclehit-2006-2017.webp",
+    "listSize": [
+     480,
+     474
+    ],
+    "listFrom": "7b0a2361a0fcfd9c90b48d96c5235aba4aae46f0856f68517603c88598366eb8"
+   }
+  },
+  {
+   "key": "cyclehit-playlist-2025-1991",
+   "target": {
+    "type": "work",
+    "id": "cyclehit-playlist-2025-1991"
+   },
+   "title": "CYCLE HIT PLAYLIST 2025→1991",
+   "original": "v56/albums/CYCLE HIT PLAYLIST 2025→1991 Spitz Debut 35th Limited-time Edition.jpg",
+   "archive": "SPITZ_COVER_ASSETS_v5.6.zip",
+   "ext": "jpg",
+   "format": "JPEG",
+   "size": [
+    1440,
+    1440
+   ],
+   "bytes": 341237,
+   "sha256": "376f96f7699715c272034c0527dbbfe1717d4eeb6865580fa110d4b3d44b506f",
+   "oldResolution": "229×229",
+   "rights": "미확인 (아카이브 표시용 · 권리자에게 있음)",
+   "editionNote": "원본 JPEG 1440×1440",
+   "verify": "이미지 대조(v5.5 저해상도와 평균제곱오차)",
+   "display": {
+    "hd": "hd/cyclehit-playlist-2025-1991.jpg",
+    "list": "list/cyclehit-playlist-2025-1991.webp",
+    "listSize": [
+     480,
+     480
+    ],
+    "listFrom": "376f96f7699715c272034c0527dbbfe1717d4eeb6865580fa110d4b3d44b506f"
+   }
+  },
+  {
+   "key": "aurora",
+   "target": {
+    "type": "work",
+    "id": "aurora"
+   },
+   "title": "オーロラになれなかった人のために",
+   "original": "v56/albums/オーロラになれなかった人のために.webp",
+   "archive": "SPITZ_COVER_ASSETS_v5.6.zip",
+   "ext": "webp",
+   "format": "WEBP",
+   "size": [
+    600,
+    595
+   ],
+   "bytes": 25648,
+   "sha256": "5e7addc576c75220a6fd7a4c9e1b2673038fe0d6e568fe5fdcec343dbc0b73c6",
+   "oldResolution": "231×227",
+   "rights": "미확인 (아카이브 표시용 · 권리자에게 있음)",
+   "editionNote": null,
+   "verify": "이미지 대조(v5.5 저해상도와 평균제곱오차)",
+   "display": {
+    "hd": "hd/aurora.webp",
+    "list": "list/aurora.webp",
+    "listSize": [
+     480,
+     476
+    ],
+    "listFrom": "5e7addc576c75220a6fd7a4c9e1b2673038fe0d6e568fe5fdcec343dbc0b73c6"
+   }
+  },
+  {
+   "key": "99ep",
+   "target": {
+    "type": "work",
+    "id": "99ep"
+   },
+   "title": "99ep",
+   "original": "v56/albums/99ep.webp",
+   "archive": "SPITZ_COVER_ASSETS_v5.6.zip",
+   "ext": "webp",
+   "format": "WEBP",
+   "size": [
+    600,
+    538
+   ],
+   "bytes": 36368,
+   "sha256": "7663a920f58f405cc1edb521367844515416c357d6ff1b1ddfe99062e2fc6f27",
+   "oldResolution": "229×206",
+   "rights": "미확인 (아카이브 표시용 · 권리자에게 있음)",
+   "editionNote": null,
+   "verify": "이미지 대조(v5.5 저해상도와 평균제곱오차)",
+   "display": {
+    "hd": "hd/99ep.webp",
+    "list": "list/99ep.webp",
+    "listSize": [
+     480,
+     430
+    ],
+    "listFrom": "7663a920f58f405cc1edb521367844515416c357d6ff1b1ddfe99062e2fc6f27"
+   }
+  },
+  {
+   "key": "single-01",
+   "target": {
+    "type": "single",
+    "id": "single-01"
+   },
+   "title": "ヒバリのこころ",
+   "original": "v56/singles/01. ヒバリのこころ.webp",
+   "archive": "SPITZ_COVER_ASSETS_v5.6.zip",
+   "ext": "webp",
+   "format": "WEBP",
+   "size": [
+    600,
+    600
+   ],
+   "bytes": 13290,
+   "sha256": "802bbf67a0b314955c537fd45bfd83bc24d78a7e3a3220de133a5f356589481c",
+   "oldResolution": null,
+   "rights": "미확인 (아카이브 표시용 · 권리자에게 있음)",
+   "editionNote": "Single Archives 재킷과 오리지널 재킷이 함께 담긴 복합 이미지 — 원본 그대로 표시(크롭 없음)",
+   "verify": "파일명 관리번호 = 공식 싱글 번호(공식 목록 대조)",
+   "display": {
+    "hd": "hd/single-01.webp",
+    "list": "list/single-01.webp",
+    "listSize": [
+     480,
+     480
+    ],
+    "listFrom": "802bbf67a0b314955c537fd45bfd83bc24d78a7e3a3220de133a5f356589481c"
+   }
+  },
+  {
+   "key": "single-02",
+   "target": {
+    "type": "single",
+    "id": "single-02"
+   },
+   "title": "夏の魔物",
+   "original": "v56/singles/02. 夏の魔物.webp",
+   "archive": "SPITZ_COVER_ASSETS_v5.6.zip",
+   "ext": "webp",
+   "format": "WEBP",
+   "size": [
+    600,
+    600
+   ],
+   "bytes": 16914,
+   "sha256": "78585168ed0cbd60582ffe751470f68c9a23413094b12fa2b879873856978de7",
+   "oldResolution": null,
+   "rights": "미확인 (아카이브 표시용 · 권리자에게 있음)",
+   "editionNote": "Single Archives 재킷과 오리지널 재킷이 함께 담긴 복합 이미지 — 원본 그대로 표시(크롭 없음)",
+   "verify": "파일명 관리번호 = 공식 싱글 번호(공식 목록 대조)",
+   "display": {
+    "hd": "hd/single-02.webp",
+    "list": "list/single-02.webp",
+    "listSize": [
+     480,
+     480
+    ],
+    "listFrom": "78585168ed0cbd60582ffe751470f68c9a23413094b12fa2b879873856978de7"
+   }
+  },
+  {
+   "key": "single-03",
+   "target": {
+    "type": "single",
+    "id": "single-03"
+   },
+   "title": "魔女旅に出る",
+   "original": "v56/singles/03. 魔女旅に出る.webp",
+   "archive": "SPITZ_COVER_ASSETS_v5.6.zip",
+   "ext": "webp",
+   "format": "WEBP",
+   "size": [
+    600,
+    600
+   ],
+   "bytes": 23398,
+   "sha256": "a7735a5fc6cbdb2600c5c954fc4ece0d4bb114a12d7a101c20c9e83ff36d154d",
+   "oldResolution": null,
+   "rights": "미확인 (아카이브 표시용 · 권리자에게 있음)",
+   "editionNote": "Single Archives 재킷과 오리지널 재킷이 함께 담긴 복합 이미지 — 원본 그대로 표시(크롭 없음)",
+   "verify": "파일명 관리번호 = 공식 싱글 번호(공식 목록 대조)",
+   "display": {
+    "hd": "hd/single-03.webp",
+    "list": "list/single-03.webp",
+    "listSize": [
+     480,
+     480
+    ],
+    "listFrom": "a7735a5fc6cbdb2600c5c954fc4ece0d4bb114a12d7a101c20c9e83ff36d154d"
+   }
+  },
+  {
+   "key": "single-04",
+   "target": {
+    "type": "single",
+    "id": "single-04"
+   },
+   "title": "惑星のかけら",
+   "original": "v56/singles/04. 惑星のかけら.webp",
+   "archive": "SPITZ_COVER_ASSETS_v5.6.zip",
+   "ext": "webp",
+   "format": "WEBP",
+   "size": [
+    600,
+    600
+   ],
+   "bytes": 21906,
+   "sha256": "591cc31cb409e17043bfbd1cf704a2fd9df448772cc0ea46f0bf71841e7c957e",
+   "oldResolution": null,
+   "rights": "미확인 (아카이브 표시용 · 권리자에게 있음)",
+   "editionNote": "Single Archives 재킷과 오리지널 재킷이 함께 담긴 복합 이미지 — 원본 그대로 표시(크롭 없음)",
+   "verify": "파일명 관리번호 = 공식 싱글 번호(공식 목록 대조)",
+   "display": {
+    "hd": "hd/single-04.webp",
+    "list": "list/single-04.webp",
+    "listSize": [
+     480,
+     480
+    ],
+    "listFrom": "591cc31cb409e17043bfbd1cf704a2fd9df448772cc0ea46f0bf71841e7c957e"
+   }
+  },
+  {
+   "key": "single-05",
+   "target": {
+    "type": "single",
+    "id": "single-05"
+   },
+   "title": "日なたの窓に憧れて",
+   "original": "v56/singles/05. 日なたの窓に憧れて.webp",
+   "archive": "SPITZ_COVER_ASSETS_v5.6.zip",
+   "ext": "webp",
+   "format": "WEBP",
+   "size": [
+    600,
+    600
+   ],
+   "bytes": 19630,
+   "sha256": "cbb5e2f40cb4b21ea59612a91c8e81921f411859c1755f5794a9c51773877396",
+   "oldResolution": null,
+   "rights": "미확인 (아카이브 표시용 · 권리자에게 있음)",
+   "editionNote": "Single Archives 재킷과 오리지널 재킷이 함께 담긴 복합 이미지 — 원본 그대로 표시(크롭 없음)",
+   "verify": "파일명 관리번호 = 공식 싱글 번호(공식 목록 대조)",
+   "display": {
+    "hd": "hd/single-05.webp",
+    "list": "list/single-05.webp",
+    "listSize": [
+     480,
+     480
+    ],
+    "listFrom": "cbb5e2f40cb4b21ea59612a91c8e81921f411859c1755f5794a9c51773877396"
+   }
+  },
+  {
+   "key": "single-06",
+   "target": {
+    "type": "single",
+    "id": "single-06"
+   },
+   "title": "裸のままで",
+   "original": "v56/singles/06. 裸のままで.webp",
+   "archive": "SPITZ_COVER_ASSETS_v5.6.zip",
+   "ext": "webp",
+   "format": "WEBP",
+   "size": [
+    600,
+    600
+   ],
+   "bytes": 33336,
+   "sha256": "f0c5844dbb1f4b87e76732d4a396760820a289df9614fa154ceee58ae72a01c5",
+   "oldResolution": null,
+   "rights": "미확인 (아카이브 표시용 · 권리자에게 있음)",
+   "editionNote": "Single Archives 재킷과 오리지널 재킷이 함께 담긴 복합 이미지 — 원본 그대로 표시(크롭 없음)",
+   "verify": "파일명 관리번호 = 공식 싱글 번호(공식 목록 대조)",
+   "display": {
+    "hd": "hd/single-06.webp",
+    "list": "list/single-06.webp",
+    "listSize": [
+     480,
+     480
+    ],
+    "listFrom": "f0c5844dbb1f4b87e76732d4a396760820a289df9614fa154ceee58ae72a01c5"
+   }
+  },
+  {
+   "key": "single-07",
+   "target": {
+    "type": "single",
+    "id": "single-07"
+   },
+   "title": "君が思い出になる前に",
+   "original": "v56/singles/07. 君が思い出になる前に.webp",
+   "archive": "SPITZ_COVER_ASSETS_v5.6.zip",
+   "ext": "webp",
+   "format": "WEBP",
+   "size": [
+    600,
+    600
+   ],
+   "bytes": 18468,
+   "sha256": "3ff22bebfa830b81cba5e460c2bcfee91640174590c772fa290b46626a5a3444",
+   "oldResolution": null,
+   "rights": "미확인 (아카이브 표시용 · 권리자에게 있음)",
+   "editionNote": "Single Archives 재킷과 오리지널 재킷이 함께 담긴 복합 이미지 — 원본 그대로 표시(크롭 없음)",
+   "verify": "파일명 관리번호 = 공식 싱글 번호(공식 목록 대조)",
+   "display": {
+    "hd": "hd/single-07.webp",
+    "list": "list/single-07.webp",
+    "listSize": [
+     480,
+     480
+    ],
+    "listFrom": "3ff22bebfa830b81cba5e460c2bcfee91640174590c772fa290b46626a5a3444"
+   }
+  },
+  {
+   "key": "single-08",
+   "target": {
+    "type": "single",
+    "id": "single-08"
+   },
+   "title": "空も飛べるはず",
+   "original": "v56/singles/08. 空も飛べるはず.webp",
+   "archive": "SPITZ_COVER_ASSETS_v5.6.zip",
+   "ext": "webp",
+   "format": "WEBP",
+   "size": [
+    600,
+    600
+   ],
+   "bytes": 22628,
+   "sha256": "08b3b3861389426ac3f696d862de066d4e9070df759921934b45f2329cbb51f3",
+   "oldResolution": null,
+   "rights": "미확인 (아카이브 표시용 · 권리자에게 있음)",
+   "editionNote": "Single Archives 재킷과 오리지널 재킷이 함께 담긴 복합 이미지 — 원본 그대로 표시(크롭 없음)",
+   "verify": "파일명 관리번호 = 공식 싱글 번호(공식 목록 대조)",
+   "display": {
+    "hd": "hd/single-08.webp",
+    "list": "list/single-08.webp",
+    "listSize": [
+     480,
+     480
+    ],
+    "listFrom": "08b3b3861389426ac3f696d862de066d4e9070df759921934b45f2329cbb51f3"
+   }
+  },
+  {
+   "key": "single-09",
+   "target": {
+    "type": "single",
+    "id": "single-09"
+   },
+   "title": "青い車",
+   "original": "v56/singles/09. 青い車.webp",
+   "archive": "SPITZ_COVER_ASSETS_v5.6.zip",
+   "ext": "webp",
+   "format": "WEBP",
+   "size": [
+    600,
+    600
+   ],
+   "bytes": 16368,
+   "sha256": "29588f201094cc244ea3989b1607981288619c3e70a2737b766aba249c71269d",
+   "oldResolution": null,
+   "rights": "미확인 (아카이브 표시용 · 권리자에게 있음)",
+   "editionNote": "Single Archives 재킷과 오리지널 재킷이 함께 담긴 복합 이미지 — 원본 그대로 표시(크롭 없음)",
+   "verify": "파일명 관리번호 = 공식 싱글 번호(공식 목록 대조)",
+   "display": {
+    "hd": "hd/single-09.webp",
+    "list": "list/single-09.webp",
+    "listSize": [
+     480,
+     480
+    ],
+    "listFrom": "29588f201094cc244ea3989b1607981288619c3e70a2737b766aba249c71269d"
+   }
+  },
+  {
+   "key": "single-10",
+   "target": {
+    "type": "single",
+    "id": "single-10"
+   },
+   "title": "スパイダー",
+   "original": "v56/singles/10. スパイダー.webp",
+   "archive": "SPITZ_COVER_ASSETS_v5.6.zip",
+   "ext": "webp",
+   "format": "WEBP",
+   "size": [
+    600,
+    600
+   ],
+   "bytes": 15934,
+   "sha256": "ce820a1b88283f2ef9d6964831fda88c0f4ece9dd2c1565b73047191530c4dfd",
+   "oldResolution": null,
+   "rights": "미확인 (아카이브 표시용 · 권리자에게 있음)",
+   "editionNote": "Single Archives 재킷과 오리지널 재킷이 함께 담긴 복합 이미지 — 원본 그대로 표시(크롭 없음)",
+   "verify": "파일명 관리번호 = 공식 싱글 번호(공식 목록 대조)",
+   "display": {
+    "hd": "hd/single-10.webp",
+    "list": "list/single-10.webp",
+    "listSize": [
+     480,
+     480
+    ],
+    "listFrom": "ce820a1b88283f2ef9d6964831fda88c0f4ece9dd2c1565b73047191530c4dfd"
+   }
+  },
+  {
+   "key": "single-11",
+   "target": {
+    "type": "single",
+    "id": "single-11"
+   },
+   "title": "ロビンソン",
+   "original": "v56/singles/11. ロビンソン.webp",
+   "archive": "SPITZ_COVER_ASSETS_v5.6.zip",
+   "ext": "webp",
+   "format": "WEBP",
+   "size": [
+    600,
+    600
+   ],
+   "bytes": 20144,
+   "sha256": "781573b9b901389b908b990aceedeefccd60f9fc048141d40dbee97aa581ef24",
+   "oldResolution": null,
+   "rights": "미확인 (아카이브 표시용 · 권리자에게 있음)",
+   "editionNote": "Single Archives 재킷과 오리지널 재킷이 함께 담긴 복합 이미지 — 원본 그대로 표시(크롭 없음)",
+   "verify": "파일명 관리번호 = 공식 싱글 번호(공식 목록 대조)",
+   "display": {
+    "hd": "hd/single-11.webp",
+    "list": "list/single-11.webp",
+    "listSize": [
+     480,
+     480
+    ],
+    "listFrom": "781573b9b901389b908b990aceedeefccd60f9fc048141d40dbee97aa581ef24"
+   }
+  },
+  {
+   "key": "single-12",
+   "target": {
+    "type": "single",
+    "id": "single-12"
+   },
+   "title": "涙がキラリ☆",
+   "original": "v56/singles/12. 涙がキラリ☆.webp",
+   "archive": "SPITZ_COVER_ASSETS_v5.6.zip",
+   "ext": "webp",
+   "format": "WEBP",
+   "size": [
+    600,
+    600
+   ],
+   "bytes": 25238,
+   "sha256": "2b2e12f98059abfebe85db6efb4e1ac2dcc7d0088f3b7b4d04e41fbce2d8ee22",
+   "oldResolution": null,
+   "rights": "미확인 (아카이브 표시용 · 권리자에게 있음)",
+   "editionNote": "Single Archives 재킷과 오리지널 재킷이 함께 담긴 복합 이미지 — 원본 그대로 표시(크롭 없음)",
+   "verify": "파일명 관리번호 = 공식 싱글 번호(공식 목록 대조)",
+   "display": {
+    "hd": "hd/single-12.webp",
+    "list": "list/single-12.webp",
+    "listSize": [
+     480,
+     480
+    ],
+    "listFrom": "2b2e12f98059abfebe85db6efb4e1ac2dcc7d0088f3b7b4d04e41fbce2d8ee22"
+   }
+  },
+  {
+   "key": "single-13",
+   "target": {
+    "type": "single",
+    "id": "single-13"
+   },
+   "title": "チェリー",
+   "original": "v56/singles/13. チェリー.webp",
+   "archive": "SPITZ_COVER_ASSETS_v5.6.zip",
+   "ext": "webp",
+   "format": "WEBP",
+   "size": [
+    600,
+    600
+   ],
+   "bytes": 29884,
+   "sha256": "7ed27ab94c03c7c3f6e5ac7a23f45208c609b99873af06ea235926464acb99d1",
+   "oldResolution": null,
+   "rights": "미확인 (아카이브 표시용 · 권리자에게 있음)",
+   "editionNote": "Single Archives 재킷과 오리지널 재킷이 함께 담긴 복합 이미지 — 원본 그대로 표시(크롭 없음)",
+   "verify": "파일명 관리번호 = 공식 싱글 번호(공식 목록 대조)",
+   "display": {
+    "hd": "hd/single-13.webp",
+    "list": "list/single-13.webp",
+    "listSize": [
+     480,
+     480
+    ],
+    "listFrom": "7ed27ab94c03c7c3f6e5ac7a23f45208c609b99873af06ea235926464acb99d1"
+   }
+  },
+  {
+   "key": "single-14",
+   "target": {
+    "type": "single",
+    "id": "single-14"
+   },
+   "title": "渚",
+   "original": "v56/singles/14. 渚.webp",
+   "archive": "SPITZ_COVER_ASSETS_v5.6.zip",
+   "ext": "webp",
+   "format": "WEBP",
+   "size": [
+    600,
+    600
+   ],
+   "bytes": 15488,
+   "sha256": "1e43ea1cc86ad52a2c3b7dd827436577aee7cdd192e10a070366d6c692109750",
+   "oldResolution": null,
+   "rights": "미확인 (아카이브 표시용 · 권리자에게 있음)",
+   "editionNote": "Single Archives 재킷과 오리지널 재킷이 함께 담긴 복합 이미지 — 원본 그대로 표시(크롭 없음)",
+   "verify": "파일명 관리번호 = 공식 싱글 번호(공식 목록 대조)",
+   "display": {
+    "hd": "hd/single-14.webp",
+    "list": "list/single-14.webp",
+    "listSize": [
+     480,
+     480
+    ],
+    "listFrom": "1e43ea1cc86ad52a2c3b7dd827436577aee7cdd192e10a070366d6c692109750"
+   }
+  },
+  {
+   "key": "single-15",
+   "target": {
+    "type": "single",
+    "id": "single-15"
+   },
+   "title": "スカーレット",
+   "original": "v56/singles/15. スカーレット.webp",
+   "archive": "SPITZ_COVER_ASSETS_v5.6.zip",
+   "ext": "webp",
+   "format": "WEBP",
+   "size": [
+    600,
+    600
+   ],
+   "bytes": 15456,
+   "sha256": "91302116df6a79335e52f4d35c8b6f24b3fa21909761d78866d6a26793f00094",
+   "oldResolution": null,
+   "rights": "미확인 (아카이브 표시용 · 권리자에게 있음)",
+   "editionNote": "Single Archives 재킷과 오리지널 재킷이 함께 담긴 복합 이미지 — 원본 그대로 표시(크롭 없음)",
+   "verify": "파일명 관리번호 = 공식 싱글 번호(공식 목록 대조)",
+   "display": {
+    "hd": "hd/single-15.webp",
+    "list": "list/single-15.webp",
+    "listSize": [
+     480,
+     480
+    ],
+    "listFrom": "91302116df6a79335e52f4d35c8b6f24b3fa21909761d78866d6a26793f00094"
+   }
+  },
+  {
+   "key": "single-16",
+   "target": {
+    "type": "single",
+    "id": "single-16"
+   },
+   "title": "夢じゃない",
+   "original": "v56/singles/16. 夢じゃない.webp",
+   "archive": "SPITZ_COVER_ASSETS_v5.6.zip",
+   "ext": "webp",
+   "format": "WEBP",
+   "size": [
+    600,
+    600
+   ],
+   "bytes": 10638,
+   "sha256": "ba40d3e07d965ffd791ca4b8ab529ec5d7a834c7650d321413cdad84e02b7ac3",
+   "oldResolution": null,
+   "rights": "미확인 (아카이브 표시용 · 권리자에게 있음)",
+   "editionNote": "Single Archives 재킷과 오리지널 재킷이 함께 담긴 복합 이미지 — 원본 그대로 표시(크롭 없음)",
+   "verify": "파일명 관리번호 = 공식 싱글 번호(공식 목록 대조)",
+   "display": {
+    "hd": "hd/single-16.webp",
+    "list": "list/single-16.webp",
+    "listSize": [
+     480,
+     480
+    ],
+    "listFrom": "ba40d3e07d965ffd791ca4b8ab529ec5d7a834c7650d321413cdad84e02b7ac3"
+   }
+  },
+  {
+   "key": "single-17",
+   "target": {
+    "type": "single",
+    "id": "single-17"
+   },
+   "title": "運命の人",
+   "original": "v56/singles/17. 運命の人.webp",
+   "archive": "SPITZ_COVER_ASSETS_v5.6.zip",
+   "ext": "webp",
+   "format": "WEBP",
+   "size": [
+    600,
+    600
+   ],
+   "bytes": 23512,
+   "sha256": "c8deeae9d6ee528b9b40791c61cc64dd106d4cb8c1a99688a915dcd8c1d48ca8",
+   "oldResolution": null,
+   "rights": "미확인 (아카이브 표시용 · 권리자에게 있음)",
+   "editionNote": "Single Archives 재킷과 오리지널 재킷이 함께 담긴 복합 이미지 — 원본 그대로 표시(크롭 없음)",
+   "verify": "파일명 관리번호 = 공식 싱글 번호(공식 목록 대조)",
+   "display": {
+    "hd": "hd/single-17.webp",
+    "list": "list/single-17.webp",
+    "listSize": [
+     480,
+     480
+    ],
+    "listFrom": "c8deeae9d6ee528b9b40791c61cc64dd106d4cb8c1a99688a915dcd8c1d48ca8"
+   }
+  },
+  {
+   "key": "single-18",
+   "target": {
+    "type": "single",
+    "id": "single-18"
+   },
+   "title": "冷たい頬",
+   "original": "v56/singles/18. 冷たい頬.webp",
+   "archive": "SPITZ_COVER_ASSETS_v5.6.zip",
+   "ext": "webp",
+   "format": "WEBP",
+   "size": [
+    600,
+    600
+   ],
+   "bytes": 16810,
+   "sha256": "fc95e9f775f7aee23c0363c906252214f3fcfc242172d08103fea46975d229ce",
+   "oldResolution": null,
+   "rights": "미확인 (아카이브 표시용 · 권리자에게 있음)",
+   "editionNote": "파일명은 冷たい頬이나 재킷에 謝々！ 표기도 있음 — 공식 제목 「冷たい頬／謝々！」(양A면)",
+   "verify": "파일명 관리번호 = 공식 싱글 번호(공식 목록 대조)",
+   "display": {
+    "hd": "hd/single-18.webp",
+    "list": "list/single-18.webp",
+    "listSize": [
+     480,
+     480
+    ],
+    "listFrom": "fc95e9f775f7aee23c0363c906252214f3fcfc242172d08103fea46975d229ce"
+   }
+  },
+  {
+   "key": "single-19",
+   "target": {
+    "type": "single",
+    "id": "single-19"
+   },
+   "title": "楓 - スピカ",
+   "original": "v56/singles/19. 楓 - スピカ.webp",
+   "archive": "SPITZ_COVER_ASSETS_v5.6.zip",
+   "ext": "webp",
+   "format": "WEBP",
+   "size": [
+    786,
+    786
+   ],
+   "bytes": 21962,
+   "sha256": "8f6e5b25394855aeb6c560b563ea9f74dc56a3b6858d58e68d5bf1000ba6cbb9",
+   "oldResolution": null,
+   "rights": "미확인 (아카이브 표시용 · 권리자에게 있음)",
+   "editionNote": "두 표제곡(楓·スピカ)의 오리지널 재킷과 Single Archives 재킷이 함께 담긴 복합 이미지",
+   "verify": "파일명 관리번호 = 공식 싱글 번호(공식 목록 대조)",
+   "display": {
+    "hd": "hd/single-19.webp",
+    "list": "list/single-19.webp",
+    "listSize": [
+     480,
+     480
+    ],
+    "listFrom": "8f6e5b25394855aeb6c560b563ea9f74dc56a3b6858d58e68d5bf1000ba6cbb9"
+   }
+  },
+  {
+   "key": "single-20",
+   "target": {
+    "type": "single",
+    "id": "single-20"
+   },
+   "title": "流れ星",
+   "original": "v56/singles/20. 流れ星.webp",
+   "archive": "SPITZ_COVER_ASSETS_v5.6.zip",
+   "ext": "webp",
+   "format": "WEBP",
+   "size": [
+    600,
+    600
+   ],
+   "bytes": 16096,
+   "sha256": "08e9f5553c76d96fa70a31b7d4971a61e515f8cad1997df33e1d0c8553dd670e",
+   "oldResolution": null,
+   "rights": "미확인 (아카이브 표시용 · 권리자에게 있음)",
+   "editionNote": "Single Archives 재킷과 오리지널 재킷이 함께 담긴 복합 이미지 — 원본 그대로 표시(크롭 없음)",
+   "verify": "파일명 관리번호 = 공식 싱글 번호(공식 목록 대조)",
+   "display": {
+    "hd": "hd/single-20.webp",
+    "list": "list/single-20.webp",
+    "listSize": [
+     480,
+     480
+    ],
+    "listFrom": "08e9f5553c76d96fa70a31b7d4971a61e515f8cad1997df33e1d0c8553dd670e"
+   }
+  },
+  {
+   "key": "single-21",
+   "target": {
+    "type": "single",
+    "id": "single-21"
+   },
+   "title": "ホタル",
+   "original": "v56/singles/21. ホタル.webp",
+   "archive": "SPITZ_COVER_ASSETS_v5.6.zip",
+   "ext": "webp",
+   "format": "WEBP",
+   "size": [
+    685,
+    685
+   ],
+   "bytes": 28316,
+   "sha256": "92f3b506d7e8125f2ba332c7eb1847c0801fb8c6421c3e9d6eaac62d9f2bbc4e",
+   "oldResolution": null,
+   "rights": "미확인 (아카이브 표시용 · 권리자에게 있음)",
+   "editionNote": null,
+   "verify": "파일명 관리번호 = 공식 싱글 번호(공식 목록 대조)",
+   "display": {
+    "hd": "hd/single-21.webp",
+    "list": "list/single-21.webp",
+    "listSize": [
+     480,
+     480
+    ],
+    "listFrom": "92f3b506d7e8125f2ba332c7eb1847c0801fb8c6421c3e9d6eaac62d9f2bbc4e"
+   }
+  },
+  {
+   "key": "single-22",
+   "target": {
+    "type": "single",
+    "id": "single-22"
+   },
+   "title": "メモリーズ - 放浪カモメはどこまでも",
+   "original": "v56/singles/22. メモリーズ - 放浪カモメはどこまでも.webp",
+   "archive": "SPITZ_COVER_ASSETS_v5.6.zip",
+   "ext": "webp",
+   "format": "WEBP",
+   "size": [
+    600,
+    521
+   ],
+   "bytes": 64662,
+   "sha256": "24b50d7b675f2ae1dadc3034b3feb3ad55e9f6a50bc742d51233559419efafec",
+   "oldResolution": null,
+   "rights": "미확인 (아카이브 표시용 · 권리자에게 있음)",
+   "editionNote": null,
+   "verify": "파일명 관리번호 = 공식 싱글 번호(공식 목록 대조)",
+   "display": {
+    "hd": "hd/single-22.webp",
+    "list": "list/single-22.webp",
+    "listSize": [
+     480,
+     417
+    ],
+    "listFrom": "24b50d7b675f2ae1dadc3034b3feb3ad55e9f6a50bc742d51233559419efafec"
+   }
+  },
+  {
+   "key": "single-23",
+   "target": {
+    "type": "single",
+    "id": "single-23"
+   },
+   "title": "遥か",
+   "original": "v56/singles/23. 遥か.webp",
+   "archive": "SPITZ_COVER_ASSETS_v5.6.zip",
+   "ext": "webp",
+   "format": "WEBP",
+   "size": [
+    680,
+    680
+   ],
+   "bytes": 58248,
+   "sha256": "fabc82b3a9241c2c2d51238af92a9b24130b10d3c3b91b100c69a65804554d0a",
+   "oldResolution": null,
+   "rights": "미확인 (아카이브 표시용 · 권리자에게 있음)",
+   "editionNote": null,
+   "verify": "파일명 관리번호 = 공식 싱글 번호(공식 목록 대조)",
+   "display": {
+    "hd": "hd/single-23.webp",
+    "list": "list/single-23.webp",
+    "listSize": [
+     480,
+     480
+    ],
+    "listFrom": "fabc82b3a9241c2c2d51238af92a9b24130b10d3c3b91b100c69a65804554d0a"
+   }
+  },
+  {
+   "key": "single-24",
+   "target": {
+    "type": "single",
+    "id": "single-24"
+   },
+   "title": "夢追い虫",
+   "original": "v56/singles/24. 夢追い虫.webp",
+   "archive": "SPITZ_COVER_ASSETS_v5.6.zip",
+   "ext": "webp",
+   "format": "WEBP",
+   "size": [
+    600,
+    526
+   ],
+   "bytes": 50668,
+   "sha256": "6fd475f73bb8e48692019ccdd0de5b4f0ff4106a8c7517ee4993c12abdd26e9c",
+   "oldResolution": null,
+   "rights": "미확인 (아카이브 표시용 · 권리자에게 있음)",
+   "editionNote": null,
+   "verify": "파일명 관리번호 = 공식 싱글 번호(공식 목록 대조)",
+   "display": {
+    "hd": "hd/single-24.webp",
+    "list": "list/single-24.webp",
+    "listSize": [
+     480,
+     421
+    ],
+    "listFrom": "6fd475f73bb8e48692019ccdd0de5b4f0ff4106a8c7517ee4993c12abdd26e9c"
+   }
+  },
+  {
+   "key": "single-25",
+   "target": {
+    "type": "single",
+    "id": "single-25"
+   },
+   "title": "さわって・変わって",
+   "original": "v56/singles/25. さわって・変わって.webp",
+   "archive": "SPITZ_COVER_ASSETS_v5.6.zip",
+   "ext": "webp",
+   "format": "WEBP",
+   "size": [
+    600,
+    599
+   ],
+   "bytes": 45196,
+   "sha256": "8e06f1533266e57efc9de59f959e1ea275157ee9e61f464dc5e54df19e1187fe",
+   "oldResolution": null,
+   "rights": "미확인 (아카이브 표시용 · 권리자에게 있음)",
+   "editionNote": null,
+   "verify": "파일명 관리번호 = 공식 싱글 번호(공식 목록 대조)",
+   "display": {
+    "hd": "hd/single-25.webp",
+    "list": "list/single-25.webp",
+    "listSize": [
+     480,
+     479
+    ],
+    "listFrom": "8e06f1533266e57efc9de59f959e1ea275157ee9e61f464dc5e54df19e1187fe"
+   }
+  },
+  {
+   "key": "single-26",
+   "target": {
+    "type": "single",
+    "id": "single-26"
+   },
+   "title": "ハネモノ",
+   "original": "v56/singles/26. ハネモノ.webp",
+   "archive": "SPITZ_COVER_ASSETS_v5.6.zip",
+   "ext": "webp",
+   "format": "WEBP",
+   "size": [
+    600,
+    525
+   ],
+   "bytes": 35598,
+   "sha256": "259d30b11c73716e8ac60c38fa696be08ea92a623ec9824691e0655ca7c66027",
+   "oldResolution": null,
+   "rights": "미확인 (아카이브 표시용 · 권리자에게 있음)",
+   "editionNote": null,
+   "verify": "파일명 관리번호 = 공식 싱글 번호(공식 목록 대조)",
+   "display": {
+    "hd": "hd/single-26.webp",
+    "list": "list/single-26.webp",
+    "listSize": [
+     480,
+     420
+    ],
+    "listFrom": "259d30b11c73716e8ac60c38fa696be08ea92a623ec9824691e0655ca7c66027"
+   }
+  },
+  {
+   "key": "single-27",
+   "target": {
+    "type": "single",
+    "id": "single-27"
+   },
+   "title": "水色の街",
+   "original": "v56/singles/27. 水色の街.webp",
+   "archive": "SPITZ_COVER_ASSETS_v5.6.zip",
+   "ext": "webp",
+   "format": "WEBP",
+   "size": [
+    600,
+    527
+   ],
+   "bytes": 25336,
+   "sha256": "cb835ac4a0a7b8a1ac62262ffc85b6f10ef0ae9415c246c8c491cf825c06152a",
+   "oldResolution": null,
+   "rights": "미확인 (아카이브 표시용 · 권리자에게 있음)",
+   "editionNote": null,
+   "verify": "파일명 관리번호 = 공식 싱글 번호(공식 목록 대조)",
+   "display": {
+    "hd": "hd/single-27.webp",
+    "list": "list/single-27.webp",
+    "listSize": [
+     480,
+     422
+    ],
+    "listFrom": "cb835ac4a0a7b8a1ac62262ffc85b6f10ef0ae9415c246c8c491cf825c06152a"
+   }
+  },
+  {
+   "key": "single-28",
+   "target": {
+    "type": "single",
+    "id": "single-28"
+   },
+   "title": "スターゲイザー",
+   "original": "v56/singles/28. スターゲイザー.webp",
+   "archive": "SPITZ_COVER_ASSETS_v5.6.zip",
+   "ext": "webp",
+   "format": "WEBP",
+   "size": [
+    600,
+    529
+   ],
+   "bytes": 13430,
+   "sha256": "57a3fc5b41d34aac902db9fc152c2920ea5d766744c9d1ac1b25044b85a16b0d",
+   "oldResolution": null,
+   "rights": "미확인 (아카이브 표시용 · 권리자에게 있음)",
+   "editionNote": null,
+   "verify": "파일명 관리번호 = 공식 싱글 번호(공식 목록 대조)",
+   "display": {
+    "hd": "hd/single-28.webp",
+    "list": "list/single-28.webp",
+    "listSize": [
+     480,
+     423
+    ],
+    "listFrom": "57a3fc5b41d34aac902db9fc152c2920ea5d766744c9d1ac1b25044b85a16b0d"
+   }
+  },
+  {
+   "key": "single-29",
+   "target": {
+    "type": "single",
+    "id": "single-29"
+   },
+   "title": "正夢",
+   "original": "v56/singles/29. 正夢.webp",
+   "archive": "SPITZ_COVER_ASSETS_v5.6.zip",
+   "ext": "webp",
+   "format": "WEBP",
+   "size": [
+    600,
+    537
+   ],
+   "bytes": 62626,
+   "sha256": "f04880af23c8f3498e27f49bbecf018da88bdcc37288428c2c050b47dd2e719f",
+   "oldResolution": null,
+   "rights": "미확인 (아카이브 표시용 · 권리자에게 있음)",
+   "editionNote": null,
+   "verify": "파일명 관리번호 = 공식 싱글 번호(공식 목록 대조)",
+   "display": {
+    "hd": "hd/single-29.webp",
+    "list": "list/single-29.webp",
+    "listSize": [
+     480,
+     430
+    ],
+    "listFrom": "f04880af23c8f3498e27f49bbecf018da88bdcc37288428c2c050b47dd2e719f"
+   }
+  },
+  {
+   "key": "single-30",
+   "target": {
+    "type": "single",
+    "id": "single-30"
+   },
+   "title": "春の歌／テクテク",
+   "original": "v56/singles/30. 春の歌／テクテク.webp",
+   "archive": "SPITZ_COVER_ASSETS_v5.6.zip",
+   "ext": "webp",
+   "format": "WEBP",
+   "size": [
+    600,
+    534
+   ],
+   "bytes": 75102,
+   "sha256": "1cd644eaa33bd8b1ba9c70c3a1bf840d84aefe4db536aed05ab1ad25b1992640",
+   "oldResolution": null,
+   "rights": "미확인 (아카이브 표시용 · 권리자에게 있음)",
+   "editionNote": null,
+   "verify": "파일명 관리번호 = 공식 싱글 번호(공식 목록 대조)",
+   "display": {
+    "hd": "hd/single-30.webp",
+    "list": "list/single-30.webp",
+    "listSize": [
+     480,
+     427
+    ],
+    "listFrom": "1cd644eaa33bd8b1ba9c70c3a1bf840d84aefe4db536aed05ab1ad25b1992640"
+   }
+  },
+  {
+   "key": "single-31",
+   "target": {
+    "type": "single",
+    "id": "single-31"
+   },
+   "title": "魔法のコトバ",
+   "original": "v56/singles/31. 魔法のコトバ.webp",
+   "archive": "SPITZ_COVER_ASSETS_v5.6.zip",
+   "ext": "webp",
+   "format": "WEBP",
+   "size": [
+    600,
+    536
+   ],
+   "bytes": 49828,
+   "sha256": "5d25524d7e61b9ce738b78b56fb1a7ccd0aa54b35618c966018a8c430a74d99a",
+   "oldResolution": null,
+   "rights": "미확인 (아카이브 표시용 · 권리자에게 있음)",
+   "editionNote": null,
+   "verify": "파일명 관리번호 = 공식 싱글 번호(공식 목록 대조)",
+   "display": {
+    "hd": "hd/single-31.webp",
+    "list": "list/single-31.webp",
+    "listSize": [
+     480,
+     429
+    ],
+    "listFrom": "5d25524d7e61b9ce738b78b56fb1a7ccd0aa54b35618c966018a8c430a74d99a"
+   }
+  },
+  {
+   "key": "single-32",
+   "target": {
+    "type": "single",
+    "id": "single-32"
+   },
+   "title": "ルキンフォー",
+   "original": "v56/singles/32. ルキンフォー.webp",
+   "archive": "SPITZ_COVER_ASSETS_v5.6.zip",
+   "ext": "webp",
+   "format": "WEBP",
+   "size": [
+    600,
+    595
+   ],
+   "bytes": 52986,
+   "sha256": "c03914a42f31d2778c6887771183d25d55a596e18b215a474537aeb7c7b5914d",
+   "oldResolution": null,
+   "rights": "미확인 (아카이브 표시용 · 권리자에게 있음)",
+   "editionNote": null,
+   "verify": "파일명 관리번호 = 공식 싱글 번호(공식 목록 대조)",
+   "display": {
+    "hd": "hd/single-32.webp",
+    "list": "list/single-32.webp",
+    "listSize": [
+     480,
+     476
+    ],
+    "listFrom": "c03914a42f31d2778c6887771183d25d55a596e18b215a474537aeb7c7b5914d"
+   }
+  },
+  {
+   "key": "single-33",
+   "target": {
+    "type": "single",
+    "id": "single-33"
+   },
+   "title": "群青",
+   "original": "v56/singles/33. 群青.webp",
+   "archive": "SPITZ_COVER_ASSETS_v5.6.zip",
+   "ext": "webp",
+   "format": "WEBP",
+   "size": [
+    600,
+    527
+   ],
+   "bytes": 49446,
+   "sha256": "338224e8a555aa5b376633e85d4e03cb55bf57b1212793119c7ffa3afb16562d",
+   "oldResolution": null,
+   "rights": "미확인 (아카이브 표시용 · 권리자에게 있음)",
+   "editionNote": null,
+   "verify": "파일명 관리번호 = 공식 싱글 번호(공식 목록 대조)",
+   "display": {
+    "hd": "hd/single-33.webp",
+    "list": "list/single-33.webp",
+    "listSize": [
+     480,
+     422
+    ],
+    "listFrom": "338224e8a555aa5b376633e85d4e03cb55bf57b1212793119c7ffa3afb16562d"
+   }
+  },
+  {
+   "key": "single-34",
+   "target": {
+    "type": "single",
+    "id": "single-34"
+   },
+   "title": "若葉",
+   "original": "v56/singles/34. 若葉.webp",
+   "archive": "SPITZ_COVER_ASSETS_v5.6.zip",
+   "ext": "webp",
+   "format": "WEBP",
+   "size": [
+    600,
+    527
+   ],
+   "bytes": 84170,
+   "sha256": "33b7cfc869caad34aeeb39642117318725b7f15b4eea7d85c47db3bbd45c4cd7",
+   "oldResolution": null,
+   "rights": "미확인 (아카이브 표시용 · 권리자에게 있음)",
+   "editionNote": null,
+   "verify": "파일명 관리번호 = 공식 싱글 번호(공식 목록 대조)",
+   "display": {
+    "hd": "hd/single-34.webp",
+    "list": "list/single-34.webp",
+    "listSize": [
+     480,
+     422
+    ],
+    "listFrom": "33b7cfc869caad34aeeb39642117318725b7f15b4eea7d85c47db3bbd45c4cd7"
+   }
+  },
+  {
+   "key": "single-35",
+   "target": {
+    "type": "single",
+    "id": "single-35"
+   },
+   "title": "君は太陽",
+   "original": "v56/singles/35. 君は太陽.webp",
+   "archive": "SPITZ_COVER_ASSETS_v5.6.zip",
+   "ext": "webp",
+   "format": "WEBP",
+   "size": [
+    600,
+    541
+   ],
+   "bytes": 32498,
+   "sha256": "eb313d943be2463967bc824da122c643d633f57898c0c17cd1dff7794f5265a5",
+   "oldResolution": null,
+   "rights": "미확인 (아카이브 표시용 · 권리자에게 있음)",
+   "editionNote": null,
+   "verify": "파일명 관리번호 = 공식 싱글 번호(공식 목록 대조)",
+   "display": {
+    "hd": "hd/single-35.webp",
+    "list": "list/single-35.webp",
+    "listSize": [
+     480,
+     433
+    ],
+    "listFrom": "eb313d943be2463967bc824da122c643d633f57898c0c17cd1dff7794f5265a5"
+   }
+  },
+  {
+   "key": "single-36",
+   "target": {
+    "type": "single",
+    "id": "single-36"
+   },
+   "title": "つぐみ",
+   "original": "v56/singles/36. つぐみ.webp",
+   "archive": "SPITZ_COVER_ASSETS_v5.6.zip",
+   "ext": "webp",
+   "format": "WEBP",
+   "size": [
+    600,
+    593
+   ],
+   "bytes": 16750,
+   "sha256": "77c569e75c1654356de6982ba303200621064fb11be2a8566488ab41cb1c86a2",
+   "oldResolution": null,
+   "rights": "미확인 (아카이브 표시용 · 권리자에게 있음)",
+   "editionNote": null,
+   "verify": "파일명 관리번호 = 공식 싱글 번호(공식 목록 대조)",
+   "display": {
+    "hd": "hd/single-36.webp",
+    "list": "list/single-36.webp",
+    "listSize": [
+     480,
+     474
+    ],
+    "listFrom": "77c569e75c1654356de6982ba303200621064fb11be2a8566488ab41cb1c86a2"
+   }
+  },
+  {
+   "key": "single-37",
+   "target": {
+    "type": "single",
+    "id": "single-37"
+   },
+   "title": "シロクマ - ビギナー",
+   "original": "v56/singles/37. シロクマ - ビギナー.webp",
+   "archive": "SPITZ_COVER_ASSETS_v5.6.zip",
+   "ext": "webp",
+   "format": "WEBP",
+   "size": [
+    600,
+    585
+   ],
+   "bytes": 51996,
+   "sha256": "99c49792ab6b3d2ffd92ffe5b5c113ecbd0733ace0a25037af50bec8f0b4bd02",
+   "oldResolution": null,
+   "rights": "미확인 (아카이브 표시용 · 권리자에게 있음)",
+   "editionNote": null,
+   "verify": "파일명 관리번호 = 공식 싱글 번호(공식 목록 대조)",
+   "display": {
+    "hd": "hd/single-37.webp",
+    "list": "list/single-37.webp",
+    "listSize": [
+     480,
+     468
+    ],
+    "listFrom": "99c49792ab6b3d2ffd92ffe5b5c113ecbd0733ace0a25037af50bec8f0b4bd02"
+   }
+  },
+  {
+   "key": "single-38",
+   "target": {
+    "type": "single",
+    "id": "single-38"
+   },
+   "title": "さらさら - 僕はきっと旅に出る",
+   "original": "v56/singles/38. さらさら - 僕はきっと旅に出る.webp",
+   "archive": "SPITZ_COVER_ASSETS_v5.6.zip",
+   "ext": "webp",
+   "format": "WEBP",
+   "size": [
+    600,
+    595
+   ],
+   "bytes": 68504,
+   "sha256": "2bb387589bd0a6fb1513c26e2531ac6bbd186746c3825c07efc3b34aa83aaf84",
+   "oldResolution": null,
+   "rights": "미확인 (아카이브 표시용 · 권리자에게 있음)",
+   "editionNote": null,
+   "verify": "파일명 관리번호 = 공식 싱글 번호(공식 목록 대조)",
+   "display": {
+    "hd": "hd/single-38.webp",
+    "list": "list/single-38.webp",
+    "listSize": [
+     480,
+     476
+    ],
+    "listFrom": "2bb387589bd0a6fb1513c26e2531ac6bbd186746c3825c07efc3b34aa83aaf84"
+   }
+  },
+  {
+   "key": "single-39",
+   "target": {
+    "type": "single",
+    "id": "single-39"
+   },
+   "title": "愛のことば -2014mix-",
+   "original": "v56/singles/39. 愛のことば -2014mix-.webp",
+   "archive": "SPITZ_COVER_ASSETS_v5.6.zip",
+   "ext": "webp",
+   "format": "WEBP",
+   "size": [
+    600,
+    600
+   ],
+   "bytes": 28020,
+   "sha256": "bfb6d5f8a4659d80d0b85c37162e4e09d0dff71b5a62a4a538b5cdb14ae311ed",
+   "oldResolution": null,
+   "rights": "미확인 (아카이브 표시용 · 권리자에게 있음)",
+   "editionNote": null,
+   "verify": "파일명 관리번호 = 공식 싱글 번호(공식 목록 대조)",
+   "display": {
+    "hd": "hd/single-39.webp",
+    "list": "list/single-39.webp",
+    "listSize": [
+     480,
+     480
+    ],
+    "listFrom": "bfb6d5f8a4659d80d0b85c37162e4e09d0dff71b5a62a4a538b5cdb14ae311ed"
+   }
+  },
+  {
+   "key": "single-40",
+   "target": {
+    "type": "single",
+    "id": "single-40"
+   },
+   "title": "雪風",
+   "original": "v56/singles/40. 雪風.webp",
+   "archive": "SPITZ_COVER_ASSETS_v5.6.zip",
+   "ext": "webp",
+   "format": "WEBP",
+   "size": [
+    600,
+    600
+   ],
+   "bytes": 48968,
+   "sha256": "8676b4870f09b4d956bd8069f37ee3ced62cdd752db47648ef247f0497035bae",
+   "oldResolution": null,
+   "rights": "미확인 (아카이브 표시용 · 권리자에게 있음)",
+   "editionNote": null,
+   "verify": "파일명 관리번호 = 공식 싱글 번호(공식 목록 대조)",
+   "display": {
+    "hd": "hd/single-40.webp",
+    "list": "list/single-40.webp",
+    "listSize": [
+     480,
+     480
+    ],
+    "listFrom": "8676b4870f09b4d956bd8069f37ee3ced62cdd752db47648ef247f0497035bae"
+   }
+  },
+  {
+   "key": "single-41",
+   "target": {
+    "type": "single",
+    "id": "single-41"
+   },
+   "title": "みなと",
+   "original": "v56/singles/41. みなと.webp",
+   "archive": "SPITZ_COVER_ASSETS_v5.6.zip",
+   "ext": "webp",
+   "format": "WEBP",
+   "size": [
+    600,
+    595
+   ],
+   "bytes": 63588,
+   "sha256": "e6399d00920722e0ea00600832f052321bd4db35a87590255e162f215d201e16",
+   "oldResolution": null,
+   "rights": "미확인 (아카이브 표시용 · 권리자에게 있음)",
+   "editionNote": null,
+   "verify": "파일명 관리번호 = 공식 싱글 번호(공식 목록 대조)",
+   "display": {
+    "hd": "hd/single-41.webp",
+    "list": "list/single-41.webp",
+    "listSize": [
+     480,
+     476
+    ],
+    "listFrom": "e6399d00920722e0ea00600832f052321bd4db35a87590255e162f215d201e16"
+   }
+  },
+  {
+   "key": "single-42",
+   "target": {
+    "type": "single",
+    "id": "single-42"
+   },
+   "title": "優しいあの子",
+   "original": "v56/singles/42. 優しいあの子.webp",
+   "archive": "SPITZ_COVER_ASSETS_v5.6.zip",
+   "ext": "webp",
+   "format": "WEBP",
+   "size": [
+    600,
+    592
+   ],
+   "bytes": 19084,
+   "sha256": "02b8a1f1c3e519f1f10ded41bf8e50b2d4141f6f48cc2b8bb249451e2a5e3332",
+   "oldResolution": null,
+   "rights": "미확인 (아카이브 표시용 · 권리자에게 있음)",
+   "editionNote": null,
+   "verify": "파일명 관리번호 = 공식 싱글 번호(공식 목록 대조)",
+   "display": {
+    "hd": "hd/single-42.webp",
+    "list": "list/single-42.webp",
+    "listSize": [
+     480,
+     474
+    ],
+    "listFrom": "02b8a1f1c3e519f1f10ded41bf8e50b2d4141f6f48cc2b8bb249451e2a5e3332"
+   }
+  },
+  {
+   "key": "single-43",
+   "target": {
+    "type": "single",
+    "id": "single-43"
+   },
+   "title": "猫ちぐら",
+   "original": "v56/singles/43. 猫ちぐら.webp",
+   "archive": "SPITZ_COVER_ASSETS_v5.6.zip",
+   "ext": "webp",
+   "format": "WEBP",
+   "size": [
+    1053,
+    1053
+   ],
+   "bytes": 74416,
+   "sha256": "ad01f3074a2c25337cd84b5b756567d05914fdb2437fcc614797d8d3ddc7a38c",
+   "oldResolution": null,
+   "rights": "미확인 (아카이브 표시용 · 권리자에게 있음)",
+   "editionNote": null,
+   "verify": "파일명 관리번호 = 공식 싱글 번호(공식 목록 대조)",
+   "display": {
+    "hd": "hd/single-43.webp",
+    "list": "list/single-43.webp",
+    "listSize": [
+     480,
+     480
+    ],
+    "listFrom": "ad01f3074a2c25337cd84b5b756567d05914fdb2437fcc614797d8d3ddc7a38c"
+   }
+  },
+  {
+   "key": "single-44",
+   "target": {
+    "type": "single",
+    "id": "single-44"
+   },
+   "title": "紫の夜を越えて",
+   "original": "v56/singles/44. 紫の夜を越えて.webp",
+   "archive": "SPITZ_COVER_ASSETS_v5.6.zip",
+   "ext": "webp",
+   "format": "WEBP",
+   "size": [
+    800,
+    800
+   ],
+   "bytes": 103294,
+   "sha256": "38ec9a923c16f90b79d48ff236333d2bf052e85f5f1d9903702e9f9a2a9cdf59",
+   "oldResolution": null,
+   "rights": "미확인 (아카이브 표시용 · 권리자에게 있음)",
+   "editionNote": null,
+   "verify": "파일명 관리번호 = 공식 싱글 번호(공식 목록 대조)",
+   "display": {
+    "hd": "hd/single-44.webp",
+    "list": "list/single-44.webp",
+    "listSize": [
+     480,
+     480
+    ],
+    "listFrom": "38ec9a923c16f90b79d48ff236333d2bf052e85f5f1d9903702e9f9a2a9cdf59"
+   }
+  },
+  {
+   "key": "single-45",
+   "target": {
+    "type": "single",
+    "id": "single-45"
+   },
+   "title": "大好物",
+   "original": "v56/singles/45. 大好物.webp",
+   "archive": "SPITZ_COVER_ASSETS_v5.6.zip",
+   "ext": "webp",
+   "format": "WEBP",
+   "size": [
+    800,
+    800
+   ],
+   "bytes": 89984,
+   "sha256": "6a288c8cec0fe9976f2ee02f2772e7e44304fb449844bedc0a88344f2f3bf5b6",
+   "oldResolution": null,
+   "rights": "미확인 (아카이브 표시용 · 권리자에게 있음)",
+   "editionNote": null,
+   "verify": "파일명 관리번호 = 공식 싱글 번호(공식 목록 대조)",
+   "display": {
+    "hd": "hd/single-45.webp",
+    "list": "list/single-45.webp",
+    "listSize": [
+     480,
+     480
+    ],
+    "listFrom": "6a288c8cec0fe9976f2ee02f2772e7e44304fb449844bedc0a88344f2f3bf5b6"
+   }
+  },
+  {
+   "key": "single-46",
+   "target": {
+    "type": "single",
+    "id": "single-46"
+   },
+   "title": "美しい鰭",
+   "original": "v56/singles/46. 美しい鰭.webp",
+   "archive": "SPITZ_COVER_ASSETS_v5.6.zip",
+   "ext": "webp",
+   "format": "WEBP",
+   "size": [
+    800,
+    790
+   ],
+   "bytes": 171988,
+   "sha256": "91be7c85be2295f3876d94231292a3fb5cc1a10863bb3c4a3d471e0308080d9f",
+   "oldResolution": null,
+   "rights": "미확인 (아카이브 표시용 · 권리자에게 있음)",
+   "editionNote": null,
+   "verify": "파일명 관리번호 = 공식 싱글 번호(공식 목록 대조)",
+   "display": {
+    "hd": "hd/single-46.webp",
+    "list": "list/single-46.webp",
+    "listSize": [
+     480,
+     474
+    ],
+    "listFrom": "91be7c85be2295f3876d94231292a3fb5cc1a10863bb3c4a3d471e0308080d9f"
+   }
+  },
+  {
+   "key": "single-47",
+   "target": {
+    "type": "single",
+    "id": "single-47"
+   },
+   "title": "灯を護る",
+   "original": "v56/singles/47. 灯を護る.webp",
+   "archive": "SPITZ_COVER_ASSETS_v5.6.zip",
+   "ext": "webp",
+   "format": "WEBP",
+   "size": [
+    800,
+    800
+   ],
+   "bytes": 68550,
+   "sha256": "0a3010b0a272e1fb388f8a2f956914827cff3065897122a685c702293003ede5",
+   "oldResolution": null,
+   "rights": "미확인 (아카이브 표시용 · 권리자에게 있음)",
+   "editionNote": null,
+   "verify": "파일명 관리번호 = 공식 싱글 번호(공식 목록 대조)",
+   "display": {
+    "hd": "hd/single-47.webp",
+    "list": "list/single-47.webp",
+    "listSize": [
+     480,
+     480
+    ],
+    "listFrom": "0a3010b0a272e1fb388f8a2f956914827cff3065897122a685c702293003ede5"
+   }
+  },
+  {
+   "key": "single-48",
+   "target": {
+    "type": "single",
+    "id": "single-48"
+   },
+   "title": "見知らぬ糸",
+   "original": "v56/singles/48. 見知らぬ糸.webp",
+   "archive": "SPITZ_COVER_ASSETS_v5.6.zip",
+   "ext": "webp",
+   "format": "WEBP",
+   "size": [
+    1170,
+    1170
+   ],
+   "bytes": 285674,
+   "sha256": "151ce2643168d6e6cfbebfe71b2c4ef6e21b31b9b7f80f92749ac08f67393cb7",
+   "oldResolution": null,
+   "rights": "미확인 (아카이브 표시용 · 권리자에게 있음)",
+   "editionNote": null,
+   "verify": "파일명 관리번호 = 공식 싱글 번호(공식 목록 대조)",
+   "display": {
+    "hd": "hd/single-48.webp",
+    "list": "list/single-48.webp",
+    "listSize": [
+     480,
+     480
+    ],
+    "listFrom": "151ce2643168d6e6cfbebfe71b2c4ef6e21b31b9b7f80f92749ac08f67393cb7"
+   }
+  },
+  {
+   "key": "cyclehit-box-1991-2017",
+   "target": {
+    "type": "work",
+    "id": "cyclehit-box-1991-2017"
+   },
+   "title": "CYCLE HIT 1991-2017 Spitz Complete Single Collection -30th Anniversary BOX-",
+   "original": "v56/albums/CYCLE HIT 1991-2017 Spitz Complete Single Collection.jpg",
+   "archive": "추가 첨부 1장 (사용자 메시지, 2026-12-05)",
+   "ext": "jpg",
+   "format": "JPEG",
+   "size": [
+    800,
+    895
+   ],
+   "bytes": 325273,
+   "sha256": "64da03867091ecec128b8461c5736e2801f3ad4f910b4528e2b7530a5f095235",
+   "oldResolution": "232×259",
+   "rights": "미확인 (아카이브 표시용 · 권리자에게 있음)",
+   "editionNote": "사용자가 .webp로 안내했으나 받은 파일은 JPEG 800×895 — 원본 바이트 그대로 사용(재압축 없음)",
+   "verify": "이미지 대조(v5.5 저해상도 BOX 재킷과 일치)",
+   "display": {
+    "hd": "hd/cyclehit-box-1991-2017.jpg",
+    "list": "list/cyclehit-box-1991-2017.webp",
+    "listSize": [
+     429,
+     480
+    ],
+    "listFrom": "64da03867091ecec128b8461c5736e2801f3ad4f910b4528e2b7530a5f095235"
+   }
+  },
+  {
+   "key": "video-soratovideo",
+   "target": {
+    "type": "video",
+    "id": "soratovideo"
+   },
+   "title": "ソラトビデオ",
+   "original": "v60/videos/1995年04月26日｜1st VIDEO CLIPS - ソラトビデオ.webp",
+   "archive": "SPITZ_STEP07_INPUTS_v6.0.zip (originals/covers)",
+   "ext": "webp",
+   "format": "WEBP",
+   "size": [
+    597,
+    1072
+   ],
+   "bytes": 108850,
+   "sha256": "8abab8dd3eea4d26f586cacdecb3aa553a3213201b466934f8ae13aafe748c2f",
+   "oldResolution": null,
+   "rights": "미확인 (아카이브 표시용 · 권리자에게 있음)",
+   "editionNote": "어느 판(초회·통상·BD·DVD)의 재킷인지는 파일명 외에 확인하지 못함",
+   "verify": "입력 목록(cover_manifest)의 SHA-256과 대조 · 원본 비율 그대로(크롭·확대 없음)",
+   "display": {
+    "hd": "hd/video-soratovideo.webp",
+    "list": "list/video-soratovideo.webp",
+    "listSize": [
+     267,
+     480
+    ],
+    "listFrom": "8abab8dd3eea4d26f586cacdecb3aa553a3213201b466934f8ae13aafe748c2f"
+   }
+  },
+  {
+   "key": "video-jamboree-1",
+   "target": {
+    "type": "video",
+    "id": "jamboree-1"
+   },
+   "title": "JAMBOREE 1",
+   "original": "v60/videos/1996年10月10日｜1st LIVE VIDEO - JAMBOREE 1.webp",
+   "archive": "SPITZ_STEP07_INPUTS_v6.0.zip (originals/covers)",
+   "ext": "webp",
+   "format": "WEBP",
+   "size": [
+    599,
+    1072
+   ],
+   "bytes": 77494,
+   "sha256": "8f16c232971a631410993faee9c92cbe556303b2f92aa30bb2797883d8a04f15",
+   "oldResolution": null,
+   "rights": "미확인 (아카이브 표시용 · 권리자에게 있음)",
+   "editionNote": "어느 판(초회·통상·BD·DVD)의 재킷인지는 파일명 외에 확인하지 못함",
+   "verify": "입력 목록(cover_manifest)의 SHA-256과 대조 · 원본 비율 그대로(크롭·확대 없음)",
+   "display": {
+    "hd": "hd/video-jamboree-1.webp",
+    "list": "list/video-jamboree-1.webp",
+    "listSize": [
+     268,
+     480
+    ],
+    "listFrom": "8f16c232971a631410993faee9c92cbe556303b2f92aa30bb2797883d8a04f15"
+   }
+  },
+  {
+   "key": "video-soratovideo-2",
+   "target": {
+    "type": "video",
+    "id": "soratovideo-2"
+   },
+   "title": "ソラトビデオ2",
+   "original": "v60/videos/1997年07月07日｜2nd VIDEO CLIPS - ソラトビデオ2.webp",
+   "archive": "SPITZ_STEP07_INPUTS_v6.0.zip (originals/covers)",
+   "ext": "webp",
+   "format": "WEBP",
+   "size": [
+    598,
+    1072
+   ],
+   "bytes": 113506,
+   "sha256": "b752922b717a3ad68f3cef8a7c8b8fcfe28b686fc282ef35db72ffa1506af334",
+   "oldResolution": null,
+   "rights": "미확인 (아카이브 표시용 · 권리자에게 있음)",
+   "editionNote": "어느 판(초회·통상·BD·DVD)의 재킷인지는 파일명 외에 확인하지 못함",
+   "verify": "입력 목록(cover_manifest)의 SHA-256과 대조 · 원본 비율 그대로(크롭·확대 없음)",
+   "display": {
+    "hd": "hd/video-soratovideo-2.webp",
+    "list": "list/video-soratovideo-2.webp",
+    "listSize": [
+     268,
+     480
+    ],
+    "listFrom": "b752922b717a3ad68f3cef8a7c8b8fcfe28b686fc282ef35db72ffa1506af334"
+   }
+  },
+  {
+   "key": "video-jamboree-2",
+   "target": {
+    "type": "video",
+    "id": "jamboree-2"
+   },
+   "title": "JAMBOREE 2",
+   "original": "v60/videos/1999年04月07日｜2nd LIVE VIDEO - JAMBOREE 2.webp",
+   "archive": "SPITZ_STEP07_INPUTS_v6.0.zip (originals/covers)",
+   "ext": "webp",
+   "format": "WEBP",
+   "size": [
+    597,
+    1072
+   ],
+   "bytes": 31432,
+   "sha256": "1944d2451b9135a91afe5d90881bff147a952bce3c91425fae30652c368f885b",
+   "oldResolution": null,
+   "rights": "미확인 (아카이브 표시용 · 권리자에게 있음)",
+   "editionNote": "어느 판(초회·통상·BD·DVD)의 재킷인지는 파일명 외에 확인하지 못함",
+   "verify": "입력 목록(cover_manifest)의 SHA-256과 대조 · 원본 비율 그대로(크롭·확대 없음)",
+   "display": {
+    "hd": "hd/video-jamboree-2.webp",
+    "list": "list/video-jamboree-2.webp",
+    "listSize": [
+     267,
+     480
+    ],
+    "listFrom": "1944d2451b9135a91afe5d90881bff147a952bce3c91425fae30652c368f885b"
+   }
+  },
+  {
+   "key": "video-soratovideo-3",
+   "target": {
+    "type": "video",
+    "id": "soratovideo-3"
+   },
+   "title": "ソラトビデオ3",
+   "original": "v60/videos/2000年09月06日｜3rd VIDEO CLIPS - ソラトビデオ3.webp",
+   "archive": "SPITZ_STEP07_INPUTS_v6.0.zip (originals/covers)",
+   "ext": "webp",
+   "format": "WEBP",
+   "size": [
+    1072,
+    757
+   ],
+   "bytes": 107000,
+   "sha256": "668abae880d5182b303c65493b1763cc14f003fd4c17ea4db1cf3d620dd6cb35",
+   "oldResolution": null,
+   "rights": "미확인 (아카이브 표시용 · 권리자에게 있음)",
+   "editionNote": "가로형 이미지(1072×757) — VIDEO/DVD 중 어느 판인지 미확인",
+   "verify": "입력 목록(cover_manifest)의 SHA-256과 대조 · 원본 비율 그대로(크롭·확대 없음)",
+   "display": {
+    "hd": "hd/video-soratovideo-3.webp",
+    "list": "list/video-soratovideo-3.webp",
+    "listSize": [
+     480,
+     339
+    ],
+    "listFrom": "668abae880d5182b303c65493b1763cc14f003fd4c17ea4db1cf3d620dd6cb35"
+   }
+  },
+  {
+   "key": "video-soratovideo-custom",
+   "target": {
+    "type": "video",
+    "id": "soratovideo-custom"
+   },
+   "title": "ソラトビデオ・カスタム",
+   "original": "v60/videos/2001年06月06日｜Video Clips Chronicle 1991-2001 - ソラトビデオ・カスタム.webp",
+   "archive": "SPITZ_STEP07_INPUTS_v6.0.zip (originals/covers)",
+   "ext": "webp",
+   "format": "WEBP",
+   "size": [
+    1000,
+    997
+   ],
+   "bytes": 146154,
+   "sha256": "30b34f913ebccd19e022aeffb84f995ea61040ff4c99828807529ff3ec5f7dc3",
+   "oldResolution": null,
+   "rights": "미확인 (아카이브 표시용 · 권리자에게 있음)",
+   "editionNote": "어느 판(초회·통상·BD·DVD)의 재킷인지는 파일명 외에 확인하지 못함",
+   "verify": "입력 목록(cover_manifest)의 SHA-256과 대조 · 원본 비율 그대로(크롭·확대 없음)",
+   "display": {
+    "hd": "hd/video-soratovideo-custom.webp",
+    "list": "list/video-soratovideo-custom.webp",
+    "listSize": [
+     480,
+     479
+    ],
+    "listFrom": "30b34f913ebccd19e022aeffb84f995ea61040ff4c99828807529ff3ec5f7dc3"
+   }
+  },
+  {
+   "key": "video-jamboree-deluxe",
+   "target": {
+    "type": "video",
+    "id": "jamboree-deluxe"
+   },
+   "title": "ジャンボリー・デラックス",
+   "original": "v60/videos/ジャンボリー・デラックス.webp",
+   "archive": "SPITZ_STEP07_INPUTS_v6.0.zip (originals/covers)",
+   "ext": "webp",
+   "format": "WEBP",
+   "size": [
+    1000,
+    984
+   ],
+   "bytes": 156208,
+   "sha256": "4f9b9cd3d04ef36062e96d1a1e2d33438372d7c5fd27383bb662f0fd7c8a9c49",
+   "oldResolution": null,
+   "rights": "미확인 (아카이브 표시용 · 권리자에게 있음)",
+   "editionNote": "어느 판(초회·통상·BD·DVD)의 재킷인지는 파일명 외에 확인하지 못함",
+   "verify": "입력 목록(cover_manifest)의 SHA-256과 대조 · 원본 비율 그대로(크롭·확대 없음)",
+   "display": {
+    "hd": "hd/video-jamboree-deluxe.webp",
+    "list": "list/video-jamboree-deluxe.webp",
+    "listSize": [
+     480,
+     472
+    ],
+    "listFrom": "4f9b9cd3d04ef36062e96d1a1e2d33438372d7c5fd27383bb662f0fd7c8a9c49"
+   }
+  },
+  {
+   "key": "video-hourou-hayabusa",
+   "target": {
+    "type": "video",
+    "id": "hourou-hayabusa"
+   },
+   "title": "放浪隼純情双六 Live 2000-2003",
+   "original": "v60/videos/放浪隼純情双六 Live 2000-2003.webp",
+   "archive": "SPITZ_STEP07_INPUTS_v6.0.zip (originals/covers)",
+   "ext": "webp",
+   "format": "WEBP",
+   "size": [
+    800,
+    794
+   ],
+   "bytes": 179530,
+   "sha256": "0426b6b9536bff9beac3a01474d8ef74a0c789139b705676a87905bd02fc2f70",
+   "oldResolution": null,
+   "rights": "미확인 (아카이브 표시용 · 권리자에게 있음)",
+   "editionNote": "2003 BOX / 2013 DVD 중 어느 판인지 미확인",
+   "verify": "입력 목록(cover_manifest)의 SHA-256과 대조 · 원본 비율 그대로(크롭·확대 없음)",
+   "display": {
+    "hd": "hd/video-hourou-hayabusa.webp",
+    "list": "list/video-hourou-hayabusa.webp",
+    "listSize": [
+     480,
+     476
+    ],
+    "listFrom": "0426b6b9536bff9beac3a01474d8ef74a0c789139b705676a87905bd02fc2f70"
+   }
+  },
+  {
+   "key": "video-soratovideo-4",
+   "target": {
+    "type": "video",
+    "id": "soratovideo-4"
+   },
+   "title": "ソラトビデオ4",
+   "original": "v60/videos/2005年08月03日｜4th VIDEO CLIPS - ソラトビデオ4.webp",
+   "archive": "SPITZ_STEP07_INPUTS_v6.0.zip (originals/covers)",
+   "ext": "webp",
+   "format": "WEBP",
+   "size": [
+    567,
+    800
+   ],
+   "bytes": 66260,
+   "sha256": "1ce163a64952b33a9ca7a2c63ee9768af32183ca07dd3b7c97856920170b1374",
+   "oldResolution": null,
+   "rights": "미확인 (아카이브 표시용 · 권리자에게 있음)",
+   "editionNote": "어느 판(초회·통상·BD·DVD)의 재킷인지는 파일명 외에 확인하지 못함",
+   "verify": "입력 목록(cover_manifest)의 SHA-256과 대조 · 원본 비율 그대로(크롭·확대 없음)",
+   "display": {
+    "hd": "hd/video-soratovideo-4.webp",
+    "list": "list/video-soratovideo-4.webp",
+    "listSize": [
+     340,
+     480
+    ],
+    "listFrom": "1ce163a64952b33a9ca7a2c63ee9768af32183ca07dd3b7c97856920170b1374"
+   }
+  },
+  {
+   "key": "video-jamboree-2009",
+   "target": {
+    "type": "video",
+    "id": "jamboree-2009"
+   },
+   "title": "JAMBOREE TOUR 2009",
+   "original": "v60/videos/JAMBOREE TOUR 2009 〜さざなみOTRカスタム at さいたまスーパーアリーナ〜.webp",
+   "archive": "SPITZ_STEP07_INPUTS_v6.0.zip (originals/covers)",
+   "ext": "webp",
+   "format": "WEBP",
+   "size": [
+    565,
+    800
+   ],
+   "bytes": 59850,
+   "sha256": "5071e1a6e0ed49ec4a28d72dc6d6246bddc4cde9b605aad54f7c5c2969699c2b",
+   "oldResolution": null,
+   "rights": "미확인 (아카이브 표시용 · 권리자에게 있음)",
+   "editionNote": "어느 판(초회·통상·BD·DVD)의 재킷인지는 파일명 외에 확인하지 못함",
+   "verify": "입력 목록(cover_manifest)의 SHA-256과 대조 · 원본 비율 그대로(크롭·확대 없음)",
+   "display": {
+    "hd": "hd/video-jamboree-2009.webp",
+    "list": "list/video-jamboree-2009.webp",
+    "listSize": [
+     339,
+     480
+    ],
+    "listFrom": "5071e1a6e0ed49ec4a28d72dc6d6246bddc4cde9b605aad54f7c5c2969699c2b"
+   }
+  },
+  {
+   "key": "video-togemaru-20102011",
+   "target": {
+    "type": "video",
+    "id": "togemaru-20102011"
+   },
+   "title": "SPITZ とげまる 20102011",
+   "original": "v60/videos/SPITZ TOGEMARU20102011｜UPXH-9001.webp",
+   "archive": "SPITZ_STEP07_INPUTS_v6.0.zip (originals/covers)",
+   "ext": "webp",
+   "format": "WEBP",
+   "size": [
+    977,
+    1230
+   ],
+   "bytes": 57566,
+   "sha256": "70f15a15b4db2dea17eb5ef4546a12a9cc97556292e43b97aa44801e37dd74f1",
+   "oldResolution": null,
+   "rights": "미확인 (아카이브 표시용 · 권리자에게 있음)",
+   "editionNote": "파일명 표기 UPXH-9001(初回限定盤 Blu-ray)의 재킷",
+   "verify": "입력 목록(cover_manifest)의 SHA-256과 대조 · 원본 비율 그대로(크롭·확대 없음)",
+   "display": {
+    "hd": "hd/video-togemaru-20102011.webp",
+    "list": "list/video-togemaru-20102011.webp",
+    "listSize": [
+     381,
+     480
+    ],
+    "listFrom": "70f15a15b4db2dea17eb5ef4546a12a9cc97556292e43b97aa44801e37dd74f1"
+   }
+  },
+  {
+   "key": "video-yokohama-sunset-2013",
+   "target": {
+    "type": "video",
+    "id": "yokohama-sunset-2013"
+   },
+   "title": "スピッツ 横浜サンセット2013 -劇場版-",
+   "original": "v60/videos/スピッツ 横浜サンセット2013.webp",
+   "archive": "SPITZ_STEP07_INPUTS_v6.0.zip (originals/covers)",
+   "ext": "webp",
+   "format": "WEBP",
+   "size": [
+    1136,
+    1136
+   ],
+   "bytes": 91616,
+   "sha256": "77cee690f564c922c62e05f76fc106491f402c0a6c50e694880a7a8f418a90bb",
+   "oldResolution": null,
+   "rights": "미확인 (아카이브 표시용 · 권리자에게 있음)",
+   "editionNote": "어느 판(초회·통상·BD·DVD)의 재킷인지는 파일명 외에 확인하지 못함",
+   "verify": "입력 목록(cover_manifest)의 SHA-256과 대조 · 원본 비율 그대로(크롭·확대 없음)",
+   "display": {
+    "hd": "hd/video-yokohama-sunset-2013.webp",
+    "list": "list/video-yokohama-sunset-2013.webp",
+    "listSize": [
+     480,
+     480
+    ],
+    "listFrom": "77cee690f564c922c62e05f76fc106491f402c0a6c50e694880a7a8f418a90bb"
+   }
+  },
+  {
+   "key": "video-festivarena-2014",
+   "target": {
+    "type": "video",
+    "id": "festivarena-2014"
+   },
+   "title": "THE GREAT JAMBOREE 2014 “FESTIVARENA” 日本武道館",
+   "original": "v60/videos/THE GREAT JAMBOREE 2014 FESTIVARENA 日本武道館.webp",
+   "archive": "SPITZ_STEP07_INPUTS_v6.0.zip (originals/covers)",
+   "ext": "webp",
+   "format": "WEBP",
+   "size": [
+    689,
+    800
+   ],
+   "bytes": 99384,
+   "sha256": "435a75c5be58b2e66255e9513756ad983058be8eb5c791d7fa94fb138819da36",
+   "oldResolution": null,
+   "rights": "미확인 (아카이브 표시용 · 권리자에게 있음)",
+   "editionNote": "어느 판(초회·통상·BD·DVD)의 재킷인지는 파일명 외에 확인하지 못함",
+   "verify": "입력 목록(cover_manifest)의 SHA-256과 대조 · 원본 비율 그대로(크롭·확대 없음)",
+   "display": {
+    "hd": "hd/video-festivarena-2014.webp",
+    "list": "list/video-festivarena-2014.webp",
+    "listSize": [
+     413,
+     480
+    ],
+    "listFrom": "435a75c5be58b2e66255e9513756ad983058be8eb5c791d7fa94fb138819da36"
+   }
+  },
+  {
+   "key": "video-samenai-2016",
+   "target": {
+    "type": "video",
+    "id": "samenai-2016"
+   },
+   "title": "SPITZ JAMBOREE TOUR 2016 “醒めない”",
+   "original": "v60/videos/SPITZ JAMBOREE TOUR 2016 “醒 め な い”｜UPXH-9020.webp",
+   "archive": "SPITZ_STEP07_INPUTS_v6.0.zip (originals/covers)",
+   "ext": "webp",
+   "format": "WEBP",
+   "size": [
+    800,
+    1097
+   ],
+   "bytes": 46164,
+   "sha256": "8922d0c772e5911bb66321216a50cfc1668488c6ca29ba98f3f12ee75398c8ee",
+   "oldResolution": null,
+   "rights": "미확인 (아카이브 표시용 · 권리자에게 있음)",
+   "editionNote": "파일명 표기 UPXH-9020(初回限定盤 Blu-ray)의 재킷",
+   "verify": "입력 목록(cover_manifest)의 SHA-256과 대조 · 원본 비율 그대로(크롭·확대 없음)",
+   "display": {
+    "hd": "hd/video-samenai-2016.webp",
+    "list": "list/video-samenai-2016.webp",
+    "listSize": [
+     350,
+     480
+    ],
+    "listFrom": "8922d0c772e5911bb66321216a50cfc1668488c6ca29ba98f3f12ee75398c8ee"
+   }
+  },
+  {
+   "key": "video-thirty30fifty50",
+   "target": {
+    "type": "video",
+    "id": "thirty30fifty50"
+   },
+   "title": "SPITZ 30th ANNIVERSARY TOUR “THIRTY30FIFTY50”",
+   "original": "v60/videos/2017.12.27｜SPITZ 30th ANNIVERSARY TOUR ”THIRTY30FIFTY50”｜800×1134(1).webp",
+   "archive": "SPITZ_STEP07_INPUTS_v6.0.zip (originals/covers)",
+   "ext": "webp",
+   "format": "WEBP",
+   "size": [
+    800,
+    1134
+   ],
+   "bytes": 130846,
+   "sha256": "445ab21842c4858fab05c7a1703cc8cc550f57a32ea743d6e2d7276f803bcd3e",
+   "oldResolution": null,
+   "rights": "미확인 (아카이브 표시용 · 권리자에게 있음)",
+   "editionNote": "어느 판(초회·통상·BD·DVD)의 재킷인지는 파일명 외에 확인하지 못함",
+   "verify": "입력 목록(cover_manifest)의 SHA-256과 대조 · 원본 비율 그대로(크롭·확대 없음)",
+   "display": {
+    "hd": "hd/video-thirty30fifty50.webp",
+    "list": "list/video-thirty30fifty50.webp",
+    "listSize": [
+     339,
+     480
+    ],
+    "listFrom": "445ab21842c4858fab05c7a1703cc8cc550f57a32ea743d6e2d7276f803bcd3e"
+   }
+  },
+  {
+   "key": "video-nekochigura-2020",
+   "target": {
+    "type": "video",
+    "id": "nekochigura-2020"
+   },
+   "title": "スピッツ コンサート 2020 “猫ちぐらの夕べ”",
+   "original": "v60/videos/spz_neko_BD_cover_normal.webp",
+   "archive": "SPITZ_STEP07_INPUTS_v6.0.zip (originals/covers)",
+   "ext": "webp",
+   "format": "WEBP",
+   "size": [
+    1035,
+    1200
+   ],
+   "bytes": 74936,
+   "sha256": "81a4b0354b45992ed1f38a85ab3c18aec41892a4e1650609ad2f7c87acd87803",
+   "oldResolution": null,
+   "rights": "미확인 (아카이브 표시용 · 권리자에게 있음)",
+   "editionNote": "파일명 표기 BD cover normal — 通常盤 Blu-ray 재킷으로 보임(확인 전)",
+   "verify": "입력 목록(cover_manifest)의 SHA-256과 대조 · 원본 비율 그대로(크롭·확대 없음)",
+   "display": {
+    "hd": "hd/video-nekochigura-2020.webp",
+    "list": "list/video-nekochigura-2020.webp",
+    "listSize": [
+     414,
+     480
+    ],
+    "listFrom": "81a4b0354b45992ed1f38a85ab3c18aec41892a4e1650609ad2f7c87acd87803"
+   }
+  },
+  {
+   "key": "video-new-mikke-2021",
+   "target": {
+    "type": "video",
+    "id": "new-mikke-2021"
+   },
+   "title": "SPITZ JAMBOREE TOUR 2021 “NEW MIKKE”",
+   "original": "v60/videos/spz_newmikke_BD_cover_nomarl.webp",
+   "archive": "SPITZ_STEP07_INPUTS_v6.0.zip (originals/covers)",
+   "ext": "webp",
+   "format": "WEBP",
+   "size": [
+    1035,
+    1200
+   ],
+   "bytes": 120450,
+   "sha256": "adc57e21ef119ac4ca92556399fe93bc6a7916a525bff2cefbeff4a009a6f13d",
+   "oldResolution": null,
+   "rights": "미확인 (아카이브 표시용 · 권리자에게 있음)",
+   "editionNote": "파일명 표기 BD cover normal — 通常盤 Blu-ray 재킷으로 보임(확인 전)",
+   "verify": "입력 목록(cover_manifest)의 SHA-256과 대조 · 원본 비율 그대로(크롭·확대 없음)",
+   "display": {
+    "hd": "hd/video-new-mikke-2021.webp",
+    "list": "list/video-new-mikke-2021.webp",
+    "listSize": [
+     414,
+     480
+    ],
+    "listFrom": "adc57e21ef119ac4ca92556399fe93bc6a7916a525bff2cefbeff4a009a6f13d"
+   }
+  },
+  {
+   "key": "video-go-go-scandinavia-8",
+   "target": {
+    "type": "video",
+    "id": "go-go-scandinavia-8"
+   },
+   "title": "Spitzbergen 30th Anniversary Tour “GO!GO!スカンジナビア vol.8”",
+   "original": "v60/videos/Spitzbergen 30th Anniversary Tour “GO!GO!スカンジナビア vol.8”｜956ｘ1200.webp",
+   "archive": "SPITZ_STEP07_INPUTS_v6.0.zip (originals/covers)",
+   "ext": "webp",
+   "format": "WEBP",
+   "size": [
+    956,
+    1200
+   ],
+   "bytes": 146750,
+   "sha256": "980cdfa7b983877414c9545e1eb2f002adb1b9911ed5a9837d44f3b98db3d8c7",
+   "oldResolution": null,
+   "rights": "미확인 (아카이브 표시용 · 권리자에게 있음)",
+   "editionNote": "어느 판(초회·통상·BD·DVD)의 재킷인지는 파일명 외에 확인하지 못함",
+   "verify": "입력 목록(cover_manifest)의 SHA-256과 대조 · 원본 비율 그대로(크롭·확대 없음)",
+   "display": {
+    "hd": "hd/video-go-go-scandinavia-8.webp",
+    "list": "list/video-go-go-scandinavia-8.webp",
+    "listSize": [
+     382,
+     480
+    ],
+    "listFrom": "980cdfa7b983877414c9545e1eb2f002adb1b9911ed5a9837d44f3b98db3d8c7"
+   }
+  },
+  {
+   "key": "video-yasashii-spitz-obihiro",
+   "target": {
+    "type": "video",
+    "id": "yasashii-spitz-obihiro"
+   },
+   "title": "劇場版 優しいスピッツ a secret session in Obihiro",
+   "original": "v60/videos/劇場版 優しいスピッツ a secret session in Obihiro｜1020✕1400.webp",
+   "archive": "SPITZ_STEP07_INPUTS_v6.0.zip (originals/covers)",
+   "ext": "webp",
+   "format": "WEBP",
+   "size": [
+    1020,
+    1400
+   ],
+   "bytes": 261030,
+   "sha256": "79264b977a6d18fda8388b43e826b73a46e7c56fd2e590aaa31eef01cbeb9705",
+   "oldResolution": null,
+   "rights": "미확인 (아카이브 표시용 · 권리자에게 있음)",
+   "editionNote": "어느 판(초회·통상·BD·DVD)의 재킷인지는 파일명 외에 확인하지 못함",
+   "verify": "입력 목록(cover_manifest)의 SHA-256과 대조 · 원본 비율 그대로(크롭·확대 없음)",
+   "display": {
+    "hd": "hd/video-yasashii-spitz-obihiro.webp",
+    "list": "list/video-yasashii-spitz-obihiro.webp",
+    "listSize": [
+     350,
+     480
+    ],
+    "listFrom": "79264b977a6d18fda8388b43e826b73a46e7c56fd2e590aaa31eef01cbeb9705"
+   }
+  },
+  {
+   "key": "video-soratovideo-complete",
+   "target": {
+    "type": "video",
+    "id": "soratovideo-complete"
+   },
+   "title": "ソラトビデオCOMPLETE 1991-2011",
+   "original": "v60/videos/2011年04月06日｜ソラトビデオCOMPLETE 1991-2011.webp",
+   "archive": "SPITZ_STEP07_INPUTS_v6.0.zip (originals/covers)",
+   "ext": "webp",
+   "format": "WEBP",
+   "size": [
+    563,
+    800
+   ],
+   "bytes": 9434,
+   "sha256": "8bd43c05c71345f9a28ed18b5014b744f616b59e195eb426a547267e3e40535e",
+   "oldResolution": null,
+   "rights": "미확인 (아카이브 표시용 · 권리자에게 있음)",
+   "editionNote": "어느 판(초회·통상·BD·DVD)의 재킷인지는 파일명 외에 확인하지 못함",
+   "verify": "입력 목록(cover_manifest)의 SHA-256과 대조 · 원본 비율 그대로(크롭·확대 없음)",
+   "display": {
+    "hd": "hd/video-soratovideo-complete.webp",
+    "list": "list/video-soratovideo-complete.webp",
+    "listSize": [
+     338,
+     480
+    ],
+    "listFrom": "8bd43c05c71345f9a28ed18b5014b744f616b59e195eb426a547267e3e40535e"
+   }
+  },
+  {
+   "key": "video-jamboree-3",
+   "target": {
+    "type": "video",
+    "id": "jamboree-3"
+   },
+   "title": "JAMBOREE 3 “小さな生き物”",
+   "original": "v60/videos/2015.07.01｜JAMBOREE 3 “小さな生き物”(1).jpg",
+   "archive": "SPITZ_STEP07_INPUTS_v6.0.zip (originals/covers)",
+   "ext": "jpg",
+   "format": "PNG",
+   "size": [
+    500,
+    500
+   ],
+   "bytes": 422277,
+   "sha256": "33d026466e25a83f4a15656199ef51b5620fbab1d6ee34b53fc991fb3ee486ac",
+   "oldResolution": null,
+   "rights": "미확인 (아카이브 표시용 · 권리자에게 있음)",
+   "editionNote": "어느 판(초회·통상·BD·DVD)의 재킷인지는 파일명 외에 확인하지 못함",
+   "verify": "입력 목록(cover_manifest)의 SHA-256과 대조 · 원본 비율 그대로(크롭·확대 없음)",
+   "display": {
+    "hd": "hd/video-jamboree-3.jpg",
+    "list": "list/video-jamboree-3.webp",
+    "listSize": [
+     480,
+     480
+    ],
+    "listFrom": "33d026466e25a83f4a15656199ef51b5620fbab1d6ee34b53fc991fb3ee486ac"
+   }
+  },
+  {
+   "key": "hibari-no-kokoro-indies",
+   "target": {
+    "type": "work",
+    "id": "hibari-no-kokoro-indies"
+   },
+   "title": "ヒバリのこころ (1990 인디 미니 앨범)",
+   "original": "v604/hibari-no-kokoro-indies.jpg",
+   "uploadName": "_______.jpg",
+   "archive": "STEP 07.4 첨부 재킷 6장(2026-12-05)",
+   "oldResolution": "없음(재킷 이미지 없음 대체 타일)",
+   "rights": "미확인 (아카이브 표시용 · 권리자에게 있음)",
+   "editionNote": "1990년 인디 미니 앨범 재킷 — 1991년 메이저 싱글 「ヒバリのこころ」(single-01) 재킷과 다른 이미지(대조 확인). 저해상도 원본(298×300)이라 고해상도로 취급하지 않음 — 확대본을 만들지 않는다",
+   "verify": "새 등록 — 동명 싱글 재킷과 평균제곱오차 대조(다른 이미지)",
+   "ext": "jpg",
+   "format": "JPEG",
+   "size": [
+    298,
+    300
+   ],
+   "bytes": 15032,
+   "sha256": "5f2054884f80a823c13e23bace3a02292f54b72c4ee8bedcd0001ef6b8eaab23",
+   "quality": "low",
+   "display": {
+    "hd": "hd/hibari-no-kokoro-indies.jpg",
+    "list": "list/hibari-no-kokoro-indies.webp",
+    "listSize": [
+     298,
+     300
+    ],
+    "listFrom": "5f2054884f80a823c13e23bace3a02292f54b72c4ee8bedcd0001ef6b8eaab23"
+   }
+  },
+  {
+   "key": "recycle-greatest-hits",
+   "target": {
+    "type": "work",
+    "id": "recycle-greatest-hits"
+   },
+   "title": "RECYCLE Greatest Hits of SPITZ",
+   "original": "v604/RECYCLE_Greatest_Hits_of_SPITZ.jpg",
+   "uploadName": "RECYCLE_Greatest_Hits_of_SPITZ.jpg",
+   "archive": "STEP 07.4 첨부 재킷 6장(2026-12-05)",
+   "oldResolution": "없음(재킷 이미지 없음 대체 타일)",
+   "rights": "미확인 (아카이브 표시용 · 권리자에게 있음)",
+   "editionNote": "1999년 발매(POCH-1900) 재킷. 윗줄 「SPITZ RECYCLE Greatest Hits of」 다음의 마지막 단어가 SPITZ를 좌우로 뒤집은 거울 문자(글자 순서·모양 모두 반전)",
+   "verify": "새 등록",
+   "ext": "jpg",
+   "format": "JPEG",
+   "size": [
+    979,
+    1000
+   ],
+   "bytes": 69648,
+   "sha256": "8c235644833eab2f5788226ab7a04c4490d70d8e2e5c959c26834ca243035bdb",
+   "display": {
+    "hd": "hd/recycle-greatest-hits.jpg",
+    "list": "list/recycle-greatest-hits.webp",
+    "listSize": [
+     470,
+     480
+    ],
+    "listFrom": "8c235644833eab2f5788226ab7a04c4490d70d8e2e5c959c26834ca243035bdb"
+   }
+  },
+  {
+   "key": "cyclehit-1991-1997-2017",
+   "target": {
+    "type": "edition",
+    "id": "cyclehit-1991-1997",
+    "edition": "cyclehit-1991-1997-2017"
+   },
+   "title": "CYCLE HIT 1991-1997 (2017 리마스터)",
+   "original": "v604/CYCLE_HIT_1991-1997_Spitz_Complete_Single_Collection_Remastered_2017.jpg",
+   "uploadName": "CYCLE_HIT_1991-1997_Spitz_Complete_Single_Collection_Remastered_2017.jpg",
+   "archive": "STEP 07.4 첨부 재킷 6장(2026-12-05)",
+   "oldResolution": "229×232 (cyclehit-1991-1997-2017.jpg)",
+   "rights": "미확인 (아카이브 표시용 · 권리자에게 있음)",
+   "editionNote": "2017 리마스터판 재킷 — 첨부 파일 이름(Remastered_2017) 기준, 기존 2017 저해상도와 대조(평균제곱오차 19.9). 2006판과 구도는 비슷하지만 다른 이미지",
+   "verify": "이미지 대조(기존 2017 저해상도와 평균제곱오차)",
+   "ext": "jpg",
+   "format": "JPEG",
+   "size": [
+    800,
+    810
+   ],
+   "bytes": 206903,
+   "sha256": "606a9d2be8a72d66a9a488131f8e255d34289cce708267f2741ce6d72d209337",
+   "edition": "2017 리마스터",
+   "display": {
+    "hd": "hd/cyclehit-1991-1997-2017.jpg",
+    "list": "list/cyclehit-1991-1997-2017.webp",
+    "listSize": [
+     474,
+     480
+    ],
+    "listFrom": "606a9d2be8a72d66a9a488131f8e255d34289cce708267f2741ce6d72d209337"
+   }
+  },
+  {
+   "key": "cyclehit-1997-2005-2017",
+   "target": {
+    "type": "edition",
+    "id": "cyclehit-1997-2005",
+    "edition": "cyclehit-1997-2005-2017"
+   },
+   "title": "CYCLE HIT 1997-2005 (2017 리마스터)",
+   "original": "v604/CYCLE_HIT_1997-2005_Spitz_Complete_Single_Collection_Remastered_2017.jpg",
+   "uploadName": "CYCLE_HIT_1997-2005_Spitz_Complete_Single_Collection_Remastered_2017.jpg",
+   "archive": "STEP 07.4 첨부 재킷 6장(2026-12-05)",
+   "oldResolution": "229×232 (cyclehit-1997-2005-2017.jpg)",
+   "rights": "미확인 (아카이브 표시용 · 권리자에게 있음)",
+   "editionNote": "2017 리마스터판 재킷 — 첨부 파일 이름(Remastered_2017) 기준, 기존 2017 저해상도와 대조(평균제곱오차 11.7). 2006판과 구도는 비슷하지만 다른 이미지",
+   "verify": "이미지 대조(기존 2017 저해상도와 평균제곱오차)",
+   "ext": "jpg",
+   "format": "JPEG",
+   "size": [
+    800,
+    810
+   ],
+   "bytes": 150736,
+   "sha256": "01fa6cda1ebef942f53206060032063649f27b0633ea1203cc1c596fcb833d7b",
+   "edition": "2017 리마스터",
+   "display": {
+    "hd": "hd/cyclehit-1997-2005-2017.jpg",
+    "list": "list/cyclehit-1997-2005-2017.webp",
+    "listSize": [
+     474,
+     480
+    ],
+    "listFrom": "01fa6cda1ebef942f53206060032063649f27b0633ea1203cc1c596fcb833d7b"
+   }
+  }
+ ]
+}

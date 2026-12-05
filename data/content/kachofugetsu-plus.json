@@ -1,0 +1,175 @@
+{
+  "intro": [
+    "『花鳥風月+』는 1999년 스페셜 앨범 『花鳥風月』에 메이저 데뷔 전 인디 미니 앨범 『ヒバリのこころ』(1990)의 곡을 더한 확장판이다. 새로 만든 앨범이 아니라, 같은 13곡에 인디반의 나머지 4곡을 합쳐 모두 17곡으로 다시 엮었다.",
+    "인디반 『ヒバリのこころ』는 초회 생산분만 유통되어 팬들 사이에서 '환상의 작품'으로 불렸다. 1999년판이 그중 2곡만 골랐던 반면, 이 확장판에서 처음으로 인디반 6곡이 모두 한 음반에 모였다."
+  ],
+  "introRefs": [
+    "bbj_kacho_plus",
+    "off_kachofugetsu_plus"
+  ],
+  "introTable": {
+    "caption": "『花鳥風月』(1999)와의 비교",
+    "head": [
+      "구분",
+      "곡",
+      "비고"
+    ],
+    "rows": [
+      [
+        "공통 11곡",
+        "<span lang=\"ja\">流れ星</span> ~ <span lang=\"ja\">鳥になって</span> (1~11번)",
+        "순서도 1999년판과 같음"
+      ],
+      [
+        "공통 2곡",
+        "<span lang=\"ja\">トゲトゲの木</span> · <span lang=\"ja\">おっぱい</span>",
+        "1999년판 12·13번 → 이 판 13·16번. 인디반 수록곡이기도 함"
+      ],
+      [
+        "추가 4곡",
+        "<span lang=\"ja\">ヒバリのこころ</span> · <span lang=\"ja\">353号線のうた</span> · <span lang=\"ja\">恋のうた</span> · <span lang=\"ja\">死にもの狂いのカゲロウを見ていた</span>",
+        "인디반 『<span lang=\"ja\">ヒバリのこころ</span>』 수록곡"
+      ],
+      [
+        "음원",
+        "전곡",
+        "CD는 Stephen Marcussen 리마스터. 「<span lang=\"ja\">おっぱい</span>」는 1999년판과 달리 인트로를 자르지 않은 오리지널"
+      ]
+    ],
+    "note": "공식 사이트의 곡별 출처 표기와 ぴあ 발매 기사(●·■ 표기), 일본어 위키백과 기준."
+  },
+  "story": {
+    "title": "확장판이 나오기까지",
+    "chapters": [
+      {
+        "id": "ch-announce",
+        "h": "발표",
+        "body": [
+          "2021년 5월 6일, 스핏츠는 『花鳥風月』에 인디반 4곡을 더한 『花鳥風月+』를 9월 15일에 CD와 아날로그 2LP로 낸다고 발표했다."
+        ],
+        "refs": [
+          "bbj_kacho_plus"
+        ]
+      },
+      {
+        "id": "ch-indies",
+        "h": "인디반 『ヒバリのこころ』",
+        "body": [
+          "『ヒバリのこころ』는 1990년 3월 인디 레이블 ミストラル에서 나온 6곡짜리 미니 앨범 CD로, 메이저 데뷔 전 스핏츠의 유일한 미니 앨범이다. 초회 생산분만 유통되었다.",
+          "같은 제목의 곡은 1991년 3월 메이저 데뷔 싱글로 다시 녹음되었다. 이 확장판의 12번 「ヒバリのこころ」는 메이저판이 아니라 인디반 음원이다."
+        ],
+        "refs": [
+          "bbj_kacho_plus",
+          "jawiki_hibari"
+        ]
+      },
+      {
+        "id": "ch-sound",
+        "h": "리마스터와 아날로그",
+        "body": [
+          "CD는 모든 곡을 Stephen Marcussen이 리마스터했다. 2LP는 180g 중량반으로 小鐡徹가 커팅했고 완전 수주 한정 생산이었다. 같은 날 『色色衣』와 『おるたな』도 처음으로 아날로그 2LP로 나왔다."
+        ],
+        "refs": [
+          "pia_182993",
+          "bbj_kacho_plus"
+        ]
+      },
+      {
+        "id": "ch-result",
+        "h": "성적과 그 뒤",
+        "body": [
+          "발매 첫 주 Billboard JAPAN Top Albums Sales에서 19,353장으로 2위에 올랐다. 이 확장판이 나오면서 1999년판 『花鳥風月』는 출하를 마쳤다."
+        ],
+        "refs": [
+          "bbj_fukayomi_2021",
+          "pia_198341"
+        ]
+      }
+    ]
+  },
+  "songs": {
+    "track-14": {
+      "body": [
+        "인디 미니 앨범 『ヒバリのこころ』에 실렸던 곡이다. 메이저 음반에 실린 것은 이 확장판이 처음이다."
+      ],
+      "refs": [
+        "off_kachofugetsu_plus",
+        "bbj_kacho_plus"
+      ]
+    },
+    "track-17": {
+      "body": [
+        "인디 미니 앨범 『ヒバリのこころ』에 실렸던 곡이다. 메이저 음반에 실린 것은 이 확장판이 처음이다."
+      ],
+      "refs": [
+        "off_kachofugetsu_plus",
+        "bbj_kacho_plus"
+      ]
+    }
+  },
+  "holds": [
+    {
+      "where": "인디반",
+      "text": "인디반 자체의 곡순·품번",
+      "reason": "조사한 자료에서 확인하지 못함"
+    }
+  ],
+  "slug": "kachofugetsu-plus",
+  "about": "v5.6 신규 음반 해설(비정규 음반). 외부 기사 문장은 옮기지 않고 한국어로 요약. 출처 키는 refs 참조.",
+  "refs": {
+    "bbj_kacho_plus": {
+      "title": "スピッツ、スペシャル・アルバム『花鳥風月+』をCD&アナログ盤でリリース決定",
+      "pub": "Billboard JAPAN",
+      "kind": "음악 매체",
+      "url": "https://www.billboard-japan.com/d_news/detail/99677/2",
+      "note": "검색 결과 발췌만 확인(본문 전체는 열람하지 못함) · 열람 2026.12.05",
+      "date": "2021.05.06"
+    },
+    "off_kachofugetsu_plus": {
+      "title": "花鳥風月+ (공식 디스코그래피)",
+      "pub": "スピッツ公式サイト",
+      "kind": "공식 자료",
+      "url": "https://spitz-web.com/discography/special/",
+      "note": "페이지 열람 · 열람 2026.12.05"
+    },
+    "jawiki_hibari": {
+      "title": "ヒバリのこころ",
+      "pub": "Wikipedia日本語版",
+      "kind": "2차 자료",
+      "url": "https://ja.wikipedia.org/wiki/ヒバリのこころ",
+      "note": "페이지 열람 · 열람 2026.12.05"
+    },
+    "pia_182993": {
+      "title": "スピッツ『花鳥風月+』リリース(ぴあ 뉴스)",
+      "pub": "ぴあ",
+      "kind": "음악 매체",
+      "url": "https://lp.p.pia.jp/article/news/182993/index.html",
+      "note": "검색 결과 발췌만 확인(본문 전체는 열람하지 못함) · 열람 2026.12.05",
+      "date": "2021"
+    },
+    "bbj_fukayomi_2021": {
+      "title": "【深ヨミ】スピッツのスペシャル・アルバム3作がチャートイン",
+      "pub": "Billboard JAPAN",
+      "kind": "음악 매체",
+      "url": "https://www.billboard-japan.com/d_news/detail/104287/2",
+      "note": "검색 결과 발췌만 확인(본문 전체는 열람하지 못함) · 열람 2026.12.05",
+      "date": "2021.09.26"
+    },
+    "pia_198341": {
+      "title": "스핏츠 『花鳥風月+』 관련 공지(ぴあ 뉴스)",
+      "pub": "ぴあ",
+      "kind": "음악 매체",
+      "url": "https://lp.p.pia.jp/article/news/198341/index.html",
+      "note": "검색 결과 발췌만 확인(본문 전체는 열람하지 못함) · 열람 2026.12.05",
+      "date": "2021"
+    },
+    "pia_202028": {
+      "title": "스핏츠 『花鳥風月+』 수록 내용(ぴあ 뉴스)",
+      "pub": "ぴあ",
+      "kind": "음악 매체",
+      "url": "https://lp.p.pia.jp/article/news/202028/index.html",
+      "note": "검색 결과 발췌만 확인(본문 전체는 열람하지 못함) · 열람 2026.12.05",
+      "date": "2021"
+    }
+  }
+}

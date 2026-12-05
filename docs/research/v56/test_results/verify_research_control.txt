@@ -1,0 +1,201 @@
+[현재 파일] 문제 461건
+  ✗ RESEARCH_README.md 연구 패키지 안내
+  ✗ RESEARCH_README.md 가사 데이터·원본 경로 ×1
+  ✗ _private/README.md 비공개 폴더
+  ✗ _private/README.md 가사 데이터·원본 경로 ×1
+  ✗ _private/cover_originals/v56/COVER_MAPPING.md 비공개 폴더
+  ✗ _private/cover_originals/v56/README.md 비공개 폴더
+  ✗ _private/cover_originals/v56/albums/99ep.webp 비공개 폴더
+  ✗ _private/cover_originals/v56/albums/CYCLE HIT 1991-1997 Spitz Complete Single Collection.webp 비공개 폴더
+  ✗ _private/cover_originals/v56/albums/CYCLE HIT 1991-2017 Spitz Complete Single Collection.jpg 비공개 폴더
+  ✗ _private/cover_originals/v56/albums/CYCLE HIT 1997-2005 Spitz Complete Single Collection.webp 비공개 폴더
+  ✗ _private/cover_originals/v56/albums/CYCLE HIT 2006-2017 Spitz Complete Single Collection.webp 비공개 폴더
+  ✗ _private/cover_originals/v56/albums/CYCLE HIT PLAYLIST 2025→1991 Spitz Debut 35th Limited-time Edition.jpg 비공개 폴더
+  ✗ _private/cover_originals/v56/albums/spz_hachimitsu_CD_cover_A.webp 비공개 폴더
+  ✗ _private/cover_originals/v56/albums/spz_soratobi_Hcase_cover.webp 비공개 폴더
+  ✗ _private/cover_originals/v56/albums/おるたな.webp 비공개 폴더
+  ✗ _private/cover_originals/v56/albums/オーロラになれなかった人のために.webp 비공개 폴더
+  ✗ _private/cover_originals/v56/albums/色色衣.webp 비공개 폴더
+  ✗ _private/cover_originals/v56/albums/花鳥風月+.webp 비공개 폴더
+  ✗ _private/cover_originals/v56/albums/花鳥風月.webp 비공개 폴더
+  ✗ _private/cover_originals/v56/cover_manifest.csv 비공개 폴더
+  ✗ _private/cover_originals/v56/cover_manifest.json 비공개 폴더
+  ✗ _private/cover_originals/v56/singles/01. ヒバリのこころ.webp 비공개 폴더
+  ✗ _private/cover_originals/v56/singles/02. 夏の魔物.webp 비공개 폴더
+  ✗ _private/cover_originals/v56/singles/03. 魔女旅に出る.webp 비공개 폴더
+  ✗ _private/cover_originals/v56/singles/04. 惑星のかけら.webp 비공개 폴더
+  ✗ _private/cover_originals/v56/singles/05. 日なたの窓に憧れて.webp 비공개 폴더
+  ✗ _private/cover_originals/v56/singles/06. 裸のままで.webp 비공개 폴더
+  ✗ _private/cover_originals/v56/singles/07. 君が思い出になる前に.webp 비공개 폴더
+  ✗ _private/cover_originals/v56/singles/08. 空も飛べるはず.webp 비공개 폴더
+  ✗ _private/cover_originals/v56/singles/09. 青い車.webp 비공개 폴더
+  ✗ _private/cover_originals/v56/singles/10. スパイダー.webp 비공개 폴더
+  ✗ _private/cover_originals/v56/singles/11. ロビンソン.webp 비공개 폴더
+  ✗ _private/cover_originals/v56/singles/12. 涙がキラリ☆.webp 비공개 폴더
+  ✗ _private/cover_originals/v56/singles/13. チェリー.webp 비공개 폴더
+  ✗ _private/cover_originals/v56/singles/14. 渚.webp 비공개 폴더
+  ✗ _private/cover_originals/v56/singles/15. スカーレット.webp 비공개 폴더
+  ✗ _private/cover_originals/v56/singles/16. 夢じゃない.webp 비공개 폴더
+  ✗ _private/cover_originals/v56/singles/17. 運命の人.webp 비공개 폴더
+  ✗ _private/cover_originals/v56/singles/18. 冷たい頬.webp 비공개 폴더
+  ✗ _private/cover_originals/v56/singles/19. 楓 - スピカ.webp 비공개 폴더
+  ✗ _private/cover_originals/v56/singles/20. 流れ星.webp 비공개 폴더
+  ✗ _private/cover_originals/v56/singles/21. ホタル.webp 비공개 폴더
+  ✗ _private/cover_originals/v56/singles/22. メモリーズ - 放浪カモメはどこまでも.webp 비공개 폴더
+  ✗ _private/cover_originals/v56/singles/23. 遥か.webp 비공개 폴더
+  ✗ _private/cover_originals/v56/singles/24. 夢追い虫.webp 비공개 폴더
+  ✗ _private/cover_originals/v56/singles/25. さわって・変わって.webp 비공개 폴더
+  ✗ _private/cover_originals/v56/singles/26. ハネモノ.webp 비공개 폴더
+  ✗ _private/cover_originals/v56/singles/27. 水色の街.webp 비공개 폴더
+  ✗ _private/cover_originals/v56/singles/28. スターゲイザー.webp 비공개 폴더
+  ✗ _private/cover_originals/v56/singles/29. 正夢.webp 비공개 폴더
+  ✗ _private/cover_originals/v56/singles/30. 春の歌／テクテク.webp 비공개 폴더
+  ✗ _private/cover_originals/v56/singles/31. 魔法のコトバ.webp 비공개 폴더
+  ✗ _private/cover_originals/v56/singles/32. ルキンフォー.webp 비공개 폴더
+  ✗ _private/cover_originals/v56/singles/33. 群青.webp 비공개 폴더
+  ✗ _private/cover_originals/v56/singles/34. 若葉.webp 비공개 폴더
+  ✗ _private/cover_originals/v56/singles/35. 君は太陽.webp 비공개 폴더
+  ✗ _private/cover_originals/v56/singles/36. つぐみ.webp 비공개 폴더
+  ✗ _private/cover_originals/v56/singles/37. シロクマ - ビギナー.webp 비공개 폴더
+  ✗ _private/cover_originals/v56/singles/38. さらさら - 僕はきっと旅に出る.webp 비공개 폴더
+  ✗ _private/cover_originals/v56/singles/39. 愛のことば -2014mix-.webp 비공개 폴더
+  ✗ _private/cover_originals/v56/singles/40. 雪風.webp 비공개 폴더
+  ✗ _private/cover_originals/v56/singles/41. みなと.webp 비공개 폴더
+  ✗ _private/cover_originals/v56/singles/42. 優しいあの子.webp 비공개 폴더
+  ✗ _private/cover_originals/v56/singles/43. 猫ちぐら.webp 비공개 폴더
+  ✗ _private/cover_originals/v56/singles/44. 紫の夜を越えて.webp 비공개 폴더
+  ✗ _private/cover_originals/v56/singles/45. 大好物.webp 비공개 폴더
+  ✗ _private/cover_originals/v56/singles/46. 美しい鰭.webp 비공개 폴더
+  ✗ _private/cover_originals/v56/singles/47. 灯を護る.webp 비공개 폴더
+  ✗ _private/cover_originals/v56/singles/48. 見知らぬ糸.webp 비공개 폴더
+  ✗ _private/lyrics_sources/spitz/1.スピッツ__アルバム__번역본.txt 비공개 폴더
+  ✗ _private/lyrics_sources/spitz/1.スピッツ__アルバム__번역본.txt 가사·번역 원본 파일
+  ✗ _private/lyrics_sources/spitz/10.三日月ロック_번역본.txt 비공개 폴더
+  ✗ _private/lyrics_sources/spitz/10.三日月ロック_번역본.txt 가사·번역 원본 파일
+  ✗ _private/lyrics_sources/spitz/11.スーベニア_번역본.txt 비공개 폴더
+  ✗ _private/lyrics_sources/spitz/11.スーベニア_번역본.txt 가사·번역 원본 파일
+  ✗ _private/lyrics_sources/spitz/12.さざなみCD_번역본.txt 비공개 폴더
+  ✗ _private/lyrics_sources/spitz/12.さざなみCD_번역본.txt 가사·번역 원본 파일
+  ✗ _private/lyrics_sources/spitz/13.とげまる_번역본.txt 비공개 폴더
+  ✗ _private/lyrics_sources/spitz/13.とげまる_번역본.txt 가사·번역 원본 파일
+  ✗ _private/lyrics_sources/spitz/14.小さな生き物_번역본.txt 비공개 폴더
+  ✗ _private/lyrics_sources/spitz/14.小さな生き物_번역본.txt 가사·번역 원본 파일
+  ✗ _private/lyrics_sources/spitz/15.醒めない_번역본.txt 비공개 폴더
+  ✗ _private/lyrics_sources/spitz/15.醒めない_번역본.txt 가사·번역 원본 파일
+  ✗ _private/lyrics_sources/spitz/16.見っけ_번역본.txt 비공개 폴더
+  ✗ _private/lyrics_sources/spitz/16.見っけ_번역본.txt 가사·번역 원본 파일
+  ✗ _private/lyrics_sources/spitz/17.ひみつスタジオ_번역본.txt 비공개 폴더
+  ✗ _private/lyrics_sources/spitz/17.ひみつスタジオ_번역본.txt 가사·번역 원본 파일
+  ✗ _private/lyrics_sources/spitz/2.名前をつけてやる__번역본.txt 비공개 폴더
+  ✗ _private/lyrics_sources/spitz/2.名前をつけてやる__번역본.txt 가사·번역 원본 파일
+  ✗ _private/lyrics_sources/spitz/3.惑星のかけら__アルバム__번역본.txt 비공개 폴더
+  ✗ _private/lyrics_sources/spitz/3.惑星のかけら__アルバム__번역본.txt 가사·번역 원본 파일
+  ✗ _private/lyrics_sources/spitz/4.Crispy_번역본.txt 비공개 폴더
+  ✗ _private/lyrics_sources/spitz/4.Crispy_번역본.txt 가사·번역 원본 파일
+  ✗ _private/lyrics_sources/spitz/5.空の飛び方_번역본.txt 비공개 폴더
+  ✗ _private/lyrics_sources/spitz/5.空の飛び方_번역본.txt 가사·번역 원본 파일
+  ✗ _private/lyrics_sources/spitz/6.ハチミツ_번역본.txt 비공개 폴더
+  ✗ _private/lyrics_sources/spitz/6.ハチミツ_번역본.txt 가사·번역 원본 파일
+  ✗ _private/lyrics_sources/spitz/7.インディゴ地平線_번역본.txt 비공개 폴더
+  ✗ _private/lyrics_sources/spitz/7.インディゴ地平線_번역본.txt 가사·번역 원본 파일
+  ✗ _private/lyrics_sources/spitz/8.フェイクファー_번역본.txt 비공개 폴더
+  ✗ _private/lyrics_sources/spitz/8.フェイクファー_번역본.txt 가사·번역 원본 파일
+  ✗ _private/lyrics_sources/spitz/9.ハヤブサ_번역본.txt 비공개 폴더
+  ✗ _private/lyrics_sources/spitz/9.ハヤブサ_번역본.txt 가사·번역 원본 파일
+  ✗ _private/lyrics_sources/spitz/index.json 비공개 폴더
+  ✗ _private/lyrics_sources/spitz/index.json 내부 작업 문구 ×18
+  ✗ _private/lyrics_sources/spitz/v56/1.オーロラになれなかった人のために_번역본.txt 비공개 폴더
+  ✗ _private/lyrics_sources/spitz/v56/1.オーロラになれなかった人のために_번역본.txt 가사·번역 원본 파일
+  ✗ _private/lyrics_sources/spitz/v56/1.花鳥風月_번역본.txt 비공개 폴더
+  ✗ _private/lyrics_sources/spitz/v56/1.花鳥風月_번역본.txt 가사·번역 원본 파일
+  ✗ _private/lyrics_sources/spitz/v56/13_ヘビーメロウ.txt 비공개 폴더
+  ✗ _private/lyrics_sources/spitz/v56/14_歌ウサギ.txt 비공개 폴더
+  ✗ _private/lyrics_sources/spitz/v56/15_1987_.txt 비공개 폴더
+  ✗ _private/lyrics_sources/spitz/v56/2.色色衣_번역본.txt 비공개 폴더
+  ✗ _private/lyrics_sources/spitz/v56/2.色色衣_번역본.txt 가사·번역 원본 파일
+  ✗ _private/lyrics_sources/spitz/v56/3.おるたな_번역본.txt 비공개 폴더
+  ✗ _private/lyrics_sources/spitz/v56/3.おるたな_번역본.txt 가사·번역 원본 파일
+  ✗ _private/lyrics_sources/spitz/v56/4.花鳥風月__번역본.txt 비공개 폴더
+  ✗ _private/lyrics_sources/spitz/v56/4.花鳥風月__번역본.txt 가사·번역 원본 파일
+  ✗ _private/lyrics_sources/spitz/v56/めざめ__空も飛べるはず_.txt 비공개 폴더
+  ✗ _private/lyrics_sources/spitz/v56/夢追い虫__early_version_.txt 비공개 폴더
+  ✗ _private/lyrics_sources/spitz/スピッツ_kettle__18th_Album_.txt 비공개 폴더
+  ✗ assets/data/site-config.js 비공개 모드 허용 설정 ×1
+  ✗ data/content/99ep.json 보류 항목 데이터 ×1
+  ✗ data/content/aurora.json 보류 항목 데이터 ×1
+  ✗ data/content/chiisana-ikimono.json 보류 항목 데이터 ×1
+  ✗ data/content/cyclehit-1991-1997.json 보류 항목 데이터 ×1
+  ✗ data/content/cyclehit-1997-2005.json 보류 항목 데이터 ×1
+  ✗ data/content/cyclehit-2006-2017.json 보류 항목 데이터 ×1
+  ✗ data/content/cyclehit-box-1991-2017.json 보류 항목 데이터 ×1
+  ✗ data/content/cyclehit-playlist-2025-1991.json 보류 항목 데이터 ×1
+  ✗ data/content/hibari-no-kokoro-indies.json 보류 항목 데이터 ×1
+  ✗ data/content/himitsu-studio.json 보류 항목 데이터 ×3
+  ✗ data/content/iroirogoromo.json 보류 항목 데이터 ×1
+  ✗ data/content/kachofugetsu-plus.json 보류 항목 데이터 ×1
+  ✗ data/content/kachofugetsu.json 보류 항목 데이터 ×1
+  ✗ data/content/kettle.json 보류 항목 데이터 ×1
+  ✗ data/content/mikke.json 보류 항목 데이터 ×1
+  ✗ data/content/orutana.json 보류 항목 데이터 ×1
+  ✗ data/content/recycle-greatest-hits.json 보류 항목 데이터 ×1
+  ✗ data/content/samenai.json 보류 항목 데이터 ×1
+  ✗ data/content/sazanami-cd.json 보류 항목 데이터 ×1
+  ✗ data/content/souvenir.json 보류 항목 데이터 ×1
+  ✗ data/content/togemaru.json 보류 항목 데이터 ×1
+  ✗ data/lyrics/review/spitz/aurora.txt 가사 데이터(연구용)
+  ✗ data/lyrics/review/spitz/chiisana-ikimono.txt 가사 데이터(연구용)
+  ✗ data/lyrics/review/spitz/crispy.txt 가사 데이터(연구용)
+  ✗ data/lyrics/review/spitz/fake-fur.txt 가사 데이터(연구용)
+  ✗ data/lyrics/review/spitz/hachimitsu.txt 가사 데이터(연구용)
+  ✗ data/lyrics/review/spitz/hayabusa.txt 가사 데이터(연구용)
+  ✗ data/lyrics/review/spitz/himitsu-studio.txt 가사 데이터(연구용)
+  ✗ data/lyrics/review/spitz/hoshi-no-kakera.txt 가사 데이터(연구용)
+  ✗ data/lyrics/review/spitz/indigo-chiheisen.txt 가사 데이터(연구용)
+  ✗ data/lyrics/review/spitz/iroirogoromo.txt 가사 데이터(연구용)
+  ✗ data/lyrics/review/spitz/kachofugetsu.txt 가사 데이터(연구용)
+  ✗ data/lyrics/review/spitz/kettle.txt 가사 데이터(연구용)
+  ✗ data/lyrics/review/spitz/mikazuki-rock.txt 가사 데이터(연구용)
+  ✗ data/lyrics/review/spitz/mikke.txt 가사 데이터(연구용)
+  ✗ data/lyrics/review/spitz/namae-wo-tsukete-yaru.txt 가사 데이터(연구용)
+  ✗ data/lyrics/review/spitz/orutana.txt 가사 데이터(연구용)
+  ✗ data/lyrics/review/spitz/samenai.txt 가사 데이터(연구용)
+  ✗ data/lyrics/review/spitz/sazanami-cd.txt 가사 데이터(연구용)
+  ✗ data/lyrics/review/spitz/sora-no-tobikata.txt 가사 데이터(연구용)
+  ✗ data/lyrics/review/spitz/souvenir.txt 가사 데이터(연구용)
+  ✗ data/lyrics/review/spitz/spitz.txt 가사 데이터(연구용)
+  ✗ data/lyrics/review/spitz/togemaru.txt 가사 데이터(연구용)
+  ✗ data/lyrics/spitz/aurora.json 가사 데이터(연구용)
+  ✗ data/lyrics/spitz/aurora.json 가사 데이터·원본 경로 ×5
+  ✗ data/lyrics/spitz/chiisana-ikimono.json 가사 데이터(연구용)
+  ✗ data/lyrics/spitz/chiisana-ikimono.json 내부 작업 문구 ×1
+  ✗ data/lyrics/spitz/chiisana-ikimono.json 가사 데이터·원본 경로 ×14
+  ✗ data/lyrics/spitz/crispy.json 가사 데이터(연구용)
+  ✗ data/lyrics/spitz/crispy.json 내부 작업 문구 ×1
+  ✗ data/lyrics/spitz/crispy.json 가사 데이터·원본 경로 ×11
+  ✗ data/lyrics/spitz/cyclehit-1991-1997.json 가사 데이터(연구용)
+  ✗ data/lyrics/spitz/cyclehit-1991-1997.json 내부 작업 문구 ×1
+  ✗ data/lyrics/spitz/cyclehit-1991-1997.json 가사 데이터·원본 경로 ×1
+  ✗ data/lyrics/spitz/cyclehit-1997-2005.json 가사 데이터(연구용)
+  ✗ data/lyrics/spitz/cyclehit-1997-2005.json 내부 작업 문구 ×1
+  ✗ data/lyrics/spitz/cyclehit-1997-2005.json 가사 데이터·원본 경로 ×1
+  ✗ data/lyrics/spitz/cyclehit-2006-2017.json 가사 데이터(연구용)
+  ✗ data/lyrics/spitz/cyclehit-2006-2017.json 내부 작업 문구 ×3
+  ✗ data/lyrics/spitz/cyclehit-2006-2017.json 가사 데이터·원본 경로 ×3
+  ✗ data/lyrics/spitz/fake-fur.json 가사 데이터(연구용)
+  ✗ data/lyrics/spitz/fake-fur.json 내부 작업 문구 ×1
+  ✗ data/lyrics/spitz/fake-fur.json 가사 데이터·원본 경로 ×13
+  ✗ data/lyrics/spitz/hachimitsu.json 가사 데이터(연구용)
+  ✗ data/lyrics/spitz/hachimitsu.json 내부 작업 문구 ×1
+  ✗ data/lyrics/spitz/hachimitsu.json 가사 데이터·원본 경로 ×12
+  ✗ data/lyrics/spitz/hayabusa.json 가사 데이터(연구용)
+  ✗ data/lyrics/spitz/hayabusa.json 내부 작업 문구 ×1
+  ✗ data/lyrics/spitz/hayabusa.json 가사 데이터·원본 경로 ×14
+  ✗ data/lyrics/spitz/himitsu-studio.json 가사 데이터(연구용)
+  ✗ data/lyrics/spitz/himitsu-studio.json 내부 작업 문구 ×1
+  ✗ data/lyrics/spitz/himitsu-studio.json 가사 데이터·원본 경로 ×14
+  ✗ data/lyrics/spitz/hoshi-no-kakera.json 가사 데이터(연구용)
+  ✗ data/lyrics/spitz/hoshi-no-kakera.json 내부 작업 문구 ×1
+  ✗ data/lyrics/spitz/hoshi-no-kakera.json 가사 데이터·원본 경로 ×11
+  ✗ data/lyrics/spitz/indigo-chiheisen.json 가사 데이터(연구용)
+  ✗ data/lyrics/spitz/indigo-chiheisen.json 내부 작업 문구 ×1
+  ✗ data/lyrics/spitz/indigo-chiheisen.json 가사 데이터·원본 경로 ×13

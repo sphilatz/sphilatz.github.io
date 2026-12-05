@@ -1,0 +1,9660 @@
+{
+ "about": "공통 곡 데이터(v5.6) — tools/songs_build.py 생성. 직접 고치지 말고 data/songs/spitz-overrides.json과 원본 데이터를 고친다.",
+ "counts": {
+  "songs": 278,
+  "appearances": 452,
+  "singleTracks": 98
+ },
+ "songs": [
+  {
+   "id": "ニノウデの世界",
+   "title": "ニノウデの世界",
+   "appearances": [
+    {
+     "release": "spitz",
+     "category": "studio",
+     "anchor": "track-01",
+     "no": 1,
+     "title": "ニノウデの世界",
+     "version": null,
+     "date": "1991-03-25"
+    }
+   ],
+   "singles": [
+    {
+     "single": "single-02",
+     "no": 2,
+     "title": "夏の魔物",
+     "date": "1991-06-25",
+     "track": 2,
+     "role": "coupling",
+     "version": null,
+     "cover": "list/single-02.webp",
+     "digitalOnly": false
+    }
+   ],
+   "home": {
+    "type": "release",
+    "release": "spitz",
+    "anchor": "track-01"
+   }
+  },
+  {
+   "id": "海とピンク",
+   "title": "海とピンク",
+   "appearances": [
+    {
+     "release": "spitz",
+     "category": "studio",
+     "anchor": "track-02",
+     "no": 2,
+     "title": "海とピンク",
+     "version": null,
+     "date": "1991-03-25"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "spitz",
+    "anchor": "track-02"
+   }
+  },
+  {
+   "id": "ビー玉",
+   "title": "ビー玉",
+   "appearances": [
+    {
+     "release": "spitz",
+     "category": "studio",
+     "anchor": "track-03",
+     "no": 3,
+     "title": "ビー玉",
+     "version": null,
+     "date": "1991-03-25"
+    }
+   ],
+   "singles": [
+    {
+     "single": "single-01",
+     "no": 1,
+     "title": "ヒバリのこころ",
+     "date": "1991-03-25",
+     "track": 2,
+     "role": "coupling",
+     "version": null,
+     "cover": "list/single-01.webp",
+     "digitalOnly": false
+    }
+   ],
+   "home": {
+    "type": "release",
+    "release": "spitz",
+    "anchor": "track-03"
+   }
+  },
+  {
+   "id": "五千光年の夢",
+   "title": "五千光年の夢",
+   "appearances": [
+    {
+     "release": "spitz",
+     "category": "studio",
+     "anchor": "track-04",
+     "no": 4,
+     "title": "五千光年の夢",
+     "version": null,
+     "date": "1991-03-25"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "spitz",
+    "anchor": "track-04"
+   }
+  },
+  {
+   "id": "月に帰る",
+   "title": "月に帰る",
+   "appearances": [
+    {
+     "release": "spitz",
+     "category": "studio",
+     "anchor": "track-05",
+     "no": 5,
+     "title": "月に帰る",
+     "version": null,
+     "date": "1991-03-25"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "spitz",
+    "anchor": "track-05"
+   }
+  },
+  {
+   "id": "テレビ",
+   "title": "テレビ",
+   "appearances": [
+    {
+     "release": "spitz",
+     "category": "studio",
+     "anchor": "track-06",
+     "no": 6,
+     "title": "テレビ",
+     "version": null,
+     "date": "1991-03-25"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "spitz",
+    "anchor": "track-06"
+   }
+  },
+  {
+   "id": "タンポポ",
+   "title": "タンポポ",
+   "appearances": [
+    {
+     "release": "spitz",
+     "category": "studio",
+     "anchor": "track-07",
+     "no": 7,
+     "title": "タンポポ",
+     "version": null,
+     "date": "1991-03-25"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "spitz",
+    "anchor": "track-07"
+   }
+  },
+  {
+   "id": "死神の岬へ",
+   "title": "死神の岬へ",
+   "appearances": [
+    {
+     "release": "spitz",
+     "category": "studio",
+     "anchor": "track-08",
+     "no": 8,
+     "title": "死神の岬へ",
+     "version": null,
+     "date": "1991-03-25"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "spitz",
+    "anchor": "track-08"
+   }
+  },
+  {
+   "id": "トンビ飛べなかった",
+   "title": "トンビ飛べなかった",
+   "appearances": [
+    {
+     "release": "spitz",
+     "category": "studio",
+     "anchor": "track-09",
+     "no": 9,
+     "title": "トンビ飛べなかった",
+     "version": null,
+     "date": "1991-03-25"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "spitz",
+    "anchor": "track-09"
+   }
+  },
+  {
+   "id": "夏の魔物",
+   "title": "夏の魔物",
+   "appearances": [
+    {
+     "release": "spitz",
+     "category": "studio",
+     "anchor": "track-10",
+     "no": 10,
+     "title": "夏の魔物",
+     "version": null,
+     "date": "1991-03-25"
+    },
+    {
+     "release": "cyclehit-1991-1997",
+     "category": "cyclehit",
+     "anchor": "track-02",
+     "no": 2,
+     "disc": null,
+     "title": "夏の魔物",
+     "version": null,
+     "date": "2006-03-25"
+    },
+    {
+     "release": "cyclehit-box-1991-2017",
+     "category": "cyclehit",
+     "anchor": "d1-track-02",
+     "no": 2,
+     "disc": 1,
+     "title": "夏の魔物",
+     "version": null,
+     "date": "2017-07-05"
+    },
+    {
+     "release": "cyclehit-playlist-2025-1991",
+     "category": "cyclehit",
+     "anchor": "track-50",
+     "no": 50,
+     "disc": null,
+     "title": "夏の魔物",
+     "version": null,
+     "date": "2026-03-25"
+    }
+   ],
+   "singles": [
+    {
+     "single": "single-02",
+     "no": 2,
+     "title": "夏の魔物",
+     "date": "1991-06-25",
+     "track": 1,
+     "role": "title",
+     "version": null,
+     "cover": "list/single-02.webp",
+     "digitalOnly": false
+    }
+   ],
+   "home": {
+    "type": "release",
+    "release": "spitz",
+    "anchor": "track-10"
+   }
+  },
+  {
+   "id": "うめぼし",
+   "title": "うめぼし",
+   "appearances": [
+    {
+     "release": "spitz",
+     "category": "studio",
+     "anchor": "track-11",
+     "no": 11,
+     "title": "うめぼし",
+     "version": null,
+     "date": "1991-03-25"
+    }
+   ],
+   "singles": [
+    {
+     "single": "single-15",
+     "no": 15,
+     "title": "スカーレット",
+     "date": "1997-01-29",
+     "track": 2,
+     "role": "coupling",
+     "version": "Live Version",
+     "cover": "list/single-15.webp",
+     "digitalOnly": false
+    }
+   ],
+   "home": {
+    "type": "release",
+    "release": "spitz",
+    "anchor": "track-11"
+   }
+  },
+  {
+   "id": "ヒバリのこころ",
+   "title": "ヒバリのこころ",
+   "appearances": [
+    {
+     "release": "spitz",
+     "category": "studio",
+     "anchor": "track-12",
+     "no": 12,
+     "title": "ヒバリのこころ",
+     "version": null,
+     "date": "1991-03-25"
+    },
+    {
+     "release": "cyclehit-1991-1997",
+     "category": "cyclehit",
+     "anchor": "track-01",
+     "no": 1,
+     "disc": null,
+     "title": "ヒバリのこころ",
+     "version": "Single Version",
+     "date": "2006-03-25"
+    },
+    {
+     "release": "cyclehit-box-1991-2017",
+     "category": "cyclehit",
+     "anchor": "d1-track-01",
+     "no": 1,
+     "disc": 1,
+     "title": "ヒバリのこころ",
+     "version": "Single Version",
+     "date": "2017-07-05"
+    },
+    {
+     "release": "cyclehit-playlist-2025-1991",
+     "category": "cyclehit",
+     "anchor": "track-51",
+     "no": 51,
+     "disc": null,
+     "title": "ヒバリのこころ",
+     "version": null,
+     "date": "2026-03-25"
+    },
+    {
+     "release": "hibari-no-kokoro-indies",
+     "category": "ep",
+     "anchor": "track-01",
+     "no": 1,
+     "disc": null,
+     "title": "ヒバリのこころ",
+     "version": "인디즈판",
+     "date": "1990-03"
+    },
+    {
+     "release": "kachofugetsu-plus",
+     "category": "special",
+     "anchor": "track-12",
+     "no": 12,
+     "disc": null,
+     "title": "ヒバリのこころ",
+     "version": "인디즈판",
+     "date": "2021-09-15"
+    }
+   ],
+   "singles": [
+    {
+     "single": "single-01",
+     "no": 1,
+     "title": "ヒバリのこころ",
+     "date": "1991-03-25",
+     "track": 1,
+     "role": "title",
+     "version": null,
+     "cover": "list/single-01.webp",
+     "digitalOnly": false
+    }
+   ],
+   "home": {
+    "type": "release",
+    "release": "spitz",
+    "anchor": "track-12"
+   },
+   "versions": [
+    {
+     "label": "인디즈판 (1990)",
+     "where": [
+      "hibari-no-kokoro-indies",
+      "kachofugetsu-plus"
+     ],
+     "diff": "데모와 거의 같은 편곡, 가사 한 곳만 메이저판과 같은 표현으로 변경(일본어 위키백과)",
+     "sources": [
+      "jawiki_hibari"
+     ]
+    },
+    {
+     "label": "Single (1st, 1991)",
+     "where": [
+      "single-01",
+      "cyclehit-1991-1997"
+     ],
+     "diff": "싱글 버전은 『CYCLE HIT 1991-1997』이 첫 앨범 수록",
+     "sources": [
+      "jawiki_cyclehit"
+     ]
+    },
+    {
+     "label": "Album (『スピッツ』)",
+     "where": [
+      "spitz"
+     ],
+     "diff": "싱글판과 리듬 패턴·기타 솔로·가사가 다르고 페이드아웃 시작 위치가 다름(일본어 위키백과)",
+     "sources": [
+      "jawiki_hibari"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ウサギのバイク",
+   "title": "ウサギのバイク",
+   "appearances": [
+    {
+     "release": "namae-wo-tsukete-yaru",
+     "category": "studio",
+     "anchor": "track-01",
+     "no": 1,
+     "title": "ウサギのバイク",
+     "version": null,
+     "date": "1991-11-25"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "namae-wo-tsukete-yaru",
+    "anchor": "track-01"
+   }
+  },
+  {
+   "id": "日曜日",
+   "title": "日曜日",
+   "appearances": [
+    {
+     "release": "namae-wo-tsukete-yaru",
+     "category": "studio",
+     "anchor": "track-02",
+     "no": 2,
+     "title": "日曜日",
+     "version": null,
+     "date": "1991-11-25"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "namae-wo-tsukete-yaru",
+    "anchor": "track-02"
+   }
+  },
+  {
+   "id": "名前をつけてやる",
+   "title": "名前をつけてやる",
+   "appearances": [
+    {
+     "release": "namae-wo-tsukete-yaru",
+     "category": "studio",
+     "anchor": "track-03",
+     "no": 3,
+     "title": "名前をつけてやる",
+     "version": null,
+     "date": "1991-11-25"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "namae-wo-tsukete-yaru",
+    "anchor": "track-03"
+   }
+  },
+  {
+   "id": "鈴虫を飼う",
+   "title": "鈴虫を飼う",
+   "appearances": [
+    {
+     "release": "namae-wo-tsukete-yaru",
+     "category": "studio",
+     "anchor": "track-04",
+     "no": 4,
+     "title": "鈴虫を飼う",
+     "version": null,
+     "date": "1991-11-25"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "namae-wo-tsukete-yaru",
+    "anchor": "track-04"
+   }
+  },
+  {
+   "id": "ミーコとギター",
+   "title": "ミーコとギター",
+   "appearances": [
+    {
+     "release": "namae-wo-tsukete-yaru",
+     "category": "studio",
+     "anchor": "track-05",
+     "no": 5,
+     "title": "ミーコとギター",
+     "version": null,
+     "date": "1991-11-25"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "namae-wo-tsukete-yaru",
+    "anchor": "track-05"
+   }
+  },
+  {
+   "id": "プール",
+   "title": "プール",
+   "appearances": [
+    {
+     "release": "namae-wo-tsukete-yaru",
+     "category": "studio",
+     "anchor": "track-06",
+     "no": 6,
+     "title": "プール",
+     "version": null,
+     "date": "1991-11-25"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "namae-wo-tsukete-yaru",
+    "anchor": "track-06"
+   }
+  },
+  {
+   "id": "胸に咲いた黄色い花",
+   "title": "胸に咲いた黄色い花",
+   "appearances": [
+    {
+     "release": "namae-wo-tsukete-yaru",
+     "category": "studio",
+     "anchor": "track-07",
+     "no": 7,
+     "title": "胸に咲いた黄色い花",
+     "version": null,
+     "date": "1991-11-25"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "namae-wo-tsukete-yaru",
+    "anchor": "track-07"
+   }
+  },
+  {
+   "id": "待ちあわせ",
+   "title": "待ちあわせ",
+   "appearances": [
+    {
+     "release": "namae-wo-tsukete-yaru",
+     "category": "studio",
+     "anchor": "track-08",
+     "no": 8,
+     "title": "待ちあわせ",
+     "version": null,
+     "date": "1991-11-25"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "namae-wo-tsukete-yaru",
+    "anchor": "track-08"
+   }
+  },
+  {
+   "id": "あわ",
+   "title": "あわ",
+   "appearances": [
+    {
+     "release": "namae-wo-tsukete-yaru",
+     "category": "studio",
+     "anchor": "track-09",
+     "no": 9,
+     "title": "あわ",
+     "version": null,
+     "date": "1991-11-25"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "namae-wo-tsukete-yaru",
+    "anchor": "track-09"
+   }
+  },
+  {
+   "id": "恋のうた",
+   "title": "恋のうた",
+   "appearances": [
+    {
+     "release": "namae-wo-tsukete-yaru",
+     "category": "studio",
+     "anchor": "track-10",
+     "no": 10,
+     "title": "恋のうた",
+     "version": null,
+     "date": "1991-11-25"
+    },
+    {
+     "release": "hibari-no-kokoro-indies",
+     "category": "ep",
+     "anchor": "track-04",
+     "no": 4,
+     "disc": null,
+     "title": "恋のうた",
+     "version": "인디즈판",
+     "date": "1990-03"
+    },
+    {
+     "release": "kachofugetsu-plus",
+     "category": "special",
+     "anchor": "track-15",
+     "no": 15,
+     "disc": null,
+     "title": "恋のうた",
+     "version": "인디즈판",
+     "date": "2021-09-15"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "namae-wo-tsukete-yaru",
+    "anchor": "track-10"
+   }
+  },
+  {
+   "id": "魔女旅に出る",
+   "title": "魔女旅に出る",
+   "appearances": [
+    {
+     "release": "namae-wo-tsukete-yaru",
+     "category": "studio",
+     "anchor": "track-11",
+     "no": 11,
+     "title": "魔女旅に出る",
+     "version": null,
+     "date": "1991-11-25"
+    },
+    {
+     "release": "cyclehit-1991-1997",
+     "category": "cyclehit",
+     "anchor": "track-03",
+     "no": 3,
+     "disc": null,
+     "title": "魔女旅に出る",
+     "version": null,
+     "date": "2006-03-25"
+    },
+    {
+     "release": "cyclehit-box-1991-2017",
+     "category": "cyclehit",
+     "anchor": "d1-track-03",
+     "no": 3,
+     "disc": 1,
+     "title": "魔女旅に出る",
+     "version": null,
+     "date": "2017-07-05"
+    },
+    {
+     "release": "cyclehit-playlist-2025-1991",
+     "category": "cyclehit",
+     "anchor": "track-49",
+     "no": 49,
+     "disc": null,
+     "title": "魔女旅に出る",
+     "version": null,
+     "date": "2026-03-25"
+    }
+   ],
+   "singles": [
+    {
+     "single": "single-03",
+     "no": 3,
+     "title": "魔女旅に出る",
+     "date": "1991-10-25",
+     "track": 1,
+     "role": "title",
+     "version": null,
+     "cover": "list/single-03.webp",
+     "digitalOnly": false
+    }
+   ],
+   "home": {
+    "type": "release",
+    "release": "namae-wo-tsukete-yaru",
+    "anchor": "track-11"
+   }
+  },
+  {
+   "id": "惑星のかけら",
+   "title": "惑星のかけら",
+   "appearances": [
+    {
+     "release": "hoshi-no-kakera",
+     "category": "studio",
+     "anchor": "track-01",
+     "no": 1,
+     "title": "惑星のかけら",
+     "version": null,
+     "date": "1992-09-26"
+    },
+    {
+     "release": "cyclehit-1991-1997",
+     "category": "cyclehit",
+     "anchor": "track-04",
+     "no": 4,
+     "disc": null,
+     "title": "惑星のかけら",
+     "version": null,
+     "date": "2006-03-25"
+    },
+    {
+     "release": "cyclehit-box-1991-2017",
+     "category": "cyclehit",
+     "anchor": "d1-track-04",
+     "no": 4,
+     "disc": 1,
+     "title": "惑星のかけら",
+     "version": null,
+     "date": "2017-07-05"
+    },
+    {
+     "release": "cyclehit-playlist-2025-1991",
+     "category": "cyclehit",
+     "anchor": "track-48",
+     "no": 48,
+     "disc": null,
+     "title": "惑星のかけら",
+     "version": null,
+     "date": "2026-03-25"
+    }
+   ],
+   "singles": [
+    {
+     "single": "single-04",
+     "no": 4,
+     "title": "惑星のかけら",
+     "date": "1992-08-26",
+     "track": 1,
+     "role": "title",
+     "version": null,
+     "cover": "list/single-04.webp",
+     "digitalOnly": false
+    }
+   ],
+   "home": {
+    "type": "release",
+    "release": "hoshi-no-kakera",
+    "anchor": "track-01"
+   }
+  },
+  {
+   "id": "ハニーハニー",
+   "title": "ハニーハニー",
+   "appearances": [
+    {
+     "release": "hoshi-no-kakera",
+     "category": "studio",
+     "anchor": "track-02",
+     "no": 2,
+     "title": "ハニーハニー",
+     "version": null,
+     "date": "1992-09-26"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "hoshi-no-kakera",
+    "anchor": "track-02"
+   }
+  },
+  {
+   "id": "僕の天使マリ",
+   "title": "僕の天使マリ",
+   "appearances": [
+    {
+     "release": "hoshi-no-kakera",
+     "category": "studio",
+     "anchor": "track-03",
+     "no": 3,
+     "title": "僕の天使マリ",
+     "version": null,
+     "date": "1992-09-26"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "hoshi-no-kakera",
+    "anchor": "track-03"
+   }
+  },
+  {
+   "id": "オーバードライブ",
+   "title": "オーバードライブ",
+   "appearances": [
+    {
+     "release": "hoshi-no-kakera",
+     "category": "studio",
+     "anchor": "track-04",
+     "no": 4,
+     "title": "オーバードライブ",
+     "version": null,
+     "date": "1992-09-26"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "hoshi-no-kakera",
+    "anchor": "track-04"
+   }
+  },
+  {
+   "id": "アパート",
+   "title": "アパート",
+   "appearances": [
+    {
+     "release": "hoshi-no-kakera",
+     "category": "studio",
+     "anchor": "track-05",
+     "no": 5,
+     "title": "アパート",
+     "version": null,
+     "date": "1992-09-26"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "hoshi-no-kakera",
+    "anchor": "track-05"
+   }
+  },
+  {
+   "id": "シュラフ",
+   "title": "シュラフ",
+   "appearances": [
+    {
+     "release": "hoshi-no-kakera",
+     "category": "studio",
+     "anchor": "track-06",
+     "no": 6,
+     "title": "シュラフ",
+     "version": null,
+     "date": "1992-09-26"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "hoshi-no-kakera",
+    "anchor": "track-06"
+   }
+  },
+  {
+   "id": "白い炎",
+   "title": "白い炎",
+   "appearances": [
+    {
+     "release": "hoshi-no-kakera",
+     "category": "studio",
+     "anchor": "track-07",
+     "no": 7,
+     "title": "白い炎",
+     "version": null,
+     "date": "1992-09-26"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "hoshi-no-kakera",
+    "anchor": "track-07"
+   }
+  },
+  {
+   "id": "波のり",
+   "title": "波のり",
+   "appearances": [
+    {
+     "release": "hoshi-no-kakera",
+     "category": "studio",
+     "anchor": "track-08",
+     "no": 8,
+     "title": "波のり",
+     "version": null,
+     "date": "1992-09-26"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "hoshi-no-kakera",
+    "anchor": "track-08"
+   }
+  },
+  {
+   "id": "日なたの窓に憧れて",
+   "title": "日なたの窓に憧れて",
+   "appearances": [
+    {
+     "release": "hoshi-no-kakera",
+     "category": "studio",
+     "anchor": "track-09",
+     "no": 9,
+     "title": "日なたの窓に憧れて",
+     "version": null,
+     "date": "1992-09-26"
+    },
+    {
+     "release": "cyclehit-1991-1997",
+     "category": "cyclehit",
+     "anchor": "track-05",
+     "no": 5,
+     "disc": null,
+     "title": "日なたの窓に憧れて",
+     "version": "Single Version",
+     "date": "2006-03-25"
+    },
+    {
+     "release": "cyclehit-box-1991-2017",
+     "category": "cyclehit",
+     "anchor": "d1-track-05",
+     "no": 5,
+     "disc": 1,
+     "title": "日なたの窓に憧れて",
+     "version": "Single Version",
+     "date": "2017-07-05"
+    },
+    {
+     "release": "cyclehit-playlist-2025-1991",
+     "category": "cyclehit",
+     "anchor": "track-47",
+     "no": 47,
+     "disc": null,
+     "title": "日なたの窓に憧れて",
+     "version": null,
+     "date": "2026-03-25"
+    }
+   ],
+   "singles": [
+    {
+     "single": "single-05",
+     "no": 5,
+     "title": "日なたの窓に憧れて",
+     "date": "1992-11-26",
+     "track": 1,
+     "role": "title",
+     "version": null,
+     "cover": "list/single-05.webp",
+     "digitalOnly": false
+    }
+   ],
+   "home": {
+    "type": "release",
+    "release": "hoshi-no-kakera",
+    "anchor": "track-09"
+   },
+   "versions": [
+    {
+     "label": "Single (5th, 1992)",
+     "where": [
+      "single-05",
+      "cyclehit-1991-1997"
+     ],
+     "diff": "싱글 버전은 『CYCLE HIT 1991-1997』이 첫 앨범 수록. 앨범판과의 구체적 차이는 확인하지 못함",
+     "sources": [
+      "jawiki_cyclehit"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ローランダー、空へ",
+   "title": "ローランダー、空へ",
+   "appearances": [
+    {
+     "release": "hoshi-no-kakera",
+     "category": "studio",
+     "anchor": "track-10",
+     "no": 10,
+     "title": "ローランダー、空へ",
+     "version": null,
+     "date": "1992-09-26"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "hoshi-no-kakera",
+    "anchor": "track-10"
+   }
+  },
+  {
+   "id": "リコシェ号",
+   "title": "リコシェ号",
+   "appearances": [
+    {
+     "release": "hoshi-no-kakera",
+     "category": "studio",
+     "anchor": "track-11",
+     "no": 11,
+     "title": "リコシェ号",
+     "version": null,
+     "date": "1992-09-26"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "hoshi-no-kakera",
+    "anchor": "track-11"
+   }
+  },
+  {
+   "id": "クリスピー",
+   "title": "クリスピー",
+   "appearances": [
+    {
+     "release": "crispy",
+     "category": "studio",
+     "anchor": "track-01",
+     "no": 1,
+     "title": "クリスピー",
+     "version": null,
+     "date": "1993-09-26"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "crispy",
+    "anchor": "track-01"
+   }
+  },
+  {
+   "id": "夏が終わる",
+   "title": "夏が終わる",
+   "appearances": [
+    {
+     "release": "crispy",
+     "category": "studio",
+     "anchor": "track-02",
+     "no": 2,
+     "title": "夏が終わる",
+     "version": null,
+     "date": "1993-09-26"
+    }
+   ],
+   "singles": [
+    {
+     "single": "single-07",
+     "no": 7,
+     "title": "君が思い出になる前に",
+     "date": "1993-10-25",
+     "track": 2,
+     "role": "coupling",
+     "version": null,
+     "cover": "list/single-07.webp",
+     "digitalOnly": false
+    }
+   ],
+   "home": {
+    "type": "release",
+    "release": "crispy",
+    "anchor": "track-02"
+   }
+  },
+  {
+   "id": "裸のままで",
+   "title": "裸のままで",
+   "appearances": [
+    {
+     "release": "crispy",
+     "category": "studio",
+     "anchor": "track-03",
+     "no": 3,
+     "title": "裸のままで",
+     "version": null,
+     "date": "1993-09-26"
+    },
+    {
+     "release": "cyclehit-1991-1997",
+     "category": "cyclehit",
+     "anchor": "track-06",
+     "no": 6,
+     "disc": null,
+     "title": "裸のままで",
+     "version": null,
+     "date": "2006-03-25"
+    },
+    {
+     "release": "cyclehit-box-1991-2017",
+     "category": "cyclehit",
+     "anchor": "d1-track-06",
+     "no": 6,
+     "disc": 1,
+     "title": "裸のままで",
+     "version": null,
+     "date": "2017-07-05"
+    },
+    {
+     "release": "cyclehit-playlist-2025-1991",
+     "category": "cyclehit",
+     "anchor": "track-46",
+     "no": 46,
+     "disc": null,
+     "title": "裸のままで",
+     "version": null,
+     "date": "2026-03-25"
+    }
+   ],
+   "singles": [
+    {
+     "single": "single-06",
+     "no": 6,
+     "title": "裸のままで",
+     "date": "1993-07-25",
+     "track": 1,
+     "role": "title",
+     "version": null,
+     "cover": "list/single-06.webp",
+     "digitalOnly": false
+    }
+   ],
+   "home": {
+    "type": "release",
+    "release": "crispy",
+    "anchor": "track-03"
+   }
+  },
+  {
+   "id": "君が思い出になる前に",
+   "title": "君が思い出になる前に",
+   "appearances": [
+    {
+     "release": "crispy",
+     "category": "studio",
+     "anchor": "track-04",
+     "no": 4,
+     "title": "君が思い出になる前に",
+     "version": null,
+     "date": "1993-09-26"
+    },
+    {
+     "release": "cyclehit-1991-1997",
+     "category": "cyclehit",
+     "anchor": "track-07",
+     "no": 7,
+     "disc": null,
+     "title": "君が思い出になる前に",
+     "version": null,
+     "date": "2006-03-25"
+    },
+    {
+     "release": "cyclehit-box-1991-2017",
+     "category": "cyclehit",
+     "anchor": "d1-track-07",
+     "no": 7,
+     "disc": 1,
+     "title": "君が思い出になる前に",
+     "version": null,
+     "date": "2017-07-05"
+    },
+    {
+     "release": "cyclehit-playlist-2025-1991",
+     "category": "cyclehit",
+     "anchor": "track-45",
+     "no": 45,
+     "disc": null,
+     "title": "君が思い出になる前に",
+     "version": null,
+     "date": "2026-03-25"
+    },
+    {
+     "release": "recycle-greatest-hits",
+     "category": "other",
+     "anchor": "track-01",
+     "no": 1,
+     "disc": null,
+     "title": "君が思い出になる前に",
+     "version": null,
+     "date": "1999-12-15"
+    }
+   ],
+   "singles": [
+    {
+     "single": "single-07",
+     "no": 7,
+     "title": "君が思い出になる前に",
+     "date": "1993-10-25",
+     "track": 1,
+     "role": "title",
+     "version": null,
+     "cover": "list/single-07.webp",
+     "digitalOnly": false
+    }
+   ],
+   "home": {
+    "type": "release",
+    "release": "crispy",
+    "anchor": "track-04"
+   }
+  },
+  {
+   "id": "ドルフィンラヴ",
+   "title": "ドルフィン・ラヴ",
+   "appearances": [
+    {
+     "release": "crispy",
+     "category": "studio",
+     "anchor": "track-05",
+     "no": 5,
+     "title": "ドルフィン・ラヴ",
+     "version": null,
+     "date": "1993-09-26"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "crispy",
+    "anchor": "track-05"
+   }
+  },
+  {
+   "id": "夢じゃない",
+   "title": "夢じゃない",
+   "appearances": [
+    {
+     "release": "crispy",
+     "category": "studio",
+     "anchor": "track-06",
+     "no": 6,
+     "title": "夢じゃない",
+     "version": null,
+     "date": "1993-09-26"
+    },
+    {
+     "release": "cyclehit-1997-2005",
+     "category": "cyclehit",
+     "anchor": "track-01",
+     "no": 1,
+     "disc": null,
+     "title": "夢じゃない",
+     "version": null,
+     "date": "2006-03-25"
+    },
+    {
+     "release": "cyclehit-box-1991-2017",
+     "category": "cyclehit",
+     "anchor": "d2-track-01",
+     "no": 1,
+     "disc": 2,
+     "title": "夢じゃない",
+     "version": null,
+     "date": "2017-07-05"
+    },
+    {
+     "release": "cyclehit-playlist-2025-1991",
+     "category": "cyclehit",
+     "anchor": "track-36",
+     "no": 36,
+     "disc": null,
+     "title": "夢じゃない",
+     "version": null,
+     "date": "2026-03-25"
+    },
+    {
+     "release": "recycle-greatest-hits",
+     "category": "other",
+     "anchor": "track-10",
+     "no": 10,
+     "disc": null,
+     "title": "夢じゃない",
+     "version": null,
+     "date": "1999-12-15"
+    }
+   ],
+   "singles": [
+    {
+     "single": "single-16",
+     "no": 16,
+     "title": "夢じゃない",
+     "date": "1997-04-23",
+     "track": 1,
+     "role": "title",
+     "version": null,
+     "cover": "list/single-16.webp",
+     "digitalOnly": false
+    }
+   ],
+   "home": {
+    "type": "release",
+    "release": "crispy",
+    "anchor": "track-06"
+   }
+  },
+  {
+   "id": "君だけを",
+   "title": "君だけを",
+   "appearances": [
+    {
+     "release": "crispy",
+     "category": "studio",
+     "anchor": "track-07",
+     "no": 7,
+     "title": "君だけを",
+     "version": null,
+     "date": "1993-09-26"
+    }
+   ],
+   "singles": [
+    {
+     "single": "single-16",
+     "no": 16,
+     "title": "夢じゃない",
+     "date": "1997-04-23",
+     "track": 2,
+     "role": "coupling",
+     "version": null,
+     "cover": "list/single-16.webp",
+     "digitalOnly": false
+    }
+   ],
+   "home": {
+    "type": "release",
+    "release": "crispy",
+    "anchor": "track-07"
+   }
+  },
+  {
+   "id": "タイムトラベラー",
+   "title": "タイムトラベラー",
+   "appearances": [
+    {
+     "release": "crispy",
+     "category": "studio",
+     "anchor": "track-08",
+     "no": 8,
+     "title": "タイムトラベラー",
+     "version": null,
+     "date": "1993-09-26"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "crispy",
+    "anchor": "track-08"
+   }
+  },
+  {
+   "id": "多摩川",
+   "title": "多摩川",
+   "appearances": [
+    {
+     "release": "crispy",
+     "category": "studio",
+     "anchor": "track-09",
+     "no": 9,
+     "title": "多摩川",
+     "version": null,
+     "date": "1993-09-26"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "crispy",
+    "anchor": "track-09"
+   }
+  },
+  {
+   "id": "黒い翼",
+   "title": "黒い翼",
+   "appearances": [
+    {
+     "release": "crispy",
+     "category": "studio",
+     "anchor": "track-10",
+     "no": 10,
+     "title": "黒い翼",
+     "version": null,
+     "date": "1993-09-26"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "crispy",
+    "anchor": "track-10"
+   }
+  },
+  {
+   "id": "たまご",
+   "title": "たまご",
+   "appearances": [
+    {
+     "release": "sora-no-tobikata",
+     "category": "studio",
+     "anchor": "track-01",
+     "no": 1,
+     "title": "たまご",
+     "version": null,
+     "date": "1994-09-21"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "sora-no-tobikata",
+    "anchor": "track-01"
+   }
+  },
+  {
+   "id": "スパイダー",
+   "title": "スパイダー",
+   "appearances": [
+    {
+     "release": "sora-no-tobikata",
+     "category": "studio",
+     "anchor": "track-02",
+     "no": 2,
+     "title": "スパイダー",
+     "version": null,
+     "date": "1994-09-21"
+    },
+    {
+     "release": "cyclehit-1991-1997",
+     "category": "cyclehit",
+     "anchor": "track-10",
+     "no": 10,
+     "disc": null,
+     "title": "スパイダー",
+     "version": null,
+     "date": "2006-03-25"
+    },
+    {
+     "release": "cyclehit-box-1991-2017",
+     "category": "cyclehit",
+     "anchor": "d1-track-10",
+     "no": 10,
+     "disc": 1,
+     "title": "スパイダー",
+     "version": null,
+     "date": "2017-07-05"
+    },
+    {
+     "release": "cyclehit-playlist-2025-1991",
+     "category": "cyclehit",
+     "anchor": "track-42",
+     "no": 42,
+     "disc": null,
+     "title": "スパイダー",
+     "version": null,
+     "date": "2026-03-25"
+    },
+    {
+     "release": "recycle-greatest-hits",
+     "category": "other",
+     "anchor": "track-04",
+     "no": 4,
+     "disc": null,
+     "title": "スパイダー",
+     "version": null,
+     "date": "1999-12-15"
+    }
+   ],
+   "singles": [
+    {
+     "single": "single-10",
+     "no": 10,
+     "title": "スパイダー",
+     "date": "1994-10-26",
+     "track": 1,
+     "role": "title",
+     "version": null,
+     "cover": "list/single-10.webp",
+     "digitalOnly": false
+    }
+   ],
+   "home": {
+    "type": "release",
+    "release": "sora-no-tobikata",
+    "anchor": "track-02"
+   }
+  },
+  {
+   "id": "空も飛べるはず",
+   "title": "空も飛べるはず",
+   "appearances": [
+    {
+     "release": "sora-no-tobikata",
+     "category": "studio",
+     "anchor": "track-03",
+     "no": 3,
+     "title": "空も飛べるはず (Album Version)",
+     "version": "Album Version",
+     "date": "1994-09-21"
+    },
+    {
+     "release": "cyclehit-1991-1997",
+     "category": "cyclehit",
+     "anchor": "track-08",
+     "no": 8,
+     "disc": null,
+     "title": "空も飛べるはず",
+     "version": null,
+     "date": "2006-03-25"
+    },
+    {
+     "release": "cyclehit-1991-1997",
+     "category": "cyclehit",
+     "anchor": "bonus-01",
+     "no": 1,
+     "edition": "초회 한정반",
+     "title": "めざめ",
+     "version": "めざめ (데모)",
+     "date": "2006-03-25"
+    },
+    {
+     "release": "cyclehit-box-1991-2017",
+     "category": "cyclehit",
+     "anchor": "d1-track-08",
+     "no": 8,
+     "disc": 1,
+     "title": "空も飛べるはず",
+     "version": null,
+     "date": "2017-07-05"
+    },
+    {
+     "release": "cyclehit-playlist-2025-1991",
+     "category": "cyclehit",
+     "anchor": "track-44",
+     "no": 44,
+     "disc": null,
+     "title": "空も飛べるはず",
+     "version": null,
+     "date": "2026-03-25"
+    },
+    {
+     "release": "recycle-greatest-hits",
+     "category": "other",
+     "anchor": "track-02",
+     "no": 2,
+     "disc": null,
+     "title": "空も飛べるはず",
+     "version": null,
+     "date": "1999-12-15"
+    }
+   ],
+   "singles": [
+    {
+     "single": "single-08",
+     "no": 8,
+     "title": "空も飛べるはず",
+     "date": "1994-04-25",
+     "track": 1,
+     "role": "title",
+     "version": null,
+     "cover": "list/single-08.webp",
+     "digitalOnly": false
+    }
+   ],
+   "home": {
+    "type": "release",
+    "release": "sora-no-tobikata",
+    "anchor": "track-03"
+   },
+   "versions": [
+    {
+     "label": "Single (8th, 1994)",
+     "where": [
+      "single-08"
+     ],
+     "diff": null
+    },
+    {
+     "label": "Album Version",
+     "where": [
+      "sora-no-tobikata"
+     ],
+     "diff": "공식 표기상 앨범 버전. 편곡 크레딧은 土方隆行 & スピッツ(일본어 위키백과) — 싱글판과의 구체적 차이는 확인하지 못함",
+     "sources": [
+      "proj_05_wiki"
+     ]
+    },
+    {
+     "label": "めざめ (데모)",
+     "where": [
+      "cyclehit-1991-1997"
+     ],
+     "diff": "2006년 『CYCLE HIT 1991-1997』 초회반 보너스 CD에만 수록된 데모 음원. 가사 원문 대조 결과 17줄 중 5줄이 다름 — 「가사 버전 비교」 참조",
+     "sources": [
+      "jawiki_cyclehit"
+     ]
+    }
+   ],
+   "lyricsVersions": [
+    {
+     "id": "mezame",
+     "label": "めざめ (데모)",
+     "release": "cyclehit-1991-1997",
+     "anchor": "bonus-01"
+    }
+   ],
+   "lyricsCompare": {
+    "id": "mezame",
+    "early": {
+     "release": "cyclehit-1991-1997",
+     "anchor": "bonus-01",
+     "label": "めざめ (데모)",
+     "where": "『CYCLE HIT 1991-1997』 2006년 초회반 보너스 CD"
+    },
+    "official": {
+     "release": "sora-no-tobikata",
+     "anchor": "track-03",
+     "label": "空も飛べるはず",
+     "where": "『空の飛び方』 TRACK 3 · 8th 싱글"
+    },
+    "stats": "원문 17줄 대 17줄 · 같은 줄 12 · 바뀐 줄 5(후렴 반복 포함, 바뀐 곳 3군데) · 연 구성 같음",
+    "rows": [
+     {
+      "where": "1절 둘째 줄",
+      "summary": "나를 달래 주는 노래를 꾸미는 말이 바뀐다. 초기판은 지난날을 돌아보게 하는 노래, 정식판은 장난스럽게 웃기는 노래로, 위로의 결이 그리움에서 익살 쪽으로 옮겨 간다."
+     },
+     {
+      "where": "후렴 첫 줄(3회 모두)",
+      "summary": "만남을 가리키는 핵심 낱말이 바뀐다. 초기판은 만남이 남긴 상처의 감각을, 정식판은 만남 자체의 놀라움을 앞세워, 같은 만남을 양가적인 감정에서 긍정적인 경이로 다시 그린다."
+     },
+     {
+      "where": "두 번째 후렴 셋째 줄",
+      "summary": "줄 전체가 바뀐다. 초기판은 계절이 바뀌며 두 사람을 감싸 주는 상황을 조건으로 두지만, 정식판은 바깥 세상이 두 사람을 밀어내는 상황을 가정하고도 곁에 있어 달라고 말한다 — 이 대목은 오히려 더 어두운 쪽으로 바뀌었다."
+     }
+    ],
+    "common": "하늘을 날 수 있다는 이미지와, 곁에서 웃어 주기를 바라는 소망은 두 판에 똑같이 남아 있다.",
+    "note": "가사 원문을 나란히 싣지 않고, 바뀐 위치와 성격만 이 아카이브의 말로 요약했다(가사 공개 권한 미확인). 해석은 편집자의 독해이며 멤버가 밝힌 제작 의도가 아니다. 녹음·편곡·가창은 비교하지 않았다."
+   }
+  },
+  {
+   "id": "迷子の兵隊",
+   "title": "迷子の兵隊",
+   "appearances": [
+    {
+     "release": "sora-no-tobikata",
+     "category": "studio",
+     "anchor": "track-04",
+     "no": 4,
+     "title": "迷子の兵隊",
+     "version": null,
+     "date": "1994-09-21"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "sora-no-tobikata",
+    "anchor": "track-04"
+   }
+  },
+  {
+   "id": "恋は夕暮れ",
+   "title": "恋は夕暮れ",
+   "appearances": [
+    {
+     "release": "sora-no-tobikata",
+     "category": "studio",
+     "anchor": "track-05",
+     "no": 5,
+     "title": "恋は夕暮れ",
+     "version": null,
+     "date": "1994-09-21"
+    }
+   ],
+   "singles": [
+    {
+     "single": "single-10",
+     "no": 10,
+     "title": "スパイダー",
+     "date": "1994-10-26",
+     "track": 2,
+     "role": "coupling",
+     "version": null,
+     "cover": "list/single-10.webp",
+     "digitalOnly": false
+    }
+   ],
+   "home": {
+    "type": "release",
+    "release": "sora-no-tobikata",
+    "anchor": "track-05"
+   }
+  },
+  {
+   "id": "不死身のビーナス",
+   "title": "不死身のビーナス",
+   "appearances": [
+    {
+     "release": "sora-no-tobikata",
+     "category": "studio",
+     "anchor": "track-06",
+     "no": 6,
+     "title": "不死身のビーナス",
+     "version": null,
+     "date": "1994-09-21"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "sora-no-tobikata",
+    "anchor": "track-06"
+   }
+  },
+  {
+   "id": "ラズベリー",
+   "title": "ラズベリー",
+   "appearances": [
+    {
+     "release": "sora-no-tobikata",
+     "category": "studio",
+     "anchor": "track-07",
+     "no": 7,
+     "title": "ラズベリー",
+     "version": null,
+     "date": "1994-09-21"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "sora-no-tobikata",
+    "anchor": "track-07"
+   }
+  },
+  {
+   "id": "ヘチマの花",
+   "title": "ヘチマの花",
+   "appearances": [
+    {
+     "release": "sora-no-tobikata",
+     "category": "studio",
+     "anchor": "track-08",
+     "no": 8,
+     "title": "ヘチマの花",
+     "version": null,
+     "date": "1994-09-21"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "sora-no-tobikata",
+    "anchor": "track-08"
+   }
+  },
+  {
+   "id": "ベビーフェイス",
+   "title": "ベビーフェイス",
+   "appearances": [
+    {
+     "release": "sora-no-tobikata",
+     "category": "studio",
+     "anchor": "track-09",
+     "no": 9,
+     "title": "ベビーフェイス (Album Version)",
+     "version": "Album Version",
+     "date": "1994-09-21"
+    }
+   ],
+   "singles": [
+    {
+     "single": "single-08",
+     "no": 8,
+     "title": "空も飛べるはず",
+     "date": "1994-04-25",
+     "track": 2,
+     "role": "coupling",
+     "version": null,
+     "cover": "list/single-08.webp",
+     "digitalOnly": false
+    }
+   ],
+   "home": {
+    "type": "release",
+    "release": "sora-no-tobikata",
+    "anchor": "track-09"
+   },
+   "versions": [
+    {
+     "label": "Single c/w (8th, 1994)",
+     "where": [
+      "single-08"
+     ],
+     "diff": null
+    },
+    {
+     "label": "Album Version",
+     "where": [
+      "sora-no-tobikata"
+     ],
+     "diff": "혼 섹션을 더한 편곡으로 다시 녹음(일본어 위키백과)",
+     "sources": [
+      "proj_05_wiki"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "青い車",
+   "title": "青い車",
+   "appearances": [
+    {
+     "release": "sora-no-tobikata",
+     "category": "studio",
+     "anchor": "track-10",
+     "no": 10,
+     "title": "青い車 (Album Version)",
+     "version": "Album Version",
+     "date": "1994-09-21"
+    },
+    {
+     "release": "cyclehit-1991-1997",
+     "category": "cyclehit",
+     "anchor": "track-09",
+     "no": 9,
+     "disc": null,
+     "title": "青い車",
+     "version": null,
+     "date": "2006-03-25"
+    },
+    {
+     "release": "cyclehit-box-1991-2017",
+     "category": "cyclehit",
+     "anchor": "d1-track-09",
+     "no": 9,
+     "disc": 1,
+     "title": "青い車",
+     "version": null,
+     "date": "2017-07-05"
+    },
+    {
+     "release": "cyclehit-playlist-2025-1991",
+     "category": "cyclehit",
+     "anchor": "track-43",
+     "no": 43,
+     "disc": null,
+     "title": "青い車",
+     "version": null,
+     "date": "2026-03-25"
+    },
+    {
+     "release": "recycle-greatest-hits",
+     "category": "other",
+     "anchor": "track-03",
+     "no": 3,
+     "disc": null,
+     "title": "青い車",
+     "version": null,
+     "date": "1999-12-15"
+    }
+   ],
+   "singles": [
+    {
+     "single": "single-09",
+     "no": 9,
+     "title": "青い車",
+     "date": "1994-07-20",
+     "track": 1,
+     "role": "title",
+     "version": null,
+     "cover": "list/single-09.webp",
+     "digitalOnly": false
+    }
+   ],
+   "home": {
+    "type": "release",
+    "release": "sora-no-tobikata",
+    "anchor": "track-10"
+   },
+   "versions": [
+    {
+     "label": "Single (9th, 1994)",
+     "where": [
+      "single-09"
+     ],
+     "diff": null
+    },
+    {
+     "label": "Album Version",
+     "where": [
+      "sora-no-tobikata"
+     ],
+     "diff": "후렴에 화음 처리를 더하고 엔딩을 짧게 편집(일본어 위키백과)",
+     "sources": [
+      "proj_05_wiki"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "サンシャイン",
+   "title": "サンシャイン",
+   "appearances": [
+    {
+     "release": "sora-no-tobikata",
+     "category": "studio",
+     "anchor": "track-11",
+     "no": 11,
+     "title": "サンシャイン",
+     "version": null,
+     "date": "1994-09-21"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "sora-no-tobikata",
+    "anchor": "track-11"
+   }
+  },
+  {
+   "id": "ハチミツ",
+   "title": "ハチミツ",
+   "appearances": [
+    {
+     "release": "hachimitsu",
+     "category": "studio",
+     "anchor": "track-01",
+     "no": 1,
+     "title": "ハチミツ",
+     "version": null,
+     "date": "1995-09-20"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "hachimitsu",
+    "anchor": "track-01"
+   }
+  },
+  {
+   "id": "涙がキラリ",
+   "title": "涙がキラリ☆",
+   "appearances": [
+    {
+     "release": "hachimitsu",
+     "category": "studio",
+     "anchor": "track-02",
+     "no": 2,
+     "title": "涙がキラリ☆",
+     "version": null,
+     "date": "1995-09-20"
+    },
+    {
+     "release": "cyclehit-1991-1997",
+     "category": "cyclehit",
+     "anchor": "track-12",
+     "no": 12,
+     "disc": null,
+     "title": "涙がキラリ☆",
+     "version": null,
+     "date": "2006-03-25"
+    },
+    {
+     "release": "cyclehit-box-1991-2017",
+     "category": "cyclehit",
+     "anchor": "d1-track-12",
+     "no": 12,
+     "disc": 1,
+     "title": "涙がキラリ☆",
+     "version": null,
+     "date": "2017-07-05"
+    },
+    {
+     "release": "cyclehit-playlist-2025-1991",
+     "category": "cyclehit",
+     "anchor": "track-40",
+     "no": 40,
+     "disc": null,
+     "title": "涙がキラリ☆",
+     "version": null,
+     "date": "2026-03-25"
+    },
+    {
+     "release": "recycle-greatest-hits",
+     "category": "other",
+     "anchor": "track-06",
+     "no": 6,
+     "disc": null,
+     "title": "涙がキラリ☆",
+     "version": null,
+     "date": "1999-12-15"
+    }
+   ],
+   "singles": [
+    {
+     "single": "single-12",
+     "no": 12,
+     "title": "涙がキラリ☆",
+     "date": "1995-07-07",
+     "track": 1,
+     "role": "title",
+     "version": null,
+     "cover": "list/single-12.webp",
+     "digitalOnly": false
+    }
+   ],
+   "home": {
+    "type": "release",
+    "release": "hachimitsu",
+    "anchor": "track-02"
+   }
+  },
+  {
+   "id": "歩き出せ、クローバー",
+   "title": "歩き出せ、クローバー",
+   "appearances": [
+    {
+     "release": "hachimitsu",
+     "category": "studio",
+     "anchor": "track-03",
+     "no": 3,
+     "title": "歩き出せ、クローバー",
+     "version": null,
+     "date": "1995-09-20"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "hachimitsu",
+    "anchor": "track-03"
+   }
+  },
+  {
+   "id": "ルナルナ",
+   "title": "ルナルナ",
+   "appearances": [
+    {
+     "release": "hachimitsu",
+     "category": "studio",
+     "anchor": "track-04",
+     "no": 4,
+     "title": "ルナルナ",
+     "version": null,
+     "date": "1995-09-20"
+    }
+   ],
+   "singles": [
+    {
+     "single": "single-12",
+     "no": 12,
+     "title": "涙がキラリ☆",
+     "date": "1995-07-07",
+     "track": 2,
+     "role": "coupling",
+     "version": null,
+     "cover": "list/single-12.webp",
+     "digitalOnly": false
+    }
+   ],
+   "home": {
+    "type": "release",
+    "release": "hachimitsu",
+    "anchor": "track-04"
+   }
+  },
+  {
+   "id": "愛のことば",
+   "title": "愛のことば",
+   "appearances": [
+    {
+     "release": "hachimitsu",
+     "category": "studio",
+     "anchor": "track-05",
+     "no": 5,
+     "title": "愛のことば",
+     "version": null,
+     "date": "1995-09-20"
+    },
+    {
+     "release": "cyclehit-2006-2017",
+     "category": "cyclehit",
+     "anchor": "track-10",
+     "no": 10,
+     "disc": null,
+     "title": "愛のことば -2014mix-",
+     "version": "-2014mix-",
+     "date": "2017-07-05"
+    },
+    {
+     "release": "cyclehit-box-1991-2017",
+     "category": "cyclehit",
+     "anchor": "d3-track-10",
+     "no": 10,
+     "disc": 3,
+     "title": "愛のことば -2014mix-",
+     "version": "-2014mix-",
+     "date": "2017-07-05"
+    },
+    {
+     "release": "cyclehit-playlist-2025-1991",
+     "category": "cyclehit",
+     "anchor": "track-12",
+     "no": 12,
+     "disc": null,
+     "title": "愛のことば -2014mix-",
+     "version": "-2014mix-",
+     "date": "2026-03-25"
+    }
+   ],
+   "singles": [
+    {
+     "single": "single-39",
+     "no": 39,
+     "title": "愛のことば -2014mix-",
+     "date": "2014-07-15",
+     "track": 1,
+     "role": "title",
+     "version": "-2014mix-",
+     "cover": "list/single-39.webp",
+     "digitalOnly": true
+    }
+   ],
+   "home": {
+    "type": "release",
+    "release": "hachimitsu",
+    "anchor": "track-05"
+   },
+   "versions": [
+    {
+     "label": "-2014mix- (39th, 2014, 배신)",
+     "where": [
+      "single-39",
+      "cyclehit-2006-2017"
+     ],
+     "diff": "2014년 새 믹스. 스핏츠 앨범 수록은 『CYCLE HIT 2006-2017』이 처음. 원래 믹스와의 구체적 차이는 확인하지 못함",
+     "sources": [
+      "off_single_pages",
+      "jawiki_cyclehit"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "トンガリ95",
+   "title": "トンガリ'95",
+   "appearances": [
+    {
+     "release": "hachimitsu",
+     "category": "studio",
+     "anchor": "track-06",
+     "no": 6,
+     "title": "トンガリ'95",
+     "version": null,
+     "date": "1995-09-20"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "hachimitsu",
+    "anchor": "track-06"
+   }
+  },
+  {
+   "id": "あじさい通り",
+   "title": "あじさい通り",
+   "appearances": [
+    {
+     "release": "hachimitsu",
+     "category": "studio",
+     "anchor": "track-07",
+     "no": 7,
+     "title": "あじさい通り",
+     "version": null,
+     "date": "1995-09-20"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "hachimitsu",
+    "anchor": "track-07"
+   }
+  },
+  {
+   "id": "ロビンソン",
+   "title": "ロビンソン",
+   "appearances": [
+    {
+     "release": "hachimitsu",
+     "category": "studio",
+     "anchor": "track-08",
+     "no": 8,
+     "title": "ロビンソン",
+     "version": null,
+     "date": "1995-09-20"
+    },
+    {
+     "release": "cyclehit-1991-1997",
+     "category": "cyclehit",
+     "anchor": "track-11",
+     "no": 11,
+     "disc": null,
+     "title": "ロビンソン",
+     "version": null,
+     "date": "2006-03-25"
+    },
+    {
+     "release": "cyclehit-box-1991-2017",
+     "category": "cyclehit",
+     "anchor": "d1-track-11",
+     "no": 11,
+     "disc": 1,
+     "title": "ロビンソン",
+     "version": null,
+     "date": "2017-07-05"
+    },
+    {
+     "release": "cyclehit-playlist-2025-1991",
+     "category": "cyclehit",
+     "anchor": "track-41",
+     "no": 41,
+     "disc": null,
+     "title": "ロビンソン",
+     "version": null,
+     "date": "2026-03-25"
+    },
+    {
+     "release": "recycle-greatest-hits",
+     "category": "other",
+     "anchor": "track-05",
+     "no": 5,
+     "disc": null,
+     "title": "ロビンソン",
+     "version": null,
+     "date": "1999-12-15"
+    }
+   ],
+   "singles": [
+    {
+     "single": "single-11",
+     "no": 11,
+     "title": "ロビンソン",
+     "date": "1995-04-05",
+     "track": 1,
+     "role": "title",
+     "version": null,
+     "cover": "list/single-11.webp",
+     "digitalOnly": false
+    }
+   ],
+   "home": {
+    "type": "release",
+    "release": "hachimitsu",
+    "anchor": "track-08"
+   }
+  },
+  {
+   "id": "y",
+   "title": "Y",
+   "appearances": [
+    {
+     "release": "hachimitsu",
+     "category": "studio",
+     "anchor": "track-09",
+     "no": 9,
+     "title": "Y",
+     "version": null,
+     "date": "1995-09-20"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "hachimitsu",
+    "anchor": "track-09"
+   }
+  },
+  {
+   "id": "グラスホッパー",
+   "title": "グラスホッパー",
+   "appearances": [
+    {
+     "release": "hachimitsu",
+     "category": "studio",
+     "anchor": "track-10",
+     "no": 10,
+     "title": "グラスホッパー",
+     "version": null,
+     "date": "1995-09-20"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "hachimitsu",
+    "anchor": "track-10"
+   }
+  },
+  {
+   "id": "君と暮らせたら",
+   "title": "君と暮らせたら",
+   "appearances": [
+    {
+     "release": "hachimitsu",
+     "category": "studio",
+     "anchor": "track-11",
+     "no": 11,
+     "title": "君と暮らせたら",
+     "version": null,
+     "date": "1995-09-20"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "hachimitsu",
+    "anchor": "track-11"
+   }
+  },
+  {
+   "id": "花泥棒",
+   "title": "花泥棒",
+   "appearances": [
+    {
+     "release": "indigo-chiheisen",
+     "category": "studio",
+     "anchor": "track-01",
+     "no": 1,
+     "title": "花泥棒",
+     "version": null,
+     "date": "1996-10-23"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "indigo-chiheisen",
+    "anchor": "track-01"
+   }
+  },
+  {
+   "id": "初恋クレイジー",
+   "title": "初恋クレイジー",
+   "appearances": [
+    {
+     "release": "indigo-chiheisen",
+     "category": "studio",
+     "anchor": "track-02",
+     "no": 2,
+     "title": "初恋クレイジー",
+     "version": null,
+     "date": "1996-10-23"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "indigo-chiheisen",
+    "anchor": "track-02"
+   }
+  },
+  {
+   "id": "インディゴ地平線",
+   "title": "インディゴ地平線",
+   "appearances": [
+    {
+     "release": "indigo-chiheisen",
+     "category": "studio",
+     "anchor": "track-03",
+     "no": 3,
+     "title": "インディゴ地平線",
+     "version": null,
+     "date": "1996-10-23"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "indigo-chiheisen",
+    "anchor": "track-03"
+   }
+  },
+  {
+   "id": "渚",
+   "title": "渚",
+   "appearances": [
+    {
+     "release": "indigo-chiheisen",
+     "category": "studio",
+     "anchor": "track-04",
+     "no": 4,
+     "title": "渚 (Album Version)",
+     "version": "Album Version",
+     "date": "1996-10-23"
+    },
+    {
+     "release": "cyclehit-1991-1997",
+     "category": "cyclehit",
+     "anchor": "track-14",
+     "no": 14,
+     "disc": null,
+     "title": "渚",
+     "version": null,
+     "date": "2006-03-25"
+    },
+    {
+     "release": "cyclehit-box-1991-2017",
+     "category": "cyclehit",
+     "anchor": "d1-track-14",
+     "no": 14,
+     "disc": 1,
+     "title": "渚",
+     "version": null,
+     "date": "2017-07-05"
+    },
+    {
+     "release": "cyclehit-playlist-2025-1991",
+     "category": "cyclehit",
+     "anchor": "track-38",
+     "no": 38,
+     "disc": null,
+     "title": "渚",
+     "version": null,
+     "date": "2026-03-25"
+    },
+    {
+     "release": "recycle-greatest-hits",
+     "category": "other",
+     "anchor": "track-08",
+     "no": 8,
+     "disc": null,
+     "title": "渚",
+     "version": null,
+     "date": "1999-12-15"
+    }
+   ],
+   "singles": [
+    {
+     "single": "single-14",
+     "no": 14,
+     "title": "渚",
+     "date": "1996-09-09",
+     "track": 1,
+     "role": "title",
+     "version": null,
+     "cover": "list/single-14.webp",
+     "digitalOnly": false
+    }
+   ],
+   "home": {
+    "type": "release",
+    "release": "indigo-chiheisen",
+    "anchor": "track-04"
+   }
+  },
+  {
+   "id": "ハヤテ",
+   "title": "ハヤテ",
+   "appearances": [
+    {
+     "release": "indigo-chiheisen",
+     "category": "studio",
+     "anchor": "track-05",
+     "no": 5,
+     "title": "ハヤテ",
+     "version": null,
+     "date": "1996-10-23"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "indigo-chiheisen",
+    "anchor": "track-05"
+   }
+  },
+  {
+   "id": "ナナへの気持ち",
+   "title": "ナナへの気持ち",
+   "appearances": [
+    {
+     "release": "indigo-chiheisen",
+     "category": "studio",
+     "anchor": "track-06",
+     "no": 6,
+     "title": "ナナへの気持ち",
+     "version": null,
+     "date": "1996-10-23"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "indigo-chiheisen",
+    "anchor": "track-06"
+   }
+  },
+  {
+   "id": "虹を越えて",
+   "title": "虹を越えて",
+   "appearances": [
+    {
+     "release": "indigo-chiheisen",
+     "category": "studio",
+     "anchor": "track-07",
+     "no": 7,
+     "title": "虹を越えて",
+     "version": null,
+     "date": "1996-10-23"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "indigo-chiheisen",
+    "anchor": "track-07"
+   }
+  },
+  {
+   "id": "バニーガール",
+   "title": "バニーガール",
+   "appearances": [
+    {
+     "release": "indigo-chiheisen",
+     "category": "studio",
+     "anchor": "track-08",
+     "no": 8,
+     "title": "バニーガール",
+     "version": null,
+     "date": "1996-10-23"
+    }
+   ],
+   "singles": [
+    {
+     "single": "single-13",
+     "no": 13,
+     "title": "チェリー",
+     "date": "1996-04-10",
+     "track": 2,
+     "role": "coupling",
+     "version": null,
+     "cover": "list/single-13.webp",
+     "digitalOnly": false
+    }
+   ],
+   "home": {
+    "type": "release",
+    "release": "indigo-chiheisen",
+    "anchor": "track-08"
+   }
+  },
+  {
+   "id": "ほうき星",
+   "title": "ほうき星",
+   "appearances": [
+    {
+     "release": "indigo-chiheisen",
+     "category": "studio",
+     "anchor": "track-09",
+     "no": 9,
+     "title": "ほうき星",
+     "version": null,
+     "date": "1996-10-23"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "indigo-chiheisen",
+    "anchor": "track-09"
+   }
+  },
+  {
+   "id": "マフラーマン",
+   "title": "マフラーマン",
+   "appearances": [
+    {
+     "release": "indigo-chiheisen",
+     "category": "studio",
+     "anchor": "track-10",
+     "no": 10,
+     "title": "マフラーマン",
+     "version": null,
+     "date": "1996-10-23"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "indigo-chiheisen",
+    "anchor": "track-10"
+   }
+  },
+  {
+   "id": "夕陽が笑う、君も笑う",
+   "title": "夕陽が笑う、君も笑う",
+   "appearances": [
+    {
+     "release": "indigo-chiheisen",
+     "category": "studio",
+     "anchor": "track-11",
+     "no": 11,
+     "title": "夕陽が笑う、君も笑う",
+     "version": null,
+     "date": "1996-10-23"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "indigo-chiheisen",
+    "anchor": "track-11"
+   }
+  },
+  {
+   "id": "チェリー",
+   "title": "チェリー",
+   "appearances": [
+    {
+     "release": "indigo-chiheisen",
+     "category": "studio",
+     "anchor": "track-12",
+     "no": 12,
+     "title": "チェリー",
+     "version": null,
+     "date": "1996-10-23"
+    },
+    {
+     "release": "cyclehit-1991-1997",
+     "category": "cyclehit",
+     "anchor": "track-13",
+     "no": 13,
+     "disc": null,
+     "title": "チェリー",
+     "version": null,
+     "date": "2006-03-25"
+    },
+    {
+     "release": "cyclehit-box-1991-2017",
+     "category": "cyclehit",
+     "anchor": "d1-track-13",
+     "no": 13,
+     "disc": 1,
+     "title": "チェリー",
+     "version": null,
+     "date": "2017-07-05"
+    },
+    {
+     "release": "cyclehit-playlist-2025-1991",
+     "category": "cyclehit",
+     "anchor": "track-39",
+     "no": 39,
+     "disc": null,
+     "title": "チェリー",
+     "version": null,
+     "date": "2026-03-25"
+    },
+    {
+     "release": "recycle-greatest-hits",
+     "category": "other",
+     "anchor": "track-07",
+     "no": 7,
+     "disc": null,
+     "title": "チェリー",
+     "version": null,
+     "date": "1999-12-15"
+    }
+   ],
+   "singles": [
+    {
+     "single": "single-13",
+     "no": 13,
+     "title": "チェリー",
+     "date": "1996-04-10",
+     "track": 1,
+     "role": "title",
+     "version": null,
+     "cover": "list/single-13.webp",
+     "digitalOnly": false
+    }
+   ],
+   "home": {
+    "type": "release",
+    "release": "indigo-chiheisen",
+    "anchor": "track-12"
+   }
+  },
+  {
+   "id": "エトランゼ",
+   "title": "エトランゼ",
+   "appearances": [
+    {
+     "release": "fake-fur",
+     "category": "studio",
+     "anchor": "track-01",
+     "no": 1,
+     "title": "エトランゼ",
+     "version": null,
+     "date": "1998-03-25"
+    }
+   ],
+   "singles": [
+    {
+     "single": "single-20",
+     "no": 20,
+     "title": "流れ星",
+     "date": "1999-04-28",
+     "track": 2,
+     "role": "coupling",
+     "version": "TANAYAMIX",
+     "cover": "list/single-20.webp",
+     "digitalOnly": false
+    }
+   ],
+   "home": {
+    "type": "release",
+    "release": "fake-fur",
+    "anchor": "track-01"
+   }
+  },
+  {
+   "id": "センチメンタル",
+   "title": "センチメンタル",
+   "appearances": [
+    {
+     "release": "fake-fur",
+     "category": "studio",
+     "anchor": "track-02",
+     "no": 2,
+     "title": "センチメンタル",
+     "version": null,
+     "date": "1998-03-25"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "fake-fur",
+    "anchor": "track-02"
+   }
+  },
+  {
+   "id": "冷たい頬",
+   "title": "冷たい頬",
+   "appearances": [
+    {
+     "release": "fake-fur",
+     "category": "studio",
+     "anchor": "track-03",
+     "no": 3,
+     "title": "冷たい頬",
+     "version": null,
+     "date": "1998-03-25"
+    },
+    {
+     "release": "cyclehit-1997-2005",
+     "category": "cyclehit",
+     "anchor": "track-03",
+     "no": 3,
+     "disc": null,
+     "title": "冷たい頬",
+     "version": null,
+     "date": "2006-03-25"
+    },
+    {
+     "release": "cyclehit-box-1991-2017",
+     "category": "cyclehit",
+     "anchor": "d2-track-03",
+     "no": 3,
+     "disc": 2,
+     "title": "冷たい頬",
+     "version": null,
+     "date": "2017-07-05"
+    },
+    {
+     "release": "cyclehit-playlist-2025-1991",
+     "category": "cyclehit",
+     "anchor": "track-34",
+     "no": 34,
+     "disc": null,
+     "title": "冷たい頬",
+     "version": null,
+     "date": "2026-03-25"
+    },
+    {
+     "release": "recycle-greatest-hits",
+     "category": "other",
+     "anchor": "track-12",
+     "no": 12,
+     "disc": null,
+     "title": "冷たい頬",
+     "version": null,
+     "date": "1999-12-15"
+    }
+   ],
+   "singles": [
+    {
+     "single": "single-18",
+     "no": 18,
+     "title": "冷たい頬／謝々！",
+     "date": "1998-03-18",
+     "track": 1,
+     "role": "title",
+     "version": null,
+     "cover": "list/single-18.webp",
+     "digitalOnly": false
+    }
+   ],
+   "home": {
+    "type": "release",
+    "release": "fake-fur",
+    "anchor": "track-03"
+   }
+  },
+  {
+   "id": "運命の人",
+   "title": "運命の人",
+   "appearances": [
+    {
+     "release": "fake-fur",
+     "category": "studio",
+     "anchor": "track-04",
+     "no": 4,
+     "title": "運命の人 (Album Version)",
+     "version": "Album Version",
+     "date": "1998-03-25"
+    },
+    {
+     "release": "cyclehit-1997-2005",
+     "category": "cyclehit",
+     "anchor": "track-02",
+     "no": 2,
+     "disc": null,
+     "title": "運命の人",
+     "version": null,
+     "date": "2006-03-25"
+    },
+    {
+     "release": "cyclehit-box-1991-2017",
+     "category": "cyclehit",
+     "anchor": "d2-track-02",
+     "no": 2,
+     "disc": 2,
+     "title": "運命の人",
+     "version": null,
+     "date": "2017-07-05"
+    },
+    {
+     "release": "cyclehit-playlist-2025-1991",
+     "category": "cyclehit",
+     "anchor": "track-35",
+     "no": 35,
+     "disc": null,
+     "title": "運命の人",
+     "version": null,
+     "date": "2026-03-25"
+    },
+    {
+     "release": "recycle-greatest-hits",
+     "category": "other",
+     "anchor": "track-11",
+     "no": 11,
+     "disc": null,
+     "title": "運命の人",
+     "version": null,
+     "date": "1999-12-15"
+    }
+   ],
+   "singles": [
+    {
+     "single": "single-17",
+     "no": 17,
+     "title": "運命の人",
+     "date": "1997-11-27",
+     "track": 1,
+     "role": "title",
+     "version": null,
+     "cover": "list/single-17.webp",
+     "digitalOnly": false
+    }
+   ],
+   "home": {
+    "type": "release",
+    "release": "fake-fur",
+    "anchor": "track-04"
+   }
+  },
+  {
+   "id": "仲良し",
+   "title": "仲良し",
+   "appearances": [
+    {
+     "release": "fake-fur",
+     "category": "studio",
+     "anchor": "track-05",
+     "no": 5,
+     "title": "仲良し",
+     "version": null,
+     "date": "1998-03-25"
+    }
+   ],
+   "singles": [
+    {
+     "single": "single-17",
+     "no": 17,
+     "title": "運命の人",
+     "date": "1997-11-27",
+     "track": 2,
+     "role": "coupling",
+     "version": null,
+     "cover": "list/single-17.webp",
+     "digitalOnly": false
+    }
+   ],
+   "home": {
+    "type": "release",
+    "release": "fake-fur",
+    "anchor": "track-05"
+   }
+  },
+  {
+   "id": "楓",
+   "title": "楓",
+   "appearances": [
+    {
+     "release": "fake-fur",
+     "category": "studio",
+     "anchor": "track-06",
+     "no": 6,
+     "title": "楓",
+     "version": null,
+     "date": "1998-03-25"
+    },
+    {
+     "release": "cyclehit-1997-2005",
+     "category": "cyclehit",
+     "anchor": "track-04",
+     "no": 4,
+     "disc": null,
+     "title": "楓",
+     "version": null,
+     "date": "2006-03-25"
+    },
+    {
+     "release": "cyclehit-box-1991-2017",
+     "category": "cyclehit",
+     "anchor": "d2-track-04",
+     "no": 4,
+     "disc": 2,
+     "title": "楓",
+     "version": null,
+     "date": "2017-07-05"
+    },
+    {
+     "release": "cyclehit-playlist-2025-1991",
+     "category": "cyclehit",
+     "anchor": "track-33",
+     "no": 33,
+     "disc": null,
+     "title": "楓",
+     "version": null,
+     "date": "2026-03-25"
+    },
+    {
+     "release": "recycle-greatest-hits",
+     "category": "other",
+     "anchor": "track-13",
+     "no": 13,
+     "disc": null,
+     "title": "楓",
+     "version": null,
+     "date": "1999-12-15"
+    }
+   ],
+   "singles": [
+    {
+     "single": "single-19",
+     "no": 19,
+     "title": "楓／スピカ",
+     "date": "1998-07-07",
+     "track": 1,
+     "role": "title",
+     "version": null,
+     "cover": "list/single-19.webp",
+     "digitalOnly": false
+    }
+   ],
+   "home": {
+    "type": "release",
+    "release": "fake-fur",
+    "anchor": "track-06"
+   }
+  },
+  {
+   "id": "スーパーノヴァ",
+   "title": "スーパーノヴァ",
+   "appearances": [
+    {
+     "release": "fake-fur",
+     "category": "studio",
+     "anchor": "track-07",
+     "no": 7,
+     "title": "スーパーノヴァ",
+     "version": null,
+     "date": "1998-03-25"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "fake-fur",
+    "anchor": "track-07"
+   }
+  },
+  {
+   "id": "ただ春を待つ",
+   "title": "ただ春を待つ",
+   "appearances": [
+    {
+     "release": "fake-fur",
+     "category": "studio",
+     "anchor": "track-08",
+     "no": 8,
+     "title": "ただ春を待つ",
+     "version": null,
+     "date": "1998-03-25"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "fake-fur",
+    "anchor": "track-08"
+   }
+  },
+  {
+   "id": "謝々",
+   "title": "謝々!",
+   "appearances": [
+    {
+     "release": "fake-fur",
+     "category": "studio",
+     "anchor": "track-09",
+     "no": 9,
+     "title": "謝々!",
+     "version": null,
+     "date": "1998-03-25"
+    }
+   ],
+   "singles": [
+    {
+     "single": "single-18",
+     "no": 18,
+     "title": "冷たい頬／謝々！",
+     "date": "1998-03-18",
+     "track": 2,
+     "role": "double-a",
+     "version": null,
+     "cover": "list/single-18.webp",
+     "digitalOnly": false
+    }
+   ],
+   "home": {
+    "type": "release",
+    "release": "fake-fur",
+    "anchor": "track-09"
+   }
+  },
+  {
+   "id": "ウィリー",
+   "title": "ウィリー",
+   "appearances": [
+    {
+     "release": "fake-fur",
+     "category": "studio",
+     "anchor": "track-10",
+     "no": 10,
+     "title": "ウィリー",
+     "version": null,
+     "date": "1998-03-25"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "fake-fur",
+    "anchor": "track-10"
+   }
+  },
+  {
+   "id": "スカーレット",
+   "title": "スカーレット",
+   "appearances": [
+    {
+     "release": "fake-fur",
+     "category": "studio",
+     "anchor": "track-11",
+     "no": 11,
+     "title": "スカーレット (Album Mix)",
+     "version": "Album Mix",
+     "date": "1998-03-25"
+    },
+    {
+     "release": "cyclehit-1991-1997",
+     "category": "cyclehit",
+     "anchor": "track-15",
+     "no": 15,
+     "disc": null,
+     "title": "スカーレット",
+     "version": null,
+     "date": "2006-03-25"
+    },
+    {
+     "release": "cyclehit-box-1991-2017",
+     "category": "cyclehit",
+     "anchor": "d1-track-15",
+     "no": 15,
+     "disc": 1,
+     "title": "スカーレット",
+     "version": null,
+     "date": "2017-07-05"
+    },
+    {
+     "release": "cyclehit-playlist-2025-1991",
+     "category": "cyclehit",
+     "anchor": "track-37",
+     "no": 37,
+     "disc": null,
+     "title": "スカーレット",
+     "version": null,
+     "date": "2026-03-25"
+    },
+    {
+     "release": "recycle-greatest-hits",
+     "category": "other",
+     "anchor": "track-09",
+     "no": 9,
+     "disc": null,
+     "title": "スカーレット",
+     "version": null,
+     "date": "1999-12-15"
+    }
+   ],
+   "singles": [
+    {
+     "single": "single-15",
+     "no": 15,
+     "title": "スカーレット",
+     "date": "1997-01-29",
+     "track": 1,
+     "role": "title",
+     "version": null,
+     "cover": "list/single-15.webp",
+     "digitalOnly": false
+    }
+   ],
+   "home": {
+    "type": "release",
+    "release": "fake-fur",
+    "anchor": "track-11"
+   }
+  },
+  {
+   "id": "フェイクファー",
+   "title": "フェイクファー",
+   "appearances": [
+    {
+     "release": "fake-fur",
+     "category": "studio",
+     "anchor": "track-12",
+     "no": 12,
+     "title": "フェイクファー",
+     "version": null,
+     "date": "1998-03-25"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "fake-fur",
+    "anchor": "track-12"
+   }
+  },
+  {
+   "id": "今",
+   "title": "今",
+   "appearances": [
+    {
+     "release": "hayabusa",
+     "category": "studio",
+     "anchor": "track-01",
+     "no": 1,
+     "title": "今",
+     "version": null,
+     "date": "2000-07-26"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "hayabusa",
+    "anchor": "track-01"
+   }
+  },
+  {
+   "id": "放浪カモメはどこまでも",
+   "title": "放浪カモメはどこまでも",
+   "appearances": [
+    {
+     "release": "hayabusa",
+     "category": "studio",
+     "anchor": "track-02",
+     "no": 2,
+     "title": "放浪カモメはどこまでも (Album Mix)",
+     "version": "Album Mix",
+     "date": "2000-07-26"
+    }
+   ],
+   "singles": [
+    {
+     "single": "single-22",
+     "no": 22,
+     "title": "メモリーズ／放浪カモメはどこまでも",
+     "date": "2000-06-21",
+     "track": 2,
+     "role": "double-a",
+     "version": null,
+     "cover": "list/single-22.webp",
+     "digitalOnly": false
+    },
+    {
+     "single": "single-25",
+     "no": 25,
+     "title": "さわって・変わって",
+     "date": "2001-12-12",
+     "track": 3,
+     "role": "coupling",
+     "version": "Live",
+     "cover": "list/single-25.webp",
+     "digitalOnly": false
+    }
+   ],
+   "home": {
+    "type": "release",
+    "release": "hayabusa",
+    "anchor": "track-02"
+   }
+  },
+  {
+   "id": "いろは",
+   "title": "いろは",
+   "appearances": [
+    {
+     "release": "hayabusa",
+     "category": "studio",
+     "anchor": "track-03",
+     "no": 3,
+     "title": "いろは",
+     "version": null,
+     "date": "2000-07-26"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "hayabusa",
+    "anchor": "track-03"
+   }
+  },
+  {
+   "id": "さらばユニヴァース",
+   "title": "さらばユニヴァース",
+   "appearances": [
+    {
+     "release": "hayabusa",
+     "category": "studio",
+     "anchor": "track-04",
+     "no": 4,
+     "title": "さらばユニヴァース",
+     "version": null,
+     "date": "2000-07-26"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "hayabusa",
+    "anchor": "track-04"
+   }
+  },
+  {
+   "id": "甘い手",
+   "title": "甘い手",
+   "appearances": [
+    {
+     "release": "hayabusa",
+     "category": "studio",
+     "anchor": "track-05",
+     "no": 5,
+     "title": "甘い手",
+     "version": null,
+     "date": "2000-07-26"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "hayabusa",
+    "anchor": "track-05"
+   }
+  },
+  {
+   "id": "holiday",
+   "title": "HOLIDAY",
+   "appearances": [
+    {
+     "release": "hayabusa",
+     "category": "studio",
+     "anchor": "track-06",
+     "no": 6,
+     "title": "HOLIDAY",
+     "version": null,
+     "date": "2000-07-26"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "hayabusa",
+    "anchor": "track-06"
+   }
+  },
+  {
+   "id": "8823",
+   "title": "8823",
+   "appearances": [
+    {
+     "release": "hayabusa",
+     "category": "studio",
+     "anchor": "track-07",
+     "no": 7,
+     "title": "8823",
+     "version": null,
+     "date": "2000-07-26"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "hayabusa",
+    "anchor": "track-07"
+   }
+  },
+  {
+   "id": "宇宙虫",
+   "title": "宇宙虫",
+   "appearances": [
+    {
+     "release": "hayabusa",
+     "category": "studio",
+     "anchor": "track-08",
+     "no": 8,
+     "title": "宇宙虫",
+     "version": null,
+     "date": "2000-07-26"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "hayabusa",
+    "anchor": "track-08"
+   }
+  },
+  {
+   "id": "ハートが帰らない",
+   "title": "ハートが帰らない",
+   "appearances": [
+    {
+     "release": "hayabusa",
+     "category": "studio",
+     "anchor": "track-09",
+     "no": 9,
+     "title": "ハートが帰らない",
+     "version": null,
+     "date": "2000-07-26"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "hayabusa",
+    "anchor": "track-09"
+   }
+  },
+  {
+   "id": "ホタル",
+   "title": "ホタル",
+   "appearances": [
+    {
+     "release": "hayabusa",
+     "category": "studio",
+     "anchor": "track-10",
+     "no": 10,
+     "title": "ホタル",
+     "version": null,
+     "date": "2000-07-26"
+    },
+    {
+     "release": "cyclehit-1997-2005",
+     "category": "cyclehit",
+     "anchor": "track-06",
+     "no": 6,
+     "disc": null,
+     "title": "ホタル",
+     "version": null,
+     "date": "2006-03-25"
+    },
+    {
+     "release": "cyclehit-box-1991-2017",
+     "category": "cyclehit",
+     "anchor": "d2-track-06",
+     "no": 6,
+     "disc": 2,
+     "title": "ホタル",
+     "version": null,
+     "date": "2017-07-05"
+    },
+    {
+     "release": "cyclehit-playlist-2025-1991",
+     "category": "cyclehit",
+     "anchor": "track-31",
+     "no": 31,
+     "disc": null,
+     "title": "ホタル",
+     "version": null,
+     "date": "2026-03-25"
+    }
+   ],
+   "singles": [
+    {
+     "single": "single-21",
+     "no": 21,
+     "title": "ホタル",
+     "date": "2000-04-26",
+     "track": 1,
+     "role": "title",
+     "version": null,
+     "cover": "list/single-21.webp",
+     "digitalOnly": false
+    }
+   ],
+   "home": {
+    "type": "release",
+    "release": "hayabusa",
+    "anchor": "track-10"
+   }
+  },
+  {
+   "id": "メモリーズ",
+   "title": "メモリーズ",
+   "appearances": [
+    {
+     "release": "hayabusa",
+     "category": "studio",
+     "anchor": "track-11",
+     "no": 11,
+     "title": "メモリーズ・カスタム",
+     "version": "メモリーズ・カスタム (재편곡)",
+     "date": "2000-07-26"
+    },
+    {
+     "release": "cyclehit-1997-2005",
+     "category": "cyclehit",
+     "anchor": "track-07",
+     "no": 7,
+     "disc": null,
+     "title": "メモリーズ",
+     "version": null,
+     "date": "2006-03-25"
+    },
+    {
+     "release": "cyclehit-box-1991-2017",
+     "category": "cyclehit",
+     "anchor": "d2-track-07",
+     "no": 7,
+     "disc": 2,
+     "title": "メモリーズ",
+     "version": null,
+     "date": "2017-07-05"
+    },
+    {
+     "release": "cyclehit-playlist-2025-1991",
+     "category": "cyclehit",
+     "anchor": "track-30",
+     "no": 30,
+     "disc": null,
+     "title": "メモリーズ",
+     "version": null,
+     "date": "2026-03-25"
+    },
+    {
+     "release": "iroirogoromo",
+     "category": "special",
+     "anchor": "track-06",
+     "no": 6,
+     "disc": null,
+     "title": "メモリーズ",
+     "version": null,
+     "date": "2004-03-17"
+    }
+   ],
+   "singles": [
+    {
+     "single": "single-22",
+     "no": 22,
+     "title": "メモリーズ／放浪カモメはどこまでも",
+     "date": "2000-06-21",
+     "track": 1,
+     "role": "title",
+     "version": null,
+     "cover": "list/single-22.webp",
+     "digitalOnly": false
+    }
+   ],
+   "home": {
+    "type": "release",
+    "release": "hayabusa",
+    "anchor": "track-11"
+   },
+   "credits": {
+    "roles": {
+     "lyrics": [
+      "草野正宗"
+     ],
+     "music": [
+      "草野正宗"
+     ]
+    },
+    "sources": [
+     "jawiki_cyclehit"
+    ],
+    "note": "작사·작곡: 『CYCLE HIT』 수록 디스크의 '全作詞・作曲' 표기. 편곡은 확인하지 못함"
+   },
+   "versions": [
+    {
+     "label": "Single (22nd, 2000)",
+     "where": [
+      "single-22",
+      "iroirogoromo"
+     ],
+     "diff": "싱글 오리지널판. 앨범 수록은 『色色衣』가 처음",
+     "sources": [
+      "jawiki_iroiro"
+     ]
+    },
+    {
+     "label": "メモリーズ・カスタム",
+     "where": [
+      "hayabusa"
+     ],
+     "diff": "『ハヤブサ』 수록 재편곡판(일본어 위키백과)",
+     "sources": [
+      "jawiki_iroiro"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "俺の赤い星",
+   "title": "俺の赤い星",
+   "appearances": [
+    {
+     "release": "hayabusa",
+     "category": "studio",
+     "anchor": "track-12",
+     "no": 12,
+     "title": "俺の赤い星",
+     "version": null,
+     "date": "2000-07-26"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "hayabusa",
+    "anchor": "track-12"
+   }
+  },
+  {
+   "id": "ジュテーム",
+   "title": "ジュテーム?",
+   "appearances": [
+    {
+     "release": "hayabusa",
+     "category": "studio",
+     "anchor": "track-13",
+     "no": 13,
+     "title": "ジュテーム?",
+     "version": null,
+     "date": "2000-07-26"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "hayabusa",
+    "anchor": "track-13"
+   }
+  },
+  {
+   "id": "アカネ",
+   "title": "アカネ",
+   "appearances": [
+    {
+     "release": "hayabusa",
+     "category": "studio",
+     "anchor": "track-14",
+     "no": 14,
+     "title": "アカネ",
+     "version": null,
+     "date": "2000-07-26"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "hayabusa",
+    "anchor": "track-14"
+   }
+  },
+  {
+   "id": "夜を駆ける",
+   "title": "夜を駆ける",
+   "appearances": [
+    {
+     "release": "mikazuki-rock",
+     "category": "studio",
+     "anchor": "track-01",
+     "no": 1,
+     "title": "夜を駆ける",
+     "version": null,
+     "date": "2002-09-11"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "mikazuki-rock",
+    "anchor": "track-01"
+   }
+  },
+  {
+   "id": "水色の街",
+   "title": "水色の街",
+   "appearances": [
+    {
+     "release": "mikazuki-rock",
+     "category": "studio",
+     "anchor": "track-02",
+     "no": 2,
+     "title": "水色の街",
+     "version": null,
+     "date": "2002-09-11"
+    },
+    {
+     "release": "cyclehit-1997-2005",
+     "category": "cyclehit",
+     "anchor": "track-12",
+     "no": 12,
+     "disc": null,
+     "title": "水色の街",
+     "version": null,
+     "date": "2006-03-25"
+    },
+    {
+     "release": "cyclehit-box-1991-2017",
+     "category": "cyclehit",
+     "anchor": "d2-track-12",
+     "no": 12,
+     "disc": 2,
+     "title": "水色の街",
+     "version": null,
+     "date": "2017-07-05"
+    },
+    {
+     "release": "cyclehit-playlist-2025-1991",
+     "category": "cyclehit",
+     "anchor": "track-25",
+     "no": 25,
+     "disc": null,
+     "title": "水色の街",
+     "version": null,
+     "date": "2026-03-25"
+    }
+   ],
+   "singles": [
+    {
+     "single": "single-27",
+     "no": 27,
+     "title": "水色の街",
+     "date": "2002-08-07",
+     "track": 1,
+     "role": "title",
+     "version": null,
+     "cover": "list/single-27.webp",
+     "digitalOnly": false
+    }
+   ],
+   "home": {
+    "type": "release",
+    "release": "mikazuki-rock",
+    "anchor": "track-02"
+   }
+  },
+  {
+   "id": "さわって変わって",
+   "title": "さわって・変わって",
+   "appearances": [
+    {
+     "release": "mikazuki-rock",
+     "category": "studio",
+     "anchor": "track-03",
+     "no": 3,
+     "title": "さわって・変わって",
+     "version": null,
+     "date": "2002-09-11"
+    },
+    {
+     "release": "cyclehit-1997-2005",
+     "category": "cyclehit",
+     "anchor": "track-10",
+     "no": 10,
+     "disc": null,
+     "title": "さわって・変わって",
+     "version": null,
+     "date": "2006-03-25"
+    },
+    {
+     "release": "cyclehit-box-1991-2017",
+     "category": "cyclehit",
+     "anchor": "d2-track-10",
+     "no": 10,
+     "disc": 2,
+     "title": "さわって・変わって",
+     "version": null,
+     "date": "2017-07-05"
+    },
+    {
+     "release": "cyclehit-playlist-2025-1991",
+     "category": "cyclehit",
+     "anchor": "track-27",
+     "no": 27,
+     "disc": null,
+     "title": "さわって・変わって",
+     "version": null,
+     "date": "2026-03-25"
+    }
+   ],
+   "singles": [
+    {
+     "single": "single-25",
+     "no": 25,
+     "title": "さわって・変わって",
+     "date": "2001-12-12",
+     "track": 1,
+     "role": "title",
+     "version": null,
+     "cover": "list/single-25.webp",
+     "digitalOnly": false
+    }
+   ],
+   "home": {
+    "type": "release",
+    "release": "mikazuki-rock",
+    "anchor": "track-03"
+   }
+  },
+  {
+   "id": "ミカンズのテーマ",
+   "title": "ミカンズのテーマ",
+   "appearances": [
+    {
+     "release": "mikazuki-rock",
+     "category": "studio",
+     "anchor": "track-04",
+     "no": 4,
+     "title": "ミカンズのテーマ",
+     "version": null,
+     "date": "2002-09-11"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "mikazuki-rock",
+    "anchor": "track-04"
+   }
+  },
+  {
+   "id": "ババロア",
+   "title": "ババロア",
+   "appearances": [
+    {
+     "release": "mikazuki-rock",
+     "category": "studio",
+     "anchor": "track-05",
+     "no": 5,
+     "title": "ババロア",
+     "version": null,
+     "date": "2002-09-11"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "mikazuki-rock",
+    "anchor": "track-05"
+   }
+  },
+  {
+   "id": "ローテクロマンティカ",
+   "title": "ローテク・ロマンティカ",
+   "appearances": [
+    {
+     "release": "mikazuki-rock",
+     "category": "studio",
+     "anchor": "track-06",
+     "no": 6,
+     "title": "ローテク・ロマンティカ",
+     "version": null,
+     "date": "2002-09-11"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "mikazuki-rock",
+    "anchor": "track-06"
+   }
+  },
+  {
+   "id": "ハネモノ",
+   "title": "ハネモノ",
+   "appearances": [
+    {
+     "release": "mikazuki-rock",
+     "category": "studio",
+     "anchor": "track-07",
+     "no": 7,
+     "title": "ハネモノ",
+     "version": null,
+     "date": "2002-09-11"
+    },
+    {
+     "release": "cyclehit-1997-2005",
+     "category": "cyclehit",
+     "anchor": "track-11",
+     "no": 11,
+     "disc": null,
+     "title": "ハネモノ",
+     "version": null,
+     "date": "2006-03-25"
+    },
+    {
+     "release": "cyclehit-box-1991-2017",
+     "category": "cyclehit",
+     "anchor": "d2-track-11",
+     "no": 11,
+     "disc": 2,
+     "title": "ハネモノ",
+     "version": null,
+     "date": "2017-07-05"
+    },
+    {
+     "release": "cyclehit-playlist-2025-1991",
+     "category": "cyclehit",
+     "anchor": "track-26",
+     "no": 26,
+     "disc": null,
+     "title": "ハネモノ",
+     "version": null,
+     "date": "2026-03-25"
+    }
+   ],
+   "singles": [
+    {
+     "single": "single-26",
+     "no": 26,
+     "title": "ハネモノ",
+     "date": "2002-08-07",
+     "track": 1,
+     "role": "title",
+     "version": null,
+     "cover": "list/single-26.webp",
+     "digitalOnly": false
+    }
+   ],
+   "home": {
+    "type": "release",
+    "release": "mikazuki-rock",
+    "anchor": "track-07"
+   }
+  },
+  {
+   "id": "海を見に行こう",
+   "title": "海を見に行こう",
+   "appearances": [
+    {
+     "release": "mikazuki-rock",
+     "category": "studio",
+     "anchor": "track-08",
+     "no": 8,
+     "title": "海を見に行こう",
+     "version": null,
+     "date": "2002-09-11"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "mikazuki-rock",
+    "anchor": "track-08"
+   }
+  },
+  {
+   "id": "エスカルゴ",
+   "title": "エスカルゴ",
+   "appearances": [
+    {
+     "release": "mikazuki-rock",
+     "category": "studio",
+     "anchor": "track-09",
+     "no": 9,
+     "title": "エスカルゴ",
+     "version": null,
+     "date": "2002-09-11"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "mikazuki-rock",
+    "anchor": "track-09"
+   }
+  },
+  {
+   "id": "遥か",
+   "title": "遥か",
+   "appearances": [
+    {
+     "release": "mikazuki-rock",
+     "category": "studio",
+     "anchor": "track-10",
+     "no": 10,
+     "title": "遥か (album mix)",
+     "version": "album mix",
+     "date": "2002-09-11"
+    },
+    {
+     "release": "cyclehit-1997-2005",
+     "category": "cyclehit",
+     "anchor": "track-08",
+     "no": 8,
+     "disc": null,
+     "title": "遥か",
+     "version": "Single Version",
+     "date": "2006-03-25"
+    },
+    {
+     "release": "cyclehit-box-1991-2017",
+     "category": "cyclehit",
+     "anchor": "d2-track-08",
+     "no": 8,
+     "disc": 2,
+     "title": "遥か",
+     "version": "Single Version",
+     "date": "2017-07-05"
+    },
+    {
+     "release": "cyclehit-playlist-2025-1991",
+     "category": "cyclehit",
+     "anchor": "track-29",
+     "no": 29,
+     "disc": null,
+     "title": "遥か",
+     "version": null,
+     "date": "2026-03-25"
+    }
+   ],
+   "singles": [
+    {
+     "single": "single-23",
+     "no": 23,
+     "title": "遥か",
+     "date": "2001-05-16",
+     "track": 1,
+     "role": "title",
+     "version": null,
+     "cover": "list/single-23.webp",
+     "digitalOnly": false
+    }
+   ],
+   "home": {
+    "type": "release",
+    "release": "mikazuki-rock",
+    "anchor": "track-10"
+   },
+   "versions": [
+    {
+     "label": "Single (23rd, 2001)",
+     "where": [
+      "single-23",
+      "cyclehit-1997-2005"
+     ],
+     "diff": "싱글 버전은 『CYCLE HIT 1997-2005』가 첫 앨범 수록. 앨범판과의 구체적 차이는 확인하지 못함",
+     "sources": [
+      "jawiki_cyclehit"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ガーベラ",
+   "title": "ガーベラ",
+   "appearances": [
+    {
+     "release": "mikazuki-rock",
+     "category": "studio",
+     "anchor": "track-11",
+     "no": 11,
+     "title": "ガーベラ",
+     "version": null,
+     "date": "2002-09-11"
+    }
+   ],
+   "singles": [
+    {
+     "single": "single-25",
+     "no": 25,
+     "title": "さわって・変わって",
+     "date": "2001-12-12",
+     "track": 2,
+     "role": "coupling",
+     "version": null,
+     "cover": "list/single-25.webp",
+     "digitalOnly": false
+    }
+   ],
+   "home": {
+    "type": "release",
+    "release": "mikazuki-rock",
+    "anchor": "track-11"
+   }
+  },
+  {
+   "id": "旅の途中",
+   "title": "旅の途中",
+   "appearances": [
+    {
+     "release": "mikazuki-rock",
+     "category": "studio",
+     "anchor": "track-12",
+     "no": 12,
+     "title": "旅の途中",
+     "version": null,
+     "date": "2002-09-11"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "mikazuki-rock",
+    "anchor": "track-12"
+   }
+  },
+  {
+   "id": "けもの道",
+   "title": "けもの道",
+   "appearances": [
+    {
+     "release": "mikazuki-rock",
+     "category": "studio",
+     "anchor": "track-13",
+     "no": 13,
+     "title": "けもの道",
+     "version": null,
+     "date": "2002-09-11"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "mikazuki-rock",
+    "anchor": "track-13"
+   }
+  },
+  {
+   "id": "春の歌",
+   "title": "春の歌",
+   "appearances": [
+    {
+     "release": "souvenir",
+     "category": "studio",
+     "anchor": "track-01",
+     "no": 1,
+     "title": "春の歌",
+     "version": null,
+     "date": "2005-01-12"
+    },
+    {
+     "release": "cyclehit-1997-2005",
+     "category": "cyclehit",
+     "anchor": "track-15",
+     "no": 15,
+     "disc": null,
+     "title": "春の歌",
+     "version": null,
+     "date": "2006-03-25"
+    },
+    {
+     "release": "cyclehit-box-1991-2017",
+     "category": "cyclehit",
+     "anchor": "d2-track-15",
+     "no": 15,
+     "disc": 2,
+     "title": "春の歌",
+     "version": null,
+     "date": "2017-07-05"
+    },
+    {
+     "release": "cyclehit-playlist-2025-1991",
+     "category": "cyclehit",
+     "anchor": "track-22",
+     "no": 22,
+     "disc": null,
+     "title": "春の歌",
+     "version": null,
+     "date": "2026-03-25"
+    }
+   ],
+   "singles": [
+    {
+     "single": "single-30",
+     "no": 30,
+     "title": "春の歌／テクテク",
+     "date": "2005-04-20",
+     "track": 1,
+     "role": "title",
+     "version": null,
+     "cover": "list/single-30.webp",
+     "digitalOnly": false
+    }
+   ],
+   "home": {
+    "type": "release",
+    "release": "souvenir",
+    "anchor": "track-01"
+   }
+  },
+  {
+   "id": "ありふれた人生",
+   "title": "ありふれた人生",
+   "appearances": [
+    {
+     "release": "souvenir",
+     "category": "studio",
+     "anchor": "track-02",
+     "no": 2,
+     "title": "ありふれた人生",
+     "version": null,
+     "date": "2005-01-12"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "souvenir",
+    "anchor": "track-02"
+   }
+  },
+  {
+   "id": "甘ったれクリーチャー",
+   "title": "甘ったれクリーチャー",
+   "appearances": [
+    {
+     "release": "souvenir",
+     "category": "studio",
+     "anchor": "track-03",
+     "no": 3,
+     "title": "甘ったれクリーチャー",
+     "version": null,
+     "date": "2005-01-12"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "souvenir",
+    "anchor": "track-03"
+   }
+  },
+  {
+   "id": "優しくなりたいな",
+   "title": "優しくなりたいな",
+   "appearances": [
+    {
+     "release": "souvenir",
+     "category": "studio",
+     "anchor": "track-04",
+     "no": 4,
+     "title": "優しくなりたいな",
+     "version": null,
+     "date": "2005-01-12"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "souvenir",
+    "anchor": "track-04"
+   }
+  },
+  {
+   "id": "ナンプラー日和",
+   "title": "ナンプラー日和",
+   "appearances": [
+    {
+     "release": "souvenir",
+     "category": "studio",
+     "anchor": "track-05",
+     "no": 5,
+     "title": "ナンプラー日和",
+     "version": null,
+     "date": "2005-01-12"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "souvenir",
+    "anchor": "track-05"
+   }
+  },
+  {
+   "id": "正夢",
+   "title": "正夢",
+   "appearances": [
+    {
+     "release": "souvenir",
+     "category": "studio",
+     "anchor": "track-06",
+     "no": 6,
+     "title": "正夢",
+     "version": null,
+     "date": "2005-01-12"
+    },
+    {
+     "release": "cyclehit-1997-2005",
+     "category": "cyclehit",
+     "anchor": "track-14",
+     "no": 14,
+     "disc": null,
+     "title": "正夢",
+     "version": null,
+     "date": "2006-03-25"
+    },
+    {
+     "release": "cyclehit-box-1991-2017",
+     "category": "cyclehit",
+     "anchor": "d2-track-14",
+     "no": 14,
+     "disc": 2,
+     "title": "正夢",
+     "version": null,
+     "date": "2017-07-05"
+    },
+    {
+     "release": "cyclehit-playlist-2025-1991",
+     "category": "cyclehit",
+     "anchor": "track-23",
+     "no": 23,
+     "disc": null,
+     "title": "正夢",
+     "version": null,
+     "date": "2026-03-25"
+    }
+   ],
+   "singles": [
+    {
+     "single": "single-29",
+     "no": 29,
+     "title": "正夢",
+     "date": "2004-11-10",
+     "track": 1,
+     "role": "title",
+     "version": null,
+     "cover": "list/single-29.webp",
+     "digitalOnly": false
+    }
+   ],
+   "home": {
+    "type": "release",
+    "release": "souvenir",
+    "anchor": "track-06"
+   }
+  },
+  {
+   "id": "ほのほ",
+   "title": "ほのほ",
+   "appearances": [
+    {
+     "release": "souvenir",
+     "category": "studio",
+     "anchor": "track-07",
+     "no": 7,
+     "title": "ほのほ",
+     "version": null,
+     "date": "2005-01-12"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "souvenir",
+    "anchor": "track-07"
+   }
+  },
+  {
+   "id": "ワタリ",
+   "title": "ワタリ",
+   "appearances": [
+    {
+     "release": "souvenir",
+     "category": "studio",
+     "anchor": "track-08",
+     "no": 8,
+     "title": "ワタリ",
+     "version": null,
+     "date": "2005-01-12"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "souvenir",
+    "anchor": "track-08"
+   }
+  },
+  {
+   "id": "恋のはじまり",
+   "title": "恋のはじまり",
+   "appearances": [
+    {
+     "release": "souvenir",
+     "category": "studio",
+     "anchor": "track-09",
+     "no": 9,
+     "title": "恋のはじまり",
+     "version": null,
+     "date": "2005-01-12"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "souvenir",
+    "anchor": "track-09"
+   }
+  },
+  {
+   "id": "自転車",
+   "title": "自転車",
+   "appearances": [
+    {
+     "release": "souvenir",
+     "category": "studio",
+     "anchor": "track-10",
+     "no": 10,
+     "title": "自転車",
+     "version": null,
+     "date": "2005-01-12"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "souvenir",
+    "anchor": "track-10"
+   }
+  },
+  {
+   "id": "テイタムオニール",
+   "title": "テイタム・オニール",
+   "appearances": [
+    {
+     "release": "souvenir",
+     "category": "studio",
+     "anchor": "track-11",
+     "no": 11,
+     "title": "テイタム・オニール",
+     "version": null,
+     "date": "2005-01-12"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "souvenir",
+    "anchor": "track-11"
+   }
+  },
+  {
+   "id": "会いに行くよ",
+   "title": "会いに行くよ",
+   "appearances": [
+    {
+     "release": "souvenir",
+     "category": "studio",
+     "anchor": "track-12",
+     "no": 12,
+     "title": "会いに行くよ",
+     "version": null,
+     "date": "2005-01-12"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "souvenir",
+    "anchor": "track-12"
+   }
+  },
+  {
+   "id": "みそか",
+   "title": "みそか",
+   "appearances": [
+    {
+     "release": "souvenir",
+     "category": "studio",
+     "anchor": "track-13",
+     "no": 13,
+     "title": "みそか",
+     "version": null,
+     "date": "2005-01-12"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "souvenir",
+    "anchor": "track-13"
+   }
+  },
+  {
+   "id": "僕のギター",
+   "title": "僕のギター",
+   "appearances": [
+    {
+     "release": "sazanami-cd",
+     "category": "studio",
+     "anchor": "track-01",
+     "no": 1,
+     "title": "僕のギター",
+     "version": null,
+     "date": "2007-10-10"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "sazanami-cd",
+    "anchor": "track-01"
+   }
+  },
+  {
+   "id": "桃",
+   "title": "桃",
+   "appearances": [
+    {
+     "release": "sazanami-cd",
+     "category": "studio",
+     "anchor": "track-02",
+     "no": 2,
+     "title": "桃",
+     "version": null,
+     "date": "2007-10-10"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "sazanami-cd",
+    "anchor": "track-02"
+   }
+  },
+  {
+   "id": "群青",
+   "title": "群青",
+   "appearances": [
+    {
+     "release": "sazanami-cd",
+     "category": "studio",
+     "anchor": "track-03",
+     "no": 3,
+     "title": "群青",
+     "version": null,
+     "date": "2007-10-10"
+    },
+    {
+     "release": "cyclehit-2006-2017",
+     "category": "cyclehit",
+     "anchor": "track-03",
+     "no": 3,
+     "disc": null,
+     "title": "群青",
+     "version": null,
+     "date": "2017-07-05"
+    },
+    {
+     "release": "cyclehit-box-1991-2017",
+     "category": "cyclehit",
+     "anchor": "d3-track-03",
+     "no": 3,
+     "disc": 3,
+     "title": "群青",
+     "version": null,
+     "date": "2017-07-05"
+    },
+    {
+     "release": "cyclehit-playlist-2025-1991",
+     "category": "cyclehit",
+     "anchor": "track-19",
+     "no": 19,
+     "disc": null,
+     "title": "群青",
+     "version": null,
+     "date": "2026-03-25"
+    }
+   ],
+   "singles": [
+    {
+     "single": "single-33",
+     "no": 33,
+     "title": "群青",
+     "date": "2007-08-01",
+     "track": 1,
+     "role": "title",
+     "version": null,
+     "cover": "list/single-33.webp",
+     "digitalOnly": false
+    }
+   ],
+   "home": {
+    "type": "release",
+    "release": "sazanami-cd",
+    "anchor": "track-03"
+   }
+  },
+  {
+   "id": "nadenadeボーイ",
+   "title": "Na・de・Na・de ボーイ",
+   "appearances": [
+    {
+     "release": "sazanami-cd",
+     "category": "studio",
+     "anchor": "track-04",
+     "no": 4,
+     "title": "Na・de・Na・de ボーイ",
+     "version": null,
+     "date": "2007-10-10"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "sazanami-cd",
+    "anchor": "track-04"
+   }
+  },
+  {
+   "id": "ルキンフォー",
+   "title": "ルキンフォー",
+   "appearances": [
+    {
+     "release": "sazanami-cd",
+     "category": "studio",
+     "anchor": "track-05",
+     "no": 5,
+     "title": "ルキンフォー",
+     "version": null,
+     "date": "2007-10-10"
+    },
+    {
+     "release": "cyclehit-2006-2017",
+     "category": "cyclehit",
+     "anchor": "track-02",
+     "no": 2,
+     "disc": null,
+     "title": "ルキンフォー",
+     "version": null,
+     "date": "2017-07-05"
+    },
+    {
+     "release": "cyclehit-box-1991-2017",
+     "category": "cyclehit",
+     "anchor": "d3-track-02",
+     "no": 2,
+     "disc": 3,
+     "title": "ルキンフォー",
+     "version": null,
+     "date": "2017-07-05"
+    },
+    {
+     "release": "cyclehit-playlist-2025-1991",
+     "category": "cyclehit",
+     "anchor": "track-20",
+     "no": 20,
+     "disc": null,
+     "title": "ルキンフォー",
+     "version": null,
+     "date": "2026-03-25"
+    }
+   ],
+   "singles": [
+    {
+     "single": "single-32",
+     "no": 32,
+     "title": "ルキンフォー",
+     "date": "2007-04-18",
+     "track": 1,
+     "role": "title",
+     "version": null,
+     "cover": "list/single-32.webp",
+     "digitalOnly": false
+    }
+   ],
+   "home": {
+    "type": "release",
+    "release": "sazanami-cd",
+    "anchor": "track-05"
+   }
+  },
+  {
+   "id": "不思議",
+   "title": "不思議",
+   "appearances": [
+    {
+     "release": "sazanami-cd",
+     "category": "studio",
+     "anchor": "track-06",
+     "no": 6,
+     "title": "不思議",
+     "version": null,
+     "date": "2007-10-10"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "sazanami-cd",
+    "anchor": "track-06"
+   }
+  },
+  {
+   "id": "点と点",
+   "title": "点と点",
+   "appearances": [
+    {
+     "release": "sazanami-cd",
+     "category": "studio",
+     "anchor": "track-07",
+     "no": 7,
+     "title": "点と点",
+     "version": null,
+     "date": "2007-10-10"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "sazanami-cd",
+    "anchor": "track-07"
+   }
+  },
+  {
+   "id": "p",
+   "title": "P",
+   "appearances": [
+    {
+     "release": "sazanami-cd",
+     "category": "studio",
+     "anchor": "track-08",
+     "no": 8,
+     "title": "P",
+     "version": null,
+     "date": "2007-10-10"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "sazanami-cd",
+    "anchor": "track-08"
+   }
+  },
+  {
+   "id": "魔法のコトバ",
+   "title": "魔法のコトバ",
+   "appearances": [
+    {
+     "release": "sazanami-cd",
+     "category": "studio",
+     "anchor": "track-09",
+     "no": 9,
+     "title": "魔法のコトバ",
+     "version": null,
+     "date": "2007-10-10"
+    },
+    {
+     "release": "cyclehit-2006-2017",
+     "category": "cyclehit",
+     "anchor": "track-01",
+     "no": 1,
+     "disc": null,
+     "title": "魔法のコトバ",
+     "version": null,
+     "date": "2017-07-05"
+    },
+    {
+     "release": "cyclehit-box-1991-2017",
+     "category": "cyclehit",
+     "anchor": "d3-track-01",
+     "no": 1,
+     "disc": 3,
+     "title": "魔法のコトバ",
+     "version": null,
+     "date": "2017-07-05"
+    },
+    {
+     "release": "cyclehit-playlist-2025-1991",
+     "category": "cyclehit",
+     "anchor": "track-21",
+     "no": 21,
+     "disc": null,
+     "title": "魔法のコトバ",
+     "version": null,
+     "date": "2026-03-25"
+    }
+   ],
+   "singles": [
+    {
+     "single": "single-31",
+     "no": 31,
+     "title": "魔法のコトバ",
+     "date": "2006-07-12",
+     "track": 1,
+     "role": "title",
+     "version": null,
+     "cover": "list/single-31.webp",
+     "digitalOnly": false
+    }
+   ],
+   "home": {
+    "type": "release",
+    "release": "sazanami-cd",
+    "anchor": "track-09"
+   }
+  },
+  {
+   "id": "トビウオ",
+   "title": "トビウオ",
+   "appearances": [
+    {
+     "release": "sazanami-cd",
+     "category": "studio",
+     "anchor": "track-10",
+     "no": 10,
+     "title": "トビウオ",
+     "version": null,
+     "date": "2007-10-10"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "sazanami-cd",
+    "anchor": "track-10"
+   }
+  },
+  {
+   "id": "ネズミの進化",
+   "title": "ネズミの進化",
+   "appearances": [
+    {
+     "release": "sazanami-cd",
+     "category": "studio",
+     "anchor": "track-11",
+     "no": 11,
+     "title": "ネズミの進化",
+     "version": null,
+     "date": "2007-10-10"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "sazanami-cd",
+    "anchor": "track-11"
+   }
+  },
+  {
+   "id": "漣",
+   "title": "漣",
+   "appearances": [
+    {
+     "release": "sazanami-cd",
+     "category": "studio",
+     "anchor": "track-12",
+     "no": 12,
+     "title": "漣",
+     "version": null,
+     "date": "2007-10-10"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "sazanami-cd",
+    "anchor": "track-12"
+   }
+  },
+  {
+   "id": "砂漠の花",
+   "title": "砂漠の花",
+   "appearances": [
+    {
+     "release": "sazanami-cd",
+     "category": "studio",
+     "anchor": "track-13",
+     "no": 13,
+     "title": "砂漠の花",
+     "version": null,
+     "date": "2007-10-10"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "sazanami-cd",
+    "anchor": "track-13"
+   }
+  },
+  {
+   "id": "ビギナー",
+   "title": "ビギナー",
+   "appearances": [
+    {
+     "release": "togemaru",
+     "category": "studio",
+     "anchor": "track-01",
+     "no": 1,
+     "title": "ビギナー",
+     "version": null,
+     "date": "2010-10-27"
+    }
+   ],
+   "singles": [
+    {
+     "single": "single-37",
+     "no": 37,
+     "title": "シロクマ／ビギナー",
+     "date": "2010-09-29",
+     "track": 2,
+     "role": "double-a",
+     "version": null,
+     "cover": "list/single-37.webp",
+     "digitalOnly": false
+    }
+   ],
+   "home": {
+    "type": "release",
+    "release": "togemaru",
+    "anchor": "track-01"
+   }
+  },
+  {
+   "id": "探検隊",
+   "title": "探検隊",
+   "appearances": [
+    {
+     "release": "togemaru",
+     "category": "studio",
+     "anchor": "track-02",
+     "no": 2,
+     "title": "探検隊",
+     "version": null,
+     "date": "2010-10-27"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "togemaru",
+    "anchor": "track-02"
+   }
+  },
+  {
+   "id": "シロクマ",
+   "title": "シロクマ",
+   "appearances": [
+    {
+     "release": "togemaru",
+     "category": "studio",
+     "anchor": "track-03",
+     "no": 3,
+     "title": "シロクマ",
+     "version": null,
+     "date": "2010-10-27"
+    },
+    {
+     "release": "cyclehit-2006-2017",
+     "category": "cyclehit",
+     "anchor": "track-07",
+     "no": 7,
+     "disc": null,
+     "title": "シロクマ",
+     "version": null,
+     "date": "2017-07-05"
+    },
+    {
+     "release": "cyclehit-box-1991-2017",
+     "category": "cyclehit",
+     "anchor": "d3-track-07",
+     "no": 7,
+     "disc": 3,
+     "title": "シロクマ",
+     "version": null,
+     "date": "2017-07-05"
+    },
+    {
+     "release": "cyclehit-playlist-2025-1991",
+     "category": "cyclehit",
+     "anchor": "track-15",
+     "no": 15,
+     "disc": null,
+     "title": "シロクマ",
+     "version": null,
+     "date": "2026-03-25"
+    }
+   ],
+   "singles": [
+    {
+     "single": "single-37",
+     "no": 37,
+     "title": "シロクマ／ビギナー",
+     "date": "2010-09-29",
+     "track": 1,
+     "role": "title",
+     "version": null,
+     "cover": "list/single-37.webp",
+     "digitalOnly": false
+    },
+    {
+     "single": "single-37",
+     "no": 37,
+     "title": "シロクマ／ビギナー",
+     "date": "2010-09-29",
+     "track": 4,
+     "role": "coupling",
+     "version": "Live from SPITZ JAMBOREE TOUR 2010",
+     "cover": "list/single-37.webp",
+     "digitalOnly": false
+    }
+   ],
+   "home": {
+    "type": "release",
+    "release": "togemaru",
+    "anchor": "track-03"
+   }
+  },
+  {
+   "id": "恋する凡人",
+   "title": "恋する凡人",
+   "appearances": [
+    {
+     "release": "togemaru",
+     "category": "studio",
+     "anchor": "track-04",
+     "no": 4,
+     "title": "恋する凡人",
+     "version": null,
+     "date": "2010-10-27"
+    }
+   ],
+   "singles": [
+    {
+     "single": "single-36",
+     "no": 36,
+     "title": "つぐみ",
+     "date": "2010-06-23",
+     "track": 3,
+     "role": "coupling",
+     "version": "Live from SPITZ JAMBOREE TOUR 2010",
+     "cover": "list/single-36.webp",
+     "digitalOnly": false
+    }
+   ],
+   "home": {
+    "type": "release",
+    "release": "togemaru",
+    "anchor": "track-04"
+   },
+   "versions": [
+    {
+     "label": "Live (36th 「つぐみ」 c/w, 2010)",
+     "where": [
+      "single-36"
+     ],
+     "diff": "SPITZ JAMBOREE TOUR 2010 실황. 앨범판은 이 라이브판보다 템포를 조금 낮췄다(일본어 위키백과 『とげまる』)",
+     "sources": [
+      "off_single_pages",
+      "proj_13_wiki"
+     ]
+    },
+    {
+     "label": "Album",
+     "where": [
+      "togemaru"
+     ],
+     "diff": null
+    }
+   ]
+  },
+  {
+   "id": "つぐみ",
+   "title": "つぐみ",
+   "appearances": [
+    {
+     "release": "togemaru",
+     "category": "studio",
+     "anchor": "track-05",
+     "no": 5,
+     "title": "つぐみ",
+     "version": null,
+     "date": "2010-10-27"
+    },
+    {
+     "release": "cyclehit-2006-2017",
+     "category": "cyclehit",
+     "anchor": "track-06",
+     "no": 6,
+     "disc": null,
+     "title": "つぐみ",
+     "version": null,
+     "date": "2017-07-05"
+    },
+    {
+     "release": "cyclehit-box-1991-2017",
+     "category": "cyclehit",
+     "anchor": "d3-track-06",
+     "no": 6,
+     "disc": 3,
+     "title": "つぐみ",
+     "version": null,
+     "date": "2017-07-05"
+    },
+    {
+     "release": "cyclehit-playlist-2025-1991",
+     "category": "cyclehit",
+     "anchor": "track-16",
+     "no": 16,
+     "disc": null,
+     "title": "つぐみ",
+     "version": null,
+     "date": "2026-03-25"
+    }
+   ],
+   "singles": [
+    {
+     "single": "single-36",
+     "no": 36,
+     "title": "つぐみ",
+     "date": "2010-06-23",
+     "track": 1,
+     "role": "title",
+     "version": null,
+     "cover": "list/single-36.webp",
+     "digitalOnly": false
+    },
+    {
+     "single": "single-36",
+     "no": 36,
+     "title": "つぐみ",
+     "date": "2010-06-23",
+     "track": 4,
+     "role": "coupling",
+     "version": "Live from SPITZ JAMBOREE TOUR 2010",
+     "cover": "list/single-36.webp",
+     "digitalOnly": false
+    }
+   ],
+   "home": {
+    "type": "release",
+    "release": "togemaru",
+    "anchor": "track-05"
+   }
+  },
+  {
+   "id": "新月",
+   "title": "新月",
+   "appearances": [
+    {
+     "release": "togemaru",
+     "category": "studio",
+     "anchor": "track-06",
+     "no": 6,
+     "title": "新月",
+     "version": null,
+     "date": "2010-10-27"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "togemaru",
+    "anchor": "track-06"
+   }
+  },
+  {
+   "id": "花の写真",
+   "title": "花の写真",
+   "appearances": [
+    {
+     "release": "togemaru",
+     "category": "studio",
+     "anchor": "track-07",
+     "no": 7,
+     "title": "花の写真",
+     "version": null,
+     "date": "2010-10-27"
+    }
+   ],
+   "singles": [
+    {
+     "single": "single-36",
+     "no": 36,
+     "title": "つぐみ",
+     "date": "2010-06-23",
+     "track": 2,
+     "role": "coupling",
+     "version": null,
+     "cover": "list/single-36.webp",
+     "digitalOnly": false
+    }
+   ],
+   "home": {
+    "type": "release",
+    "release": "togemaru",
+    "anchor": "track-07"
+   }
+  },
+  {
+   "id": "幻のドラゴン",
+   "title": "幻のドラゴン",
+   "appearances": [
+    {
+     "release": "togemaru",
+     "category": "studio",
+     "anchor": "track-08",
+     "no": 8,
+     "title": "幻のドラゴン",
+     "version": null,
+     "date": "2010-10-27"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "togemaru",
+    "anchor": "track-08"
+   }
+  },
+  {
+   "id": "trabant",
+   "title": "TRABANT",
+   "appearances": [
+    {
+     "release": "togemaru",
+     "category": "studio",
+     "anchor": "track-09",
+     "no": 9,
+     "title": "TRABANT",
+     "version": null,
+     "date": "2010-10-27"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "togemaru",
+    "anchor": "track-09"
+   }
+  },
+  {
+   "id": "聞かせてよ",
+   "title": "聞かせてよ",
+   "appearances": [
+    {
+     "release": "togemaru",
+     "category": "studio",
+     "anchor": "track-10",
+     "no": 10,
+     "title": "聞かせてよ",
+     "version": null,
+     "date": "2010-10-27"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "togemaru",
+    "anchor": "track-10"
+   }
+  },
+  {
+   "id": "えにし",
+   "title": "えにし",
+   "appearances": [
+    {
+     "release": "togemaru",
+     "category": "studio",
+     "anchor": "track-11",
+     "no": 11,
+     "title": "えにし",
+     "version": null,
+     "date": "2010-10-27"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "togemaru",
+    "anchor": "track-11"
+   }
+  },
+  {
+   "id": "若葉",
+   "title": "若葉",
+   "appearances": [
+    {
+     "release": "togemaru",
+     "category": "studio",
+     "anchor": "track-12",
+     "no": 12,
+     "title": "若葉",
+     "version": null,
+     "date": "2010-10-27"
+    },
+    {
+     "release": "cyclehit-2006-2017",
+     "category": "cyclehit",
+     "anchor": "track-04",
+     "no": 4,
+     "disc": null,
+     "title": "若葉",
+     "version": null,
+     "date": "2017-07-05"
+    },
+    {
+     "release": "cyclehit-box-1991-2017",
+     "category": "cyclehit",
+     "anchor": "d3-track-04",
+     "no": 4,
+     "disc": 3,
+     "title": "若葉",
+     "version": null,
+     "date": "2017-07-05"
+    },
+    {
+     "release": "cyclehit-playlist-2025-1991",
+     "category": "cyclehit",
+     "anchor": "track-18",
+     "no": 18,
+     "disc": null,
+     "title": "若葉",
+     "version": null,
+     "date": "2026-03-25"
+    }
+   ],
+   "singles": [
+    {
+     "single": "single-34",
+     "no": 34,
+     "title": "若葉",
+     "date": "2008-11-05",
+     "track": 1,
+     "role": "title",
+     "version": null,
+     "cover": "list/single-34.webp",
+     "digitalOnly": false
+    }
+   ],
+   "home": {
+    "type": "release",
+    "release": "togemaru",
+    "anchor": "track-12"
+   }
+  },
+  {
+   "id": "どんどどん",
+   "title": "どんどどん",
+   "appearances": [
+    {
+     "release": "togemaru",
+     "category": "studio",
+     "anchor": "track-13",
+     "no": 13,
+     "title": "どんどどん",
+     "version": null,
+     "date": "2010-10-27"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "togemaru",
+    "anchor": "track-13"
+   }
+  },
+  {
+   "id": "君は太陽",
+   "title": "君は太陽",
+   "appearances": [
+    {
+     "release": "togemaru",
+     "category": "studio",
+     "anchor": "track-14",
+     "no": 14,
+     "title": "君は太陽",
+     "version": null,
+     "date": "2010-10-27"
+    },
+    {
+     "release": "cyclehit-2006-2017",
+     "category": "cyclehit",
+     "anchor": "track-05",
+     "no": 5,
+     "disc": null,
+     "title": "君は太陽",
+     "version": null,
+     "date": "2017-07-05"
+    },
+    {
+     "release": "cyclehit-box-1991-2017",
+     "category": "cyclehit",
+     "anchor": "d3-track-05",
+     "no": 5,
+     "disc": 3,
+     "title": "君は太陽",
+     "version": null,
+     "date": "2017-07-05"
+    },
+    {
+     "release": "cyclehit-playlist-2025-1991",
+     "category": "cyclehit",
+     "anchor": "track-17",
+     "no": 17,
+     "disc": null,
+     "title": "君は太陽",
+     "version": null,
+     "date": "2026-03-25"
+    }
+   ],
+   "singles": [
+    {
+     "single": "single-35",
+     "no": 35,
+     "title": "君は太陽",
+     "date": "2009-08-26",
+     "track": 1,
+     "role": "title",
+     "version": null,
+     "cover": "list/single-35.webp",
+     "digitalOnly": false
+    }
+   ],
+   "home": {
+    "type": "release",
+    "release": "togemaru",
+    "anchor": "track-14"
+   }
+  },
+  {
+   "id": "未来コオロギ",
+   "title": "未来コオロギ",
+   "appearances": [
+    {
+     "release": "chiisana-ikimono",
+     "category": "studio",
+     "anchor": "track-01",
+     "no": 1,
+     "title": "未来コオロギ",
+     "version": null,
+     "date": "2013-09-11"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "chiisana-ikimono",
+    "anchor": "track-01"
+   }
+  },
+  {
+   "id": "小さな生き物",
+   "title": "小さな生き物",
+   "appearances": [
+    {
+     "release": "chiisana-ikimono",
+     "category": "studio",
+     "anchor": "track-02",
+     "no": 2,
+     "title": "小さな生き物",
+     "version": null,
+     "date": "2013-09-11"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "chiisana-ikimono",
+    "anchor": "track-02"
+   }
+  },
+  {
+   "id": "りありてぃ",
+   "title": "りありてぃ",
+   "appearances": [
+    {
+     "release": "chiisana-ikimono",
+     "category": "studio",
+     "anchor": "track-03",
+     "no": 3,
+     "title": "りありてぃ",
+     "version": null,
+     "date": "2013-09-11"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "chiisana-ikimono",
+    "anchor": "track-03"
+   }
+  },
+  {
+   "id": "ランプ",
+   "title": "ランプ",
+   "appearances": [
+    {
+     "release": "chiisana-ikimono",
+     "category": "studio",
+     "anchor": "track-04",
+     "no": 4,
+     "title": "ランプ",
+     "version": null,
+     "date": "2013-09-11"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "chiisana-ikimono",
+    "anchor": "track-04"
+   }
+  },
+  {
+   "id": "オパビニア",
+   "title": "オパビニア",
+   "appearances": [
+    {
+     "release": "chiisana-ikimono",
+     "category": "studio",
+     "anchor": "track-05",
+     "no": 5,
+     "title": "オパビニア",
+     "version": null,
+     "date": "2013-09-11"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "chiisana-ikimono",
+    "anchor": "track-05"
+   }
+  },
+  {
+   "id": "さらさら",
+   "title": "さらさら",
+   "appearances": [
+    {
+     "release": "chiisana-ikimono",
+     "category": "studio",
+     "anchor": "track-06",
+     "no": 6,
+     "title": "さらさら",
+     "version": null,
+     "date": "2013-09-11"
+    },
+    {
+     "release": "cyclehit-2006-2017",
+     "category": "cyclehit",
+     "anchor": "track-09",
+     "no": 9,
+     "disc": null,
+     "title": "さらさら",
+     "version": null,
+     "date": "2017-07-05"
+    },
+    {
+     "release": "cyclehit-box-1991-2017",
+     "category": "cyclehit",
+     "anchor": "d3-track-09",
+     "no": 9,
+     "disc": 3,
+     "title": "さらさら",
+     "version": null,
+     "date": "2017-07-05"
+    },
+    {
+     "release": "cyclehit-playlist-2025-1991",
+     "category": "cyclehit",
+     "anchor": "track-13",
+     "no": 13,
+     "disc": null,
+     "title": "さらさら",
+     "version": null,
+     "date": "2026-03-25"
+    }
+   ],
+   "singles": [
+    {
+     "single": "single-38",
+     "no": 38,
+     "title": "さらさら／僕はきっと旅に出る",
+     "date": "2013-05-15",
+     "track": 1,
+     "role": "title",
+     "version": null,
+     "cover": "list/single-38.webp",
+     "digitalOnly": false
+    }
+   ],
+   "home": {
+    "type": "release",
+    "release": "chiisana-ikimono",
+    "anchor": "track-06"
+   }
+  },
+  {
+   "id": "野生のポルカ",
+   "title": "野生のポルカ",
+   "appearances": [
+    {
+     "release": "chiisana-ikimono",
+     "category": "studio",
+     "anchor": "track-07",
+     "no": 7,
+     "title": "野生のポルカ",
+     "version": null,
+     "date": "2013-09-11"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "chiisana-ikimono",
+    "anchor": "track-07"
+   }
+  },
+  {
+   "id": "scat",
+   "title": "scat",
+   "appearances": [
+    {
+     "release": "chiisana-ikimono",
+     "category": "studio",
+     "anchor": "track-08",
+     "no": 8,
+     "title": "scat",
+     "version": null,
+     "date": "2013-09-11"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "chiisana-ikimono",
+    "anchor": "track-08"
+   }
+  },
+  {
+   "id": "エンドロールには早すぎる",
+   "title": "エンドロールには早すぎる",
+   "appearances": [
+    {
+     "release": "chiisana-ikimono",
+     "category": "studio",
+     "anchor": "track-09",
+     "no": 9,
+     "title": "エンドロールには早すぎる",
+     "version": null,
+     "date": "2013-09-11"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "chiisana-ikimono",
+    "anchor": "track-09"
+   }
+  },
+  {
+   "id": "遠吠えシャッフル",
+   "title": "遠吠えシャッフル",
+   "appearances": [
+    {
+     "release": "chiisana-ikimono",
+     "category": "studio",
+     "anchor": "track-10",
+     "no": 10,
+     "title": "遠吠えシャッフル",
+     "version": null,
+     "date": "2013-09-11"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "chiisana-ikimono",
+    "anchor": "track-10"
+   }
+  },
+  {
+   "id": "スワン",
+   "title": "スワン",
+   "appearances": [
+    {
+     "release": "chiisana-ikimono",
+     "category": "studio",
+     "anchor": "track-11",
+     "no": 11,
+     "title": "スワン",
+     "version": null,
+     "date": "2013-09-11"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "chiisana-ikimono",
+    "anchor": "track-11"
+   }
+  },
+  {
+   "id": "潮騒ちゃん",
+   "title": "潮騒ちゃん",
+   "appearances": [
+    {
+     "release": "chiisana-ikimono",
+     "category": "studio",
+     "anchor": "track-12",
+     "no": 12,
+     "title": "潮騒ちゃん",
+     "version": null,
+     "date": "2013-09-11"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "chiisana-ikimono",
+    "anchor": "track-12"
+   }
+  },
+  {
+   "id": "僕はきっと旅に出る",
+   "title": "僕はきっと旅に出る",
+   "appearances": [
+    {
+     "release": "chiisana-ikimono",
+     "category": "studio",
+     "anchor": "track-13",
+     "no": 13,
+     "title": "僕はきっと旅に出る",
+     "version": null,
+     "date": "2013-09-11"
+    }
+   ],
+   "singles": [
+    {
+     "single": "single-38",
+     "no": 38,
+     "title": "さらさら／僕はきっと旅に出る",
+     "date": "2013-05-15",
+     "track": 2,
+     "role": "double-a",
+     "version": null,
+     "cover": "list/single-38.webp",
+     "digitalOnly": false
+    }
+   ],
+   "home": {
+    "type": "release",
+    "release": "chiisana-ikimono",
+    "anchor": "track-13"
+   }
+  },
+  {
+   "id": "エスペランサbonustrack",
+   "title": "エスペランサ Bonus track",
+   "appearances": [
+    {
+     "release": "chiisana-ikimono",
+     "category": "studio",
+     "anchor": "track-14",
+     "no": 14,
+     "title": "エスペランサ Bonus track",
+     "version": null,
+     "date": "2013-09-11"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "chiisana-ikimono",
+    "anchor": "track-14"
+   }
+  },
+  {
+   "id": "醒めない",
+   "title": "醒めない",
+   "appearances": [
+    {
+     "release": "samenai",
+     "category": "studio",
+     "anchor": "track-01",
+     "no": 1,
+     "title": "醒めない",
+     "version": null,
+     "date": "2016-07-27"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "samenai",
+    "anchor": "track-01"
+   }
+  },
+  {
+   "id": "みなと",
+   "title": "みなと",
+   "appearances": [
+    {
+     "release": "samenai",
+     "category": "studio",
+     "anchor": "track-02",
+     "no": 2,
+     "title": "みなと",
+     "version": null,
+     "date": "2016-07-27"
+    },
+    {
+     "release": "cyclehit-2006-2017",
+     "category": "cyclehit",
+     "anchor": "track-12",
+     "no": 12,
+     "disc": null,
+     "title": "みなと",
+     "version": null,
+     "date": "2017-07-05"
+    },
+    {
+     "release": "cyclehit-box-1991-2017",
+     "category": "cyclehit",
+     "anchor": "d3-track-12",
+     "no": 12,
+     "disc": 3,
+     "title": "みなと",
+     "version": null,
+     "date": "2017-07-05"
+    },
+    {
+     "release": "cyclehit-playlist-2025-1991",
+     "category": "cyclehit",
+     "anchor": "track-10",
+     "no": 10,
+     "disc": null,
+     "title": "みなと",
+     "version": null,
+     "date": "2026-03-25"
+    }
+   ],
+   "singles": [
+    {
+     "single": "single-41",
+     "no": 41,
+     "title": "みなと",
+     "date": "2016-04-27",
+     "track": 1,
+     "role": "title",
+     "version": null,
+     "cover": "list/single-41.webp",
+     "digitalOnly": false
+    }
+   ],
+   "home": {
+    "type": "release",
+    "release": "samenai",
+    "anchor": "track-02"
+   }
+  },
+  {
+   "id": "子グマ子グマ",
+   "title": "子グマ！子グマ！",
+   "appearances": [
+    {
+     "release": "samenai",
+     "category": "studio",
+     "anchor": "track-03",
+     "no": 3,
+     "title": "子グマ！子グマ！",
+     "version": null,
+     "date": "2016-07-27"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "samenai",
+    "anchor": "track-03"
+   }
+  },
+  {
+   "id": "コメット",
+   "title": "コメット",
+   "appearances": [
+    {
+     "release": "samenai",
+     "category": "studio",
+     "anchor": "track-04",
+     "no": 4,
+     "title": "コメット",
+     "version": null,
+     "date": "2016-07-27"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "samenai",
+    "anchor": "track-04"
+   }
+  },
+  {
+   "id": "ナサケモノ",
+   "title": "ナサケモノ",
+   "appearances": [
+    {
+     "release": "samenai",
+     "category": "studio",
+     "anchor": "track-05",
+     "no": 5,
+     "title": "ナサケモノ",
+     "version": null,
+     "date": "2016-07-27"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "samenai",
+    "anchor": "track-05"
+   }
+  },
+  {
+   "id": "グリーン",
+   "title": "グリーン",
+   "appearances": [
+    {
+     "release": "samenai",
+     "category": "studio",
+     "anchor": "track-06",
+     "no": 6,
+     "title": "グリーン",
+     "version": null,
+     "date": "2016-07-27"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "samenai",
+    "anchor": "track-06"
+   }
+  },
+  {
+   "id": "sj",
+   "title": "SJ",
+   "appearances": [
+    {
+     "release": "samenai",
+     "category": "studio",
+     "anchor": "track-07",
+     "no": 7,
+     "title": "SJ",
+     "version": null,
+     "date": "2016-07-27"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "samenai",
+    "anchor": "track-07"
+   }
+  },
+  {
+   "id": "ハチの針",
+   "title": "ハチの針",
+   "appearances": [
+    {
+     "release": "samenai",
+     "category": "studio",
+     "anchor": "track-08",
+     "no": 8,
+     "title": "ハチの針",
+     "version": null,
+     "date": "2016-07-27"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "samenai",
+    "anchor": "track-08"
+   }
+  },
+  {
+   "id": "モニャモニャ",
+   "title": "モニャモニャ",
+   "appearances": [
+    {
+     "release": "samenai",
+     "category": "studio",
+     "anchor": "track-09",
+     "no": 9,
+     "title": "モニャモニャ",
+     "version": null,
+     "date": "2016-07-27"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "samenai",
+    "anchor": "track-09"
+   }
+  },
+  {
+   "id": "ガラクタ",
+   "title": "ガラクタ",
+   "appearances": [
+    {
+     "release": "samenai",
+     "category": "studio",
+     "anchor": "track-10",
+     "no": 10,
+     "title": "ガラクタ",
+     "version": null,
+     "date": "2016-07-27"
+    }
+   ],
+   "singles": [
+    {
+     "single": "single-41",
+     "no": 41,
+     "title": "みなと",
+     "date": "2016-04-27",
+     "track": 2,
+     "role": "coupling",
+     "version": null,
+     "cover": "list/single-41.webp",
+     "digitalOnly": false
+    }
+   ],
+   "home": {
+    "type": "release",
+    "release": "samenai",
+    "anchor": "track-10"
+   }
+  },
+  {
+   "id": "ヒビスクス",
+   "title": "ヒビスクス",
+   "appearances": [
+    {
+     "release": "samenai",
+     "category": "studio",
+     "anchor": "track-11",
+     "no": 11,
+     "title": "ヒビスクス",
+     "version": null,
+     "date": "2016-07-27"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "samenai",
+    "anchor": "track-11"
+   }
+  },
+  {
+   "id": "ブチ",
+   "title": "ブチ",
+   "appearances": [
+    {
+     "release": "samenai",
+     "category": "studio",
+     "anchor": "track-12",
+     "no": 12,
+     "title": "ブチ",
+     "version": null,
+     "date": "2016-07-27"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "samenai",
+    "anchor": "track-12"
+   }
+  },
+  {
+   "id": "雪風",
+   "title": "雪風",
+   "appearances": [
+    {
+     "release": "samenai",
+     "category": "studio",
+     "anchor": "track-13",
+     "no": 13,
+     "title": "雪風",
+     "version": null,
+     "date": "2016-07-27"
+    },
+    {
+     "release": "cyclehit-2006-2017",
+     "category": "cyclehit",
+     "anchor": "track-11",
+     "no": 11,
+     "disc": null,
+     "title": "雪風",
+     "version": null,
+     "date": "2017-07-05"
+    },
+    {
+     "release": "cyclehit-box-1991-2017",
+     "category": "cyclehit",
+     "anchor": "d3-track-11",
+     "no": 11,
+     "disc": 3,
+     "title": "雪風",
+     "version": null,
+     "date": "2017-07-05"
+    },
+    {
+     "release": "cyclehit-playlist-2025-1991",
+     "category": "cyclehit",
+     "anchor": "track-11",
+     "no": 11,
+     "disc": null,
+     "title": "雪風",
+     "version": null,
+     "date": "2026-03-25"
+    }
+   ],
+   "singles": [
+    {
+     "single": "single-40",
+     "no": 40,
+     "title": "雪風",
+     "date": "2015-04-15",
+     "track": 1,
+     "role": "title",
+     "version": null,
+     "cover": "list/single-40.webp",
+     "digitalOnly": true
+    }
+   ],
+   "home": {
+    "type": "release",
+    "release": "samenai",
+    "anchor": "track-13"
+   },
+   "versions": [
+    {
+     "label": "Single (40th, 2015, 배신)",
+     "where": [
+      "single-40",
+      "cyclehit-2006-2017"
+     ],
+     "diff": "싱글 버전은 『CYCLE HIT 2006-2017』에서 첫 CD화. 앨범판과의 구체적 차이는 확인하지 못함",
+     "sources": [
+      "jawiki_cyclehit"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "こんにちは",
+   "title": "こんにちは",
+   "appearances": [
+    {
+     "release": "samenai",
+     "category": "studio",
+     "anchor": "track-14",
+     "no": 14,
+     "title": "こんにちは",
+     "version": null,
+     "date": "2016-07-27"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "samenai",
+    "anchor": "track-14"
+   }
+  },
+  {
+   "id": "見っけ",
+   "title": "見っけ",
+   "appearances": [
+    {
+     "release": "mikke",
+     "category": "studio",
+     "anchor": "track-01",
+     "no": 1,
+     "title": "見っけ",
+     "version": null,
+     "date": "2019-10-09"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "mikke",
+    "anchor": "track-01"
+   }
+  },
+  {
+   "id": "優しいあの子",
+   "title": "優しいあの子",
+   "appearances": [
+    {
+     "release": "mikke",
+     "category": "studio",
+     "anchor": "track-02",
+     "no": 2,
+     "title": "優しいあの子",
+     "version": null,
+     "date": "2019-10-09"
+    },
+    {
+     "release": "cyclehit-playlist-2025-1991",
+     "category": "cyclehit",
+     "anchor": "track-06",
+     "no": 6,
+     "disc": null,
+     "title": "優しいあの子",
+     "version": null,
+     "date": "2026-03-25"
+    }
+   ],
+   "singles": [
+    {
+     "single": "single-42",
+     "no": 42,
+     "title": "優しいあの子",
+     "date": "2019-06-19",
+     "track": 1,
+     "role": "title",
+     "version": null,
+     "cover": "list/single-42.webp",
+     "digitalOnly": false
+    }
+   ],
+   "home": {
+    "type": "release",
+    "release": "mikke",
+    "anchor": "track-02"
+   }
+  },
+  {
+   "id": "ありがとさん",
+   "title": "ありがとさん",
+   "appearances": [
+    {
+     "release": "mikke",
+     "category": "studio",
+     "anchor": "track-03",
+     "no": 3,
+     "title": "ありがとさん",
+     "version": null,
+     "date": "2019-10-09"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "mikke",
+    "anchor": "track-03"
+   }
+  },
+  {
+   "id": "ラジオデイズ",
+   "title": "ラジオデイズ",
+   "appearances": [
+    {
+     "release": "mikke",
+     "category": "studio",
+     "anchor": "track-04",
+     "no": 4,
+     "title": "ラジオデイズ",
+     "version": null,
+     "date": "2019-10-09"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "mikke",
+    "anchor": "track-04"
+   }
+  },
+  {
+   "id": "花と虫",
+   "title": "花と虫",
+   "appearances": [
+    {
+     "release": "mikke",
+     "category": "studio",
+     "anchor": "track-05",
+     "no": 5,
+     "title": "花と虫",
+     "version": null,
+     "date": "2019-10-09"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "mikke",
+    "anchor": "track-05"
+   }
+  },
+  {
+   "id": "ブービー",
+   "title": "ブービー",
+   "appearances": [
+    {
+     "release": "mikke",
+     "category": "studio",
+     "anchor": "track-06",
+     "no": 6,
+     "title": "ブービー",
+     "version": null,
+     "date": "2019-10-09"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "mikke",
+    "anchor": "track-06"
+   }
+  },
+  {
+   "id": "快速",
+   "title": "快速",
+   "appearances": [
+    {
+     "release": "mikke",
+     "category": "studio",
+     "anchor": "track-07",
+     "no": 7,
+     "title": "快速",
+     "version": null,
+     "date": "2019-10-09"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "mikke",
+    "anchor": "track-07"
+   }
+  },
+  {
+   "id": "ym71d",
+   "title": "YM71D",
+   "appearances": [
+    {
+     "release": "mikke",
+     "category": "studio",
+     "anchor": "track-08",
+     "no": 8,
+     "title": "YM71D",
+     "version": null,
+     "date": "2019-10-09"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "mikke",
+    "anchor": "track-08"
+   }
+  },
+  {
+   "id": "はぐれ狼",
+   "title": "はぐれ狼",
+   "appearances": [
+    {
+     "release": "mikke",
+     "category": "studio",
+     "anchor": "track-09",
+     "no": 9,
+     "title": "はぐれ狼",
+     "version": null,
+     "date": "2019-10-09"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "mikke",
+    "anchor": "track-09"
+   }
+  },
+  {
+   "id": "まがった僕のしっぽ",
+   "title": "まがった僕のしっぽ",
+   "appearances": [
+    {
+     "release": "mikke",
+     "category": "studio",
+     "anchor": "track-10",
+     "no": 10,
+     "title": "まがった僕のしっぽ",
+     "version": null,
+     "date": "2019-10-09"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "mikke",
+    "anchor": "track-10"
+   }
+  },
+  {
+   "id": "初夏の日",
+   "title": "初夏の日",
+   "appearances": [
+    {
+     "release": "mikke",
+     "category": "studio",
+     "anchor": "track-11",
+     "no": 11,
+     "title": "初夏の日",
+     "version": null,
+     "date": "2019-10-09"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "mikke",
+    "anchor": "track-11"
+   }
+  },
+  {
+   "id": "ヤマブキ",
+   "title": "ヤマブキ",
+   "appearances": [
+    {
+     "release": "mikke",
+     "category": "studio",
+     "anchor": "track-12",
+     "no": 12,
+     "title": "ヤマブキ",
+     "version": null,
+     "date": "2019-10-09"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "mikke",
+    "anchor": "track-12"
+   }
+  },
+  {
+   "id": "ブランケットbonustrack",
+   "title": "ブランケット Bonus track",
+   "appearances": [
+    {
+     "release": "mikke",
+     "category": "studio",
+     "anchor": "track-13",
+     "no": 13,
+     "title": "ブランケット Bonus track",
+     "version": null,
+     "date": "2019-10-09"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "mikke",
+    "anchor": "track-13"
+   }
+  },
+  {
+   "id": "io",
+   "title": "i-O",
+   "appearances": [
+    {
+     "release": "himitsu-studio",
+     "category": "studio",
+     "anchor": "track-01",
+     "no": 1,
+     "title": "i-O(修理のうた)",
+     "version": "修理のうた",
+     "date": "2023-05-17"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "himitsu-studio",
+    "anchor": "track-01"
+   }
+  },
+  {
+   "id": "跳べ",
+   "title": "跳べ",
+   "appearances": [
+    {
+     "release": "himitsu-studio",
+     "category": "studio",
+     "anchor": "track-02",
+     "no": 2,
+     "title": "跳べ",
+     "version": null,
+     "date": "2023-05-17"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "himitsu-studio",
+    "anchor": "track-02"
+   }
+  },
+  {
+   "id": "大好物",
+   "title": "大好物",
+   "appearances": [
+    {
+     "release": "himitsu-studio",
+     "category": "studio",
+     "anchor": "track-03",
+     "no": 3,
+     "title": "大好物",
+     "version": null,
+     "date": "2023-05-17"
+    },
+    {
+     "release": "cyclehit-playlist-2025-1991",
+     "category": "cyclehit",
+     "anchor": "track-03",
+     "no": 3,
+     "disc": null,
+     "title": "大好物",
+     "version": null,
+     "date": "2026-03-25"
+    }
+   ],
+   "singles": [
+    {
+     "single": "single-45",
+     "no": 45,
+     "title": "大好物",
+     "date": "2021-11-03",
+     "track": 1,
+     "role": "title",
+     "version": null,
+     "cover": "list/single-45.webp",
+     "digitalOnly": true
+    }
+   ],
+   "home": {
+    "type": "release",
+    "release": "himitsu-studio",
+    "anchor": "track-03"
+   }
+  },
+  {
+   "id": "美しい鰭",
+   "title": "美しい鰭",
+   "appearances": [
+    {
+     "release": "himitsu-studio",
+     "category": "studio",
+     "anchor": "track-04",
+     "no": 4,
+     "title": "美しい鰭",
+     "version": null,
+     "date": "2023-05-17"
+    },
+    {
+     "release": "cyclehit-playlist-2025-1991",
+     "category": "cyclehit",
+     "anchor": "track-02",
+     "no": 2,
+     "disc": null,
+     "title": "美しい鰭",
+     "version": null,
+     "date": "2026-03-25"
+    }
+   ],
+   "singles": [
+    {
+     "single": "single-46",
+     "no": 46,
+     "title": "美しい鰭",
+     "date": "2023-04-12",
+     "track": 1,
+     "role": "title",
+     "version": null,
+     "cover": "list/single-46.webp",
+     "digitalOnly": false
+    }
+   ],
+   "home": {
+    "type": "release",
+    "release": "himitsu-studio",
+    "anchor": "track-04"
+   }
+  },
+  {
+   "id": "さびしくなかった",
+   "title": "さびしくなかった",
+   "appearances": [
+    {
+     "release": "himitsu-studio",
+     "category": "studio",
+     "anchor": "track-05",
+     "no": 5,
+     "title": "さびしくなかった",
+     "version": null,
+     "date": "2023-05-17"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "himitsu-studio",
+    "anchor": "track-05"
+   }
+  },
+  {
+   "id": "オバケのロックバンド",
+   "title": "オバケのロックバンド",
+   "appearances": [
+    {
+     "release": "himitsu-studio",
+     "category": "studio",
+     "anchor": "track-06",
+     "no": 6,
+     "title": "オバケのロックバンド",
+     "version": null,
+     "date": "2023-05-17"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "himitsu-studio",
+    "anchor": "track-06"
+   }
+  },
+  {
+   "id": "手鞠",
+   "title": "手鞠",
+   "appearances": [
+    {
+     "release": "himitsu-studio",
+     "category": "studio",
+     "anchor": "track-07",
+     "no": 7,
+     "title": "手鞠",
+     "version": null,
+     "date": "2023-05-17"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "himitsu-studio",
+    "anchor": "track-07"
+   }
+  },
+  {
+   "id": "未来未来",
+   "title": "未来未来",
+   "appearances": [
+    {
+     "release": "himitsu-studio",
+     "category": "studio",
+     "anchor": "track-08",
+     "no": 8,
+     "title": "未来未来",
+     "version": null,
+     "date": "2023-05-17"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "himitsu-studio",
+    "anchor": "track-08"
+   }
+  },
+  {
+   "id": "紫の夜を越えて",
+   "title": "紫の夜を越えて",
+   "appearances": [
+    {
+     "release": "himitsu-studio",
+     "category": "studio",
+     "anchor": "track-09",
+     "no": 9,
+     "title": "紫の夜を越えて",
+     "version": null,
+     "date": "2023-05-17"
+    },
+    {
+     "release": "cyclehit-playlist-2025-1991",
+     "category": "cyclehit",
+     "anchor": "track-04",
+     "no": 4,
+     "disc": null,
+     "title": "紫の夜を越えて",
+     "version": null,
+     "date": "2026-03-25"
+    }
+   ],
+   "singles": [
+    {
+     "single": "single-44",
+     "no": 44,
+     "title": "紫の夜を越えて",
+     "date": "2021-03-25",
+     "track": 1,
+     "role": "title",
+     "version": null,
+     "cover": "list/single-44.webp",
+     "digitalOnly": false
+    }
+   ],
+   "home": {
+    "type": "release",
+    "release": "himitsu-studio",
+    "anchor": "track-09"
+   }
+  },
+  {
+   "id": "sandie",
+   "title": "Sandie",
+   "appearances": [
+    {
+     "release": "himitsu-studio",
+     "category": "studio",
+     "anchor": "track-10",
+     "no": 10,
+     "title": "Sandie",
+     "version": null,
+     "date": "2023-05-17"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "himitsu-studio",
+    "anchor": "track-10"
+   }
+  },
+  {
+   "id": "ときめきpart1",
+   "title": "ときめきpart1",
+   "appearances": [
+    {
+     "release": "himitsu-studio",
+     "category": "studio",
+     "anchor": "track-11",
+     "no": 11,
+     "title": "ときめきpart1",
+     "version": null,
+     "date": "2023-05-17"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "himitsu-studio",
+    "anchor": "track-11"
+   }
+  },
+  {
+   "id": "讃歌",
+   "title": "讃歌",
+   "appearances": [
+    {
+     "release": "himitsu-studio",
+     "category": "studio",
+     "anchor": "track-12",
+     "no": 12,
+     "title": "讃歌",
+     "version": null,
+     "date": "2023-05-17"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "himitsu-studio",
+    "anchor": "track-12"
+   }
+  },
+  {
+   "id": "めぐりめぐって",
+   "title": "めぐりめぐって",
+   "appearances": [
+    {
+     "release": "himitsu-studio",
+     "category": "studio",
+     "anchor": "track-13",
+     "no": 13,
+     "title": "めぐりめぐって",
+     "version": null,
+     "date": "2023-05-17"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "himitsu-studio",
+    "anchor": "track-13"
+   }
+  },
+  {
+   "id": "ちっちゃな無敵",
+   "title": "ちっちゃな無敵",
+   "appearances": [
+    {
+     "release": "kettle",
+     "category": "studio",
+     "anchor": "track-01",
+     "no": 1,
+     "title": "ちっちゃな無敵",
+     "version": null,
+     "date": "2026-11-25"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "kettle",
+    "anchor": "track-01"
+   }
+  },
+  {
+   "id": "サプール",
+   "title": "サプール",
+   "appearances": [
+    {
+     "release": "kettle",
+     "category": "studio",
+     "anchor": "track-02",
+     "no": 2,
+     "title": "サプール",
+     "version": null,
+     "date": "2026-11-25"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "kettle",
+    "anchor": "track-02"
+   }
+  },
+  {
+   "id": "見知らぬ糸",
+   "title": "見知らぬ糸",
+   "appearances": [
+    {
+     "release": "kettle",
+     "category": "studio",
+     "anchor": "track-03",
+     "no": 3,
+     "title": "見知らぬ糸",
+     "version": null,
+     "date": "2026-11-25"
+    }
+   ],
+   "singles": [
+    {
+     "single": "single-48",
+     "no": 48,
+     "title": "見知らぬ糸",
+     "date": "2026-08-07",
+     "track": 1,
+     "role": "title",
+     "version": null,
+     "cover": "list/single-48.webp",
+     "digitalOnly": true
+    }
+   ],
+   "home": {
+    "type": "release",
+    "release": "kettle",
+    "anchor": "track-03"
+   }
+  },
+  {
+   "id": "夢でも会おうね",
+   "title": "夢でも会おうね",
+   "appearances": [
+    {
+     "release": "kettle",
+     "category": "studio",
+     "anchor": "track-04",
+     "no": 4,
+     "title": "夢でも会おうね",
+     "version": null,
+     "date": "2026-11-25"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "kettle",
+    "anchor": "track-04"
+   }
+  },
+  {
+   "id": "変なトモダチ",
+   "title": "変なトモダチ",
+   "appearances": [
+    {
+     "release": "kettle",
+     "category": "studio",
+     "anchor": "track-05",
+     "no": 5,
+     "title": "変なトモダチ",
+     "version": null,
+     "date": "2026-11-25"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "kettle",
+    "anchor": "track-05"
+   }
+  },
+  {
+   "id": "カラフル",
+   "title": "カラフル",
+   "appearances": [
+    {
+     "release": "kettle",
+     "category": "studio",
+     "anchor": "track-06",
+     "no": 6,
+     "title": "カラフル",
+     "version": null,
+     "date": "2026-11-25"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "kettle",
+    "anchor": "track-06"
+   }
+  },
+  {
+   "id": "破る歌",
+   "title": "破る歌",
+   "appearances": [
+    {
+     "release": "kettle",
+     "category": "studio",
+     "anchor": "track-07",
+     "no": 7,
+     "title": "破る歌",
+     "version": null,
+     "date": "2026-11-25"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "kettle",
+    "anchor": "track-07"
+   }
+  },
+  {
+   "id": "逸脱希望サバイバー",
+   "title": "逸脱希望サバイバー",
+   "appearances": [
+    {
+     "release": "kettle",
+     "category": "studio",
+     "anchor": "track-08",
+     "no": 8,
+     "title": "逸脱希望サバイバー",
+     "version": null,
+     "date": "2026-11-25"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "kettle",
+    "anchor": "track-08"
+   }
+  },
+  {
+   "id": "キツネノボタン",
+   "title": "キツネノボタン",
+   "appearances": [
+    {
+     "release": "kettle",
+     "category": "studio",
+     "anchor": "track-09",
+     "no": 9,
+     "title": "キツネノボタン",
+     "version": null,
+     "date": "2026-11-25"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "kettle",
+    "anchor": "track-09"
+   }
+  },
+  {
+   "id": "パンゲア",
+   "title": "パンゲア",
+   "appearances": [
+    {
+     "release": "kettle",
+     "category": "studio",
+     "anchor": "track-10",
+     "no": 10,
+     "title": "パンゲア",
+     "version": null,
+     "date": "2026-11-25"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "kettle",
+    "anchor": "track-10"
+   }
+  },
+  {
+   "id": "灯を護る",
+   "title": "灯を護る",
+   "appearances": [
+    {
+     "release": "kettle",
+     "category": "studio",
+     "anchor": "track-11",
+     "no": 11,
+     "title": "灯を護る",
+     "version": null,
+     "date": "2026-11-25"
+    },
+    {
+     "release": "cyclehit-playlist-2025-1991",
+     "category": "cyclehit",
+     "anchor": "track-01",
+     "no": 1,
+     "disc": null,
+     "title": "灯を護る",
+     "version": null,
+     "date": "2026-03-25"
+    }
+   ],
+   "singles": [
+    {
+     "single": "single-47",
+     "no": 47,
+     "title": "灯を護る",
+     "date": "2025-10-06",
+     "track": 1,
+     "role": "title",
+     "version": null,
+     "cover": "list/single-47.webp",
+     "digitalOnly": true
+    }
+   ],
+   "home": {
+    "type": "release",
+    "release": "kettle",
+    "anchor": "track-11"
+   }
+  },
+  {
+   "id": "kettle",
+   "title": "kettle",
+   "appearances": [
+    {
+     "release": "kettle",
+     "category": "studio",
+     "anchor": "track-12",
+     "no": 12,
+     "title": "kettle",
+     "version": null,
+     "date": "2026-11-25"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "kettle",
+    "anchor": "track-12"
+   }
+  },
+  {
+   "id": "萌黄色",
+   "title": "萌黄色",
+   "appearances": [
+    {
+     "release": "kettle",
+     "category": "studio",
+     "anchor": "track-13",
+     "no": 13,
+     "title": "萌黄色",
+     "version": null,
+     "date": "2026-11-25"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "kettle",
+    "anchor": "track-13"
+   }
+  },
+  {
+   "id": "ハイファイローファイ",
+   "title": "ハイファイ・ローファイ",
+   "appearances": [
+    {
+     "release": "99ep",
+     "category": "ep",
+     "anchor": "track-01",
+     "no": 1,
+     "disc": null,
+     "title": "ハイファイ・ローファイ",
+     "version": "99ep판",
+     "date": "1999-01-01"
+    },
+    {
+     "release": "iroirogoromo",
+     "category": "special",
+     "anchor": "track-02",
+     "no": 2,
+     "disc": null,
+     "title": "ハイファイ・ローファイ(NEW MIX)",
+     "version": "NEW MIX",
+     "date": "2004-03-17"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "iroirogoromo",
+    "anchor": "track-02"
+   },
+   "versions": [
+    {
+     "label": "『99ep』판 (1999)",
+     "where": [
+      "99ep"
+     ],
+     "diff": null
+    },
+    {
+     "label": "NEW MIX",
+     "where": [
+      "iroirogoromo"
+     ],
+     "diff": "『色色衣』용 새 믹스. 구체적 차이는 확인하지 못함",
+     "sources": [
+      "off_iroirogoromo"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "魚",
+   "title": "魚",
+   "appearances": [
+    {
+     "release": "99ep",
+     "category": "ep",
+     "anchor": "track-02",
+     "no": 2,
+     "disc": null,
+     "title": "魚",
+     "version": null,
+     "date": "1999-01-01"
+    },
+    {
+     "release": "iroirogoromo",
+     "category": "special",
+     "anchor": "track-04",
+     "no": 4,
+     "disc": null,
+     "title": "魚",
+     "version": null,
+     "date": "2004-03-17"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "iroirogoromo",
+    "anchor": "track-04"
+   }
+  },
+  {
+   "id": "青春生き残りゲーム",
+   "title": "青春生き残りゲーム",
+   "appearances": [
+    {
+     "release": "99ep",
+     "category": "ep",
+     "anchor": "track-03",
+     "no": 3,
+     "disc": null,
+     "title": "青春生き残りゲーム",
+     "version": "99ep판",
+     "date": "1999-01-01"
+    },
+    {
+     "release": "iroirogoromo",
+     "category": "special",
+     "anchor": "track-07",
+     "no": 7,
+     "disc": null,
+     "title": "青春生き残りゲーム(NEW MIX)",
+     "version": "NEW MIX",
+     "date": "2004-03-17"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "iroirogoromo",
+    "anchor": "track-07"
+   },
+   "versions": [
+    {
+     "label": "『99ep』판 (1999)",
+     "where": [
+      "99ep"
+     ],
+     "diff": null
+    },
+    {
+     "label": "NEW MIX",
+     "where": [
+      "iroirogoromo"
+     ],
+     "diff": "2절 뒤 간주 앞에 폭발음 추가, 기타 배치·페이드아웃이 원래 믹스와 다름(일본어 위키백과)",
+     "sources": [
+      "jawiki_iroiro"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "魔法",
+   "title": "魔法",
+   "appearances": [
+    {
+     "release": "aurora",
+     "category": "ep",
+     "anchor": "track-01",
+     "no": 1,
+     "disc": null,
+     "title": "魔法",
+     "version": null,
+     "date": "1992-04-25"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "aurora",
+    "anchor": "track-01"
+   },
+   "credits": {
+    "roles": {
+     "arrangement": [
+      "長谷川智樹",
+      "スピッツ"
+     ],
+     "arrangementJoin": "with"
+    },
+    "sources": [
+     "jawiki_aurora"
+    ],
+    "note": "편곡: '全編曲 長谷川智樹 with スピッツ'. 작사·작곡은 이번 자료로 확인하지 못함"
+   }
+  },
+  {
+   "id": "田舎の生活",
+   "title": "田舎の生活",
+   "appearances": [
+    {
+     "release": "aurora",
+     "category": "ep",
+     "anchor": "track-02",
+     "no": 2,
+     "disc": null,
+     "title": "田舎の生活",
+     "version": null,
+     "date": "1992-04-25"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "aurora",
+    "anchor": "track-02"
+   },
+   "credits": {
+    "roles": {
+     "arrangement": [
+      "長谷川智樹",
+      "スピッツ"
+     ],
+     "arrangementJoin": "with"
+    },
+    "sources": [
+     "jawiki_aurora"
+    ],
+    "note": "편곡: '全編曲 長谷川智樹 with スピッツ'. 작사·작곡은 이번 자료로 확인하지 못함"
+   }
+  },
+  {
+   "id": "ナイフ",
+   "title": "ナイフ",
+   "appearances": [
+    {
+     "release": "aurora",
+     "category": "ep",
+     "anchor": "track-03",
+     "no": 3,
+     "disc": null,
+     "title": "ナイフ",
+     "version": null,
+     "date": "1992-04-25"
+    }
+   ],
+   "singles": [
+    {
+     "single": "single-37",
+     "no": 37,
+     "title": "シロクマ／ビギナー",
+     "date": "2010-09-29",
+     "track": 3,
+     "role": "coupling",
+     "version": "Live from SPITZ JAMBOREE TOUR 2010",
+     "cover": "list/single-37.webp",
+     "digitalOnly": false
+    }
+   ],
+   "home": {
+    "type": "release",
+    "release": "aurora",
+    "anchor": "track-03"
+   },
+   "credits": {
+    "roles": {
+     "arrangement": [
+      "長谷川智樹",
+      "スピッツ"
+     ],
+     "arrangementJoin": "with"
+    },
+    "sources": [
+     "jawiki_aurora"
+    ],
+    "note": "편곡: '全編曲 長谷川智樹 with スピッツ'. 작사·작곡은 이번 자료로 확인하지 못함"
+   }
+  },
+  {
+   "id": "海ねこ",
+   "title": "海ねこ",
+   "appearances": [
+    {
+     "release": "aurora",
+     "category": "ep",
+     "anchor": "track-04",
+     "no": 4,
+     "disc": null,
+     "title": "海ねこ",
+     "version": null,
+     "date": "1992-04-25"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "aurora",
+    "anchor": "track-04"
+   },
+   "credits": {
+    "roles": {
+     "arrangement": [
+      "長谷川智樹",
+      "スピッツ"
+     ],
+     "arrangementJoin": "with"
+    },
+    "sources": [
+     "jawiki_aurora"
+    ],
+    "note": "편곡: '全編曲 長谷川智樹 with スピッツ'. 작사·작곡은 이번 자료로 확인하지 못함"
+   }
+  },
+  {
+   "id": "涙",
+   "title": "涙",
+   "appearances": [
+    {
+     "release": "aurora",
+     "category": "ep",
+     "anchor": "track-05",
+     "no": 5,
+     "disc": null,
+     "title": "涙",
+     "version": null,
+     "date": "1992-04-25"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "aurora",
+    "anchor": "track-05"
+   },
+   "credits": {
+    "roles": {
+     "arrangement": [
+      "長谷川智樹",
+      "スピッツ"
+     ],
+     "arrangementJoin": "with"
+    },
+    "sources": [
+     "jawiki_aurora"
+    ],
+    "note": "편곡: '全編曲 長谷川智樹 with スピッツ'. 작사·작곡은 이번 자료로 확인하지 못함"
+   }
+  },
+  {
+   "id": "流れ星",
+   "title": "流れ星",
+   "appearances": [
+    {
+     "release": "cyclehit-1997-2005",
+     "category": "cyclehit",
+     "anchor": "track-05",
+     "no": 5,
+     "disc": null,
+     "title": "流れ星",
+     "version": null,
+     "date": "2006-03-25"
+    },
+    {
+     "release": "cyclehit-box-1991-2017",
+     "category": "cyclehit",
+     "anchor": "d2-track-05",
+     "no": 5,
+     "disc": 2,
+     "title": "流れ星",
+     "version": null,
+     "date": "2017-07-05"
+    },
+    {
+     "release": "cyclehit-playlist-2025-1991",
+     "category": "cyclehit",
+     "anchor": "track-32",
+     "no": 32,
+     "disc": null,
+     "title": "流れ星",
+     "version": null,
+     "date": "2026-03-25"
+    },
+    {
+     "release": "kachofugetsu-plus",
+     "category": "special",
+     "anchor": "track-01",
+     "no": 1,
+     "disc": null,
+     "title": "流れ星",
+     "version": null,
+     "date": "2021-09-15"
+    },
+    {
+     "release": "kachofugetsu",
+     "category": "special",
+     "anchor": "track-01",
+     "no": 1,
+     "disc": null,
+     "title": "流れ星",
+     "version": null,
+     "date": "1999-03-25"
+    }
+   ],
+   "singles": [
+    {
+     "single": "single-20",
+     "no": 20,
+     "title": "流れ星",
+     "date": "1999-04-28",
+     "track": 1,
+     "role": "title",
+     "version": null,
+     "cover": "list/single-20.webp",
+     "digitalOnly": false
+    }
+   ],
+   "home": {
+    "type": "release",
+    "release": "kachofugetsu",
+    "anchor": "track-01"
+   },
+   "credits": {
+    "roles": {
+     "lyrics": [
+      "草野正宗"
+     ],
+     "music": [
+      "草野正宗"
+     ]
+    },
+    "sources": [
+     "jawiki_cyclehit"
+    ],
+    "note": "작사·작곡: 『CYCLE HIT』 수록 디스크의 '全作詞・作曲' 표기. 편곡은 확인하지 못함"
+   }
+  },
+  {
+   "id": "夢追い虫",
+   "title": "夢追い虫",
+   "appearances": [
+    {
+     "release": "cyclehit-1997-2005",
+     "category": "cyclehit",
+     "anchor": "track-09",
+     "no": 9,
+     "disc": null,
+     "title": "夢追い虫",
+     "version": null,
+     "date": "2006-03-25"
+    },
+    {
+     "release": "cyclehit-1997-2005",
+     "category": "cyclehit",
+     "anchor": "bonus-01",
+     "no": 1,
+     "edition": "초회 한정반",
+     "title": "夢追い虫 (early version)",
+     "version": "early version",
+     "date": "2006-03-25"
+    },
+    {
+     "release": "cyclehit-box-1991-2017",
+     "category": "cyclehit",
+     "anchor": "d2-track-09",
+     "no": 9,
+     "disc": 2,
+     "title": "夢追い虫",
+     "version": null,
+     "date": "2017-07-05"
+    },
+    {
+     "release": "cyclehit-playlist-2025-1991",
+     "category": "cyclehit",
+     "anchor": "track-28",
+     "no": 28,
+     "disc": null,
+     "title": "夢追い虫",
+     "version": null,
+     "date": "2026-03-25"
+    },
+    {
+     "release": "iroirogoromo",
+     "category": "special",
+     "anchor": "track-13",
+     "no": 13,
+     "disc": null,
+     "title": "夢追い虫",
+     "version": null,
+     "date": "2004-03-17"
+    }
+   ],
+   "singles": [
+    {
+     "single": "single-24",
+     "no": 24,
+     "title": "夢追い虫",
+     "date": "2001-10-11",
+     "track": 1,
+     "role": "title",
+     "version": null,
+     "cover": "list/single-24.webp",
+     "digitalOnly": false
+    }
+   ],
+   "home": {
+    "type": "release",
+    "release": "iroirogoromo",
+    "anchor": "track-13"
+   },
+   "credits": {
+    "roles": {
+     "lyrics": [
+      "草野正宗"
+     ],
+     "music": [
+      "草野正宗"
+     ]
+    },
+    "sources": [
+     "jawiki_cyclehit"
+    ],
+    "note": "작사·작곡: 『CYCLE HIT』 수록 디스크의 '全作詞・作曲' 표기. 편곡은 확인하지 못함"
+   },
+   "versions": [
+    {
+     "label": "Single (24th, 2001)",
+     "where": [
+      "single-24",
+      "iroirogoromo"
+     ],
+     "diff": null
+    },
+    {
+     "label": "early version",
+     "where": [
+      "cyclehit-1997-2005"
+     ],
+     "diff": "2006년 『CYCLE HIT 1997-2005』 초회반 보너스 CD에만 수록. 코러스 真城めぐみ(ヒックスヴィル). 가사 원문 대조 결과 1줄 다름, 정식판 끝 구절 없음 — 「가사 버전 비교」 참조",
+     "sources": [
+      "jawiki_cyclehit"
+     ]
+    }
+   ],
+   "lyricsVersions": [
+    {
+     "id": "early",
+     "label": "early version",
+     "release": "cyclehit-1997-2005",
+     "anchor": "bonus-01"
+    }
+   ],
+   "lyricsCompare": {
+    "id": "early",
+    "early": {
+     "release": "cyclehit-1997-2005",
+     "anchor": "bonus-01",
+     "label": "夢追い虫 (early version)",
+     "where": "『CYCLE HIT 1997-2005』 2006년 초회반 보너스 CD"
+    },
+    "official": {
+     "release": "iroirogoromo",
+     "anchor": "track-13",
+     "label": "夢追い虫",
+     "where": "24th 싱글 · 『色色衣』 TRACK 13"
+    },
+    "stats": "초기판 원문 17줄 중 16줄이 정식판과 같고 1줄이 다르다 · 정식판에는 마지막 후렴 뒤 구절이 더 있다",
+    "rows": [
+     {
+      "where": "후반부 첫 줄",
+      "summary": "초기판은 같은 금지를 두 번 되풀이하고, 정식판은 서로 반대 방향을 가리키는 두 금지를 나란히 놓는다. 한쪽으로만 향하던 경고가 양쪽에서 오는 상반된 충고처럼 읽힌다."
+     },
+     {
+      "where": "마지막 후렴 뒤",
+      "summary": "정식판에만 있는 맺음 구절. 같은 목표를 한 번 더 말한 뒤, 나아가는 동안 스스로 닳아 가는 대가를 덧붙인다. 초기판은 바로 앞의 후렴으로 끝난다."
+     }
+    ],
+    "common": "꿈에서 본 곳을 향해 조금씩 나아간다는 후렴의 뼈대는 두 판이 같다.",
+    "note": "가사 원문을 나란히 싣지 않고, 바뀐 위치와 성격만 이 아카이브의 말로 요약했다(가사 공개 권한 미확인). 해석은 편집자의 독해이며 멤버가 밝힌 제작 의도가 아니다. 녹음·편곡·가창은 비교하지 않았다."
+   }
+  },
+  {
+   "id": "スターゲイザー",
+   "title": "スターゲイザー",
+   "appearances": [
+    {
+     "release": "cyclehit-1997-2005",
+     "category": "cyclehit",
+     "anchor": "track-13",
+     "no": 13,
+     "disc": null,
+     "title": "スターゲイザー",
+     "version": null,
+     "date": "2006-03-25"
+    },
+    {
+     "release": "cyclehit-box-1991-2017",
+     "category": "cyclehit",
+     "anchor": "d2-track-13",
+     "no": 13,
+     "disc": 2,
+     "title": "スターゲイザー",
+     "version": null,
+     "date": "2017-07-05"
+    },
+    {
+     "release": "cyclehit-playlist-2025-1991",
+     "category": "cyclehit",
+     "anchor": "track-24",
+     "no": 24,
+     "disc": null,
+     "title": "スターゲイザー",
+     "version": null,
+     "date": "2026-03-25"
+    },
+    {
+     "release": "iroirogoromo",
+     "category": "special",
+     "anchor": "track-01",
+     "no": 1,
+     "disc": null,
+     "title": "スターゲイザー",
+     "version": null,
+     "date": "2004-03-17"
+    }
+   ],
+   "singles": [
+    {
+     "single": "single-28",
+     "no": 28,
+     "title": "スターゲイザー",
+     "date": "2004-01-21",
+     "track": 1,
+     "role": "title",
+     "version": null,
+     "cover": "list/single-28.webp",
+     "digitalOnly": false
+    }
+   ],
+   "home": {
+    "type": "release",
+    "release": "iroirogoromo",
+    "anchor": "track-01"
+   },
+   "credits": {
+    "roles": {
+     "lyrics": [
+      "草野正宗"
+     ],
+     "music": [
+      "草野正宗"
+     ]
+    },
+    "sources": [
+     "jawiki_cyclehit"
+    ],
+    "note": "작사·작곡: 『CYCLE HIT』 수록 디스크의 '全作詞・作曲' 표기. 편곡은 확인하지 못함"
+   }
+  },
+  {
+   "id": "タイムトラベル",
+   "title": "タイム・トラベル",
+   "appearances": [
+    {
+     "release": "cyclehit-2006-2017",
+     "category": "cyclehit",
+     "anchor": "track-08",
+     "no": 8,
+     "disc": null,
+     "title": "タイム・トラベル",
+     "version": null,
+     "date": "2017-07-05"
+    },
+    {
+     "release": "cyclehit-box-1991-2017",
+     "category": "cyclehit",
+     "anchor": "d3-track-08",
+     "no": 8,
+     "disc": 3,
+     "title": "タイム・トラベル",
+     "version": null,
+     "date": "2017-07-05"
+    },
+    {
+     "release": "cyclehit-playlist-2025-1991",
+     "category": "cyclehit",
+     "anchor": "track-14",
+     "no": 14,
+     "disc": null,
+     "title": "タイム・トラベル",
+     "version": null,
+     "date": "2026-03-25"
+    },
+    {
+     "release": "orutana",
+     "category": "special",
+     "anchor": "track-06",
+     "no": 6,
+     "disc": null,
+     "title": "タイム・トラベル",
+     "version": null,
+     "date": "2012-02-01"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "orutana",
+    "anchor": "track-06"
+   },
+   "credits": {
+    "roles": {
+     "lyrics": [
+      "松本隆"
+     ],
+     "music": [
+      "原田真二"
+     ],
+     "arrangement": [
+      "スピッツ",
+      "亀田誠治"
+     ]
+    },
+    "sources": [
+     "jawiki_orutana"
+    ],
+    "note": null
+   },
+   "cover": {
+    "originalArtist": "原田真二",
+    "sources": [
+     "off_orutana",
+     "jawiki_orutana"
+    ]
+   }
+  },
+  {
+   "id": "ヘビーメロウ",
+   "title": "ヘビーメロウ",
+   "appearances": [
+    {
+     "release": "cyclehit-2006-2017",
+     "category": "cyclehit",
+     "anchor": "track-13",
+     "no": 13,
+     "disc": null,
+     "title": "ヘビーメロウ",
+     "version": null,
+     "date": "2017-07-05"
+    },
+    {
+     "release": "cyclehit-box-1991-2017",
+     "category": "cyclehit",
+     "anchor": "d3-track-13",
+     "no": 13,
+     "disc": 3,
+     "title": "ヘビーメロウ",
+     "version": null,
+     "date": "2017-07-05"
+    },
+    {
+     "release": "cyclehit-playlist-2025-1991",
+     "category": "cyclehit",
+     "anchor": "track-09",
+     "no": 9,
+     "disc": null,
+     "title": "ヘビーメロウ",
+     "version": null,
+     "date": "2026-03-25"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "cyclehit-2006-2017",
+    "anchor": "track-13"
+   },
+   "credits": {
+    "roles": {
+     "lyrics": [
+      "草野正宗"
+     ],
+     "music": [
+      "草野正宗"
+     ]
+    },
+    "sources": [
+     "jawiki_cyclehit"
+    ],
+    "note": "작사·작곡: 45곡 중 草野正宗가 쓰지 않은 곡은 「タイム・トラベル」뿐이라는 기록. 편곡은 확인하지 못함"
+   }
+  },
+  {
+   "id": "歌ウサギ",
+   "title": "歌ウサギ",
+   "appearances": [
+    {
+     "release": "cyclehit-2006-2017",
+     "category": "cyclehit",
+     "anchor": "track-14",
+     "no": 14,
+     "disc": null,
+     "title": "歌ウサギ",
+     "version": null,
+     "date": "2017-07-05"
+    },
+    {
+     "release": "cyclehit-box-1991-2017",
+     "category": "cyclehit",
+     "anchor": "d3-track-14",
+     "no": 14,
+     "disc": 3,
+     "title": "歌ウサギ",
+     "version": null,
+     "date": "2017-07-05"
+    },
+    {
+     "release": "cyclehit-playlist-2025-1991",
+     "category": "cyclehit",
+     "anchor": "track-08",
+     "no": 8,
+     "disc": null,
+     "title": "歌ウサギ",
+     "version": null,
+     "date": "2026-03-25"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "cyclehit-2006-2017",
+    "anchor": "track-14"
+   },
+   "credits": {
+    "roles": {
+     "lyrics": [
+      "草野正宗"
+     ],
+     "music": [
+      "草野正宗"
+     ]
+    },
+    "sources": [
+     "jawiki_cyclehit"
+    ],
+    "note": "작사·작곡: 45곡 중 草野正宗가 쓰지 않은 곡은 「タイム・トラベル」뿐이라는 기록. 편곡은 확인하지 못함"
+   }
+  },
+  {
+   "id": "1987→",
+   "title": "1987→",
+   "appearances": [
+    {
+     "release": "cyclehit-2006-2017",
+     "category": "cyclehit",
+     "anchor": "track-15",
+     "no": 15,
+     "disc": null,
+     "title": "1987→",
+     "version": null,
+     "date": "2017-07-05"
+    },
+    {
+     "release": "cyclehit-box-1991-2017",
+     "category": "cyclehit",
+     "anchor": "d3-track-15",
+     "no": 15,
+     "disc": 3,
+     "title": "1987→",
+     "version": null,
+     "date": "2017-07-05"
+    },
+    {
+     "release": "cyclehit-playlist-2025-1991",
+     "category": "cyclehit",
+     "anchor": "track-07",
+     "no": 7,
+     "disc": null,
+     "title": "1987→",
+     "version": null,
+     "date": "2026-03-25"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "cyclehit-2006-2017",
+    "anchor": "track-15"
+   },
+   "credits": {
+    "roles": {
+     "lyrics": [
+      "草野正宗"
+     ],
+     "music": [
+      "草野正宗"
+     ]
+    },
+    "sources": [
+     "jawiki_cyclehit"
+    ],
+    "note": "작사·작곡: 45곡 중 草野正宗가 쓰지 않은 곡은 「タイム・トラベル」뿐이라는 기록. 편곡은 확인하지 못함"
+   }
+  },
+  {
+   "id": "猫ちぐら",
+   "title": "猫ちぐら",
+   "appearances": [
+    {
+     "release": "cyclehit-playlist-2025-1991",
+     "category": "cyclehit",
+     "anchor": "track-05",
+     "no": 5,
+     "disc": null,
+     "title": "猫ちぐら",
+     "version": null,
+     "date": "2026-03-25"
+    }
+   ],
+   "singles": [
+    {
+     "single": "single-43",
+     "no": 43,
+     "title": "猫ちぐら",
+     "date": "2020-06-26",
+     "track": 1,
+     "role": "title",
+     "version": null,
+     "cover": "list/single-43.webp",
+     "digitalOnly": true
+    }
+   ],
+   "home": {
+    "type": "single",
+    "single": "single-43",
+    "anchor": "track-01"
+   }
+  },
+  {
+   "id": "トゲトゲの木",
+   "title": "トゲトゲの木",
+   "appearances": [
+    {
+     "release": "hibari-no-kokoro-indies",
+     "category": "ep",
+     "anchor": "track-02",
+     "no": 2,
+     "disc": null,
+     "title": "トゲトゲの木",
+     "version": null,
+     "date": "1990-03"
+    },
+    {
+     "release": "kachofugetsu-plus",
+     "category": "special",
+     "anchor": "track-13",
+     "no": 13,
+     "disc": null,
+     "title": "トゲトゲの木",
+     "version": null,
+     "date": "2021-09-15"
+    },
+    {
+     "release": "kachofugetsu",
+     "category": "special",
+     "anchor": "track-13",
+     "no": 13,
+     "disc": null,
+     "title": "トゲトゲの木",
+     "version": null,
+     "date": "1999-03-25"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "kachofugetsu",
+    "anchor": "track-13"
+   }
+  },
+  {
+   "id": "353号線のうた",
+   "title": "353号線のうた",
+   "appearances": [
+    {
+     "release": "hibari-no-kokoro-indies",
+     "category": "ep",
+     "anchor": "track-03",
+     "no": 3,
+     "disc": null,
+     "title": "353号線のうた",
+     "version": null,
+     "date": "1990-03"
+    },
+    {
+     "release": "kachofugetsu-plus",
+     "category": "special",
+     "anchor": "track-14",
+     "no": 14,
+     "disc": null,
+     "title": "353号線のうた",
+     "version": null,
+     "date": "2021-09-15"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "kachofugetsu-plus",
+    "anchor": "track-14"
+   }
+  },
+  {
+   "id": "おっぱい",
+   "title": "おっぱい",
+   "appearances": [
+    {
+     "release": "hibari-no-kokoro-indies",
+     "category": "ep",
+     "anchor": "track-05",
+     "no": 5,
+     "disc": null,
+     "title": "おっぱい",
+     "version": null,
+     "date": "1990-03"
+    },
+    {
+     "release": "kachofugetsu-plus",
+     "category": "special",
+     "anchor": "track-16",
+     "no": 16,
+     "disc": null,
+     "title": "おっぱい",
+     "version": null,
+     "date": "2021-09-15"
+    },
+    {
+     "release": "kachofugetsu",
+     "category": "special",
+     "anchor": "track-12",
+     "no": 12,
+     "disc": null,
+     "title": "おっぱい",
+     "version": null,
+     "date": "1999-03-25"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "kachofugetsu",
+    "anchor": "track-12"
+   },
+   "versions": [
+    {
+     "label": "인디즈판 (1990)",
+     "where": [
+      "hibari-no-kokoro-indies",
+      "kachofugetsu-plus"
+     ],
+     "diff": "오리지널. 『花鳥風月+』에 수록",
+     "sources": [
+      "jawiki_kacho"
+     ]
+    },
+    {
+     "label": "『花鳥風月』판",
+     "where": [
+      "kachofugetsu"
+     ],
+     "diff": "인트로 일부를 잘라 수록(일본어 위키백과)",
+     "sources": [
+      "jawiki_kacho"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "死にもの狂いのカゲロウを見ていた",
+   "title": "死にもの狂いのカゲロウを見ていた",
+   "appearances": [
+    {
+     "release": "hibari-no-kokoro-indies",
+     "category": "ep",
+     "anchor": "track-06",
+     "no": 6,
+     "disc": null,
+     "title": "死にもの狂いのカゲロウを見ていた",
+     "version": null,
+     "date": "1990-03"
+    },
+    {
+     "release": "kachofugetsu-plus",
+     "category": "special",
+     "anchor": "track-17",
+     "no": 17,
+     "disc": null,
+     "title": "死にもの狂いのカゲロウを見ていた",
+     "version": null,
+     "date": "2021-09-15"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "kachofugetsu-plus",
+    "anchor": "track-17"
+   }
+  },
+  {
+   "id": "稲穂",
+   "title": "稲穂",
+   "appearances": [
+    {
+     "release": "iroirogoromo",
+     "category": "special",
+     "anchor": "track-03",
+     "no": 3,
+     "disc": null,
+     "title": "稲穂(NEW MIX)",
+     "version": "NEW MIX",
+     "date": "2004-03-17"
+    }
+   ],
+   "singles": [
+    {
+     "single": "single-25",
+     "no": 25,
+     "title": "さわって・変わって",
+     "date": "2001-12-12",
+     "track": 4,
+     "role": "coupling",
+     "version": null,
+     "cover": "list/single-25.webp",
+     "digitalOnly": false
+    }
+   ],
+   "home": {
+    "type": "release",
+    "release": "iroirogoromo",
+    "anchor": "track-03"
+   },
+   "versions": [
+    {
+     "label": "Single c/w (25th, 2001)",
+     "where": [
+      "single-25"
+     ],
+     "diff": null
+    },
+    {
+     "label": "NEW MIX",
+     "where": [
+      "iroirogoromo"
+     ],
+     "diff": "『色色衣』용 새 믹스. 구체적 차이는 확인하지 못함",
+     "sources": [
+      "off_iroirogoromo"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ムーンライト",
+   "title": "ムーンライト",
+   "appearances": [
+    {
+     "release": "iroirogoromo",
+     "category": "special",
+     "anchor": "track-05",
+     "no": 5,
+     "disc": null,
+     "title": "ムーンライト",
+     "version": null,
+     "date": "2004-03-17"
+    }
+   ],
+   "singles": [
+    {
+     "single": "single-21",
+     "no": 21,
+     "title": "ホタル",
+     "date": "2000-04-26",
+     "track": 2,
+     "role": "coupling",
+     "version": null,
+     "cover": "list/single-21.webp",
+     "digitalOnly": false
+    }
+   ],
+   "home": {
+    "type": "release",
+    "release": "iroirogoromo",
+    "anchor": "track-05"
+   }
+  },
+  {
+   "id": "suginamimelody",
+   "title": "SUGINAMI MELODY",
+   "appearances": [
+    {
+     "release": "iroirogoromo",
+     "category": "special",
+     "anchor": "track-08",
+     "no": 8,
+     "disc": null,
+     "title": "SUGINAMI MELODY",
+     "version": null,
+     "date": "2004-03-17"
+    }
+   ],
+   "singles": [
+    {
+     "single": "single-26",
+     "no": 26,
+     "title": "ハネモノ",
+     "date": "2002-08-07",
+     "track": 2,
+     "role": "coupling",
+     "version": null,
+     "cover": "list/single-26.webp",
+     "digitalOnly": false
+    }
+   ],
+   "home": {
+    "type": "release",
+    "release": "iroirogoromo",
+    "anchor": "track-08"
+   }
+  },
+  {
+   "id": "船乗り",
+   "title": "船乗り",
+   "appearances": [
+    {
+     "release": "iroirogoromo",
+     "category": "special",
+     "anchor": "track-09",
+     "no": 9,
+     "disc": null,
+     "title": "船乗り",
+     "version": null,
+     "date": "2004-03-17"
+    }
+   ],
+   "singles": [
+    {
+     "single": "single-23",
+     "no": 23,
+     "title": "遥か",
+     "date": "2001-05-16",
+     "track": 2,
+     "role": "coupling",
+     "version": null,
+     "cover": "list/single-23.webp",
+     "digitalOnly": false
+    }
+   ],
+   "home": {
+    "type": "release",
+    "release": "iroirogoromo",
+    "anchor": "track-09"
+   }
+  },
+  {
+   "id": "春夏ロケット",
+   "title": "春夏ロケット",
+   "appearances": [
+    {
+     "release": "iroirogoromo",
+     "category": "special",
+     "anchor": "track-10",
+     "no": 10,
+     "disc": null,
+     "title": "春夏ロケット",
+     "version": null,
+     "date": "2004-03-17"
+    }
+   ],
+   "singles": [
+    {
+     "single": "single-21",
+     "no": 21,
+     "title": "ホタル",
+     "date": "2000-04-26",
+     "track": 3,
+     "role": "coupling",
+     "version": null,
+     "cover": "list/single-21.webp",
+     "digitalOnly": false
+    }
+   ],
+   "home": {
+    "type": "release",
+    "release": "iroirogoromo",
+    "anchor": "track-10"
+   }
+  },
+  {
+   "id": "孫悟空",
+   "title": "孫悟空",
+   "appearances": [
+    {
+     "release": "iroirogoromo",
+     "category": "special",
+     "anchor": "track-11",
+     "no": 11,
+     "disc": null,
+     "title": "孫悟空",
+     "version": null,
+     "date": "2004-03-17"
+    }
+   ],
+   "singles": [
+    {
+     "single": "single-27",
+     "no": 27,
+     "title": "水色の街",
+     "date": "2002-08-07",
+     "track": 2,
+     "role": "coupling",
+     "version": null,
+     "cover": "list/single-27.webp",
+     "digitalOnly": false
+    }
+   ],
+   "home": {
+    "type": "release",
+    "release": "iroirogoromo",
+    "anchor": "track-11"
+   }
+  },
+  {
+   "id": "大宮サンセット",
+   "title": "大宮サンセット",
+   "appearances": [
+    {
+     "release": "iroirogoromo",
+     "category": "special",
+     "anchor": "track-12",
+     "no": 12,
+     "disc": null,
+     "title": "大宮サンセット",
+     "version": null,
+     "date": "2004-03-17"
+    }
+   ],
+   "singles": [
+    {
+     "single": "single-24",
+     "no": 24,
+     "title": "夢追い虫",
+     "date": "2001-10-11",
+     "track": 2,
+     "role": "coupling",
+     "version": null,
+     "cover": "list/single-24.webp",
+     "digitalOnly": false
+    }
+   ],
+   "home": {
+    "type": "release",
+    "release": "iroirogoromo",
+    "anchor": "track-12"
+   }
+  },
+  {
+   "id": "僕はジェット",
+   "title": "僕はジェット",
+   "appearances": [
+    {
+     "release": "iroirogoromo",
+     "category": "special",
+     "anchor": "track-14",
+     "no": 14,
+     "disc": null,
+     "title": "僕はジェット",
+     "version": "Previously Unreleased Track",
+     "date": "2004-03-17"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "iroirogoromo",
+    "anchor": "track-14"
+   }
+  },
+  {
+   "id": "愛のしるし",
+   "title": "愛のしるし",
+   "appearances": [
+    {
+     "release": "kachofugetsu-plus",
+     "category": "special",
+     "anchor": "track-02",
+     "no": 2,
+     "disc": null,
+     "title": "愛のしるし",
+     "version": null,
+     "date": "2021-09-15"
+    },
+    {
+     "release": "kachofugetsu",
+     "category": "special",
+     "anchor": "track-02",
+     "no": 2,
+     "disc": null,
+     "title": "愛のしるし",
+     "version": null,
+     "date": "1999-03-25"
+    }
+   ],
+   "singles": [
+    {
+     "single": "single-20",
+     "no": 20,
+     "title": "流れ星",
+     "date": "1999-04-28",
+     "track": 3,
+     "role": "coupling",
+     "version": "LIVE'98 version",
+     "cover": "list/single-20.webp",
+     "digitalOnly": false
+    }
+   ],
+   "home": {
+    "type": "release",
+    "release": "kachofugetsu",
+    "anchor": "track-02"
+   }
+  },
+  {
+   "id": "スピカ",
+   "title": "スピカ",
+   "appearances": [
+    {
+     "release": "kachofugetsu-plus",
+     "category": "special",
+     "anchor": "track-03",
+     "no": 3,
+     "disc": null,
+     "title": "スピカ",
+     "version": null,
+     "date": "2021-09-15"
+    },
+    {
+     "release": "kachofugetsu",
+     "category": "special",
+     "anchor": "track-03",
+     "no": 3,
+     "disc": null,
+     "title": "スピカ",
+     "version": null,
+     "date": "1999-03-25"
+    }
+   ],
+   "singles": [
+    {
+     "single": "single-19",
+     "no": 19,
+     "title": "楓／スピカ",
+     "date": "1998-07-07",
+     "track": 2,
+     "role": "double-a",
+     "version": null,
+     "cover": "list/single-19.webp",
+     "digitalOnly": false
+    }
+   ],
+   "home": {
+    "type": "release",
+    "release": "kachofugetsu",
+    "anchor": "track-03"
+   }
+  },
+  {
+   "id": "旅人",
+   "title": "旅人",
+   "appearances": [
+    {
+     "release": "kachofugetsu-plus",
+     "category": "special",
+     "anchor": "track-04",
+     "no": 4,
+     "disc": null,
+     "title": "旅人",
+     "version": null,
+     "date": "2021-09-15"
+    },
+    {
+     "release": "kachofugetsu",
+     "category": "special",
+     "anchor": "track-04",
+     "no": 4,
+     "disc": null,
+     "title": "旅人",
+     "version": null,
+     "date": "1999-03-25"
+    }
+   ],
+   "singles": [
+    {
+     "single": "single-14",
+     "no": 14,
+     "title": "渚",
+     "date": "1996-09-09",
+     "track": 2,
+     "role": "coupling",
+     "version": null,
+     "cover": "list/single-14.webp",
+     "digitalOnly": false
+    }
+   ],
+   "home": {
+    "type": "release",
+    "release": "kachofugetsu",
+    "anchor": "track-04"
+   }
+  },
+  {
+   "id": "俺のすべて",
+   "title": "俺のすべて",
+   "appearances": [
+    {
+     "release": "kachofugetsu-plus",
+     "category": "special",
+     "anchor": "track-05",
+     "no": 5,
+     "disc": null,
+     "title": "俺のすべて",
+     "version": null,
+     "date": "2021-09-15"
+    },
+    {
+     "release": "kachofugetsu",
+     "category": "special",
+     "anchor": "track-05",
+     "no": 5,
+     "disc": null,
+     "title": "俺のすべて",
+     "version": null,
+     "date": "1999-03-25"
+    }
+   ],
+   "singles": [
+    {
+     "single": "single-11",
+     "no": 11,
+     "title": "ロビンソン",
+     "date": "1995-04-05",
+     "track": 2,
+     "role": "coupling",
+     "version": null,
+     "cover": "list/single-11.webp",
+     "digitalOnly": false
+    }
+   ],
+   "home": {
+    "type": "release",
+    "release": "kachofugetsu",
+    "anchor": "track-05"
+   }
+  },
+  {
+   "id": "猫になりたい",
+   "title": "猫になりたい",
+   "appearances": [
+    {
+     "release": "kachofugetsu-plus",
+     "category": "special",
+     "anchor": "track-06",
+     "no": 6,
+     "disc": null,
+     "title": "猫になりたい",
+     "version": null,
+     "date": "2021-09-15"
+    },
+    {
+     "release": "kachofugetsu",
+     "category": "special",
+     "anchor": "track-06",
+     "no": 6,
+     "disc": null,
+     "title": "猫になりたい",
+     "version": null,
+     "date": "1999-03-25"
+    }
+   ],
+   "singles": [
+    {
+     "single": "single-09",
+     "no": 9,
+     "title": "青い車",
+     "date": "1994-07-20",
+     "track": 2,
+     "role": "coupling",
+     "version": null,
+     "cover": "list/single-09.webp",
+     "digitalOnly": false
+    }
+   ],
+   "home": {
+    "type": "release",
+    "release": "kachofugetsu",
+    "anchor": "track-06"
+   }
+  },
+  {
+   "id": "心の底から",
+   "title": "心の底から",
+   "appearances": [
+    {
+     "release": "kachofugetsu-plus",
+     "category": "special",
+     "anchor": "track-07",
+     "no": 7,
+     "disc": null,
+     "title": "心の底から",
+     "version": null,
+     "date": "2021-09-15"
+    },
+    {
+     "release": "kachofugetsu",
+     "category": "special",
+     "anchor": "track-07",
+     "no": 7,
+     "disc": null,
+     "title": "心の底から",
+     "version": null,
+     "date": "1999-03-25"
+    }
+   ],
+   "singles": [
+    {
+     "single": "single-06",
+     "no": 6,
+     "title": "裸のままで",
+     "date": "1993-07-25",
+     "track": 2,
+     "role": "coupling",
+     "version": null,
+     "cover": "list/single-06.webp",
+     "digitalOnly": false
+    }
+   ],
+   "home": {
+    "type": "release",
+    "release": "kachofugetsu",
+    "anchor": "track-07"
+   }
+  },
+  {
+   "id": "マーメイド",
+   "title": "マーメイド",
+   "appearances": [
+    {
+     "release": "kachofugetsu-plus",
+     "category": "special",
+     "anchor": "track-08",
+     "no": 8,
+     "disc": null,
+     "title": "マーメイド",
+     "version": null,
+     "date": "2021-09-15"
+    },
+    {
+     "release": "kachofugetsu",
+     "category": "special",
+     "anchor": "track-08",
+     "no": 8,
+     "disc": null,
+     "title": "マーメイド",
+     "version": null,
+     "date": "1999-03-25"
+    }
+   ],
+   "singles": [
+    {
+     "single": "single-04",
+     "no": 4,
+     "title": "惑星のかけら",
+     "date": "1992-08-26",
+     "track": 2,
+     "role": "coupling",
+     "version": null,
+     "cover": "list/single-04.webp",
+     "digitalOnly": false
+    }
+   ],
+   "home": {
+    "type": "release",
+    "release": "kachofugetsu",
+    "anchor": "track-08"
+   }
+  },
+  {
+   "id": "コスモス",
+   "title": "コスモス",
+   "appearances": [
+    {
+     "release": "kachofugetsu-plus",
+     "category": "special",
+     "anchor": "track-09",
+     "no": 9,
+     "disc": null,
+     "title": "コスモス",
+     "version": null,
+     "date": "2021-09-15"
+    },
+    {
+     "release": "kachofugetsu",
+     "category": "special",
+     "anchor": "track-09",
+     "no": 9,
+     "disc": null,
+     "title": "コスモス",
+     "version": null,
+     "date": "1999-03-25"
+    }
+   ],
+   "singles": [
+    {
+     "single": "single-05",
+     "no": 5,
+     "title": "日なたの窓に憧れて",
+     "date": "1992-11-26",
+     "track": 2,
+     "role": "coupling",
+     "version": null,
+     "cover": "list/single-05.webp",
+     "digitalOnly": false
+    }
+   ],
+   "home": {
+    "type": "release",
+    "release": "kachofugetsu",
+    "anchor": "track-09"
+   }
+  },
+  {
+   "id": "野生のチューリップ",
+   "title": "野生のチューリップ",
+   "appearances": [
+    {
+     "release": "kachofugetsu-plus",
+     "category": "special",
+     "anchor": "track-10",
+     "no": 10,
+     "disc": null,
+     "title": "野生のチューリップ",
+     "version": null,
+     "date": "2021-09-15"
+    },
+    {
+     "release": "kachofugetsu",
+     "category": "special",
+     "anchor": "track-10",
+     "no": 10,
+     "disc": null,
+     "title": "野生のチューリップ",
+     "version": null,
+     "date": "1999-03-25"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "kachofugetsu",
+    "anchor": "track-10"
+   }
+  },
+  {
+   "id": "鳥になって",
+   "title": "鳥になって",
+   "appearances": [
+    {
+     "release": "kachofugetsu-plus",
+     "category": "special",
+     "anchor": "track-11",
+     "no": 11,
+     "disc": null,
+     "title": "鳥になって",
+     "version": null,
+     "date": "2021-09-15"
+    },
+    {
+     "release": "kachofugetsu",
+     "category": "special",
+     "anchor": "track-11",
+     "no": 11,
+     "disc": null,
+     "title": "鳥になって",
+     "version": null,
+     "date": "1999-03-25"
+    }
+   ],
+   "singles": [
+    {
+     "single": "single-03",
+     "no": 3,
+     "title": "魔女旅に出る",
+     "date": "1991-10-25",
+     "track": 2,
+     "role": "coupling",
+     "version": null,
+     "cover": "list/single-03.webp",
+     "digitalOnly": false
+    }
+   ],
+   "home": {
+    "type": "release",
+    "release": "kachofugetsu",
+    "anchor": "track-11"
+   }
+  },
+  {
+   "id": "リコリス",
+   "title": "リコリス",
+   "appearances": [
+    {
+     "release": "orutana",
+     "category": "special",
+     "anchor": "track-01",
+     "no": 1,
+     "disc": null,
+     "title": "リコリス",
+     "version": null,
+     "date": "2012-02-01"
+    }
+   ],
+   "singles": [
+    {
+     "single": "single-29",
+     "no": 29,
+     "title": "正夢",
+     "date": "2004-11-10",
+     "track": 2,
+     "role": "coupling",
+     "version": null,
+     "cover": "list/single-29.webp",
+     "digitalOnly": false
+    }
+   ],
+   "home": {
+    "type": "release",
+    "release": "orutana",
+    "anchor": "track-01"
+   },
+   "credits": {
+    "roles": {
+     "lyrics": [
+      "草野正宗"
+     ],
+     "music": [
+      "草野正宗"
+     ],
+     "arrangement": [
+      "スピッツ",
+      "亀田誠治"
+     ]
+    },
+    "sources": [
+     "jawiki_orutana"
+    ],
+    "note": null
+   }
+  },
+  {
+   "id": "さすらい",
+   "title": "さすらい",
+   "appearances": [
+    {
+     "release": "orutana",
+     "category": "special",
+     "anchor": "track-02",
+     "no": 2,
+     "disc": null,
+     "title": "さすらい",
+     "version": null,
+     "date": "2012-02-01"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "orutana",
+    "anchor": "track-02"
+   },
+   "credits": {
+    "roles": {
+     "lyrics": [
+      "奥田民生"
+     ],
+     "music": [
+      "奥田民生"
+     ],
+     "arrangement": [
+      "スピッツ"
+     ]
+    },
+    "sources": [
+     "jawiki_orutana"
+    ],
+    "note": null
+   },
+   "cover": {
+    "originalArtist": "奥田民生",
+    "sources": [
+     "off_orutana",
+     "jawiki_orutana"
+    ]
+   }
+  },
+  {
+   "id": "ラクガキ王国",
+   "title": "ラクガキ王国",
+   "appearances": [
+    {
+     "release": "orutana",
+     "category": "special",
+     "anchor": "track-03",
+     "no": 3,
+     "disc": null,
+     "title": "ラクガキ王国",
+     "version": null,
+     "date": "2012-02-01"
+    }
+   ],
+   "singles": [
+    {
+     "single": "single-32",
+     "no": 32,
+     "title": "ルキンフォー",
+     "date": "2007-04-18",
+     "track": 2,
+     "role": "coupling",
+     "version": null,
+     "cover": "list/single-32.webp",
+     "digitalOnly": false
+    }
+   ],
+   "home": {
+    "type": "release",
+    "release": "orutana",
+    "anchor": "track-03"
+   },
+   "credits": {
+    "roles": {
+     "lyrics": [
+      "草野正宗"
+     ],
+     "music": [
+      "草野正宗"
+     ],
+     "arrangement": [
+      "スピッツ",
+      "亀田誠治"
+     ]
+    },
+    "sources": [
+     "jawiki_orutana"
+    ],
+    "note": null
+   }
+  },
+  {
+   "id": "14番目の月",
+   "title": "14番目の月",
+   "appearances": [
+    {
+     "release": "orutana",
+     "category": "special",
+     "anchor": "track-04",
+     "no": 4,
+     "disc": null,
+     "title": "14番目の月(おるたな Mix)",
+     "version": "おるたな Mix",
+     "date": "2012-02-01"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "orutana",
+    "anchor": "track-04"
+   },
+   "credits": {
+    "roles": {
+     "lyrics": [
+      "荒井由実"
+     ],
+     "music": [
+      "荒井由実"
+     ],
+     "arrangement": [
+      "スピッツ",
+      "クジヒロコ"
+     ]
+    },
+    "sources": [
+     "jawiki_orutana"
+    ],
+    "note": null
+   },
+   "cover": {
+    "originalArtist": "荒井由実",
+    "sources": [
+     "off_orutana",
+     "jawiki_orutana"
+    ]
+   },
+   "versions": [
+    {
+     "label": "트리뷰트 참가 녹음 (2002)",
+     "where": [],
+     "diff": "『Queen's Fellows』 참가곡",
+     "sources": [
+      "jawiki_orutana"
+     ]
+    },
+    {
+     "label": "おるたな Mix",
+     "where": [
+      "orutana"
+     ],
+     "diff": "엔지니어 高山徹가 『おるたな』용으로 리믹스",
+     "sources": [
+      "jawiki_orutana"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "三日月ロックその3",
+   "title": "三日月ロック その3",
+   "appearances": [
+    {
+     "release": "orutana",
+     "category": "special",
+     "anchor": "track-05",
+     "no": 5,
+     "disc": null,
+     "title": "三日月ロック その3",
+     "version": null,
+     "date": "2012-02-01"
+    }
+   ],
+   "singles": [
+    {
+     "single": "single-28",
+     "no": 28,
+     "title": "スターゲイザー",
+     "date": "2004-01-21",
+     "track": 2,
+     "role": "coupling",
+     "version": null,
+     "cover": "list/single-28.webp",
+     "digitalOnly": false
+    }
+   ],
+   "home": {
+    "type": "release",
+    "release": "orutana",
+    "anchor": "track-05"
+   },
+   "credits": {
+    "roles": {
+     "lyrics": [
+      "草野正宗"
+     ],
+     "music": [
+      "草野正宗"
+     ],
+     "arrangement": [
+      "スピッツ",
+      "亀田誠治"
+     ]
+    },
+    "sources": [
+     "jawiki_orutana"
+    ],
+    "note": null
+   }
+  },
+  {
+   "id": "夕焼け",
+   "title": "夕焼け",
+   "appearances": [
+    {
+     "release": "orutana",
+     "category": "special",
+     "anchor": "track-07",
+     "no": 7,
+     "disc": null,
+     "title": "夕焼け",
+     "version": null,
+     "date": "2012-02-01"
+    }
+   ],
+   "singles": [
+    {
+     "single": "single-33",
+     "no": 33,
+     "title": "群青",
+     "date": "2007-08-01",
+     "track": 2,
+     "role": "coupling",
+     "version": null,
+     "cover": "list/single-33.webp",
+     "digitalOnly": false
+    }
+   ],
+   "home": {
+    "type": "release",
+    "release": "orutana",
+    "anchor": "track-07"
+   },
+   "credits": {
+    "roles": {
+     "lyrics": [
+      "草野正宗"
+     ],
+     "music": [
+      "草野正宗"
+     ],
+     "arrangement": [
+      "スピッツ",
+      "亀田誠治"
+     ]
+    },
+    "sources": [
+     "jawiki_orutana"
+    ],
+    "note": null
+   }
+  },
+  {
+   "id": "まもるさん",
+   "title": "まもるさん",
+   "appearances": [
+    {
+     "release": "orutana",
+     "category": "special",
+     "anchor": "track-08",
+     "no": 8,
+     "disc": null,
+     "title": "まもるさん",
+     "version": null,
+     "date": "2012-02-01"
+    }
+   ],
+   "singles": [
+    {
+     "single": "single-34",
+     "no": 34,
+     "title": "若葉",
+     "date": "2008-11-05",
+     "track": 2,
+     "role": "coupling",
+     "version": null,
+     "cover": "list/single-34.webp",
+     "digitalOnly": false
+    }
+   ],
+   "home": {
+    "type": "release",
+    "release": "orutana",
+    "anchor": "track-08"
+   },
+   "credits": {
+    "roles": {
+     "lyrics": [
+      "草野正宗"
+     ],
+     "music": [
+      "草野正宗"
+     ],
+     "arrangement": [
+      "スピッツ",
+      "亀田誠治"
+     ]
+    },
+    "sources": [
+     "jawiki_orutana"
+    ],
+    "note": null
+   }
+  },
+  {
+   "id": "初恋に捧ぐ",
+   "title": "初恋に捧ぐ",
+   "appearances": [
+    {
+     "release": "orutana",
+     "category": "special",
+     "anchor": "track-09",
+     "no": 9,
+     "disc": null,
+     "title": "初恋に捧ぐ",
+     "version": null,
+     "date": "2012-02-01"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "orutana",
+    "anchor": "track-09"
+   },
+   "credits": {
+    "roles": {
+     "lyrics": [
+      "西山達郎"
+     ],
+     "music": [
+      "西山達郎"
+     ],
+     "arrangement": [
+      "スピッツ"
+     ]
+    },
+    "sources": [
+     "jawiki_orutana"
+    ],
+    "note": null
+   },
+   "cover": {
+    "originalArtist": "初恋の嵐",
+    "sources": [
+     "off_orutana",
+     "jawiki_orutana"
+    ]
+   }
+  },
+  {
+   "id": "テクテク",
+   "title": "テクテク",
+   "appearances": [
+    {
+     "release": "orutana",
+     "category": "special",
+     "anchor": "track-10",
+     "no": 10,
+     "disc": null,
+     "title": "テクテク",
+     "version": null,
+     "date": "2012-02-01"
+    }
+   ],
+   "singles": [
+    {
+     "single": "single-30",
+     "no": 30,
+     "title": "春の歌／テクテク",
+     "date": "2005-04-20",
+     "track": 2,
+     "role": "double-a",
+     "version": null,
+     "cover": "list/single-30.webp",
+     "digitalOnly": false
+    }
+   ],
+   "home": {
+    "type": "release",
+    "release": "orutana",
+    "anchor": "track-10"
+   },
+   "credits": {
+    "roles": {
+     "lyrics": [
+      "草野正宗"
+     ],
+     "music": [
+      "草野正宗"
+     ],
+     "arrangement": [
+      "スピッツ",
+      "亀田誠治"
+     ]
+    },
+    "sources": [
+     "jawiki_orutana"
+    ],
+    "note": null
+   }
+  },
+  {
+   "id": "シャララ",
+   "title": "シャララ",
+   "appearances": [
+    {
+     "release": "orutana",
+     "category": "special",
+     "anchor": "track-11",
+     "no": 11,
+     "disc": null,
+     "title": "シャララ",
+     "version": null,
+     "date": "2012-02-01"
+    }
+   ],
+   "singles": [
+    {
+     "single": "single-31",
+     "no": 31,
+     "title": "魔法のコトバ",
+     "date": "2006-07-12",
+     "track": 2,
+     "role": "coupling",
+     "version": null,
+     "cover": "list/single-31.webp",
+     "digitalOnly": false
+    }
+   ],
+   "home": {
+    "type": "release",
+    "release": "orutana",
+    "anchor": "track-11"
+   },
+   "credits": {
+    "roles": {
+     "lyrics": [
+      "草野正宗"
+     ],
+     "music": [
+      "草野正宗"
+     ],
+     "arrangement": [
+      "スピッツ",
+      "亀田誠治"
+     ],
+     "strings": [
+      "亀田誠治"
+     ]
+    },
+    "sources": [
+     "jawiki_orutana"
+    ],
+    "note": null
+   }
+  },
+  {
+   "id": "12月の雨の日",
+   "title": "12月の雨の日",
+   "appearances": [
+    {
+     "release": "orutana",
+     "category": "special",
+     "anchor": "track-12",
+     "no": 12,
+     "disc": null,
+     "title": "12月の雨の日",
+     "version": null,
+     "date": "2012-02-01"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "orutana",
+    "anchor": "track-12"
+   },
+   "credits": {
+    "roles": {
+     "lyrics": [
+      "松本隆"
+     ],
+     "music": [
+      "大瀧詠一"
+     ],
+     "arrangement": [
+      "スピッツ"
+     ]
+    },
+    "sources": [
+     "jawiki_orutana"
+    ],
+    "note": null
+   },
+   "cover": {
+    "originalArtist": "はっぴいえんど",
+    "sources": [
+     "off_orutana",
+     "jawiki_orutana"
+    ]
+   }
+  },
+  {
+   "id": "さよなら大好きな人",
+   "title": "さよなら大好きな人",
+   "appearances": [
+    {
+     "release": "orutana",
+     "category": "special",
+     "anchor": "track-13",
+     "no": 13,
+     "disc": null,
+     "title": "さよなら大好きな人",
+     "version": null,
+     "date": "2012-02-01"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "orutana",
+    "anchor": "track-13"
+   },
+   "credits": {
+    "roles": {
+     "lyrics": [
+      "こじまいづみ"
+     ],
+     "music": [
+      "こじまいづみ"
+     ],
+     "arrangement": [
+      "スピッツ"
+     ]
+    },
+    "sources": [
+     "jawiki_orutana"
+    ],
+    "note": null
+   },
+   "cover": {
+    "originalArtist": "花＊花",
+    "sources": [
+     "off_orutana",
+     "jawiki_orutana"
+    ]
+   }
+  },
+  {
+   "id": "オケラ",
+   "title": "オケラ",
+   "appearances": [
+    {
+     "release": "orutana",
+     "category": "special",
+     "anchor": "track-14",
+     "no": 14,
+     "disc": null,
+     "title": "オケラ",
+     "version": null,
+     "date": "2012-02-01"
+    }
+   ],
+   "singles": [
+    {
+     "single": "single-35",
+     "no": 35,
+     "title": "君は太陽",
+     "date": "2009-08-26",
+     "track": 2,
+     "role": "coupling",
+     "version": null,
+     "cover": "list/single-35.webp",
+     "digitalOnly": false
+    }
+   ],
+   "home": {
+    "type": "release",
+    "release": "orutana",
+    "anchor": "track-14"
+   },
+   "credits": {
+    "roles": {
+     "lyrics": [
+      "草野正宗"
+     ],
+     "music": [
+      "草野正宗"
+     ],
+     "arrangement": [
+      "スピッツ"
+     ]
+    },
+    "sources": [
+     "jawiki_orutana"
+    ],
+    "note": null
+   }
+  },
+  {
+   "id": "悪役",
+   "title": "悪役",
+   "appearances": [],
+   "singles": [
+    {
+     "single": "single-42",
+     "no": 42,
+     "title": "優しいあの子",
+     "date": "2019-06-19",
+     "track": 2,
+     "role": "coupling",
+     "version": null,
+     "cover": "list/single-42.webp",
+     "digitalOnly": false
+    }
+   ],
+   "home": {
+    "type": "single",
+    "single": "single-42",
+    "anchor": "track-02"
+   }
+  },
+  {
+   "id": "祈りはきっと",
+   "title": "祈りはきっと",
+   "appearances": [],
+   "singles": [
+    {
+     "single": "single-46",
+     "no": 46,
+     "title": "美しい鰭",
+     "date": "2023-04-12",
+     "track": 2,
+     "role": "coupling",
+     "version": null,
+     "cover": "list/single-46.webp",
+     "digitalOnly": false
+    }
+   ],
+   "home": {
+    "type": "single",
+    "single": "single-46",
+    "anchor": "track-02"
+   }
+  },
+  {
+   "id": "アケホノ",
+   "title": "アケホノ",
+   "appearances": [],
+   "singles": [
+    {
+     "single": "single-46",
+     "no": 46,
+     "title": "美しい鰭",
+     "date": "2023-04-12",
+     "track": 3,
+     "role": "coupling",
+     "version": null,
+     "cover": "list/single-46.webp",
+     "digitalOnly": false
+    }
+   ],
+   "home": {
+    "type": "single",
+    "single": "single-46",
+    "anchor": "track-03"
+   }
+  }
+ ]
+}

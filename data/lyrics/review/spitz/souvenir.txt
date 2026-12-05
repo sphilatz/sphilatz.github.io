@@ -1,0 +1,14 @@
+# 11집 スーベニア — 교차 검토 결정 (STEP 06A)
+01 kT 2=acc
+02 kT 5=acc
+03 kT 1=acc
+04 -
+05 -
+06 -
+07 -
+08 kT 12=acc
+09 -
+10 kE 3=acc=호들갑스럽게 걱정하는 네 얼굴이 떠올랐다 흐려졌어 ; kT 5=nat
+11 kT 3=acc ; pT 2=con
+12 kT 2=acc | 4=acc | 5=acc
+13 kT 8=acc

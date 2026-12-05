@@ -1,0 +1,86 @@
+{
+  "intro": [
+    "『RECYCLE Greatest Hits of SPITZ』는 1999년 12월 ポリドール에서 나온 베스트 앨범이다. 7th 싱글 「君が思い出になる前に」부터 19th 「楓」까지 싱글 표제곡 13곡을 실었다. 약 220만 장이 팔려 스핏츠 음반 가운데 가장 많이 팔린 작품이 되었지만, 공식 사이트 디스코그래피에는 실려 있지 않다.",
+    "일본어 위키백과가 인용한 출판물 『スピッツのデザイン』(2018)에 따르면 발매는 레코드 회사의 결정이었고 멤버와 소속사의 허락을 얻지 않았다. 이 아카이브는 공식 목록과 구분해 '기타 발매'로 분류한다."
+  ],
+  "introRefs": [
+    "jawiki_recycle",
+    "bbj_goods_recycle"
+  ],
+  "story": {
+    "title": "발매의 경위",
+    "lede": "아래 경위는 일본어 위키백과가 인용한 출판물과 기사 내용이다. 원문을 직접 확인하지 못한 부분은 그렇게 적었다.",
+    "chapters": [
+      {
+        "id": "ch-why",
+        "h": "멤버의 뜻과 다른 발매",
+        "body": [
+          "『スピッツのデザイン』(MdN, 2018)에 따르면 멤버들은 해산할 때까지 베스트 앨범을 내고 싶지 않다는 생각이었고, 이 앨범은 레코드 회사의 결정으로 멤버·소속사의 허락 없이 나왔다. 밴드는 공식 사이트 디스코그래피에 이 앨범을 싣지 않았고, 공식 사이트와 팬클럽 회보로 본의가 아니었다는 뜻을 전하며 팬들에게 사과했다고 한다.",
+          "같은 책에 따르면 제목은 멤버들이 정했고, 재킷과 마스터링 작업에도 멤버 전원이 입회했다(이 대목은 원문을 직접 보지 못하고 위키백과의 인용으로만 확인했다). 재킷 윗줄에는 분홍 글자 「SPITZ」 뒤에 제목 「RECYCLE Greatest Hits of」가 이어지고, 마지막 단어는 「SPITZ」를 좌우로 뒤집은 거울 문자(글자 순서와 모양이 모두 반전)로 쓰여 있다 — 재킷 이미지로 확인. 일부 상품 페이지가 제목을 「RECYCLE Greatest Hits of ZTIPS」로 적는 것은 이 거울 문자를 일반 글자로 옮긴 결과로 보인다."
+        ],
+        "refs": [
+          "jawiki_recycle"
+        ]
+      },
+      {
+        "id": "ch-sales",
+        "h": "판매",
+        "body": [
+          "오리콘 주간 1위, 2000년 연간 6위에 올랐다. 2000년 3월 출하 200만 장을 넘었고, 오리콘 집계 누계 200만 장은 2005년 3월에 넘었다. 일본어 위키백과가 인용한 日刊スポーツ(2006년 1월 9일)는 누계를 약 220만 장으로 적었다."
+        ],
+        "refs": [
+          "jawiki_recycle"
+        ]
+      },
+      {
+        "id": "ch-end",
+        "h": "제조 중지와 『CYCLE HIT』",
+        "body": [
+          "같은 日刊スポーツ 기사에 따르면 이 앨범은 2006년 1월 말 1990년대 싱글 20장과 함께 제조가 중지되었다. 그해 3월 멤버가 인정한 싱글 컬렉션 『CYCLE HIT』 두 장이 나왔고, 제목 'CYCLE'은 'RECYCLE'을 비튼 말이다."
+        ],
+        "refs": [
+          "jawiki_recycle",
+          "jawiki_cyclehit"
+        ]
+      }
+    ]
+  },
+  "songs": {},
+  "holds": [
+    {
+      "where": "선곡",
+      "text": "당초 15곡 예정이었다는 설, 최신 싱글 제외 이유",
+      "reason": "위키백과 내 출처 표기가 불분명"
+    },
+    {
+      "where": "인증",
+      "text": "일본레코드협회 인정 연도",
+      "reason": "자료 간 표기가 엇갈림"
+    }
+  ],
+  "slug": "recycle-greatest-hits",
+  "about": "v5.6 신규 음반 해설(비정규 음반). 외부 기사 문장은 옮기지 않고 한국어로 요약. 출처 키는 refs 참조.",
+  "refs": {
+    "jawiki_recycle": {
+      "title": "RECYCLE Greatest Hits of SPITZ",
+      "pub": "Wikipedia日本語版",
+      "kind": "2차 자료",
+      "url": "https://ja.wikipedia.org/wiki/RECYCLE_Greatest_Hits_of_SPITZ",
+      "note": "페이지 열람 · 열람 2026.12.05"
+    },
+    "bbj_goods_recycle": {
+      "title": "RECYCLE Greatest Hits of ZTIPS (상품 페이지)",
+      "pub": "Billboard JAPAN",
+      "kind": "음악 매체",
+      "url": "https://www.billboard-japan.com/goods/detail/206056",
+      "note": "검색 결과 발췌만 확인(본문 전체는 열람하지 못함) · 열람 2026.12.05"
+    },
+    "jawiki_cyclehit": {
+      "title": "CYCLE HIT 1991-1997 Spitz Complete Single Collection (외 시리즈 통합 문서)",
+      "pub": "Wikipedia日本語版",
+      "kind": "2차 자료",
+      "url": "https://ja.wikipedia.org/wiki/CYCLE_HIT_1991-1997_Spitz_Complete_Single_Collection",
+      "note": "페이지 열람 · 열람 2026.12.05"
+    }
+  }
+}

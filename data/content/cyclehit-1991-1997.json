@@ -1,0 +1,109 @@
+{
+  "intro": [
+    "『CYCLE HIT 1991-1997 Spitz Complete Single Collection』은 데뷔 15주년을 맞은 2006년 3월, 『1997-2005』와 함께 나온 싱글 컬렉션이다. 데뷔 싱글 「ヒバリのこころ」부터 15th 「スカーレット」까지 표제곡 15곡을 발매 순서대로 실었다.",
+    "음반사는 이 시리즈를 '베스트 앨범이 아니라 싱글 컬렉션 앨범'이라고 소개한다. 1999년 멤버의 뜻과 달리 나온 『RECYCLE』과 달리 멤버가 인정한 첫 싱글 모음이며, 제목은 'RECYCLE'과 야구의 '사이클 안타'를 겹친 말이다."
+  ],
+  "introRefs": [
+    "off_ch9197_2006",
+    "utaten_10231",
+    "jawiki_cyclehit"
+  ],
+  "story": {
+    "title": "발매 이야기",
+    "chapters": [
+      {
+        "id": "ch-name",
+        "h": "'CYCLE HIT'",
+        "body": [
+          "일본어 위키백과에 따르면 제목의 CYCLE은 RECYCLE을 비튼 말이고, 작은 히트부터 밀리언셀러까지 고루 갖췄다는 뜻에서 야구의 사이클 안타에서 따왔다. 2017년 음반사 발표문도 『CYCLE HIT』은 베스트 앨범이 아니라 싱글 곡을 모은 '싱글 컬렉션 앨범'이라고 밝혔다."
+        ],
+        "refs": [
+          "jawiki_cyclehit",
+          "utaten_10231"
+        ]
+      },
+      {
+        "id": "ch-bonus",
+        "h": "초회반 보너스 CD 「めざめ」",
+        "body": [
+          "2006년 초회반(UPCH-9231)은 슬리브 케이스에 보너스 CD가 딸려 있었고, 그 CD에 「空も飛べるはず」의 데모 음원 「めざめ」가 실렸다. 통상반과 2017년 리마스터판에는 없다.",
+          "이 아카이브가 받은 가사 자료로 비교하면 「めざめ」는 17줄 가운데 12줄이 『空の飛び方』의 「空も飛べるはず」와 같고 5줄이 다르다. 녹음 시기와 녹음 경위는 이번 조사에서 확인하지 못했다."
+        ],
+        "refs": [
+          "jawiki_cyclehit"
+        ]
+      },
+      {
+        "id": "ch-2017",
+        "h": "2017년 리마스터",
+        "body": [
+          "결성 30주년인 2017년 7월 5일, 『2006-2017』과 30주년 BOX가 나온 날 이 음반도 Marcussen Mastering 리마스터로 다시 나왔다(UPCH-2129). 재킷도 2006년판과 다르다 — 이 페이지의 고해상도 재킷은 2006년판이다."
+        ],
+        "refs": [
+          "utaten_10231",
+          "off_ch9197_2017"
+        ]
+      },
+      {
+        "id": "ch-tracks",
+        "h": "수록 음원",
+        "body": [
+          "일본어 위키백과에 따르면 「ヒバリのこころ」와 「日なたの窓に憧れて」는 싱글 버전으로 실렸고, 두 곡의 싱글 버전은 이 음반이 첫 앨범 수록이다. TSUTAYA의 2017년 게시물에 따르면 이 음반은 누적 렌털 197만 회를 넘었다."
+        ],
+        "refs": [
+          "jawiki_cyclehit"
+        ]
+      }
+    ]
+  },
+  "songs": {
+    "bonus-01": {
+      "body": [
+        "「空も飛べるはず」의 데모 음원으로, 2006년 초회반 보너스 CD에만 실렸다. 가사 자료를 비교하면 17줄 중 5줄이 정식판과 다르다. 이 차이 외의 편곡·녹음 차이는 확인하지 못했고, 음원을 들어 비교하지도 않았다."
+      ],
+      "refs": [
+        "jawiki_cyclehit"
+      ]
+    }
+  },
+  "holds": [
+    {
+      "where": "「めざめ」",
+      "text": "녹음 시기·경위, 공식 음원 공개 여부",
+      "reason": "확인하지 못함"
+    }
+  ],
+  "slug": "cyclehit-1991-1997",
+  "about": "v5.6 신규 음반 해설(비정규 음반). 외부 기사 문장은 옮기지 않고 한국어로 요약. 출처 키는 refs 참조.",
+  "refs": {
+    "off_ch9197_2006": {
+      "title": "CYCLE HIT 1991-1997 (2006) (공식 디스코그래피)",
+      "pub": "スピッツ公式サイト",
+      "kind": "공식 자료",
+      "url": "https://spitz-web.com/discography/album-cyclehit-1991-1997/",
+      "note": "페이지 열람 · 열람 2026.12.05"
+    },
+    "utaten_10231": {
+      "title": "CYCLE HIT 30th BOX·2006-2017 발매 발표(멤버 코멘트)",
+      "pub": "UtaTen",
+      "kind": "음악 매체(보도자료 재게재)",
+      "url": "https://utaten.com/news/index/10231",
+      "note": "페이지 열람 · 열람 2026.12.05",
+      "date": "2017.04.14"
+    },
+    "jawiki_cyclehit": {
+      "title": "CYCLE HIT 1991-1997 Spitz Complete Single Collection (외 시리즈 통합 문서)",
+      "pub": "Wikipedia日本語版",
+      "kind": "2차 자료",
+      "url": "https://ja.wikipedia.org/wiki/CYCLE_HIT_1991-1997_Spitz_Complete_Single_Collection",
+      "note": "페이지 열람 · 열람 2026.12.05"
+    },
+    "off_ch9197_2017": {
+      "title": "CYCLE HIT 1991-1997 (2017) (공식 디스코그래피)",
+      "pub": "スピッツ公式サイト",
+      "kind": "공식 자료",
+      "url": "https://spitz-web.com/discography/cycle-hit-1991-1997-spitz-complete-single-collection/",
+      "note": "페이지 열람 · 열람 2026.12.05"
+    }
+  }
+}

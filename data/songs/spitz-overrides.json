@@ -1,0 +1,959 @@
+{
+ "about": "공통 곡 데이터 수동 관리분 — 별칭(제목이 달라도 같은 곡), home 지정, 곡별 버전·녹음·원곡 정보. 근거는 각 항목 sources.",
+ "aliases": {
+  "めざめ": {
+   "song": "空も飛べるはず",
+   "version": "めざめ (데모)"
+  },
+  "夢追い虫 (early version)": {
+   "song": "夢追い虫",
+   "version": "early version"
+  },
+  "メモリーズ・カスタム": {
+   "song": "メモリーズ",
+   "version": "メモリーズ・カスタム (재편곡)"
+  },
+  "14番目の月(おるたな Mix)": {
+   "song": "14番目の月",
+   "version": "おるたな Mix"
+  },
+  "惑星(ほし)のかけら": {
+   "song": "惑星のかけら",
+   "version": null
+  },
+  "ドルフィン・ラブ": {
+   "song": "ドルフィン・ラヴ",
+   "version": null,
+   "note": "영상 『ソラトビデオ』 표기 — 『Crispy!』 「ドルフィン・ラヴ」와 같은 곡(v6.0.1)"
+  }
+ },
+ "home": {},
+ "songs": {
+  "リコリス": {
+   "credits": {
+    "roles": {
+     "lyrics": [
+      "草野正宗"
+     ],
+     "music": [
+      "草野正宗"
+     ],
+     "arrangement": [
+      "スピッツ",
+      "亀田誠治"
+     ]
+    },
+    "sources": [
+     "jawiki_orutana"
+    ],
+    "note": null
+   }
+  },
+  "さすらい": {
+   "credits": {
+    "roles": {
+     "lyrics": [
+      "奥田民生"
+     ],
+     "music": [
+      "奥田民生"
+     ],
+     "arrangement": [
+      "スピッツ"
+     ]
+    },
+    "sources": [
+     "jawiki_orutana"
+    ],
+    "note": null
+   },
+   "cover": {
+    "originalArtist": "奥田民生",
+    "sources": [
+     "off_orutana",
+     "jawiki_orutana"
+    ]
+   }
+  },
+  "ラクガキ王国": {
+   "credits": {
+    "roles": {
+     "lyrics": [
+      "草野正宗"
+     ],
+     "music": [
+      "草野正宗"
+     ],
+     "arrangement": [
+      "スピッツ",
+      "亀田誠治"
+     ]
+    },
+    "sources": [
+     "jawiki_orutana"
+    ],
+    "note": null
+   }
+  },
+  "14番目の月": {
+   "credits": {
+    "roles": {
+     "lyrics": [
+      "荒井由実"
+     ],
+     "music": [
+      "荒井由実"
+     ],
+     "arrangement": [
+      "スピッツ",
+      "クジヒロコ"
+     ]
+    },
+    "sources": [
+     "jawiki_orutana"
+    ],
+    "note": null
+   },
+   "cover": {
+    "originalArtist": "荒井由実",
+    "sources": [
+     "off_orutana",
+     "jawiki_orutana"
+    ]
+   },
+   "versions": [
+    {
+     "label": "트리뷰트 참가 녹음 (2002)",
+     "where": [],
+     "diff": "『Queen's Fellows』 참가곡",
+     "sources": [
+      "jawiki_orutana"
+     ]
+    },
+    {
+     "label": "おるたな Mix",
+     "where": [
+      "orutana"
+     ],
+     "diff": "엔지니어 高山徹가 『おるたな』용으로 리믹스",
+     "sources": [
+      "jawiki_orutana"
+     ]
+    }
+   ]
+  },
+  "三日月ロック その3": {
+   "credits": {
+    "roles": {
+     "lyrics": [
+      "草野正宗"
+     ],
+     "music": [
+      "草野正宗"
+     ],
+     "arrangement": [
+      "スピッツ",
+      "亀田誠治"
+     ]
+    },
+    "sources": [
+     "jawiki_orutana"
+    ],
+    "note": null
+   }
+  },
+  "タイム・トラベル": {
+   "credits": {
+    "roles": {
+     "lyrics": [
+      "松本隆"
+     ],
+     "music": [
+      "原田真二"
+     ],
+     "arrangement": [
+      "スピッツ",
+      "亀田誠治"
+     ]
+    },
+    "sources": [
+     "jawiki_orutana"
+    ],
+    "note": null
+   },
+   "cover": {
+    "originalArtist": "原田真二",
+    "sources": [
+     "off_orutana",
+     "jawiki_orutana"
+    ]
+   }
+  },
+  "夕焼け": {
+   "credits": {
+    "roles": {
+     "lyrics": [
+      "草野正宗"
+     ],
+     "music": [
+      "草野正宗"
+     ],
+     "arrangement": [
+      "スピッツ",
+      "亀田誠治"
+     ]
+    },
+    "sources": [
+     "jawiki_orutana"
+    ],
+    "note": null
+   }
+  },
+  "まもるさん": {
+   "credits": {
+    "roles": {
+     "lyrics": [
+      "草野正宗"
+     ],
+     "music": [
+      "草野正宗"
+     ],
+     "arrangement": [
+      "スピッツ",
+      "亀田誠治"
+     ]
+    },
+    "sources": [
+     "jawiki_orutana"
+    ],
+    "note": null
+   }
+  },
+  "初恋に捧ぐ": {
+   "credits": {
+    "roles": {
+     "lyrics": [
+      "西山達郎"
+     ],
+     "music": [
+      "西山達郎"
+     ],
+     "arrangement": [
+      "スピッツ"
+     ]
+    },
+    "sources": [
+     "jawiki_orutana"
+    ],
+    "note": null
+   },
+   "cover": {
+    "originalArtist": "初恋の嵐",
+    "sources": [
+     "off_orutana",
+     "jawiki_orutana"
+    ]
+   }
+  },
+  "テクテク": {
+   "credits": {
+    "roles": {
+     "lyrics": [
+      "草野正宗"
+     ],
+     "music": [
+      "草野正宗"
+     ],
+     "arrangement": [
+      "スピッツ",
+      "亀田誠治"
+     ]
+    },
+    "sources": [
+     "jawiki_orutana"
+    ],
+    "note": null
+   }
+  },
+  "シャララ": {
+   "credits": {
+    "roles": {
+     "lyrics": [
+      "草野正宗"
+     ],
+     "music": [
+      "草野正宗"
+     ],
+     "arrangement": [
+      "スピッツ",
+      "亀田誠治"
+     ],
+     "strings": [
+      "亀田誠治"
+     ]
+    },
+    "sources": [
+     "jawiki_orutana"
+    ],
+    "note": null
+   }
+  },
+  "12月の雨の日": {
+   "credits": {
+    "roles": {
+     "lyrics": [
+      "松本隆"
+     ],
+     "music": [
+      "大瀧詠一"
+     ],
+     "arrangement": [
+      "スピッツ"
+     ]
+    },
+    "sources": [
+     "jawiki_orutana"
+    ],
+    "note": null
+   },
+   "cover": {
+    "originalArtist": "はっぴいえんど",
+    "sources": [
+     "off_orutana",
+     "jawiki_orutana"
+    ]
+   }
+  },
+  "さよなら大好きな人": {
+   "credits": {
+    "roles": {
+     "lyrics": [
+      "こじまいづみ"
+     ],
+     "music": [
+      "こじまいづみ"
+     ],
+     "arrangement": [
+      "スピッツ"
+     ]
+    },
+    "sources": [
+     "jawiki_orutana"
+    ],
+    "note": null
+   },
+   "cover": {
+    "originalArtist": "花＊花",
+    "sources": [
+     "off_orutana",
+     "jawiki_orutana"
+    ]
+   }
+  },
+  "オケラ": {
+   "credits": {
+    "roles": {
+     "lyrics": [
+      "草野正宗"
+     ],
+     "music": [
+      "草野正宗"
+     ],
+     "arrangement": [
+      "スピッツ"
+     ]
+    },
+    "sources": [
+     "jawiki_orutana"
+    ],
+    "note": null
+   }
+  },
+  "流れ星": {
+   "credits": {
+    "roles": {
+     "lyrics": [
+      "草野正宗"
+     ],
+     "music": [
+      "草野正宗"
+     ]
+    },
+    "sources": [
+     "jawiki_cyclehit"
+    ],
+    "note": "작사·작곡: 『CYCLE HIT』 수록 디스크의 '全作詞・作曲' 표기. 편곡은 확인하지 못함"
+   }
+  },
+  "メモリーズ": {
+   "credits": {
+    "roles": {
+     "lyrics": [
+      "草野正宗"
+     ],
+     "music": [
+      "草野正宗"
+     ]
+    },
+    "sources": [
+     "jawiki_cyclehit"
+    ],
+    "note": "작사·작곡: 『CYCLE HIT』 수록 디스크의 '全作詞・作曲' 표기. 편곡은 확인하지 못함"
+   },
+   "versions": [
+    {
+     "label": "Single (22nd, 2000)",
+     "where": [
+      "single-22",
+      "iroirogoromo"
+     ],
+     "diff": "싱글 오리지널판. 앨범 수록은 『色色衣』가 처음",
+     "sources": [
+      "jawiki_iroiro"
+     ]
+    },
+    {
+     "label": "メモリーズ・カスタム",
+     "where": [
+      "hayabusa"
+     ],
+     "diff": "『ハヤブサ』 수록 재편곡판(일본어 위키백과)",
+     "sources": [
+      "jawiki_iroiro"
+     ]
+    }
+   ]
+  },
+  "夢追い虫": {
+   "credits": {
+    "roles": {
+     "lyrics": [
+      "草野正宗"
+     ],
+     "music": [
+      "草野正宗"
+     ]
+    },
+    "sources": [
+     "jawiki_cyclehit"
+    ],
+    "note": "작사·작곡: 『CYCLE HIT』 수록 디스크의 '全作詞・作曲' 표기. 편곡은 확인하지 못함"
+   },
+   "versions": [
+    {
+     "label": "Single (24th, 2001)",
+     "where": [
+      "single-24",
+      "iroirogoromo"
+     ],
+     "diff": null
+    },
+    {
+     "label": "early version",
+     "where": [
+      "cyclehit-1997-2005"
+     ],
+     "diff": "2006년 『CYCLE HIT 1997-2005』 초회반 보너스 CD에만 수록. 코러스 真城めぐみ(ヒックスヴィル). 가사 원문 대조 결과 1줄 다름, 정식판 끝 구절 없음 — 「가사 버전 비교」 참조",
+     "sources": [
+      "jawiki_cyclehit"
+     ]
+    }
+   ],
+   "lyricsVersions": [
+    {
+     "id": "early",
+     "label": "early version",
+     "release": "cyclehit-1997-2005",
+     "anchor": "bonus-01"
+    }
+   ],
+   "lyricsCompare": {
+    "id": "early",
+    "early": {
+     "release": "cyclehit-1997-2005",
+     "anchor": "bonus-01",
+     "label": "夢追い虫 (early version)",
+     "where": "『CYCLE HIT 1997-2005』 2006년 초회반 보너스 CD"
+    },
+    "official": {
+     "release": "iroirogoromo",
+     "anchor": "track-13",
+     "label": "夢追い虫",
+     "where": "24th 싱글 · 『色色衣』 TRACK 13"
+    },
+    "stats": "초기판 원문 17줄 중 16줄이 정식판과 같고 1줄이 다르다 · 정식판에는 마지막 후렴 뒤 구절이 더 있다",
+    "rows": [
+     {
+      "where": "후반부 첫 줄",
+      "summary": "초기판은 같은 금지를 두 번 되풀이하고, 정식판은 서로 반대 방향을 가리키는 두 금지를 나란히 놓는다. 한쪽으로만 향하던 경고가 양쪽에서 오는 상반된 충고처럼 읽힌다."
+     },
+     {
+      "where": "마지막 후렴 뒤",
+      "summary": "정식판에만 있는 맺음 구절. 같은 목표를 한 번 더 말한 뒤, 나아가는 동안 스스로 닳아 가는 대가를 덧붙인다. 초기판은 바로 앞의 후렴으로 끝난다."
+     }
+    ],
+    "common": "꿈에서 본 곳을 향해 조금씩 나아간다는 후렴의 뼈대는 두 판이 같다.",
+    "note": "가사 원문을 나란히 싣지 않고, 바뀐 위치와 성격만 이 아카이브의 말로 요약했다(가사 공개 권한 미확인). 해석은 편집자의 독해이며 멤버가 밝힌 제작 의도가 아니다. 녹음·편곡·가창은 비교하지 않았다."
+   }
+  },
+  "スターゲイザー": {
+   "credits": {
+    "roles": {
+     "lyrics": [
+      "草野正宗"
+     ],
+     "music": [
+      "草野正宗"
+     ]
+    },
+    "sources": [
+     "jawiki_cyclehit"
+    ],
+    "note": "작사·작곡: 『CYCLE HIT』 수록 디스크의 '全作詞・作曲' 표기. 편곡은 확인하지 못함"
+   }
+  },
+  "ヘビーメロウ": {
+   "credits": {
+    "roles": {
+     "lyrics": [
+      "草野正宗"
+     ],
+     "music": [
+      "草野正宗"
+     ]
+    },
+    "sources": [
+     "jawiki_cyclehit"
+    ],
+    "note": "작사·작곡: 45곡 중 草野正宗가 쓰지 않은 곡은 「タイム・トラベル」뿐이라는 기록. 편곡은 확인하지 못함"
+   }
+  },
+  "歌ウサギ": {
+   "credits": {
+    "roles": {
+     "lyrics": [
+      "草野正宗"
+     ],
+     "music": [
+      "草野正宗"
+     ]
+    },
+    "sources": [
+     "jawiki_cyclehit"
+    ],
+    "note": "작사·작곡: 45곡 중 草野正宗가 쓰지 않은 곡은 「タイム・トラベル」뿐이라는 기록. 편곡은 확인하지 못함"
+   }
+  },
+  "1987→": {
+   "credits": {
+    "roles": {
+     "lyrics": [
+      "草野正宗"
+     ],
+     "music": [
+      "草野正宗"
+     ]
+    },
+    "sources": [
+     "jawiki_cyclehit"
+    ],
+    "note": "작사·작곡: 45곡 중 草野正宗가 쓰지 않은 곡은 「タイム・トラベル」뿐이라는 기록. 편곡은 확인하지 못함"
+   }
+  },
+  "魔法": {
+   "credits": {
+    "roles": {
+     "arrangement": [
+      "長谷川智樹",
+      "スピッツ"
+     ],
+     "arrangementJoin": "with"
+    },
+    "sources": [
+     "jawiki_aurora"
+    ],
+    "note": "편곡: '全編曲 長谷川智樹 with スピッツ'. 작사·작곡은 이번 자료로 확인하지 못함"
+   }
+  },
+  "田舎の生活": {
+   "credits": {
+    "roles": {
+     "arrangement": [
+      "長谷川智樹",
+      "スピッツ"
+     ],
+     "arrangementJoin": "with"
+    },
+    "sources": [
+     "jawiki_aurora"
+    ],
+    "note": "편곡: '全編曲 長谷川智樹 with スピッツ'. 작사·작곡은 이번 자료로 확인하지 못함"
+   }
+  },
+  "ナイフ": {
+   "credits": {
+    "roles": {
+     "arrangement": [
+      "長谷川智樹",
+      "スピッツ"
+     ],
+     "arrangementJoin": "with"
+    },
+    "sources": [
+     "jawiki_aurora"
+    ],
+    "note": "편곡: '全編曲 長谷川智樹 with スピッツ'. 작사·작곡은 이번 자료로 확인하지 못함"
+   }
+  },
+  "海ねこ": {
+   "credits": {
+    "roles": {
+     "arrangement": [
+      "長谷川智樹",
+      "スピッツ"
+     ],
+     "arrangementJoin": "with"
+    },
+    "sources": [
+     "jawiki_aurora"
+    ],
+    "note": "편곡: '全編曲 長谷川智樹 with スピッツ'. 작사·작곡은 이번 자료로 확인하지 못함"
+   }
+  },
+  "涙": {
+   "credits": {
+    "roles": {
+     "arrangement": [
+      "長谷川智樹",
+      "スピッツ"
+     ],
+     "arrangementJoin": "with"
+    },
+    "sources": [
+     "jawiki_aurora"
+    ],
+    "note": "편곡: '全編曲 長谷川智樹 with スピッツ'. 작사·작곡은 이번 자료로 확인하지 못함"
+   }
+  },
+  "空も飛べるはず": {
+   "versions": [
+    {
+     "label": "Single (8th, 1994)",
+     "where": [
+      "single-08"
+     ],
+     "diff": null
+    },
+    {
+     "label": "Album Version",
+     "where": [
+      "sora-no-tobikata"
+     ],
+     "diff": "공식 표기상 앨범 버전. 편곡 크레딧은 土方隆行 & スピッツ(일본어 위키백과) — 싱글판과의 구체적 차이는 확인하지 못함",
+     "sources": [
+      "proj_05_wiki"
+     ]
+    },
+    {
+     "label": "めざめ (데모)",
+     "where": [
+      "cyclehit-1991-1997"
+     ],
+     "diff": "2006년 『CYCLE HIT 1991-1997』 초회반 보너스 CD에만 수록된 데모 음원. 가사 원문 대조 결과 17줄 중 5줄이 다름 — 「가사 버전 비교」 참조",
+     "sources": [
+      "jawiki_cyclehit"
+     ]
+    }
+   ],
+   "lyricsVersions": [
+    {
+     "id": "mezame",
+     "label": "めざめ (데모)",
+     "release": "cyclehit-1991-1997",
+     "anchor": "bonus-01"
+    }
+   ],
+   "lyricsCompare": {
+    "id": "mezame",
+    "early": {
+     "release": "cyclehit-1991-1997",
+     "anchor": "bonus-01",
+     "label": "めざめ (데모)",
+     "where": "『CYCLE HIT 1991-1997』 2006년 초회반 보너스 CD"
+    },
+    "official": {
+     "release": "sora-no-tobikata",
+     "anchor": "track-03",
+     "label": "空も飛べるはず",
+     "where": "『空の飛び方』 TRACK 3 · 8th 싱글"
+    },
+    "stats": "원문 17줄 대 17줄 · 같은 줄 12 · 바뀐 줄 5(후렴 반복 포함, 바뀐 곳 3군데) · 연 구성 같음",
+    "rows": [
+     {
+      "where": "1절 둘째 줄",
+      "summary": "나를 달래 주는 노래를 꾸미는 말이 바뀐다. 초기판은 지난날을 돌아보게 하는 노래, 정식판은 장난스럽게 웃기는 노래로, 위로의 결이 그리움에서 익살 쪽으로 옮겨 간다."
+     },
+     {
+      "where": "후렴 첫 줄(3회 모두)",
+      "summary": "만남을 가리키는 핵심 낱말이 바뀐다. 초기판은 만남이 남긴 상처의 감각을, 정식판은 만남 자체의 놀라움을 앞세워, 같은 만남을 양가적인 감정에서 긍정적인 경이로 다시 그린다."
+     },
+     {
+      "where": "두 번째 후렴 셋째 줄",
+      "summary": "줄 전체가 바뀐다. 초기판은 계절이 바뀌며 두 사람을 감싸 주는 상황을 조건으로 두지만, 정식판은 바깥 세상이 두 사람을 밀어내는 상황을 가정하고도 곁에 있어 달라고 말한다 — 이 대목은 오히려 더 어두운 쪽으로 바뀌었다."
+     }
+    ],
+    "common": "하늘을 날 수 있다는 이미지와, 곁에서 웃어 주기를 바라는 소망은 두 판에 똑같이 남아 있다.",
+    "note": "가사 원문을 나란히 싣지 않고, 바뀐 위치와 성격만 이 아카이브의 말로 요약했다(가사 공개 권한 미확인). 해석은 편집자의 독해이며 멤버가 밝힌 제작 의도가 아니다. 녹음·편곡·가창은 비교하지 않았다."
+   }
+  },
+  "ベビーフェイス": {
+   "versions": [
+    {
+     "label": "Single c/w (8th, 1994)",
+     "where": [
+      "single-08"
+     ],
+     "diff": null
+    },
+    {
+     "label": "Album Version",
+     "where": [
+      "sora-no-tobikata"
+     ],
+     "diff": "혼 섹션을 더한 편곡으로 다시 녹음(일본어 위키백과)",
+     "sources": [
+      "proj_05_wiki"
+     ]
+    }
+   ]
+  },
+  "青い車": {
+   "versions": [
+    {
+     "label": "Single (9th, 1994)",
+     "where": [
+      "single-09"
+     ],
+     "diff": null
+    },
+    {
+     "label": "Album Version",
+     "where": [
+      "sora-no-tobikata"
+     ],
+     "diff": "후렴에 화음 처리를 더하고 엔딩을 짧게 편집(일본어 위키백과)",
+     "sources": [
+      "proj_05_wiki"
+     ]
+    }
+   ]
+  },
+  "ヒバリのこころ": {
+   "versions": [
+    {
+     "label": "인디즈판 (1990)",
+     "where": [
+      "hibari-no-kokoro-indies",
+      "kachofugetsu-plus"
+     ],
+     "diff": "데모와 거의 같은 편곡, 가사 한 곳만 메이저판과 같은 표현으로 변경(일본어 위키백과)",
+     "sources": [
+      "jawiki_hibari"
+     ]
+    },
+    {
+     "label": "Single (1st, 1991)",
+     "where": [
+      "single-01",
+      "cyclehit-1991-1997"
+     ],
+     "diff": "싱글 버전은 『CYCLE HIT 1991-1997』이 첫 앨범 수록",
+     "sources": [
+      "jawiki_cyclehit"
+     ]
+    },
+    {
+     "label": "Album (『スピッツ』)",
+     "where": [
+      "spitz"
+     ],
+     "diff": "싱글판과 리듬 패턴·기타 솔로·가사가 다르고 페이드아웃 시작 위치가 다름(일본어 위키백과)",
+     "sources": [
+      "jawiki_hibari"
+     ]
+    }
+   ]
+  },
+  "日なたの窓に憧れて": {
+   "versions": [
+    {
+     "label": "Single (5th, 1992)",
+     "where": [
+      "single-05",
+      "cyclehit-1991-1997"
+     ],
+     "diff": "싱글 버전은 『CYCLE HIT 1991-1997』이 첫 앨범 수록. 앨범판과의 구체적 차이는 확인하지 못함",
+     "sources": [
+      "jawiki_cyclehit"
+     ]
+    }
+   ]
+  },
+  "遥か": {
+   "versions": [
+    {
+     "label": "Single (23rd, 2001)",
+     "where": [
+      "single-23",
+      "cyclehit-1997-2005"
+     ],
+     "diff": "싱글 버전은 『CYCLE HIT 1997-2005』가 첫 앨범 수록. 앨범판과의 구체적 차이는 확인하지 못함",
+     "sources": [
+      "jawiki_cyclehit"
+     ]
+    }
+   ]
+  },
+  "雪風": {
+   "versions": [
+    {
+     "label": "Single (40th, 2015, 배신)",
+     "where": [
+      "single-40",
+      "cyclehit-2006-2017"
+     ],
+     "diff": "싱글 버전은 『CYCLE HIT 2006-2017』에서 첫 CD화. 앨범판과의 구체적 차이는 확인하지 못함",
+     "sources": [
+      "jawiki_cyclehit"
+     ]
+    }
+   ]
+  },
+  "愛のことば": {
+   "versions": [
+    {
+     "label": "-2014mix- (39th, 2014, 배신)",
+     "where": [
+      "single-39",
+      "cyclehit-2006-2017"
+     ],
+     "diff": "2014년 새 믹스. 스핏츠 앨범 수록은 『CYCLE HIT 2006-2017』이 처음. 원래 믹스와의 구체적 차이는 확인하지 못함",
+     "sources": [
+      "off_single_pages",
+      "jawiki_cyclehit"
+     ]
+    }
+   ]
+  },
+  "ハイファイ・ローファイ": {
+   "versions": [
+    {
+     "label": "『99ep』판 (1999)",
+     "where": [
+      "99ep"
+     ],
+     "diff": null
+    },
+    {
+     "label": "NEW MIX",
+     "where": [
+      "iroirogoromo"
+     ],
+     "diff": "『色色衣』용 새 믹스. 구체적 차이는 확인하지 못함",
+     "sources": [
+      "off_iroirogoromo"
+     ]
+    }
+   ]
+  },
+  "青春生き残りゲーム": {
+   "versions": [
+    {
+     "label": "『99ep』판 (1999)",
+     "where": [
+      "99ep"
+     ],
+     "diff": null
+    },
+    {
+     "label": "NEW MIX",
+     "where": [
+      "iroirogoromo"
+     ],
+     "diff": "2절 뒤 간주 앞에 폭발음 추가, 기타 배치·페이드아웃이 원래 믹스와 다름(일본어 위키백과)",
+     "sources": [
+      "jawiki_iroiro"
+     ]
+    }
+   ]
+  },
+  "稲穂": {
+   "versions": [
+    {
+     "label": "Single c/w (25th, 2001)",
+     "where": [
+      "single-25"
+     ],
+     "diff": null
+    },
+    {
+     "label": "NEW MIX",
+     "where": [
+      "iroirogoromo"
+     ],
+     "diff": "『色色衣』용 새 믹스. 구체적 차이는 확인하지 못함",
+     "sources": [
+      "off_iroirogoromo"
+     ]
+    }
+   ]
+  },
+  "おっぱい": {
+   "versions": [
+    {
+     "label": "인디즈판 (1990)",
+     "where": [
+      "hibari-no-kokoro-indies",
+      "kachofugetsu-plus"
+     ],
+     "diff": "오리지널. 『花鳥風月+』에 수록",
+     "sources": [
+      "jawiki_kacho"
+     ]
+    },
+    {
+     "label": "『花鳥風月』판",
+     "where": [
+      "kachofugetsu"
+     ],
+     "diff": "인트로 일부를 잘라 수록(일본어 위키백과)",
+     "sources": [
+      "jawiki_kacho"
+     ]
+    }
+   ]
+  },
+  "恋する凡人": {
+   "versions": [
+    {
+     "label": "Live (36th 「つぐみ」 c/w, 2010)",
+     "where": [
+      "single-36"
+     ],
+     "diff": "SPITZ JAMBOREE TOUR 2010 실황. 앨범판은 이 라이브판보다 템포를 조금 낮췄다(일본어 위키백과 『とげまる』)",
+     "sources": [
+      "off_single_pages",
+      "proj_13_wiki"
+     ]
+    },
+    {
+     "label": "Album",
+     "where": [
+      "togemaru"
+     ],
+     "diff": null
+    }
+   ]
+  }
+ }
+}

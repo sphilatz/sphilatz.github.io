@@ -1,0 +1,160 @@
+{
+ "label": "ユニバーサルJ",
+ "catalog": "UPCH-1335",
+ "format": "CD",
+ "sources": [
+  "off_iroirogoromo",
+  "jawiki_iroiro"
+ ],
+ "info": [
+  [
+   "발매일",
+   "2004.03.17"
+  ],
+  [
+   "읽기",
+   "いろいろごろも"
+  ],
+  [
+   "형태",
+   "CD 1장 · 14곡"
+  ],
+  [
+   "품번",
+   "UPCH-1335"
+  ],
+  [
+   "레이블",
+   "ユニバーサルJ"
+  ],
+  [
+   "마스터링",
+   "Stephen Marcussen"
+  ],
+  [
+   "분류",
+   "Special Album"
+  ],
+  [
+   "최고 순위",
+   "오리콘 주간 1위 · 2004년 연간 60위"
+  ],
+  [
+   "인증",
+   "일본레코드협회 플래티넘"
+  ],
+  [
+   "아날로그",
+   "2021.09.15 2LP(커팅 小鐡徹)"
+  ]
+ ],
+ "discs": [
+  {
+   "tracks": [
+    {
+     "no": 1,
+     "title": "スターゲイザー",
+     "song": "スターゲイザー",
+     "origin": "28th 싱글 표제곡 · 앨범 첫 수록"
+    },
+    {
+     "no": 2,
+     "title": "ハイファイ・ローファイ(NEW MIX)",
+     "song": "ハイファイ・ローファイ",
+     "version": "NEW MIX",
+     "origin": "『99ep』(1999) 수록곡의 새 믹스"
+    },
+    {
+     "no": 3,
+     "title": "稲穂(NEW MIX)",
+     "song": "稲穂",
+     "version": "NEW MIX",
+     "origin": "25th 싱글 「さわって・変わって」 커플링의 새 믹스"
+    },
+    {
+     "no": 4,
+     "title": "魚",
+     "song": "魚",
+     "origin": "『99ep』(1999) 수록"
+    },
+    {
+     "no": 5,
+     "title": "ムーンライト",
+     "song": "ムーンライト",
+     "origin": "21st 싱글 「ホタル」 커플링"
+    },
+    {
+     "no": 6,
+     "title": "メモリーズ",
+     "song": "メモリーズ",
+     "origin": "22nd 싱글 「メモリーズ／放浪カモメはどこまでも」 · 오리지널판 앨범 첫 수록"
+    },
+    {
+     "no": 7,
+     "title": "青春生き残りゲーム(NEW MIX)",
+     "song": "青春生き残りゲーム",
+     "version": "NEW MIX",
+     "origin": "『99ep』(1999) 수록곡의 새 믹스"
+    },
+    {
+     "no": 8,
+     "title": "SUGINAMI MELODY",
+     "song": "SUGINAMI MELODY",
+     "origin": "26th 싱글 「ハネモノ」 커플링"
+    },
+    {
+     "no": 9,
+     "title": "船乗り",
+     "song": "船乗り",
+     "origin": "23rd 싱글 「遥か」 커플링"
+    },
+    {
+     "no": 10,
+     "title": "春夏ロケット",
+     "song": "春夏ロケット",
+     "origin": "21st 싱글 「ホタル」 커플링"
+    },
+    {
+     "no": 11,
+     "title": "孫悟空",
+     "song": "孫悟空",
+     "origin": "27th 싱글 「水色の街」 커플링"
+    },
+    {
+     "no": 12,
+     "title": "大宮サンセット",
+     "song": "大宮サンセット",
+     "origin": "24th 싱글 「夢追い虫」 커플링"
+    },
+    {
+     "no": 13,
+     "title": "夢追い虫",
+     "song": "夢追い虫",
+     "origin": "24th 싱글 표제곡 · 앨범 첫 수록"
+    },
+    {
+     "no": 14,
+     "title": "僕はジェット",
+     "song": "僕はジェット",
+     "version": "Previously Unreleased Track",
+     "origin": "아마추어 시절 녹음 미발표 음원"
+    }
+   ]
+  }
+ ],
+ "editions": [
+  {
+   "label": "초회반",
+   "date": "2004-03-17",
+   "catalog": "UPCH-1335",
+   "note": "3면 디지팩 + 멤버 전곡 해설 「『色色衣』リリース記念特別座談会」 (jawiki)"
+  },
+  {
+   "label": "2LP",
+   "date": "2021-09-15",
+   "catalog": null,
+   "note": "180g 중량반 · 완전 수주 한정 생산(ぴあ)"
+  }
+ ],
+ "id": "iroirogoromo"
+}
