@@ -1,0 +1,105 @@
+{
+ "id": "shifuku-no-oto",
+ "sources": [
+  "mrc-bio",
+  "mrc-album",
+  "tf-disco",
+  "jawiki-shifuku",
+  "enwiki-disco"
+ ],
+ "info": [
+  [
+   "발매일",
+   "2004.04.07"
+  ],
+  [
+   "레이블",
+   "TOY'S FACTORY"
+  ],
+  [
+   "통산 앨범 번호",
+   "11 — 공식 프로필 표기 「11th Album」"
+  ],
+  [
+   "형태",
+   "CD(초회한정반 CD+DVD · 통상반 CD)"
+  ],
+  [
+   "품번",
+   "TFCC-86161 — 공식 사이트(Mr.Children·TOY'S FACTORY)는 판 구분 없이 이 품번 하나만 적는다. 초회한정반이 같은 품번인지 다른 품번인지는 확인하지 못함"
+  ],
+  [
+   "수록곡",
+   "12곡"
+  ]
+ ],
+ "discs": [
+  {
+   "title": null,
+   "tracks": [
+    {
+     "no": 1,
+     "title": "言わせてみてぇもんだ"
+    },
+    {
+     "no": 2,
+     "title": "PADDLE"
+    },
+    {
+     "no": 3,
+     "title": "掌"
+    },
+    {
+     "no": 4,
+     "title": "くるみ"
+    },
+    {
+     "no": 5,
+     "title": "花言葉"
+    },
+    {
+     "no": 6,
+     "title": "Pink 〜奇妙な夢"
+    },
+    {
+     "no": 7,
+     "title": "血の管"
+    },
+    {
+     "no": 8,
+     "title": "空風の帰り道"
+    },
+    {
+     "no": 9,
+     "title": "Any"
+    },
+    {
+     "no": 10,
+     "title": "天頂バス"
+    },
+    {
+     "no": 11,
+     "title": "タガタメ"
+    },
+    {
+     "no": 12,
+     "title": "HERO"
+    }
+   ]
+  }
+ ],
+ "editions": [
+  {
+   "label": "초회한정반",
+   "date": "2004-04-07",
+   "catalog": null,
+   "note": "CD+DVD — 레코딩 영상·멤버 인터뷰 DVD(일본어 Wikipedia)"
+  },
+  {
+   "label": "통상반",
+   "date": "2004-04-07",
+   "catalog": null,
+   "note": "CD"
+  }
+ ]
+}

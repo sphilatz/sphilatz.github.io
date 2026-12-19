@@ -1,0 +1,27 @@
+{
+  "id": "mrchildren-1992-1995",
+  "intro": [
+    "데뷔 10주년을 앞두고 『Mr.Children 1996-2000』과 동시에 발매된 첫 번째 연대별 베스트 앨범입니다.",
+    "1992년 데뷔 싱글 「君がいた夏」부터 1995년 「シーソーゲーム 〜勇敢な恋の歌〜」까지 초기 대표 싱글과 앨범 수록곡 15곡을 수록했습니다."
+  ],
+  "introRefs": [
+    "mrc-off",
+    "jawiki"
+  ],
+  "refs": {
+    "mrc-off": {
+      "title": "Mr.Children 공식 디스코그래피 — 『Mr.Children 1992-1995』",
+      "pub": "Mr.Children Official Website",
+      "url": "https://www.mrchildren.jp/disco/album/album10.html",
+      "kind": "공식 자료",
+      "note": "발매일·품번·판 사양·수록곡 확인 · 페이지 열람 2026.12.10"
+    },
+    "jawiki": {
+      "title": "「Mr.Children 1992-1995」 — Wikipedia (일본어)",
+      "pub": "Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/Mr.Children_1992-1995",
+      "kind": "공개 웹 자료",
+      "note": "수록곡 재생 시간·크레딧·판본 보조 확인 · 페이지 열람 2026.12.10"
+    }
+  }
+}

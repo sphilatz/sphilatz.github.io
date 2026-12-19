@@ -1,0 +1,130 @@
+{
+ "id": "1-42",
+ "sources": [
+  "mrc-bio",
+  "mrc-album",
+  "jawiki-142",
+  "netoff-142",
+  "gen-142"
+ ],
+ "info": [
+  [
+   "발매일",
+   "1999.09.08"
+  ],
+  [
+   "레이블",
+   "TOY'S FACTORY"
+  ],
+  [
+   "통산 앨범 번호",
+   "8 — 공식 프로필 표기 「8th Album」 · 형태는 라이브 앨범"
+  ],
+  [
+   "형태",
+   "CD 2장(완전 한정 50만 장 · 투어 사진집 수록)"
+  ],
+  [
+   "품번",
+   "TFCC-88144 / TFCC-88145"
+  ],
+  [
+   "수록곡",
+   "18곡 (DISC 1 8곡 · DISC 2 10곡 — 공식 사이트는 디스크 구분 없이 01~18 연속 번호)"
+  ],
+  [
+   "녹음",
+   "1999.06.26 真駒内アイスアリーナ(보너스 트랙 「抱きしめたい」는 1999.07 沖縄・宜野湾市海浜公園野外劇場)"
+  ]
+ ],
+ "discs": [
+  {
+   "title": "DISC 1",
+   "tracks": [
+    {
+     "no": 1,
+     "title": "DISCOVERY"
+    },
+    {
+     "no": 2,
+     "title": "アンダーシャツ"
+    },
+    {
+     "no": 3,
+     "title": "名もなき詩"
+    },
+    {
+     "no": 4,
+     "title": "Prism"
+    },
+    {
+     "no": 5,
+     "title": "Everything (It's you)",
+     "song": "Everything (It's you)"
+    },
+    {
+     "no": 6,
+     "title": "I'll be"
+    },
+    {
+     "no": 7,
+     "title": "花 －Memento-Mori－",
+     "song": "花 -Mémento-Mori-"
+    },
+    {
+     "no": 8,
+     "title": "Simple"
+    }
+   ]
+  },
+  {
+   "title": "DISC 2",
+   "tracks": [
+    {
+     "no": 1,
+     "title": "ラヴ コネクション"
+    },
+    {
+     "no": 2,
+     "title": "Dance Dance Dance"
+    },
+    {
+     "no": 3,
+     "title": "ニシエヒガシエ"
+    },
+    {
+     "no": 4,
+     "title": "ラララ"
+    },
+    {
+     "no": 5,
+     "title": "Tomorrow never knows"
+    },
+    {
+     "no": 6,
+     "title": "終わりなき旅"
+    },
+    {
+     "no": 7,
+     "title": "光の射す方へ"
+    },
+    {
+     "no": 8,
+     "title": "innocent world",
+     "origin": "앙코르"
+    },
+    {
+     "no": 9,
+     "title": "Image",
+     "origin": "앙코르"
+    },
+    {
+     "no": 10,
+     "title": "抱きしめたい",
+     "origin": "보너스 트랙 — 오키나와 공연 녹음"
+    }
+   ]
+  }
+ ],
+ "editions": []
+}

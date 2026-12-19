@@ -1,0 +1,40 @@
+{
+  "slug": "shifuku-no-oto",
+  "refs": {
+    "mrc-bio": {
+      "title": "Mr.Children BIOGRAPHY",
+      "pub": "Mr.Children 공식 사이트",
+      "url": "https://www.mrchildren.jp/bio/",
+      "kind": "공식 자료(아티스트)",
+      "note": "「11th Album」 표기·발매일 확인 · 페이지 열람 · 2026.12.06"
+    },
+    "mrc-album": {
+      "title": "シフクノオト — DISCOGRAPHY",
+      "pub": "Mr.Children 공식 사이트",
+      "url": "https://www.mrchildren.jp/disco/album/album13.html",
+      "kind": "공식 자료(아티스트)",
+      "note": "발매일·품번 TFCC-86161 확인 — 판 표기 없이 품번 1개만 실림 · 페이지 열람 · 2026.12.06"
+    },
+    "tf-disco": {
+      "title": "シフクノオト 상품 정보",
+      "pub": "TOY'S FACTORY 공식 사이트",
+      "url": "https://www.toysfactory.co.jp/artist/mrchildren/disco/287",
+      "kind": "공식 자료(레이블)",
+      "note": "발매일·품번 TFCC-86161·수록곡 확인 — 판 표기·DVD 언급 없음 · 페이지 열람 · 2026.12.06"
+    },
+    "jawiki-shifuku": {
+      "title": "シフクノオト",
+      "pub": "Wikipedia(일본어판) — 2차 자료",
+      "url": "https://ja.wikipedia.org/wiki/シフクノオト",
+      "kind": "백과사전(공동 편집)",
+      "note": "「11枚目」 오리지널 앨범·발매일·초회한정반 DVD·곡순 확인(품번 TFCC-86161이 어느 판인지는 문서에 없음) · 페이지 열람 · 2026.12.06"
+    },
+    "enwiki-disco": {
+      "title": "Mr. Children discography",
+      "pub": "Wikipedia(영어판) — 2차 자료",
+      "url": "https://en.wikipedia.org/wiki/Mr._Children_discography",
+      "kind": "백과사전(공동 편집)",
+      "note": "정규 앨범·컴필레이션 표의 발매일·품번 확인(일본어판과 독립 근거인지는 확인하지 못함) · 페이지 열람 · 2026.12.06"
+    }
+  }
+}

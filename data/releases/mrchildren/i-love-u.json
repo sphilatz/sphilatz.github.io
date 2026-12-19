@@ -1,0 +1,99 @@
+{
+ "id": "i-love-u",
+ "sources": [
+  "mrc-bio",
+  "mrc-album",
+  "jawiki-iloveu",
+  "enwiki-disco"
+ ],
+ "info": [
+  [
+   "발매일",
+   "2005.09.21"
+  ],
+  [
+   "레이블",
+   "TOY'S FACTORY"
+  ],
+  [
+   "통산 앨범 번호",
+   "12 — 공식 프로필 표기 「12th Album」"
+  ],
+  [
+   "형태",
+   "CD"
+  ],
+  [
+   "품번",
+   "TFCC-86200"
+  ],
+  [
+   "수록곡",
+   "13곡"
+  ],
+  [
+   "판",
+   "통상반만"
+  ]
+ ],
+ "discs": [
+  {
+   "title": null,
+   "tracks": [
+    {
+     "no": 1,
+     "title": "Worlds end"
+    },
+    {
+     "no": 2,
+     "title": "Monster"
+    },
+    {
+     "no": 3,
+     "title": "未来"
+    },
+    {
+     "no": 4,
+     "title": "僕らの音"
+    },
+    {
+     "no": 5,
+     "title": "and I love you"
+    },
+    {
+     "no": 6,
+     "title": "靴ひも"
+    },
+    {
+     "no": 7,
+     "title": "CANDY"
+    },
+    {
+     "no": 8,
+     "title": "ランニングハイ"
+    },
+    {
+     "no": 9,
+     "title": "Sign"
+    },
+    {
+     "no": 10,
+     "title": "Door"
+    },
+    {
+     "no": 11,
+     "title": "跳べ"
+    },
+    {
+     "no": 12,
+     "title": "隔たり"
+    },
+    {
+     "no": 13,
+     "title": "潜水"
+    }
+   ]
+  }
+ ],
+ "editions": []
+}

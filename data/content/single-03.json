@@ -1,0 +1,632 @@
+{
+  "slug": "single-03",
+  "updated": "2026-12-17",
+  "about": "스핏츠 3rd Single 『魔女旅に出る』 심층 작품 해설·전곡 연구·음원 버전 비교·제작진·참고문헌.",
+  "intro": [
+    "『魔女旅に出る』는 스핏츠가 1991년 10월 25일 발표한 3rd 싱글로, 한 달 뒤인 11월 25일 발매된 정규 2집 <a href=\"../../albums/namae-wo-tsukete-yaru/index.html\">『名前をつけてやる』</a>의 선행 싱글이다. 초판은 8cm CD(PODH-1058)로 발매되었고, 2000년 6월 28일 『Spitz Single Archives』 시리즈(12cm 맥시 싱글, POCH-1975)로 재발매된 뒤 현재는 두 판본 모두 폐반 상태다.",
+    "이 싱글은 앞면과 뒷면의 두 곡이 스핏츠 역사에서 극명한 대조를 이루는 분기점이다. 표제곡 「魔女旅に出る」는 밴드 사상 최초로 본격적인 스트링스·관현악 편곡을 도입하고 첫 상업 타이업(이시카와현 하쿠산 세나 고원 스키장 CM송)을 얻은 야심작이며, 커플링곡 「鳥になって」는 1988년 인디즈 자주 제작 소노시트 간판곡을 메이저 체제로 재녹음해 담은 초기 대표 레퍼토리로, 모든 정규 앨범에 실리지 않고 7년 반 뒤 스페셜 앨범 <a href=\"../../albums/kachofugetsu/index.html\">『花鳥風月』</a>(1999)에서 처음 앨범화되었다."
+  ],
+  "introRefs": [
+    "page",
+    "umj_poch1975",
+    "discogs_podh1058",
+    "jawiki_majotabi"
+  ],
+  "story": {
+    "title": "작품 해설",
+    "toc": "작품 해설",
+    "lede": "데뷔 첫해의 빠른 제작 일정, 스핏츠 최초의 오케스트라 도입과 첫 타이업 일화, 인디즈 대표곡 재녹음 커플링, 2017년 재평가 흐름을 정리한다.",
+    "chapters": [
+      {
+        "id": "story-bg",
+        "h": "데뷔 첫해의 강행군과 ‘라이드 가요’ 기타 팝의 개화",
+        "body": [
+          "1991년은 스핏츠에게 메이저 데뷔와 동시에 숨 가쁜 일정이 몰아친 해였다. 3월 25일 1st 싱글·1집 동시 발매, 2~9월 시어터 콘서트 연속 개최, 6월 25일 2nd 싱글 발매에 이어 불과 몇 달 만인 1991년 6~7월 녹음에 돌입해 10월 25일 3rd 싱글, 11월 25일 2집 <a href=\"../../albums/namae-wo-tsukete-yaru/index.html\">『名前をつけてやる』</a>를 선보였다.",
+          "1집 녹음의 시행착오를 거친 뒤 2집 세션에서는 사전 프리프로덕션을 충실히 준비해 계획적으로 임했으나, 워낙 숨 가쁜 일정 탓에 기세로 밀어붙였던 기억이 강하게 남았다는 회고가 전해진다. 음악적으로는 미와 테츠야의 기타를 축으로 당시 영국 록·슈게이징의 영향이 짙게 스며들며 멤버 스스로 ‘라이드 가요’라 부른 독자적 기타 팝 노선이 만개했다.",
+          "녹음은 KEY STONE STUDIO와 ALFA STUDIO \"A\" 등지에서 이루어졌으며, 프로듀스는 스핏츠와 타카하시 노부히코(高橋信彦), 디렉터는 타케우치 오사무(竹内修), 믹싱은 나카무라 타츠야(中村辰也)가 맡았다."
+        ],
+        "refs": [
+          "jawiki_majotabi",
+          "discogs_podh1058",
+          "apple_namae",
+          "spitzuni_majotabi"
+        ]
+      },
+      {
+        "id": "story-orchestra-tieup",
+        "h": "스핏츠 최초의 관현악 도입과 첫 상업 타이업",
+        "body": [
+          "표제곡 「魔女旅に出る」의 가장 큰 음악사적 의의는 밴드 사운드에 스트링스·금관·목관·타악기를 본격 도입한 최초의 작품이라는 점이다. 피아노와 바이올린을 뿌리로 삼고 피치카토 파이브 편곡 등으로 알려진 작편곡가 하세가와 토모키(長谷川智樹)가 오케스트레이션을 맡아, 더 후(The Who)의 록 오페라 『Quadrophenia』를 염두에 두고 슈게이징 질감의 기타 팝과 장대한 관현악을 결합했다.",
+          "이 세션에서 하세가와 토모키와 호흡이 맞고 오케스트라 편성에 확실한 손맛을 얻은 경험은 이듬해 1992년 4월 25일 전편 오케스트라 편곡 미니 앨범 <a href=\"../../albums/aurora/index.html\">『オーロラになれなかった人のために』</a>(하세가와 토모키 공동 프로듀스) 제작으로 직결되었다. 또한 후년 「裸のままで」·「恋は夕暮れ」로 이어지는 호른·스트링스 도입곡의 원형이 되었다.",
+          "한편 이 곡은 1991년 이시카와현 ‘하쿠산 세나 고원 스키장(白山瀬女高原スキー場)’ CM송으로 기용되어 스핏츠 사상 최초의 상업 타이업을 기록했다. 2015년 6월 라이브 MC 회고에 따르면, 이 타이업으로 이시카와현 대형 호텔 대연회장에서 열린 관계자 입식 파티에 초청받아 의욕적으로 연주했으나 환담하던 참석자 가운데 아무도 연주를 들어 주지 않았다는 씁쓸하면서도 유쾌한 일화가 남아 있다."
+        ],
+        "refs": [
+          "jawiki_majotabi",
+          "jawiki_namae",
+          "apple_namae",
+          "spitzbird_20150612"
+        ]
+      },
+      {
+        "id": "story-artwork-tour",
+        "h": "디스크 디자인, 공연 이력과 뮤직비디오 미제작",
+        "body": [
+          "초판 8cm CD(PODH-1058)의 디스크 레이블 면은 정규 2집 『名前をつけてやる』의 검은 고양이 실루엣·도트 디자인과 짝을 이루는 사양으로 제작되었다. 2000년 6월 28일 『Spitz Single Archives』 12cm 재발매반(POCH-1975)은 리뉴얼 표지와 초회 한정 스핏츠 로고 플라스틱 케이스 사양으로 출시되었다. 다만 3rd 싱글 고유의 표지 사진가·디자이너 및 촬영지는 공개 자료상 별도로 확인되지 않는다.",
+          "공식 뮤직비디오는 2nd~5th 싱글 공백기에 해당해 두 곡 모두 제작되지 않았으며 『ソラトビデオCOMPLETE 1991-2011』에도 미수록이다. 반면 발매 직후 열린 첫 전국 7대 도시 투어 『CONCERT TOUR 1991 名前のないツアー』(1991년 12월 17일 니혼세이넨칸 공연 등)에서는 본편 18번 「鳥になって」와 19번 본편 마지막 「魔女旅に出る」를 연속 배치해 싱글 두 곡이 라이브 클라이맥스를 장식했다.",
+          "이후 두 곡의 라이브 궤도는 대조적으로 갈라졌다. 관현악 편성의 「魔女旅に出る」는 1996년 나고야 공연(『JAMBOREE 1』·『ジャンボリー・デラックス』 수록) 이후 일반 투어에서 희귀곡이 되어 팬클럽 투어 『GO! GO! スカンジナビア』(2015·2018·2026년)에서 팬 요청으로 되살아나는 위치를 차지했고, 4인 편성의 「鳥になって」는 2011년 『とげまリーナ』 사이타마 슈퍼 아레나 공연에서 아마추어 시절의 거친 편곡으로 부활해 <a href=\"../../videos/togemaru-20102011/index.html\">『SPITZ とげまる 20102011』</a> 영상과 보너스 CD에 수록되었다."
+        ],
+        "refs": [
+          "etomochang_8cm",
+          "jawiki_works",
+          "official_video11",
+          "hyogo_setlist",
+          "official_video02",
+          "official_video07",
+          "official_video12",
+          "fanplus_20110703"
+        ]
+      },
+      {
+        "id": "story-reception",
+        "h": "초기 차트 권외와 2017년·2025년의 폭발적 재평가",
+        "body": [
+          "1991년 발매 당시 본 싱글과 2집 『名前をつけてやる』는 모두 오리콘 주간 차트 100위권에 들지 못했고, 2000년 12cm 재발매반 역시 차트 진입 기록이 확인되지 않는다. 그러나 2002년 리마스터반 『名前をつけてやる』 라이너 노트에서 『snoozer』 편집장 타나카 소이치로(田中宗一郎)가 스핏츠를 일본 최초의 얼터너티브 록 밴드로 높이 평가하는 등 평단의 재조명이 꾸준히 이어졌다.",
+          "특히 2017년 12월 하순에는 음악계와 장기계 정상급 인물들의 잇단 찬사가 화제를 모았다. 2017년 12월 23일 스페이스샤워TV 30주년 특집 방송에서 Mr.Children의 사쿠라이 카즈토시(桜井和寿)가 스핏츠 곡 가운데 가장 많이 들었을지도 모르는 곡으로 「魔女旅に出る」를 꼽으며 풍부한 현악 편곡과 뛰어난 테이크를 극찬했고, 일주일 뒤인 12월 30일 대담에서 최연소 프로 기사 후지이 소타(藤井聡太) 4단이 개인적으로 스핏츠 굴지의 명곡이라며 이 곡을 지목해 레코드 매장 매대 특집으로까지 번졌다.",
+          "오랜 팬들의 지지는 최근 공식 투표에서도 입증되어, 「ロビンソン」 발매 30주년 기념으로 2025년 4월 5일 공개된 팬 투표 디지털 컴필레이션 『新しい季節に聴きたいスピッツ』에서 전체 곡 투표 상위 14곡 가운데 9번 트랙으로 선출되었다."
+        ],
+        "refs": [
+          "jawiki_namae",
+          "hmv_namae",
+          "official_news5285",
+          "jcast_fujii",
+          "umj_20250405"
+        ]
+      }
+    ]
+  },
+  "creditsSection": {
+    "id": "credits",
+    "title": "제작진 및 참여진",
+    "toc": "제작진",
+    "lede": "3rd 싱글 초판(PODH-1058) 및 2집 세션 자료에서 확인된 제작진과 「魔女旅に出る」 고유 관현악 참여 연주자를 정리했다.",
+    "groups": [
+      {
+        "category": "core-staff",
+        "items": [
+          {
+            "role": "프로듀서",
+            "roleOriginal": "Produced by",
+            "entries": [
+              {
+                "name": "스핏츠",
+                "original": "スピッツ"
+              },
+              {
+                "name": "타카하시 노부히코",
+                "original": "高橋信彦",
+                "affiliation": "Road & Sky"
+              }
+            ],
+            "refs": [
+              "jawiki_majotabi",
+              "discogs_podh1058"
+            ]
+          },
+          {
+            "role": "디렉터",
+            "roleOriginal": "Director",
+            "entries": [
+              {
+                "name": "타케우치 오사무",
+                "original": "竹内修",
+                "affiliation": "Polydor"
+              }
+            ],
+            "refs": [
+              "discogs_podh1058"
+            ]
+          },
+          {
+            "role": "작사 · 작곡 · 편곡",
+            "entries": [
+              {
+                "name": "쿠사노 마사무네",
+                "original": "草野正宗",
+                "instrument": "작사·작곡 (전곡)"
+              },
+              {
+                "name": "스핏츠",
+                "original": "スピッツ",
+                "instrument": "편곡 (전곡)"
+              }
+            ],
+            "refs": [
+              "jawiki_majotabi"
+            ]
+          },
+          {
+            "role": "오케스트레이션",
+            "roleOriginal": "Orchestration",
+            "entries": [
+              {
+                "name": "하세가와 토모키",
+                "original": "長谷川智樹",
+                "works": "트랙 01 「魔女旅に出る」"
+              }
+            ],
+            "refs": [
+              "jawiki_majotabi"
+            ]
+          }
+        ]
+      },
+      {
+        "category": "musicians",
+        "items": [
+          {
+            "role": "스핏츠",
+            "entries": [
+              {
+                "name": "쿠사노 마사무네",
+                "original": "草野マサムネ",
+                "instrument": "보컬, 기타"
+              },
+              {
+                "name": "미와 테츠야",
+                "original": "三輪テツヤ",
+                "instrument": "기타, 코러스"
+              },
+              {
+                "name": "타무라 아키히로",
+                "original": "田村明浩",
+                "instrument": "베이스"
+              },
+              {
+                "name": "사키야마 타츠오",
+                "original": "﨑山龍男",
+                "instrument": "드럼"
+              }
+            ],
+            "refs": [
+              "jawiki_majotabi"
+            ]
+          }
+        ]
+      },
+      {
+        "category": "support-musicians",
+        "note": "아래 관현·타악기 참여진은 트랙 01 「魔女旅に出る」 고유의 편성이다(트랙 02 「鳥になって」는 4인 밴드 편성).",
+        "items": [
+          {
+            "role": "스트링스",
+            "entries": [
+              {
+                "name": "토모다 그룹",
+                "original": "友田グループ",
+                "works": "「魔女旅に出る」"
+              }
+            ],
+            "refs": [
+              "jawiki_majotabi"
+            ]
+          },
+          {
+            "role": "트롬본",
+            "entries": [
+              {
+                "name": "오카다 스미오",
+                "original": "岡田澄雄",
+                "works": "「魔女旅に出る」"
+              },
+              {
+                "name": "히라우치 야스오",
+                "original": "平内保夫",
+                "works": "「魔女旅に出る」"
+              }
+            ],
+            "refs": [
+              "jawiki_majotabi"
+            ]
+          },
+          {
+            "role": "프렌치 호른",
+            "entries": [
+              {
+                "name": "미나미 히로유키",
+                "original": "南浩之",
+                "works": "「魔女旅に出る」"
+              },
+              {
+                "name": "후지타 오토히코",
+                "original": "藤田乙比古",
+                "works": "「魔女旅に出る」",
+                "note": "초판·1997년 LP·CYCLE HIT 크레딧에는 「藤田之比古」로 오식됨"
+              }
+            ],
+            "refs": [
+              "jawiki_majotabi",
+              "spitzuni_licorice"
+            ]
+          },
+          {
+            "role": "피콜로 플루트 · 글로켄슈필",
+            "entries": [
+              {
+                "name": "아사히 타카시",
+                "original": "旭孝",
+                "instrument": "피콜로 플루트",
+                "works": "「魔女旅に出る」"
+              },
+              {
+                "name": "신타니 쇼코",
+                "original": "新谷祥子",
+                "instrument": "글로켄슈필",
+                "works": "「魔女旅に出る」"
+              }
+            ],
+            "refs": [
+              "jawiki_majotabi"
+            ]
+          }
+        ]
+      },
+      {
+        "category": "recording-sound",
+        "items": [
+          {
+            "role": "믹싱 엔지니어",
+            "roleOriginal": "Mixed by",
+            "entries": [
+              {
+                "name": "나카무라 타츠야",
+                "original": "中村辰也"
+              }
+            ],
+            "refs": [
+              "discogs_podh1058"
+            ]
+          },
+          {
+            "role": "녹음 스튜디오",
+            "entries": [
+              {
+                "name": "KEY STONE STUDIO",
+                "note": "1991년 6~7월 녹음"
+              },
+              {
+                "name": "ALFA STUDIO \"A\"",
+                "note": "1991년 6~7월 녹음"
+              }
+            ],
+            "refs": [
+              "jawiki_majotabi"
+            ]
+          }
+        ]
+      },
+      {
+        "category": "production-distribution",
+        "items": [
+          {
+            "role": "레이블 · 발매사",
+            "entries": [
+              {
+                "name": "폴리도르",
+                "original": "Polydor K.K.",
+                "note": "1991년 8cm 초판 (PODH-1058 · JAN 4988005090645)"
+              },
+              {
+                "name": "폴리도르 / 유니버설 뮤직 재팬",
+                "original": "Polydor / UNIVERSAL MUSIC JAPAN",
+                "note": "2000년 12cm 재발매반 (POCH-1975 · JAN 4988005248145)"
+              }
+            ],
+            "refs": [
+              "discogs_podh1058",
+              "umj_poch1975"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "songs": {
+    "track-01": {
+      "body": [
+        "정규 2집 <a href=\"../../albums/namae-wo-tsukete-yaru/index.html#track-11\">『名前をつけてやる』</a>의 대미를 장식하는 11번 트랙이자 선행 싱글 표제곡이다(표준 재생시간 3분 59초). 스핏츠 최초로 하세가와 토모키의 본격 오케스트레이션을 도입해 토모다 그룹 스트링스, 트롬본·프렌치 호른·피콜로 플루트·글로켄슈필 등 7조의 게스트 연주자가 밴드 사운드와 어우러진다(초판 크레딧의 호른 연주자 「藤田之比古」는 실제 연주자 후지타 오토히코 「藤田乙比古」의 오식).",
+        "동화적인 제목 때문에 스튜디오 지브리의 『魔女の宅急便』(1989)과 연결 짓는 청취자가 많지만, 쿠사노 마사무네가 창작 시 떠올린 모티프는 1960년대 미국 TV 드라마 『かわいい魔女ジニー(I Dream of Jeannie)』였다고 복수 자료가 전한다. 정작 가사 본문에는 ‘마녀’라는 단어가 한 번도 등장하지 않으며, 길을 떠나는 ‘너’를 배웅하며 언제든 이곳에 있겠다고 노래하는 시점이 훗날 「放浪カモメはどこまでも」「僕はきっと旅に出る」로 이어지는 스핏츠 ‘여행’ 모티프의 출발점을 이룬다.",
+        "1991년 싱글판과 2집 앨범판 사이의 별도 녹음·믹스 차이는 보고되지 않았다. 다만 1997년 초회 아날로그 LP 『名前をつけてやる』(POJH-1008)에서는 곡 순서가 재구성되어 마지막 곡이 아닌 SIDE A 첫 곡으로 전진 배치되었다가, 2017년 30주년 중량반 LP(UPJH-9025)에서 다시 CD 곡 순서(SIDE B 5번)로 복귀했다. 쿠사노는 『ロック大陸漫遊記』(2019년 스트링스 편곡 특집 등)에서도 오프닝 선곡으로 이 곡을 꼽았고, 공식 라이브 영상은 『JAMBOREE 1』·『ジャンボリー・デラックス』(1996년 5월 26일 나고야 공연), 라이브 음원은 『醒めない』 팬클럽 디럭스반 보너스 CD(2015년 『GO! GO! SCANDINAVIA VOL.6』)에 수록되었다."
+      ],
+      "refs": [
+        "jawiki_majotabi",
+        "apple_namae",
+        "spimo_2016ln3",
+        "discogs_namae_lp97",
+        "umj_upjh9025",
+        "tfm_p127",
+        "official_video02",
+        "jawiki_samenai"
+      ]
+    },
+    "track-02": {
+      "body": [
+        "1988년 11월 아마추어 시절 1,000장 한정으로 자주 제작했던 푸른색 소노시트 『鳥になって／UFOの見える丘』의 A면이자 인디즈 시기를 대표하던 간판곡을, 1991년 메이저 체제로 재녹음해 3rd 싱글 커플링으로 수록한 곡이다. 신주쿠 로프트 첫 단독 공연명 『鳥になった日』(1989년 7월 12일)와 정기 공연 『鳥になっちゃう日』의 이름 역시 이 곡에서 유래했다. 모든 정규 스튜디오 앨범에는 실리지 않고 약 7년 반 동안 싱글 B면에만 머물다가, 1999년 스페셜 앨범 <a href=\"../../albums/kachofugetsu/index.html#track-11\">『花鳥風月』</a>(11번 트랙)과 2021년 리마스터반 <a href=\"../../albums/kachofugetsu-plus/index.html#track-11\">『花鳥風月+』</a>(스티븐 마커슨 리마스터)에 수록되었다.",
+        "연주는 외부 게스트 없이 스핏츠 4인 편성만으로 이루어졌다. 1988년 소노시트 원반은 라이브 하우스 신주쿠 JAM 심야 패키지로 녹음되어 펑크 시절의 거친 연주와 공격적인 보컬이 특징이며(공식 CD화·디지털 공개 없음, 인디즈 레코드점 ‘五番街’ 차트 10위 기록), 1991년 싱글 재녹음판은 기세 있는 초기 기타 록의 틀을 유지하면서도 마지막 후렴 직전에 플랜저 이펙트를 걸어 2집 시기의 음향 색채를 입혔다.",
+        "가사는 새가 되어 나를 데려가 달라는 1절과 두더지가 되어 내 안으로 숨어들어 달라는 2절이 대비를 이루며, 쿠사노는 2025년 6월 15일 『ロック大陸漫遊記』(비상 모티프 특집)에서 스핏츠 특유의 ‘날아오르는 노래’ 계보의 최초기작으로 이 곡을 선곡했다. 상업 타이업과 공식 뮤직비디오는 제작되지 않았다.",
+        "라이브에서는 1988~1994년 초기 활동기 이후 10년 넘게 봉인되었다가, 2011년 『とげまる2011』·『とげまリーナ』 투어에서 부활했다. 2011년 7월 3일 사이타마 슈퍼 아레나 공연에서 쿠사노가 ‘아마추어 시절에 가까운 편곡으로 연주하겠다’고 선언하고 하드하게 선보인 무대와 타무라의 회고 MC는 <a href=\"../../videos/togemaru-20102011/index.html\">『SPITZ とげまる 20102011』</a> 본편 영상 및 초회 한정 보너스 CD에 수록되었다."
+      ],
+      "table": {
+        "caption": "「鳥になって」 주요 음원·영상 버전 계보",
+        "head": [
+          "버전",
+          "시기",
+          "수록 작품",
+          "주요 특징"
+        ],
+        "rows": [
+          [
+            "① 1988년 인디즈 소노시트판",
+            "1988년 11월",
+            "자주 제작 소노시트 『鳥になって／UFOの見える丘』 (1,000장 한정)",
+            "신주쿠 JAM 심야 녹음, 거친 펑크 편곡 · 미CD화·디지털 미공개"
+          ],
+          [
+            "② 1991년 메이저 싱글 재녹음판",
+            "1991년 10월 25일",
+            "3rd 싱글 (PODH-1058 / POCH-1975) → 『花鳥風月』(1999)",
+            "스핏츠 4인 편성 재녹음, 마지막 후렴 전 플랜저 처리 · 정규 앨범 미수록"
+          ],
+          [
+            "③ 2021년 리마스터판",
+            "2021년 9월 15일",
+            "『花鳥風月+』(UPCH-2224 / 2LP UPJH-9082~3 / 디지털)",
+            "1991년 마스터 기반 스티븐 마커슨 리마스터 (5:15 표기)"
+          ],
+          [
+            "④ 2011년 사이타마 라이브판",
+            "2011년 7월 3일 녹음",
+            "『SPITZ とげまる 20102011』 영상 & 초회 보너스 CD",
+            "아마추어 시절에 가까운 하드한 라이브 편곡"
+          ]
+        ]
+      },
+      "refs": [
+        "jawiki_majotabi",
+        "jawiki_kachofugetsu",
+        "spitzuni_torininatte",
+        "spitzbird_indies",
+        "ameblo_torininatte",
+        "tfm_20250615",
+        "fanplus_20110703",
+        "official_video12",
+        "apple_kachofugetsu_plus"
+      ]
+    }
+  },
+  "refs": {
+    "umj_poch1975": {
+      "title": "魔女旅に出る[CD MAXI] - スピッツ - UNIVERSAL MUSIC JAPAN",
+      "pub": "UNIVERSAL MUSIC JAPAN",
+      "url": "https://www.universal-music.co.jp/spitz/products/poch-1975/",
+      "kind": "공식 자료(음반사)",
+      "note": "2000년 12cm 재발매반 품번(POCH-1975)·발매일(2000.06.28) 확인"
+    },
+    "umj_upjh9025": {
+      "title": "名前をつけてやる [完全受注限定生産][アナログ] - スピッツ",
+      "pub": "UNIVERSAL MUSIC JAPAN",
+      "url": "https://www.universal-music.co.jp/spitz/products/upjh-9025/",
+      "kind": "공식 자료(음반사)",
+      "note": "2017년 30주년 중량반 LP 곡 순서 복귀 확인"
+    },
+    "umj_20250405": {
+      "title": "デジタルコンピレーションアルバム『新しい季節に聴きたい",
+      "pub": "UNIVERSAL MUSIC JAPAN",
+      "url": "https://www.universal-music.co.jp/spitz/news/2025-04-05/",
+      "kind": "공식 자료(음반사)",
+      "note": "2025년 팬 투표 디지털 컴필레이션 「魔女旅に出る」 9번 트랙 선출 확인"
+    },
+    "official_video02": {
+      "title": "JAMBOREE 1 | SPITZ OFFICIAL WEB SITE",
+      "pub": "SPITZ OFFICIAL WEB SITE",
+      "url": "https://spitz-web.com/discography/video-02/",
+      "kind": "공식 자료",
+      "note": "1996년 5월 26일 나고야 공연 「魔女旅に出る」 수록 확인"
+    },
+    "official_video07": {
+      "title": "ジャンボリー・デラックス | SPITZ OFFICIAL WEB SITE",
+      "pub": "SPITZ OFFICIAL WEB SITE",
+      "url": "https://spitz-web.com/discography/video-07/",
+      "kind": "공식 자료",
+      "note": "「魔女旅に出る」 라이브 영상 재수록 확인"
+    },
+    "official_video11": {
+      "title": "ソラトビデオCOMPLETE 1991-2011 | SPITZ OFFICIAL WEB SITE",
+      "pub": "SPITZ OFFICIAL WEB SITE",
+      "url": "https://spitz-web.com/discography/video-11/",
+      "kind": "공식 자료",
+      "note": "2nd~5th 싱글 MV 미제작·미수록 확인"
+    },
+    "official_video12": {
+      "title": "LIVE Blu-ray & DVD - SPITZ とげまる 20102011",
+      "pub": "SPITZ OFFICIAL WEB SITE",
+      "url": "https://spitz-web.com/discography/video-12/",
+      "kind": "공식 자료",
+      "note": "2011년 사이타마 공연 「鳥になって」 영상 및 보너스 CD 수록 확인"
+    },
+    "official_news5285": {
+      "title": "【スペースシャワーTV】「THE HISTORY 1987 - Spitz",
+      "pub": "SPITZ OFFICIAL WEB SITE",
+      "url": "https://spitz-web.com/news/5285/",
+      "kind": "공식 자료",
+      "note": "결성 30주년 특집 방송 방영 확인"
+    },
+    "spimo_2016ln3": {
+      "title": "アルバム・ライナーノーツ その3 text by田家秀樹(音楽評論家)",
+      "pub": "SPITZ mobile",
+      "url": "https://sp.spimo.net/feature/2016album_linernotes3",
+      "kind": "공식 자료",
+      "note": "스핏츠 ‘여행’ 모티프 계보 해설 확인"
+    },
+    "tfm_p127": {
+      "title": "SPITZ 草野マサムネのロック大陸漫遊記 -TOKYO FM 80.0MHz-",
+      "pub": "TOKYO FM",
+      "url": "https://www.tfm.co.jp/manyuki/p127",
+      "kind": "공식 방송 기록",
+      "note": "2019년 6월 2일 스트링스 편곡 특집 「魔女旅に出る」 선곡 확인"
+    },
+    "tfm_20250615": {
+      "title": "2025年6月15日オンエアリスト | SPITZ 草野マサムネのロック大陸漫",
+      "pub": "TOKYO FM",
+      "url": "https://www.tfm.co.jp/manyuki/report/46164",
+      "kind": "공식 방송 기록",
+      "note": "2025년 6월 15일 비상 모티프 특집 「鳥になって」 선곡 확인"
+    },
+    "jawiki_majotabi": {
+      "title": "魔女旅に出る - Wikipedia",
+      "pub": "Wikipedia日本語版",
+      "url": "https://ja.wikipedia.org/wiki/%E9%AD%94%E5%A5%B3%E6%97%85%E3%81%AB%E5%87%BA%E3%82%8B",
+      "kind": "2차 자료(백과사전)",
+      "note": "초판 PODH-1058·오케스트라 편성·하쿠산 세나 고원 스키장 타이업·제목 유래·「鳥になって」 재녹음 경위 참고"
+    },
+    "jawiki_namae": {
+      "title": "名前をつけてやる - Wikipedia",
+      "pub": "Wikipedia日本語版",
+      "url": "https://ja.wikipedia.org/wiki/%E5%90%8D%E5%89%8D%E3%82%92%E3%81%A4%E3%81%91%E3%81%A6%E3%82%84%E3%82%8B",
+      "kind": "2차 자료(백과사전)",
+      "note": "2집 세션 및 타나카 소이치로 라이너 노트 평가 참고"
+    },
+    "jawiki_kachofugetsu": {
+      "title": "花鳥風月 (スピッツのアルバム) - Wikipedia",
+      "pub": "Wikipedia日本語版",
+      "url": "https://ja.wikipedia.org/wiki/%E8%8A%B1%E9%B3%A5%E9%A2%A8%E6%9C%88_(%E3%82%B9%E3%83%94%E3%83%83%E3%83%84%E3%81%AE%E3%82%A2%E3%83%AB%E3%83%90%E3%83%A0)",
+      "kind": "2차 자료(백과사전)",
+      "note": "「鳥になって」 첫 앨범 수록 사양 참고"
+    },
+    "jawiki_works": {
+      "title": "スピッツの作品 - Wikipedia",
+      "pub": "Wikipedia日本語版",
+      "url": "https://ja.wikipedia.org/wiki/%E3%82%B9%E3%83%94%E3%83%83%E3%83%84%E3%81%AE%E4%BD%9C%E5%93%81",
+      "kind": "2차 자료(백과사전)",
+      "note": "Spitz Single Archives 12cm 재발매 및 폐반 이력 참고"
+    },
+    "jawiki_samenai": {
+      "title": "醒めない - Wikipedia",
+      "pub": "Wikipedia日本語版",
+      "url": "https://ja.wikipedia.org/wiki/%E9%86%92%E3%82%81%E3%81%AA%E3%81%84",
+      "kind": "2차 자료(백과사전)",
+      "note": "『醒めない』 팬클럽 한정반 보너스 CD 「魔女旅に出る」 수록 참고"
+    },
+    "discogs_podh1058": {
+      "title": "スピッツ – 魔女旅に出る - Discogs",
+      "pub": "Discogs",
+      "url": "https://www.discogs.com/ja/release/5981478-%E3%82%B9%E3%83%94%E3%83%83%E3%83%84-%E9%AD%94%E5%A5%B3%E6%97%85%E3%81%AB%E5%87%BA%E3%82%8B",
+      "kind": "음반 데이터베이스",
+      "note": "초판 8cm 품번(PODH-1058)·디렉터(竹内修)·믹싱(中村辰也) 크레딧 확인"
+    },
+    "discogs_namae_lp97": {
+      "title": "スピッツ = Spitz – 名前をつけてやる = Namae Wo Tsuketeyaru",
+      "pub": "Discogs",
+      "url": "https://www.discogs.com/ja/release/7715951-%E3%82%B9%E3%83%94%E3%83%83%E3%83%84-Spitz-%E5%90%8D%E5%89%8D%E3%82%92%E3%81%A4%E3%81%91%E3%81%A6%E3%82%84%E3%82%8B-Namae-Wo-Tsuketeyaru",
+      "kind": "음반 데이터베이스",
+      "note": "1997년 LP(POJH-1008) SIDE A-1 배치 확인"
+    },
+    "tower_poch1975": {
+      "title": "魔女旅に出る/スピッツ",
+      "pub": "TOWER RECORDS ONLINE",
+      "url": "https://tower.jp/item/556055",
+      "kind": "음반 데이터베이스",
+      "note": "2000년 재발매반 JAN(4988005248145) 확인"
+    },
+    "hmv_namae": {
+      "title": "名前をつけてやる : スピッツ - HMV&BOOKS online",
+      "pub": "HMV&BOOKS online",
+      "url": "https://www.hmv.co.jp/artist_%E3%82%B9%E3%83%94%E3%83%83%E3%83%84_000000000012708/item_%E5%90%8D%E5%89%8D%E3%82%92%E3%81%A4%E3%81%91%E3%81%A6%E3%82%84%E3%82%8B_678464",
+      "kind": "음반 데이터베이스",
+      "note": "2집 시기 송라이팅 해설 참고"
+    },
+    "apple_namae": {
+      "title": "名前をつけてやる - スピッツのアルバム - Apple Music",
+      "pub": "Apple Music",
+      "url": "https://music.apple.com/jp/album/namaewotsuketeyaru/1440647452",
+      "kind": "음원 서비스",
+      "note": "「魔女旅に出る」 3:59 재생시간 및 더 후 『Quadrophenia』 참조 해설 확인"
+    },
+    "apple_kachofugetsu_plus": {
+      "title": "花鳥風月+ - スピッツのアルバム - Apple Music",
+      "pub": "Apple Music",
+      "url": "https://music.apple.com/jp/album/kachoufuugetsuplus/1585118599",
+      "kind": "음원 서비스",
+      "note": "「鳥になって」 2021년 리마스터 음원 5:15 확인"
+    },
+    "fanplus_20110703": {
+      "title": "“スピッツらしさ”を第一に考えた、アリーナ・ライブの模様をレポート",
+      "pub": "Fanplus Music",
+      "url": "https://music.fanplus.co.jp/liveReport/201107008975705e1",
+      "kind": "음악 매체 리포트",
+      "note": "2011년 7월 3일 사이타마 공연 「鳥になって」 쿠사노·타무라 MC 기록 확인"
+    },
+    "jcast_fujii": {
+      "title": "藤井四段が「屈指の名曲」と指定 スピッツファン「（選曲が）激",
+      "pub": "J-CASTニュース",
+      "url": "https://www.j-cast.com/2017/12/31317908.html?p=all",
+      "kind": "언론 보도",
+      "note": "2017년 말 후지이 소타 4단 「魔女旅に出る」 극찬 및 반향 보도 확인"
+    },
+    "hyogo_setlist": {
+      "title": "昔のセットリスト：スピッツ編 - 兵庫慎司の「ロックの余談」",
+      "pub": "rockin'on.com",
+      "url": "https://rockinon.com/blog/hyogo/34110",
+      "kind": "음악 평론가 기록",
+      "note": "1991년 12월 17일 니혼세이넨칸 세트리스트 확인"
+    },
+    "spitzuni_majotabi": {
+      "title": "168時限目：魔女旅に出る - スピッツ大学",
+      "pub": "スピッツ大学",
+      "url": "https://itukamitaniji.hatenablog.com/entry/2017/05/14/143916",
+      "kind": "2차 자료(연구 블로그)",
+      "note": "2집 녹음 회고·호른/스트링스 계보 참고"
+    },
+    "spitzuni_torininatte": {
+      "title": "105時限目：鳥になって - スピッツ大学 - はてなブログ",
+      "pub": "スピッツ大学",
+      "url": "https://itukamitaniji.hatenablog.com/entry/2016/03/31/181433",
+      "kind": "2차 자료(연구 블로그)",
+      "note": "1988년 소노시트 제작비·1,000장 한정·五番街 차트 10위 참고"
+    },
+    "spitzuni_licorice": {
+      "title": "200時限目：リコリス - スピッツ大学 - はてなブログ",
+      "pub": "スピッツ大学",
+      "url": "https://itukamitaniji.hatenablog.com/entry/2018/03/03/235228",
+      "kind": "2차 자료(연구 블로그)",
+      "note": "호른 연주자 후지타 오토히코(藤田乙比古) 원반 오식(藤田之比古) 교정 확인"
+    },
+    "spitzbird_indies": {
+      "title": "スピッツ インディーズディスコグラフィー",
+      "pub": "spitzbird",
+      "url": "https://spitzbird.web.fc2.com/discography/indies.html",
+      "kind": "2차 자료(디스코그래피)",
+      "note": "1988년 소노시트 사양 및 펑크 편곡 특징 참고"
+    },
+    "spitzbird_20150612": {
+      "title": "スピッツ ライブレポート GO!GO!スカンジナビア vol.6 名古屋",
+      "pub": "spitzbird",
+      "url": "https://spitzbird.web.fc2.com/report/live20150612.html",
+      "kind": "2차 자료(공연 리포트)",
+      "note": "하쿠산 세나 고원 스키장 타이업 호텔 파티 연주 일화 참고"
+    },
+    "ameblo_torininatte": {
+      "title": "鳥になって | 「とげまるな日々」",
+      "pub": "ameblo(라디오 기록)",
+      "url": "https://ameblo.jp/honoho-1221/entry-12650996195.html",
+      "kind": "2차 자료(방송 발언 요약)",
+      "note": "2021년 1월 라디오 신주쿠 JAM 심야 녹음 회고 참고"
+    },
+    "etomochang_8cm": {
+      "title": "スピッツの8cmシングルCDを愛でる - 徒然とエモーション",
+      "pub": "hatenablog(실물 리뷰)",
+      "url": "https://etomochang.hatenablog.com/entry/2021/03/06/231641",
+      "kind": "2차 자료(실물 기록)",
+      "note": "8cm CD 음반면 고양이 디자인 확인"
+    }
+  }
+}

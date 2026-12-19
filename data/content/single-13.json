@@ -1,0 +1,739 @@
+{
+  "slug": "single-13",
+  "updated": "2026-12-17",
+  "about": "스핏츠 13th Single 『チェリー』 심층 작품 해설·전곡 연구·음원 버전 비교·제작진·참고문헌.",
+  "intro": [
+    "『チェリー』는 스핏츠가 1996년 4월 10일 발표한 13th 싱글이자, 같은 해 10월 발매된 정규 7집 <a href=\"../../albums/indigo-chiheisen/index.html\">『インディゴ地平線』</a>의 선행 싱글이다. 발매 당시에는 별다른 타이업이 없었음에도 등장 4주째인 <strong>1996년 5월 13일 자 오리콘 주간 싱글 랭킹 1위</strong>(신작 싱글 첫 1위, 통산 2번째 1위)에 올라 최종 누적 <strong>161.3만 장</strong>을 기록했다. 이후 다운로드 밀리언과 스트리밍 3억 회, YouTube 뮤직비디오 1억 회를 모두 넘기며 일본 대중음악을 대표하는 봄 스탠더드로 자리 잡았다.",
+    "실물 판본은 1996년 4월 10일 초판 8cm CD(PODH-1305, 초회 우표형 스티커 사양), 1996년 7월 7일 칠석 한정 7인치 아날로그반(POKH-1002 / SP-002, B면 「空も飛べるはず」), 2000년 6월 28일 12cm 맥시 재발매반(POCH-1985) 세 형태로 발매되었다. 표제곡 「チェリー」가 싱글과 7집·베스트 전반에서 <strong>사카모토 미츠히로(坂本充弘)</strong>의 오리지널 믹스를 일관되게 유지하는 반면, 커플링곡 <strong>「バニーガール」</strong>은 7집 수록 당시 <strong>모리야마 야스유키(森山恭行)</strong> 리믹스판(3분 49~50초)으로 교체되어, 사카모토의 싱글 오리지널 믹스(약 3분 55초)는 폐반된 CD 싱글에서만 들을 수 있는 희귀 음원으로 남아 있다."
+  ],
+  "introRefs": [
+    "umj_poch1985",
+    "billboard_podh1305",
+    "discogs_pokh1002",
+    "jawiki_cherry",
+    "discogs_indigo",
+    "oricon_300m"
+  ],
+  "story": {
+    "title": "작품 해설",
+    "toc": "작품 해설",
+    "lede": "1996년 CD 전성기의 무타이업 승부수와 녹음 체제, 시말서 일화가 남은 우표 스티커 표지와 7집 연동 기믹, 타케우치 테츠로의 원컷 MV, CD·다운로드·스트리밍·MV 4개 지표를 분리해 살피는 30년 기록사를 정리한다.",
+    "chapters": [
+      {
+        "id": "story-production",
+        "h": "1996년 전성기의 무타이업 승부수와 사카모토 미츠히로 세션",
+        "body": [
+          "1995년 『ロビンソン』(162.4만 장), 『涙がキラリ☆』(98.1만 장), 6집 『ハチミツ』(첫 앨범 1위·밀리언)로 연타석 히트를 터뜨린 스핏츠는 1995년 10월부터 1996년 2월까지 46회 규모의 전국 투어 『TONGARI '95-'96』을 소화했다. 투어 도중인 1996년 2월 12일 자 오리콘 차트에서는 1994년 발표작 『空も飛べるはず』가 드라마 『白線流し』 주제가로 역주행해 밴드 첫 주간 1위와 밀리언을 달성했다. 댄스 비트가 차트를 지배하던 1996년 봄, 9개월 만의 신작으로 내놓은 『チェリー』는 대형 타이업 없이 담백한 어쿠스틱 록으로 정면 승부를 건 작품이었다.",
+          "표제곡 「チェリー」는 투어 한창때인 1996년 1~2월 도쿄의 GREENBIRD SUGINAMI와 KEY-STONE STUDIO에서 녹음되었다. 프로듀스와 편곡은 사사지 마사노리(笹路正徳)와 스핏츠가 공동으로 맡았고(사사지 체제의 마지막 정규 앨범 『インディゴ地平線』으로 이어짐), 녹음과 믹싱은 두 곡 모두 엔지니어 <strong>사카모토 미츠히로(坂本充弘)</strong>가 담당했다.",
+          "이 엔지니어 배치는 반년 뒤 7집 『インディゴ地平線』에서 흥미로운 음원 분기를 낳았다. 7집 본편의 믹싱을 모리야마 야스유키(森山恭行)가 맡으면서 표제곡 「チェリー」는 사카모토 믹스 그대로 마지막 12번 트랙에 실렸지만, 커플링곡 「バニーガール」는 사카모토 녹음 트랙을 모리야마가 새로 리믹스해 8번 트랙에 수록했다."
+        ],
+        "refs": [
+          "jawiki_band",
+          "official_bio",
+          "jawiki_cherry",
+          "discogs_recycle",
+          "discogs_indigo",
+          "jawiki_indigo",
+          "nbs_sasaji2017"
+        ]
+      },
+      {
+        "id": "story-artwork-editions",
+        "h": "우표 스티커 싱글 표지(‘체리 스탬프’)와 3가지 실물 판본",
+        "body": [
+          "초판 8cm CD(PODH-1305)의 앞면 표지는 아트 디렉터 <strong>키무라 유타카(木村豊 / Central 67)</strong>가 디자인했다. 멤버 4명의 옆얼굴을 우표 시트처럼 빼곡히 배열한 이른바 ‘체리 스탬프’ 도안으로, 초회 생산반에는 실제로 한 장씩 떼어 붙일 수 있는 24면 우표형 스티커를 표지 앞면에 직접 가공했다. 키무라는 훗날 인터뷰에서 자신이 맡은 작업 중 가장 큰 소동이 난 표지로 『チェリー』를 꼽으며, 특수 가공 비용이 막대해 나중에 디렉터 타케우치 오사무가 시말서를 써야 했던 CD 호황기 일화를 밝혔다. 이 스티커는 반년 뒤 나온 7집 『インディゴ地平線』 초회반 오렌지 트레이 아래 인쇄된 엽서에 붙일 수 있도록 연동 설계되어 있었다.",
+          "실물 판본은 세 갈래로 나뉜다. 1996년 4월 10일 초판 8cm CD(PODH-1305, JAN 4988005178176)와 2000년 6월 28일 12cm 맥시 재발매반(POCH-1985, JAN 4988005248244, 초회 스핏츠 로고 플라스틱 케이스)은 모두 「チェリー」와 「バニーガール」 두 곡을 담았다. 반면 1996년 7월 7일 칠석에 한정 생산된 7인치 아날로그반(POKH-1002 / SP-002, JAN 4988005183217)은 사탕 과자 ‘페즈(PEZ)’ 스핏츠 모델 사진의 펼침 표지를 채택하고, Side B에 「バニーガール」 대신 1996년 상반기를 휩쓴 「空も飛べるはず」를 짝지은 2대 밀리언곡 기획반이다(세 판본 모두 폐반)."
+        ],
+        "refs": [
+          "joysound_kimura",
+          "ameblo_stamp",
+          "jawiki_cherry",
+          "jawiki_works",
+          "umj_poch1985",
+          "neowing_poch1985",
+          "fanfan_podh1305",
+          "discogs_pokh1002"
+        ]
+      },
+      {
+        "id": "story-mv-live",
+        "h": "타케우치 테츠로의 원컷 MV와 공연·영상 수록 계보",
+        "body": [
+          "표제곡 「チェリー」의 공식 뮤직비디오는 타케우치 테츠로(竹内鉄郎)가 연출했다. 밝은 실내에서 선명한 색감의 의상을 입은 멤버 4명이 미소를 머금고 연주하는 모습을 컷 분할 없이 치밀한 카메라 워크로 담아낸 원컷(올 1컷) 영상이다. 1997년 칠석 발매 VHS <a href=\"../../videos/soratovideo-2/index.html\">『ソラトビデオ2』</a>로 처음 상품화된 뒤 <a href=\"../../videos/soratovideo-complete/index.html\">『ソラトビデオCOMPLETE 1991-2011』</a>에도 수록되었으며, 2010년 4월 23일 YouTube spitzclips에 공개된 영상은 2023년 2월 6일 1억 회를 돌파해 2026년 기준 1억 3,600만 회를 넘어섰다.",
+          "발매 이듬달인 1996년 5월에는 레코딩에 참여한 시노자키 스트링스·호른 섹션과 함께한 특별 투어 『カゲロウの集い』에서 「チェリー」를 선보였고(『JAMBOREE 1』 수록), 1996년 10월~1997년 5월에는 전 70회 장기 투어를 완주했다. 이후 <a href=\"../../videos/togemaru-20102011/index.html\">『とげまる20102011』</a>, <a href=\"../../videos/samenai-2016/index.html\">『醒めない』</a>(2016, 「チェリー」·「バニーガール」 동시 수록), <a href=\"../../videos/thirty30fifty50/index.html\">『THIRTY30FIFTY50』</a>(2017) 등 주요 공연 영상에 빠지지 않고 담겼으며, 커플링곡 「バニーガール」 역시 <a href=\"../../videos/jamboree-2/index.html\">『JAMBOREE 2』</a>·<a href=\"../../videos/jamboree-deluxe/index.html\">『ジャンボリー・デラックス』</a>·『醒めない』 등에 수록되었다."
+        ],
+        "refs": [
+          "jawiki_takeuchi",
+          "jawiki_cherry",
+          "yutura_spitz",
+          "jawiki_works",
+          "official_video07",
+          "official_video12",
+          "official_bio",
+          "jawiki_band"
+        ]
+      },
+      {
+        "id": "story-commercial-records",
+        "h": "CD·다운로드·스트리밍·MV 4개 지표의 30년 대기록",
+        "body": [
+          "1996년 4월 10일 발매일은 동시대 라이벌 Mr.Children의 『花 －Memento-Mori－』와 정면으로 겹쳤다. 첫 주(4월 22일 자)와 2주째(4월 29일 자) 2주 연속 2위를 기록한 뒤 3주째 5위에서 『花』를 처음 앞질렀고, 등장 4주째인 <strong>1996년 5월 13일 자</strong>에 전주 5위에서 급반등해 <strong>오리콘 주간 1위</strong>를 거머쥐었다(이듬주 5월 20일 자 밀리언 돌파). 총 27주 차트에 머물며 1996년 연간 4위, 최종 누적 <strong>161.3만 장</strong>(스핏츠 역대 2위)을 올렸고 RIAJ 1996년 11월도 쿼드러플 플래티넘(160만 장 이상)으로 기록되어 있다.",
+          "디지털 시대의 지표는 집계 기관과 시점을 분리해 볼 때 그 위상이 더욱 선명하다. <strong>풀 다운로드</strong> 부문에서는 2006년 3월 25일 공개 개시 이후 19년 3개월(CD 발매 약 29년 3개월) 만인 <strong>2025년 6월도(7월 18일 발표) RIAJ 다운로드 밀리언(100만 DL 이상)</strong>을 달성해 역대 최장 기간 기록을 세웠다. <strong>스트리밍 3억 회</strong> 돌파 시점도 집계 기관마다 다르다. <strong>오리콘 주간 스트리밍 랭킹</strong>에서는 2025년 11월 26일 발표(12월 1일 자, 누적 3억 1만 9,069회)로 팀 통산 두 번째 3억 회를 기록했다. <strong>RIAJ 스트리밍 인증</strong>은 2022년 4월도 골드와 2024년 7월도 더블 플래티넘을 거쳐 <strong>2026년 1월도(2월 27일 발표) 트리플 플래티넘(3억 회 이상)</strong>에 올랐고, <strong>Billboard JAPAN</strong>은 2023년 7월 1억 회와 2025년 3월 2억 회를 지나 <strong>2026년 5월경 3억 회</strong>를 넘어섰다.",
+          "2021년도 MPA상 스탠더드 송상(NexTone) 수상, 2025년 DAM 연간 노래방 15위 등 세대를 뛰어넘는 저력을 유지하고 있으며, 2026년 10월 23일에는 7집 『インディゴ地平線 30th Anniversary Edition』(2027년 3월 3일 발매 예정, 상세 사양 미발표)도 예고되었다."
+        ],
+        "refs": [
+          "thisispop_spitz",
+          "oricon_300m",
+          "jawiki_cherry",
+          "prtimes_dl_million",
+          "prtimes_dl_pdf",
+          "billboard_200m",
+          "billboard_100m",
+          "nextone_mpa2021",
+          "note_cherry_30y",
+          "umj_indigo30",
+          "cdjournal_indigo30",
+          "official_playlist35"
+        ]
+      }
+    ]
+  },
+  "creditsSection": {
+    "id": "credits",
+    "title": "제작진 및 참여진",
+    "toc": "제작진",
+    "lede": "13th 싱글 초판(PODH-1305)·7집 부클릿 및 관련 데이터베이스에서 확인된 제작진과 연주자 정보다. 관현 서포트진은 표제곡 「チェリー」 고유 크레딧이다.",
+    "groups": [
+      {
+        "category": "core-staff",
+        "items": [
+          {
+            "role": "프로듀서 · 편곡",
+            "roleOriginal": "Produced & Arranged by",
+            "entries": [
+              {
+                "name": "사사지 마사노리",
+                "original": "笹路正徳",
+                "works": "전곡 (트랙 01~02)"
+              },
+              {
+                "name": "스핏츠",
+                "original": "スピッツ",
+                "works": "전곡 (트랙 01~02)"
+              }
+            ],
+            "refs": [
+              "jawiki_cherry"
+            ]
+          },
+          {
+            "role": "작사 · 작곡",
+            "entries": [
+              {
+                "name": "쿠사노 마사무네",
+                "original": "草野正宗",
+                "works": "전곡 (트랙 01~02)"
+              }
+            ],
+            "refs": [
+              "jawiki_cherry"
+            ]
+          },
+          {
+            "role": "디렉터 · 이그제큐티브 프로듀서",
+            "entries": [
+              {
+                "name": "타케우치 오사무",
+                "original": "竹内修",
+                "affiliation": "Polydor",
+                "note": "Director"
+              },
+              {
+                "name": "타카하시 노부히코",
+                "original": "高橋信彦",
+                "affiliation": "Road & Sky",
+                "note": "Executive Producer"
+              }
+            ],
+            "refs": [
+              "jawiki_cherry",
+              "joysound_kimura"
+            ]
+          }
+        ]
+      },
+      {
+        "category": "musicians",
+        "items": [
+          {
+            "role": "스핏츠",
+            "entries": [
+              {
+                "name": "쿠사노 마사무네",
+                "original": "草野マサムネ",
+                "instrument": "Vocals"
+              },
+              {
+                "name": "미와 테츠야",
+                "original": "三輪テツヤ",
+                "instrument": "Guitars"
+              },
+              {
+                "name": "타무라 아키히로",
+                "original": "田村明浩",
+                "instrument": "Bass Guitar"
+              },
+              {
+                "name": "사키야마 타츠오",
+                "original": "﨑山龍男",
+                "instrument": "Drums"
+              }
+            ],
+            "refs": [
+              "jawiki_cherry"
+            ]
+          }
+        ]
+      },
+      {
+        "category": "support-musicians",
+        "items": [
+          {
+            "role": "건반 · 프로그래밍",
+            "entries": [
+              {
+                "name": "사사지 마사노리",
+                "original": "笹路正徳",
+                "instrument": "Keyboards",
+                "works": "「チェリー」"
+              },
+              {
+                "name": "요코야마 츠요시",
+                "original": "横山剛",
+                "instrument": "Programming",
+                "works": "「チェリー」 (Wikipedia 기재)"
+              }
+            ],
+            "refs": [
+              "jawiki_cherry"
+            ]
+          },
+          {
+            "role": "목관 · 색소폰 · 스트링스",
+            "entries": [
+              {
+                "name": "제이크 H. 콘셉시온",
+                "original": "ジェイク・H・コンセプション",
+                "instrument": "Clarinet",
+                "works": "「チェリー」"
+              },
+              {
+                "name": "야기누마 히로시 · 타카노 마사키",
+                "original": "柳沼寛, 高野正幹",
+                "instrument": "Alto Saxophone",
+                "works": "「チェリー」"
+              },
+              {
+                "name": "모리 마모루 · 우에자토 미노루",
+                "original": "森守 (Tenor Sax), 上里稔 (Baritone Sax)",
+                "works": "「チェリー」"
+              },
+              {
+                "name": "시노자키 스트링스",
+                "original": "篠崎ストリングス (篠崎正嗣グループ)",
+                "instrument": "Strings",
+                "works": "「チェリー」"
+              }
+            ],
+            "refs": [
+              "jawiki_cherry"
+            ]
+          }
+        ]
+      },
+      {
+        "category": "recording-sound",
+        "items": [
+          {
+            "role": "녹음 · 믹싱 엔지니어",
+            "roleOriginal": "Recorded & Mixed by",
+            "entries": [
+              {
+                "name": "사카모토 미츠히로",
+                "original": "坂本充弘",
+                "note": "싱글 전 2곡 녹음·믹스 (7집 「バニーガール」만 모리야마 야스유키 리믹스)"
+              }
+            ],
+            "refs": [
+              "discogs_indigo",
+              "jawiki_indigo"
+            ]
+          },
+          {
+            "role": "녹음 스튜디오",
+            "entries": [
+              {
+                "name": "GREENBIRD SUGINAMI / KEY-STONE STUDIO",
+                "note": "1996년 1~2월 「チェリー」 녹음"
+              }
+            ],
+            "refs": [
+              "discogs_recycle",
+              "jawiki_cherry"
+            ]
+          }
+        ]
+      },
+      {
+        "category": "artwork-design",
+        "items": [
+          {
+            "role": "아트 디렉션 · 디자인",
+            "roleOriginal": "Art Direction & Design",
+            "entries": [
+              {
+                "name": "키무라 유타카",
+                "original": "木村豊",
+                "affiliation": "Central 67",
+                "note": "초판 우표형 스티커(‘체리 스탬프’) 디자인"
+              }
+            ],
+            "refs": [
+              "joysound_kimura",
+              "jawiki_cherry"
+            ]
+          }
+        ]
+      },
+      {
+        "category": "cinematography-post",
+        "items": [
+          {
+            "role": "뮤직비디오 감독",
+            "entries": [
+              {
+                "name": "타케우치 테츠로",
+                "original": "竹内鉄郎",
+                "works": "「チェリー」 공식 뮤직비디오 (올 1컷)"
+              }
+            ],
+            "refs": [
+              "jawiki_takeuchi",
+              "jawiki_cherry"
+            ]
+          }
+        ]
+      },
+      {
+        "category": "production-distribution",
+        "items": [
+          {
+            "role": "레이블 · 발매사",
+            "entries": [
+              {
+                "name": "폴리도르",
+                "original": "Polydor",
+                "note": "1996년 8cm 초판(PODH-1305 · JAN 4988005178176) · 1996년 7인치(POKH-1002 · JAN 4988005183217)"
+              },
+              {
+                "name": "폴리도르 / 유니버설 뮤직 재팬",
+                "original": "Polydor / UNIVERSAL MUSIC JAPAN",
+                "note": "2000년 12cm 재발매반(POCH-1985 · JAN 4988005248244)"
+              }
+            ],
+            "refs": [
+              "billboard_podh1305",
+              "fanfan_podh1305",
+              "discogs_pokh1002",
+              "umj_poch1985",
+              "neowing_poch1985"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "songs": {
+    "track-01": {
+      "body": [
+        "1996년 4월 타이업 없이 발매되어 세대를 초월한 봄의 대표곡으로 자리 잡은 13th 싱글 표제곡이자 7집 <a href=\"../../albums/indigo-chiheisen/index.html#track-12\">『インディゴ地平線』</a>의 마지막 12번 트랙이다. 재생시간은 4분 19초~4분 24초, 조성은 C장조, 템포는 BPM 97~98이며 저작권 등록은 JASRAC 038-6065-5(녹음·방송·전송 권리 NexTone 위탁, ISRC JPPO00263070)다. 1995년 가을 투어 직전 오랜만에 자전거를 사서 타다가 학생 시절의 풋풋함을 떠올리며 착상한 멜로디로, 가제는 「びわ」(비파)였다. 정식 제목 「チェリー」에는 ‘체리 보이즈’라는 쑥스러운 농담과 함께 풋풋함과 청춘에서의 출발·탈피라는 이중의 상징이 담겼다.",
+        "사키야마 타츠오의 상징적인 드럼 필인으로 문을 열고, C–G–Am–F 4코드 순환과 캐논 진행 등 친숙한 다장조 다이어토닉 진행 위에 클라리넷(제이크 H. 콘셉시온), 4관 색소폰, 시노자키 스트링스가 절제된 밴드 사운드 틈새로 부드럽게 스며든다. 겉으로는 가볍게 들리지만 A멜로디부터 중고음이 이어져 원곡 키로 부르기에는 난도가 결코 낮지 않다. 가사 속에 ‘벚꽃’이라는 말은 한 번도 나오지 않지만, 이별의 기억을 안고 앞으로 나아가는 보편적 정서 덕분에 봄을 대표하는 스탠더드가 되었다.",
+        "발매 당시 무타이업이었으나 10년 뒤인 2006년 FM802 봄 「ACCESS!」 캠페인송으로 수많은 아티스트의 커버 릴레이와 특별 라이브(쿠사노 게스트 출연)를 낳았고, 2019년 NTT 동일본 CM 대합창 커버와 2025년 12월 유니버설 뮤직 TV-CM으로도 이어졌다. PUFFY, POLYSICS(『一期一会』), 츠지 아야노, KAN, 후쿠야마 마사하루, Kan Sano(2026) 등 국내외 커버와 합창·취주악 교재 채택도 폭넓다. 스튜디오 음원은 싱글·7집·『RECYCLE』·<a href=\"../../albums/cyclehit-1991-1997/index.html#track-13\">『CYCLE HIT 1991-1997』</a> 전반에서 <strong>사카모토 미츠히로 오리지널 믹스 1종</strong>이 유지된다."
+      ],
+      "refs": [
+        "jawiki_cherry",
+        "chordwiki_cherry",
+        "nextone_mpa2021",
+        "spotify_cherry_isrc",
+        "atwiki_cherry",
+        "jdwyl_cherry",
+        "jstage_cherry",
+        "tower_aprilset",
+        "discogs_recycle",
+        "jawiki_indigo",
+        "umj_20170414",
+        "umj_20171002"
+      ]
+    },
+    "track-02": {
+      "body": [
+        "13th CD 싱글(PODH-1305 / POCH-1985)의 커플링으로 처음 발표된 BPM 152의 질주감 넘치는 기타 팝·록 넘버다(JASRAC 038-6066-3, 표제곡 바로 다음 연번; 1996년 7인치 POKH-1002에는 미수록). 쿠사노 마사무네가 TV 프로그램 『欽ちゃんの仮装大賞』 어시스턴트의 버니걸 의상을 보고 착상했으며, 가제 역시 「バニーガール」 그대로였다. 대히트 직후 ‘「チェリー」 한 곡만으로는 스핏츠 특유의 기묘함이 부족하다’는 셀프 프로듀스 의식 아래 상쾌한 멜로디와 날카로운 시니컬 가사가 부딪히는 이 곡을 커플링으로 배치했다.",
+        "4인 밴드 연주를 전면에 세운 사운드에 스핏츠 곡 가운데 드물게 후렴 첫머리에 놓인 영어 프레이즈가 강렬한 인상을 남기며, 음악 평론(Mikiki)에서는 틴에이지 팬클럽을 떠올리게 하는 기타 팝 감각을 짚는다. 상업 타이업과 뮤직비디오는 없으나 라이브에서는 인트로만으로 객석을 들끓게 하는 인기곡으로 정착해 <a href=\"../../videos/jamboree-2/index.html\">『JAMBOREE 2』</a>, <a href=\"../../videos/jamboree-deluxe/index.html\">『ジャンボリー・デラックス』</a>, <a href=\"../../videos/samenai-2016/index.html\">『醒めない』</a> 등에 실황이 담겼고 2026년 팬클럽 투어에서도 연주되었다.",
+        "음원 계보에서 가장 중요한 사실은 <strong>싱글 오리지널 믹스가 정규 앨범과 디지털 어디에도 실리지 않았다</strong>는 점이다. 초판 8cm 싱글(PODH-1305)에는 사카모토 미츠히로가 녹음·믹스한 <strong>싱글 오리지널 믹스(약 3분 55초)</strong>가 담겼으나, 반년 뒤 정규 7집 <a href=\"../../albums/indigo-chiheisen/index.html#track-08\">『インディゴ地平線』</a> 8번 트랙에는 엔지니어 <strong>모리야마 야스유키(森山恭行)가 리믹스한 판본(3분 49~50초)</strong>이 수록되었다(부클릿 크레딧에 <code>remixed by 森山恭行</code> 명기). 현재 레코초쿠·Apple Music·Spotify·YouTube Topic으로 제공되는 디지털 음원은 모두 7집 모리야마 리믹스 1종류뿐이어서, 사카모토 오리지널 믹스를 감상하려면 폐반된 CD 싱글을 찾아야 한다."
+      ],
+      "table": {
+        "caption": "「バニーガール」 스튜디오 음원 믹스 비교 (싱글 오리지널 믹스 독점)",
+        "head": [
+          "버전",
+          "믹싱 엔지니어",
+          "길이",
+          "수록 음반 및 접근성"
+        ],
+        "rows": [
+          [
+            "싱글 오리지널 믹스",
+            "사카모토 미츠히로 (坂本充弘)",
+            "약 3:55",
+            "13th CD 싱글(PODH-1305 / POCH-1985) 한정 — 정규 앨범·베스트·현행 주요 스트리밍 미수록"
+          ],
+          [
+            "7집 앨범 리믹스판",
+            "모리야마 야스유키 (森山恭行)",
+            "3:49~3:50",
+            "7집 『インディゴ地平線』(Track 08, 2002 리마스터·2008 SHM-CD·2017 LP 포함) 및 현행 전 디지털·스트리밍"
+          ]
+        ]
+      },
+      "refs": [
+        "jawiki_cherry",
+        "chordwiki_bunny",
+        "discogs_indigo",
+        "jawiki_indigo",
+        "fragola_diff",
+        "mikiki_indigo",
+        "pia_nyai",
+        "samo_catalog",
+        "apple_indigo",
+        "official_video07",
+        "note_gosuka9"
+      ]
+    }
+  },
+  "refs": {
+    "umj_poch1985": {
+      "title": "チェリー[CD MAXI] - スピッツ - UNIVERSAL MUSIC JAPAN",
+      "pub": "UNIVERSAL MUSIC JAPAN",
+      "url": "https://www.universal-music.co.jp/spitz/products/poch-1985/",
+      "kind": "공식 자료(음반사)",
+      "note": "2000년 12cm 재발매반 품번(POCH-1985)·발매일(2000.06.28)·수록곡 확인"
+    },
+    "umj_20170414": {
+      "title": "祝！結成30周年記念！！ 全シングル曲に新曲3曲を加えた“年内期間",
+      "pub": "UNIVERSAL MUSIC JAPAN",
+      "url": "https://www.universal-music.co.jp/spitz/news/2017-04-14/",
+      "kind": "공식 자료(음반사)",
+      "note": "2017년 『CYCLE HIT』 마커슨 리마스터·30주년 LP 사양 확인"
+    },
+    "umj_20171002": {
+      "title": "2017年7月5日(水)に発売された『CYCLE HIT 1991-2017 Spitz",
+      "pub": "UNIVERSAL MUSIC JAPAN",
+      "url": "https://www.universal-music.co.jp/spitz/news/2017-10-02/",
+      "kind": "공식 자료(음반사)",
+      "note": "6LP BOX 마커슨 마스터·고테츠 토오루 커팅 확인"
+    },
+    "umj_indigo30": {
+      "title": "アルバム 『インディゴ地平線』30周年記念盤 発売決定！ - スピッツ",
+      "pub": "UNIVERSAL MUSIC JAPAN",
+      "url": "https://www.universal-music.co.jp/spitz/news/2026-10-23/",
+      "kind": "공식 자료(음반사)",
+      "note": "2027.03.03 예정 7집 30주년 기념반 공식 발표(미발매)"
+    },
+    "official_bio": {
+      "title": "BIOGRAPHY | SPITZ OFFICIAL WEB SITE",
+      "pub": "SPITZ OFFICIAL WEB SITE",
+      "url": "https://spitz-web.com/profile/biography/",
+      "kind": "공식 자료",
+      "note": "1996년 투어 및 2019.10.09 전곡 스트리밍 공개 연혁 확인"
+    },
+    "official_playlist35": {
+      "title": "CYCLE HIT PLAYLIST 2025→1991 Spitz Debut 35th Limited-time",
+      "pub": "SPITZ OFFICIAL WEB SITE",
+      "url": "https://spitz-web.com/discography/album-20/",
+      "kind": "공식 자료",
+      "note": "2026년 35주년 한정 플레이리스트 39번 트랙 수록 확인"
+    },
+    "official_video07": {
+      "title": "ジャンボリー・デラックス | SPITZ OFFICIAL WEB SITE",
+      "pub": "SPITZ OFFICIAL WEB SITE",
+      "url": "https://spitz-web.com/discography/video-07/",
+      "kind": "공식 자료",
+      "note": "『ジャンボリー・デラックス』 「チェリー」·「バニーガール」 수록 확인"
+    },
+    "official_video12": {
+      "title": "LIVE Blu-ray & DVD - SPITZ とげまる 20102011",
+      "pub": "SPITZ OFFICIAL WEB SITE",
+      "url": "https://spitz-web.com/discography/video-12/",
+      "kind": "공식 자료",
+      "note": "『とげまる20102011』 「チェリー」 수록 확인"
+    },
+    "oricon_300m": {
+      "title": "スピッツ、「チェリー」が自身2作目の累積再生数3億回突破",
+      "pub": "ORICON NEWS",
+      "url": "https://www.oricon.co.jp/news/2420740/full/",
+      "kind": "공식 차트 보도",
+      "note": "2025.12.01 자 오리콘 누적 스트리밍 3억 1만 9,069회·CD 161.3만 장·1996.05.13 1위 확인"
+    },
+    "prtimes_dl_million": {
+      "title": "６月度ダウンロード認定～スピッツ「チェリー」がミリオン認定",
+      "pub": "PR TIMES (RIAJ)",
+      "url": "https://prtimes.jp/main/html/rd/p/000000610.000010908.html",
+      "kind": "공식 보도자료(협회)",
+      "note": "2025년 6월도(7/18 발표) RIAJ 풀 다운로드 밀리언 달성 확인"
+    },
+    "prtimes_dl_pdf": {
+      "title": "2025年6月度ダウンロード認定 - PR TIMES",
+      "pub": "PR TIMES (RIAJ)",
+      "url": "https://prtimes.jp/a/?c=10908&r=610&f=d10908-610-212f42c4976a83925abd0b1c3038e758.pdf",
+      "kind": "공식 보도자료(협회)",
+      "note": "다운로드 제공 개시일(2006.03.25) 및 밀리언 인증 확인"
+    },
+    "billboard_200m": {
+      "title": "スピッツ「チェリー」累計再生数2億回突破 - Billboard JAPAN",
+      "pub": "Billboard JAPAN",
+      "url": "https://www.billboard-japan.com/d_news/detail/147789",
+      "kind": "공식 차트 매체",
+      "note": "2025.03.26 Billboard JAPAN 누적 2억 회 돌파 확인"
+    },
+    "billboard_100m": {
+      "title": "【ビルボード】ストリーミング1億回突破曲一覧 | Special",
+      "pub": "Billboard JAPAN",
+      "url": "https://www.billboard-japan.com/special/detail/5087/",
+      "kind": "공식 차트 매체",
+      "note": "Billboard JAPAN 누적 3억 회 돌파(2026년 5월경) 확인"
+    },
+    "billboard_podh1305": {
+      "title": "スピッツ「チェリー／バニーガール」 | PODH-1305",
+      "pub": "Billboard JAPAN",
+      "url": "https://www.billboard-japan.com/goods/detail/201192",
+      "kind": "유통 데이터베이스",
+      "note": "초판 8cm(PODH-1305)·1996.04.10 발매 확인"
+    },
+    "nextone_mpa2021": {
+      "title": "2021年度MPA賞受賞作品のお知らせ - NexTone",
+      "pub": "NexTone",
+      "url": "https://www.nex-tone.co.jp/news/2021/12/09/628/",
+      "kind": "저작권 관리 단체",
+      "note": "2021년도 MPA상 스탠더드 송상 및 음악 출판사(로드 앤드 스카이) 확인"
+    },
+    "neowing_poch1985": {
+      "title": "チェリー スピッツ CDアルバム - Neowing",
+      "pub": "Neowing",
+      "url": "https://www.neowing.co.jp/product/POCH-1985",
+      "kind": "유통 데이터베이스",
+      "note": "2000년 12cm JAN(4988005248244)·초회 스핏츠 로고 케이스·폐반 확인"
+    },
+    "fanfan_podh1305": {
+      "title": "スピッツ - チェリー PODH-1305/中古CD・レコード・DVDの超専門",
+      "pub": "fanfan1.com",
+      "url": "https://www.fanfan1.com/products/detail/812196",
+      "kind": "유통 데이터베이스",
+      "note": "초판 8cm JAN(4988005178176) 확인"
+    },
+    "discogs_pokh1002": {
+      "title": "スピッツ – チェリー／空も飛べるはず - Discogs",
+      "pub": "Discogs",
+      "url": "https://www.discogs.com/release/8688593-%E3%82%B9%E3%83%94%E3%83%83%E3%83%84-%E3%83%81%E3%82%A7%E3%83%AA%E3%83%BC%E7%A9%BA%E3%82%82%E9%A3%9B%E3%81%B9%E3%82%8B%E3%81%AF%E3%81%9A",
+      "kind": "음반 데이터베이스",
+      "note": "1996.07.07 한정 7인치(POKH-1002, SP-002) 사양 확인"
+    },
+    "discogs_indigo": {
+      "title": "スピッツ – インディゴ地平線 – CD (Album), 1996 [r1187138] | Discogs",
+      "pub": "Discogs",
+      "url": "https://www.discogs.com/release/1187138-%E3%82%B9%E3%83%94%E3%83%83%E3%83%84-%E3%82%A4%E3%83%B3%E3%83%87%E3%82%A3%E3%82%B4%E5%9C%B0%E5%B9%B3%E7%B7%9A",
+      "kind": "음반 데이터베이스",
+      "note": "「バニーガール」 사카모토 녹음·모리야마 리믹스 크레딧 확인"
+    },
+    "discogs_recycle": {
+      "title": "Recycle - Greatest Hits Of Spitz - Discogs",
+      "pub": "Discogs",
+      "url": "https://www.discogs.com/release/23555123-Spitz-Recycle-Greatest-Hits-Of-Spitz",
+      "kind": "음반 데이터베이스",
+      "note": "「チェリー」 GREENBIRD SUGINAMI / KEY-STONE STUDIO 녹음 확인"
+    },
+    "apple_indigo": {
+      "title": "インディゴ地平線 - スピッツのアルバム - Apple Music",
+      "pub": "Apple Music",
+      "url": "https://music.apple.com/jp/album/indigo-chiheisen/1440746376",
+      "kind": "공식 음원 배급",
+      "note": "디지털 수록 「バニーガール」 7집 모리야마 리믹스 확인"
+    },
+    "joysound_kimura": {
+      "title": "木村豊さんのジャケットデザイン論 ｜予想外なことが起きるのも",
+      "pub": "JOYSOUND NEWS",
+      "url": "https://news.joysound.com/article/638942",
+      "kind": "관계자 인터뷰",
+      "note": "키무라 유타카 『チェリー』 우표 스티커 가공 및 시말서 일화 증언"
+    },
+    "nbs_sasaji2017": {
+      "title": "スピッツ『ロビンソン』の創作秘話 プロデューサー・笹路正徳",
+      "pub": "ニッポン放送 NEWS ONLINE",
+      "url": "https://news.1242.com/article/128071",
+      "kind": "관계자 인터뷰",
+      "note": "사사지 마사노리 스핏츠 프로듀스 회고"
+    },
+    "cdjournal_indigo30": {
+      "title": "7作目のアルバム『インディゴ地平線』の30周年記念盤発売決定",
+      "pub": "CDJournal",
+      "url": "https://www.cdjournal.com/main/news/spitz/130596",
+      "kind": "음악 매체",
+      "note": "2027년 3월 3일 7집 30주년 기념반 발표 보도"
+    },
+    "mikiki_indigo": {
+      "title": "スピッツ『インディゴ地平線』の〈青〉に潜む濃淡 - Mikiki",
+      "pub": "Mikiki",
+      "url": "https://mikiki.tokyo.jp/articles/-/46699",
+      "kind": "음악 평론",
+      "note": "「バニーガール」 기타 팝성 평론"
+    },
+    "pia_nyai": {
+      "title": "草野マサムネも注目する福岡発バンド NYAI、小熊俊哉がそのポップ",
+      "pub": "ぴあ",
+      "url": "https://lp.p.pia.jp/article/news/59206/index.html",
+      "kind": "음악 인터뷰",
+      "note": "후배 밴드 NYAI의 「バニーガール」 영향 증언"
+    },
+    "jstage_cherry": {
+      "title": "音楽教育実践ジャーナル, 5 巻, 1 号 - J-Stage",
+      "pub": "J-STAGE",
+      "url": "https://www.jstage.jst.go.jp/browse/jjomep/5/1/_contents/-char/ja",
+      "kind": "학술 논문 목차",
+      "note": "2007년 「チェリー」 합주 교재화 실천 논문 수록 확인"
+    },
+    "tower_aprilset": {
+      "title": "チェリー/APRIL SET",
+      "pub": "TOWER RECORDS ONLINE",
+      "url": "https://tower.jp/item/5641156",
+      "kind": "유통 데이터베이스",
+      "note": "후속 커버 음반 확인"
+    },
+    "chordwiki_cherry": {
+      "title": "チェリー （歌：スピッツ 作詞・作曲：草野正宗 編曲 ... - ChordWiki",
+      "pub": "ChordWiki",
+      "url": "https://ja.chordwiki.org/wiki.cgi?c=view&t=%E3%83%81%E3%82%A7%E3%83%AA%E3%83%BC&key=4&symbol",
+      "kind": "음악 데이터베이스",
+      "note": "JASRAC 038-6065-5 · NexTone 위탁 · Key=C · BPM 97~98 참고"
+    },
+    "chordwiki_bunny": {
+      "title": "バニーガール - スピッツ 作詞・作曲：草野正宗 - ChordWiki",
+      "pub": "ChordWiki",
+      "url": "https://ja.chordwiki.org/wiki/%E3%83%90%E3%83%8B%E3%83%BC%E3%82%AC%E3%83%BC%E3%83%AB",
+      "kind": "음악 데이터베이스",
+      "note": "JASRAC 038-6066-3 · BPM 152 참고"
+    },
+    "spotify_cherry_isrc": {
+      "title": "チェリー — SPITZ: Spotify Streams · CheckLeaked",
+      "pub": "CheckLeaked",
+      "url": "https://spotify.checkleaked.cc/tracks/1ihCiJaXRl4f6Sy4LJov5z",
+      "kind": "음원 메타데이터",
+      "note": "ISRC JPPO00263070 확인"
+    },
+    "yutura_spitz": {
+      "title": "spitzclipsの人気動画｜YouTubeランキング - ユーチュラ",
+      "pub": "ユーチュラ",
+      "url": "https://yutura.net/channel/859/popular/",
+      "kind": "영상 통계",
+      "note": "공식 MV 1억 3,600만 회 초과 참고"
+    },
+    "jawiki_cherry": {
+      "title": "チェリー (曲) - Wikipedia",
+      "pub": "Wikipedia(ja)",
+      "url": "https://ja.wikipedia.org/wiki/%E3%83%81%E3%82%A7%E3%83%AA%E3%83%BC_(%E6%9B%B2)",
+      "kind": "백과 2차 자료",
+      "note": "싱글 전반·관현 크레딧·우표 스티커·FM802·커버 보조"
+    },
+    "jawiki_indigo": {
+      "title": "インディゴ地平線 - Wikipedia",
+      "pub": "Wikipedia(ja)",
+      "url": "https://ja.wikipedia.org/wiki/%E3%82%A4%E3%83%B3%E3%83%87%E3%82%A3%E3%82%B4%E5%9C%B0%E5%B9%B3%E7%B7%9A",
+      "kind": "백과 2차 자료",
+      "note": "7집 수록 및 「バニーガール」 리믹스 길이 차이 보조"
+    },
+    "jawiki_works": {
+      "title": "スピッツの作品 - Wikipedia",
+      "pub": "Wikipedia(ja)",
+      "url": "https://ja.wikipedia.org/wiki/%E3%82%B9%E3%83%94%E3%83%83%E3%83%84%E3%81%AE%E4%BD%9C%E5%93%81",
+      "kind": "백과 2차 자료",
+      "note": "판본·영상 작품 연혁 보조"
+    },
+    "jawiki_band": {
+      "title": "スピッツ (バンド) - Wikipedia",
+      "pub": "Wikipedia(ja)",
+      "url": "https://ja.wikipedia.org/wiki/%E3%82%B9%E3%83%94%E3%83%83%E3%83%84_(%E3%83%90%E3%83%B3%E3%83%89)",
+      "kind": "백과 2차 자료",
+      "note": "1995~1996년 밴드 연혁 보조"
+    },
+    "jawiki_takeuchi": {
+      "title": "竹内鉄郎 - Wikipedia",
+      "pub": "Wikipedia(ja)",
+      "url": "https://ja.wikipedia.org/wiki/%E7%AB%B9%E5%86%85%E9%89%84%E9%83%8E",
+      "kind": "백과 2차 자료",
+      "note": "MV 감독 크레딧 확인"
+    },
+    "fragola_diff": {
+      "title": "【2024最新版】スピッツソング バージョン違い一覧まとめ",
+      "pub": "fragolatorta.com",
+      "url": "https://fragolatorta.com/2024%E6%9C%80%E6%96%B0%E7%89%88%E3%82%B9%E3%83%94%E3%83%83%E3%83%84%E3%82%BD%E3%83%B3%E3%82%B0-%E3%83%90%E3%83%BC%E3%82%B8%E3%83%A7%E3%83%B3%E9%81%95%E3%81%84%E4%B8%80%E8%A6%A7%E3%81%BE%E3%81%A8",
+      "kind": "팬 음원 검증 자료",
+      "note": "「バニーガール」 싱글 3:55 vs 7집 3:50 리믹스 차이 검증"
+    },
+    "thisispop_spitz": {
+      "title": "スピッツの人気曲12選 | This is…POP?!",
+      "pub": "thisispop.jp",
+      "url": "https://thisispop.jp/the-essential-songs-of-spitz/",
+      "kind": "음악 해설",
+      "note": "1996년 4~5월 주간 차트 추이(Mr.Children 『花』 대결) 참고"
+    },
+    "note_cherry_30y": {
+      "title": "スピッツ「チェリー」が30年かけて\"日本最強の曲\"になった理由 - note",
+      "pub": "note(개인 게시)",
+      "url": "https://note.com/tekeshun/n/neb528558e68c",
+      "kind": "차트 분석 칼럼",
+      "note": "4개 매체 기록 종합 분석 참고"
+    },
+    "atwiki_cherry": {
+      "title": "チェリー(スピッツ) - アニヲタWiki(仮) - atwiki（アットウィキ）",
+      "pub": "atwiki",
+      "url": "https://w.atwiki.jp/aniwotawiki/pages/9545.html",
+      "kind": "2차 자료",
+      "note": "가제 「びわ」 및 라이브 연출 참고"
+    },
+    "jdwyl_cherry": {
+      "title": "スピッツの「チェリー」の魅力を語る。「成長」を軸に、歌詞も解釈",
+      "pub": "개인 사이트(jdwyl)",
+      "url": "https://jdwyl.com/cherry/",
+      "kind": "음악 해설",
+      "note": "보컬 음역 난도 분석 참고"
+    },
+    "ameblo_stamp": {
+      "title": "チェリーの切手 | 「とげまるな日々」",
+      "pub": "ameblo.jp",
+      "url": "https://ameblo.jp/honoho-1221/entry/12260692602.html",
+      "kind": "팬 기록",
+      "note": "우표 스티커 제작 일화(타케우치 서적 2차 소개) 참고"
+    },
+    "samo_catalog": {
+      "title": "すぴっつかたろぐ | 私的論。 - 楽天ブログ",
+      "pub": "plaza.rakuten.co.jp",
+      "url": "https://plaza.rakuten.co.jp/sitekiron/2005/",
+      "kind": "팬 연구 자료",
+      "note": "「バニーガール」 가제 일치 기록 참고"
+    },
+    "note_gosuka9": {
+      "title": "まだまだ駆けていく ～スピッツ FC限定ツアー2026「ゴースカ vol.9",
+      "pub": "note(개인 게시)",
+      "url": "https://note.com/xscater/n/nbfbdd007d8f8",
+      "kind": "공연 후기",
+      "note": "2026년 팬클럽 투어 「バニーガール」 연주 확인"
+    }
+  }
+}

@@ -1,0 +1,432 @@
+{
+ "id": "mrchildren-2011-2015",
+ "sources": [
+  "mrc-off",
+  "jawiki",
+  "tf-30th"
+ ],
+ "info": [
+  [
+   "발매일",
+   "2022.05.11"
+  ],
+  [
+   "레이블",
+   "TOY'S FACTORY"
+  ],
+  [
+   "분류",
+   "Best Album"
+  ],
+  [
+   "품번",
+   "TFCC-86851〜86853"
+  ],
+  [
+   "수록곡",
+   "27곡 (DISC 1 14곡 · DISC 2 13곡)"
+  ]
+ ],
+ "discs": [
+  {
+   "tracks": [
+    {
+     "no": 1,
+     "title": "hypnosis",
+     "duration": "5:59",
+     "trackCredits": {
+      "arrangement": [
+       "Mr.Children",
+       "小林武史"
+      ]
+     }
+    },
+    {
+     "no": 2,
+     "title": "REM",
+     "trackCredits": {
+      "arrangement": [
+       "Mr.Children",
+       "小林武史"
+      ]
+     }
+    },
+    {
+     "no": 3,
+     "title": "Marshmallow day",
+     "duration": "4:17",
+     "trackCredits": {
+      "arrangement": [
+       "Mr.Children",
+       "小林武史"
+      ]
+     }
+    },
+    {
+     "no": 4,
+     "title": "祈り 〜涙の軌道",
+     "song": "祈り 〜涙の軌道",
+     "duration": "5:44",
+     "trackCredits": {
+      "arrangement": [
+       "Mr.Children",
+       "小林武史"
+      ]
+     }
+    },
+    {
+     "no": 5,
+     "title": "End of the day",
+     "duration": "5:50",
+     "trackCredits": {
+      "arrangement": [
+       "Mr.Children",
+       "小林武史"
+      ]
+     }
+    },
+    {
+     "no": 6,
+     "title": "pieces",
+     "duration": "6:35",
+     "trackCredits": {
+      "arrangement": [
+       "Mr.Children",
+       "小林武史"
+      ]
+     }
+    },
+    {
+     "no": 7,
+     "title": "常套句",
+     "duration": "4:07",
+     "trackCredits": {
+      "arrangement": [
+       "Mr.Children",
+       "小林武史"
+      ]
+     }
+    },
+    {
+     "no": 8,
+     "title": "Melody",
+     "duration": "5:03",
+     "trackCredits": {
+      "arrangement": [
+       "Mr.Children",
+       "小林武史"
+      ]
+     }
+    },
+    {
+     "no": 9,
+     "title": "足音 〜Be Strong",
+     "song": "足音 〜Be Strong",
+     "duration": "5:01",
+     "trackCredits": {
+      "arrangement": [
+       "Mr.Children"
+      ]
+     }
+    },
+    {
+     "no": 10,
+     "title": "忘れ得ぬ人",
+     "duration": "5:19",
+     "trackCredits": {
+      "arrangement": [
+       "森俊之"
+      ]
+     }
+    },
+    {
+     "no": 11,
+     "title": "放たれる",
+     "duration": "5:35",
+     "trackCredits": {
+      "arrangement": [
+       "Mr.Children",
+       "小林武史"
+      ]
+     }
+    },
+    {
+     "no": 12,
+     "title": "幻聴",
+     "trackCredits": {
+      "arrangement": [
+       "Mr.Children",
+       "小林武史"
+      ]
+     }
+    },
+    {
+     "no": 13,
+     "title": "進化論",
+     "trackCredits": {
+      "arrangement": [
+       "Mr.Children"
+      ]
+     }
+    },
+    {
+     "no": 14,
+     "title": "未完",
+     "duration": "4:51",
+     "trackCredits": {
+      "arrangement": [
+       "Mr.Children"
+      ]
+     }
+    }
+   ],
+   "title": "DISC 1（STUDIO盤）RE:MASTERING 2022"
+  },
+  {
+   "tracks": [
+    {
+     "no": 1,
+     "title": "innocent world",
+     "liveSource": "【es】Mr.Children in FILM／1995 Tour Atomic Heart",
+     "duration": "7:22",
+     "trackCredits": {
+      "lyrics": [
+       "桜井和寿"
+      ],
+      "music": [
+       "桜井和寿"
+      ],
+      "arrangement": [
+       "小林武史"
+      ]
+     }
+    },
+    {
+     "no": 2,
+     "title": "Dance Dance Dance",
+     "liveSource": "【es】Mr.Children in FILM／1995 Tour Atomic Heart",
+     "duration": "5:44",
+     "trackCredits": {
+      "lyrics": [
+       "桜井和寿"
+      ],
+      "music": [
+       "桜井和寿",
+       "小林武史"
+      ],
+      "arrangement": [
+       "小林武史"
+      ]
+     }
+    },
+    {
+     "no": 3,
+     "title": "抱きしめたい",
+     "liveSource": "regress or progress ’96-’97 IN TOKYO DOME",
+     "duration": "5:55",
+     "trackCredits": {
+      "lyrics": [
+       "桜井和寿"
+      ],
+      "music": [
+       "桜井和寿"
+      ],
+      "arrangement": [
+       "小林武史"
+      ]
+     }
+    },
+    {
+     "no": 4,
+     "title": "CROSS ROAD",
+     "liveSource": "Mr.Children “HOME” TOUR 2007 〜in the field〜",
+     "duration": "5:10",
+     "trackCredits": {
+      "lyrics": [
+       "桜井和寿"
+      ],
+      "music": [
+       "桜井和寿"
+      ],
+      "arrangement": [
+       "Mr.Children",
+       "小林武史"
+      ]
+     }
+    },
+    {
+     "no": 5,
+     "title": "Tomorrow never knows",
+     "liveSource": "Mr.Children Tour 2018-19 重力と呼吸 in TAIPEI",
+     "duration": "5:21",
+     "trackCredits": {
+      "lyrics": [
+       "桜井和寿"
+      ],
+      "music": [
+       "桜井和寿"
+      ],
+      "arrangement": [
+       "Mr.Children"
+      ]
+     }
+    },
+    {
+     "no": 6,
+     "title": "シーソーゲーム 〜勇敢な恋の歌〜",
+     "liveSource": "ap bank fes '12 Fund for Japan",
+     "song": "シーソーゲーム 〜勇敢な恋の歌〜",
+     "duration": "5:32",
+     "trackCredits": {
+      "lyrics": [
+       "桜井和寿"
+      ],
+      "music": [
+       "桜井和寿"
+      ],
+      "arrangement": [
+       "Mr.Children",
+       "小林武史"
+      ]
+     }
+    },
+    {
+     "no": 7,
+     "title": "名もなき詩",
+     "liveSource": "regress or progress ’96-’97 IN TOKYO DOME",
+     "duration": "5:26",
+     "trackCredits": {
+      "lyrics": [
+       "桜井和寿"
+      ],
+      "music": [
+       "桜井和寿"
+      ],
+      "arrangement": [
+       "小林武史"
+      ]
+     }
+    },
+    {
+     "no": 8,
+     "title": "ニシエヒガシエ",
+     "liveSource": "Mr.Children Stadium Tour 2015 未完",
+     "duration": "5:44",
+     "trackCredits": {
+      "lyrics": [
+       "桜井和寿"
+      ],
+      "music": [
+       "桜井和寿"
+      ],
+      "arrangement": [
+       "Mr.Children"
+      ]
+     }
+    },
+    {
+     "no": 9,
+     "title": "光の射す方へ",
+     "liveSource": "Mr.Children Stadium Tour 2015 未完",
+     "duration": "7:00",
+     "trackCredits": {
+      "lyrics": [
+       "桜井和寿"
+      ],
+      "music": [
+       "桜井和寿"
+      ],
+      "arrangement": [
+       "Mr.Children"
+      ]
+     }
+    },
+    {
+     "no": 10,
+     "title": "つよがり",
+     "liveSource": "Mr.Children Tour 2009 〜終末のコンフィデンスソングス〜",
+     "duration": "5:15",
+     "trackCredits": {
+      "lyrics": [
+       "桜井和寿"
+      ],
+      "music": [
+       "桜井和寿"
+      ],
+      "arrangement": [
+       "Mr.Children",
+       "小林武史"
+      ]
+     }
+    },
+    {
+     "no": 11,
+     "title": "口笛",
+     "liveSource": "LIVE FILM「Mr.Children REFLECTION」",
+     "duration": "6:00",
+     "trackCredits": {
+      "lyrics": [
+       "桜井和寿"
+      ],
+      "music": [
+       "桜井和寿"
+      ],
+      "arrangement": [
+       "Mr.Children"
+      ]
+     }
+    },
+    {
+     "no": 12,
+     "title": "NOT FOUND",
+     "liveSource": "Mr.Children Tour 2018-19 重力と呼吸",
+     "duration": "5:25",
+     "trackCredits": {
+      "lyrics": [
+       "桜井和寿"
+      ],
+      "music": [
+       "桜井和寿"
+      ],
+      "arrangement": [
+       "Mr.Children"
+      ]
+     }
+    },
+    {
+     "no": 13,
+     "title": "終わりなき旅",
+     "liveSource": "Mr.Children STADIUM TOUR 2011 SENSE -in the field-",
+     "duration": "7:16",
+     "trackCredits": {
+      "lyrics": [
+       "桜井和寿"
+      ],
+      "music": [
+       "桜井和寿"
+      ],
+      "arrangement": [
+       "Mr.Children",
+       "小林武史"
+      ]
+     }
+    }
+   ],
+   "title": "DISC 2『Mr.Children 30th giving 1』（LIVE盤）"
+  }
+ ],
+ "editions": [
+  {
+   "label": "초회생산한정반 (2CD+DVD)",
+   "date": "2022-05-11",
+   "catalog": "TFCC-86851〜86853",
+   "note": "DISC 1(STUDIO盤 14곡) + DISC 2(LIVE盤 14곡) + BONUS DVD 「THEN」(31분)"
+  },
+  {
+   "label": "통상반 (2CD)",
+   "date": "2022-05-11",
+   "catalog": "TFCC-86854〜86855",
+   "note": "DISC 1(STUDIO盤 14곡) + DISC 2(LIVE盤 14곡)"
+  }
+ ]
+}

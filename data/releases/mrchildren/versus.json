@@ -1,0 +1,87 @@
+{
+ "id": "versus",
+ "sources": [
+  "mrc-bio",
+  "mrc-album",
+  "jawiki-versus",
+  "enwiki-disco"
+ ],
+ "info": [
+  [
+   "발매일",
+   "1993.09.01"
+  ],
+  [
+   "레이블",
+   "TOY'S FACTORY"
+  ],
+  [
+   "통산 앨범 번호",
+   "3 — 공식 프로필 표기 「3rd Album」"
+  ],
+  [
+   "형태",
+   "CD"
+  ],
+  [
+   "품번",
+   "TFCC-88034"
+  ],
+  [
+   "수록곡",
+   "10곡"
+  ],
+  [
+   "판",
+   "초회한정반(투명 슬리브)이 있었다고 알려짐 — 품번 구분 미확인"
+  ]
+ ],
+ "discs": [
+  {
+   "title": null,
+   "tracks": [
+    {
+     "no": 1,
+     "title": "Another Mind"
+    },
+    {
+     "no": 2,
+     "title": "メインストリートに行こう"
+    },
+    {
+     "no": 3,
+     "title": "and I close to you"
+    },
+    {
+     "no": 4,
+     "title": "Replay"
+    },
+    {
+     "no": 5,
+     "title": "マーマレード・キッス"
+    },
+    {
+     "no": 6,
+     "title": "蜃気楼"
+    },
+    {
+     "no": 7,
+     "title": "逃亡者"
+    },
+    {
+     "no": 8,
+     "title": "LOVE"
+    },
+    {
+     "no": 9,
+     "title": "さよならは夢の中へ"
+    },
+    {
+     "no": 10,
+     "title": "my life"
+    }
+   ]
+  }
+ ],
+ "editions": []
+}

@@ -37,13 +37,6 @@
     ]
   },
   "songs": {},
-  "holds": [
-    {
-      "where": "수록곡",
-      "text": "인디반의 품번·실제 곡순",
-      "reason": "확인하지 못함"
-    }
-  ],
   "slug": "hibari-no-kokoro-indies",
   "about": "v5.6 신규 음반 해설(비정규 음반). 외부 기사 문장은 옮기지 않고 한국어로 요약. 출처 키는 refs 참조.",
   "refs": {

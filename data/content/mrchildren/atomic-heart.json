@@ -1,0 +1,67 @@
+{
+  "slug": "atomic-heart",
+  "refs": {
+    "mrc-bio": {
+      "title": "Mr.Children BIOGRAPHY",
+      "pub": "Mr.Children 공식 사이트",
+      "url": "https://www.mrchildren.jp/bio/",
+      "kind": "공식 자료(아티스트)",
+      "note": "「4th Album」 표기·발매일 확인 · 페이지 열람 · 2026.12.06"
+    },
+    "mrc-album": {
+      "title": "Atomic Heart — DISCOGRAPHY",
+      "pub": "Mr.Children 공식 사이트",
+      "url": "https://www.mrchildren.jp/disco/album/album04.html",
+      "kind": "공식 자료(아티스트)",
+      "note": "발매일·품번·12곡 순서 확인(판 표기 없음) · 페이지 열람 · 2026.12.06"
+    },
+    "jawiki-atomicheart": {
+      "title": "Atomic Heart",
+      "pub": "Wikipedia(일본어판) — 2차 자료",
+      "url": "https://ja.wikipedia.org/wiki/Atomic_Heart",
+      "kind": "백과사전(공동 편집)",
+      "note": "통산 4번째 앨범·발매일·품번·12곡 순서 확인 · 페이지 열람 · 2026.12.06"
+    },
+    "gen-atomicheart": {
+      "title": "Atomic Heart",
+      "pub": "generasia — 팬 데이터베이스(2차 자료)",
+      "url": "https://www.generasia.com/wiki/Atomic_Heart",
+      "kind": "팬 데이터베이스",
+      "note": "품번·12곡 순서(「Asia (エイジア)」 표기) 확인 · 검색 결과 발췌만 확인(원문 페이지 미열람) · 2026.12.06"
+    },
+    "enwiki-disco": {
+      "title": "Mr. Children discography",
+      "pub": "Wikipedia(영어판) — 2차 자료",
+      "url": "https://en.wikipedia.org/wiki/Mr._Children_discography",
+      "kind": "백과사전(공동 편집)",
+      "note": "정규 앨범·컴필레이션 표의 발매일·품번 확인(일본어판과 독립 근거인지는 확인하지 못함) · 페이지 열람 · 2026.12.06"
+    },
+    "vhs-primary-es": {
+      "title": "『【es】 Mr.Children in FILM』 VHS 실물 표지 및 동봉 부클릿 (TFVQ-68019)",
+      "pub": "OORONG-SHA / TOY'S FACTORY",
+      "url": "https://www.mrchildren.jp/disco/video/vhs01.html",
+      "kind": "1차 자료(실물 패키지 표지·부클릿)",
+      "note": "「ラヴ コネクション」 크레딧(작사 桜井和寿 · 작곡 桜井和寿, 小林武史 · 편곡 小林武史 & Mr.Children), 신도 미츠오의 「innocent world」 표지·MV 미팅 회고, 표지 트랙 표기 「Asia(エイジア)」 실물 확인 · 공식 상품 페이지 열람 · 2026.12.10"
+    }
+  },
+  "updated": "2026-12-10",
+  "songs": {
+    "track-03": {
+      "body": [
+        "1995년 다큐멘터리 영화 <a href=\"../../videos/es-in-film/index.html\">『【es】 Mr.Children in FILM』</a>에 『'95 Tour Atomic Heart』 요코하마 아레나 최종 공연 실황이 수록되었다. 해당 VHS 실물 동봉 부클릿(TFVQ-68019)의 크레딧 표기에 따르면 작사는 사쿠라이 카즈토시, 작곡은 사쿠라이 카즈토시와 코바야시 타케시 공동 명의, 편곡은 코바야시 타케시 &amp; Mr.Children으로 기재되어 있다."
+      ],
+      "refs": [
+        "vhs-primary-es"
+      ]
+    },
+    "track-04": {
+      "body": [
+        "앨범 발매 석 달 전인 1994년 6월 1일 선행 발매된 5th 싱글 <a href=\"../../singles/single-05/index.html\">『innocent world』</a>의 표제곡이다. 아트 디렉터 신도 미츠오는 다큐멘터리 영화 <a href=\"../../videos/es-in-film/index.html\">『【es】 Mr.Children in FILM』</a> VHS 동봉 부클릿에서 이 곡의 뮤직비디오 미팅 자리에서 코바야시 타케시와 처음 본격적인 대화를 나누었으며, 싱글 표지 속 빗속에서 후드를 깊게 눌러쓴 사쿠라이의 포즈에 담긴 의미를 두고 나눈 이야기가 이후 영화 제작 협업으로 이어졌다고 회고했다."
+      ],
+      "refs": [
+        "vhs-primary-es",
+        "mrc-album"
+      ]
+    }
+  }
+}

@@ -1,0 +1,846 @@
+{
+  "slug": "single-41",
+  "updated": "2026-12-18",
+  "about": "2016년 4월 27일 발매된 스핏츠의 41번째 싱글 『みなと』의 제작 배경, 사와베 와타루의 휘파람 녹음과 생방송 일화, 커플링곡 「ガラクタ」의 음원 차이, 표지·뮤직비디오 및 차트 기록을 정리한 백과사전 문서.",
+  "intro": [
+    "『みなと』는 스핏츠가 디지털 한정 싱글 <a href=\"../single-40/index.html\">『雪風』</a>(2015년 4월 15일) 이후 약 1년 만에, 실물 CD 싱글로는 38번째 싱글 <a href=\"../single-38/index.html\">『さらさら／僕はきっと旅に出る』</a>(2013년 5월 15일) 이후 약 2년 11개월 만에 선보인 통산 41번째 싱글이다. 2016년 4월 27일 단일 품번(UPCH-5875)으로 발매되었으며, 같은 해 7월 27일 공개된 15집 정규 앨범 <a href=\"../../albums/samenai/index.html\">『醒めない』</a>의 선행 싱글 역할을 맡았다.",
+    "표제곡 「みなと」는 스카트(スカート)의 사와베 와타루가 간주 휘파람과 코러스로 참여한 서정적인 미디엄 넘버로, NTT동일본 기업 CM송으로 널리 알려진 데 이어 6년 뒤인 2022년 후지TV 드라마 『silent』 제5화 삽입곡으로 다시 주목을 받았다. 커플링곡 「ガラクタ」 역시 15집 『醒めない』 10번 트랙에 함께 실려 두 수록곡 모두 정규 앨범에 담긴 싱글이 되었으며, 싱글판(3:20)과 앨범판(3:17) 사이의 3초 차이와 다채로운 특수 악기 편성이 흥미로운 대조를 이룬다."
+  ],
+  "introRefs": [
+    "r1",
+    "r2",
+    "r5",
+    "r16",
+    "r91"
+  ],
+  "story": {
+    "title": "작품 해설과 제작 이야기",
+    "toc": "작품 해설",
+    "lede": "약 3년 만의 실물 CD 싱글 발매를 둘러싼 밴드의 흐름, 사와베 와타루의 휘파람 참여와 생방송 해프닝, 1933년 영화 스틸을 활용한 모노크롬 표지, 그리고 음반별 판본 차이와 장기적인 반향을 살펴본다.",
+    "chapters": [
+      {
+        "id": "band-context",
+        "h": "약 3년 만의 실물 싱글과 『醒めない』 제작기",
+        "body": [
+          "2013년 9월 14집 정규 앨범 『小さな生き物』을 발표한 뒤 스핏츠는 약 3년간 두 편의 디지털 한정 싱글 『愛のことば -2014mix-』(2014년 7월)와 『雪風』(2015년 4월)만 공개하며 차기 정규 앨범을 차분히 준비하고 있었다. 2016년은 메이저 데뷔 25주년을 맞는 해였으나 밴드는 기념 기획을 앞세우기보다 신곡 제작에 집중했고, 3월 5일 NTT동일본 기업 CM을 통해 「みなと」가 처음 전파를 탄 데 이어 3월 14일 약 3년 만의 실물 CD 싱글 발매를 공식 발표했다.",
+          "녹음은 2015년 말 무렵부터 본격화했다. 「みなと」 간주의 휘파람을 맡은 사와베 와타루는 2016년 말 음악 나탈리 인터뷰에서 2015년 12월 16일에 녹음에 참여했다고 구체적인 날짜를 밝혔다. 2016년 3월 26일에는 4월 4일 라디오 첫 공개 일정과 함께 8월부터 이듬해까지 전국 43공연 규모로 펼쳐지는 투어 『SPITZ JAMBOREE TOUR 2016 “醒めない”』가 발표되었고, 4월 20일 「みなと」 단곡 디지털 선공개를 거쳐 4월 27일 CD 발매와 공식 뮤직비디오 전편 공개로 이어졌다.",
+          "두 수록곡 모두 『ハヤブサ』 이후 오랜 동반자인 가메다 세이지가 스핏츠와 공동으로 프로듀스·편곡을 맡았으며, 녹음과 믹싱은 다카야마 도루가 담당했다. 다만 정규 앨범 『醒めない』 공식 발표가 싱글 발매 약 한 달 뒤인 5월 18일에 이루어졌기 때문에, 4월 발매 시점의 『みなと』는 앨범에 앞서 밴드의 현재 호흡을 알리는 독립된 신호탄으로 기능했다."
+        ],
+        "refs": [
+          "r1",
+          "r2",
+          "r5",
+          "r16",
+          "r30",
+          "r32",
+          "r58",
+          "r72"
+        ]
+      },
+      {
+        "id": "whistle-mstation",
+        "h": "사와베 와타루의 휘파람 참여와 『ミュージックステーション』 일화",
+        "body": [
+          "「みなと」를 상징하는 간주 휘파람의 주인공은 솔로 프로젝트 스카트(スカート)로 활동하는 사와베 와타루다. 인연의 출발점은 그보다 약 3년 전 카네이션(カーネーション)의 합동 공연에서 사와베가 스핏츠의 오프닝 무대를 맡았던 자리로 거슬러 올라간다. 당시 구사노 마사무네가 스카트의 음악에 관심을 기울이고 있었고, 녹음 단계에서 프로듀스·디렉터 측(다케우치 오사무 디렉터 등)의 제안으로 휘파람이 특기인 사와베가 발탁되었다.",
+          "2015년 12월 16일 스튜디오 녹음에서 사와베는 코러스와 휘파람을 함께 녹음했다. 본인은 Real Sound와 음악 나탈리 인터뷰에서 본래 멜로디는 가메다 세이지가 구상한 부분이 컸으나 현장 분위기 속에서 자신이 일부 프레이즈를 더했고, 리허설보다 본 녹음에서 한층 부드럽게 분 테이크가 채택되었다고 회상했다. 또한 스튜디오에서 멤버들과 만난 뒤 한동안 자신이 정말 스핏츠와 녹음한 것이 맞는지 실감이 나지 않았다는 소감도 남겼다.",
+          "CD 발매 직전인 2016년 4월 22일 TV아사히 『ミュージックステーション』 생방송에서는 잊지 못할 두 가지 일화가 동시에 일어났다. 첫째는 구사노가 곡 시작 부분을 놓쳐 잠시 당황했다가 침착하게 다시 노래를 이어 간 해프닝이었고, 둘째는 구사노의 권유로 무대에 함께 오른 사와베 와타루가 곡 초반부터 진지한 표정으로 탬버린을 치다가 간주에서 맑은 휘파람을 불어 시청자들의 시선을 단숨에 사로잡은 장면이었다. 방송 직후 인터넷에서는 '스핏츠 뒤에 있던 탬버린 남자'가 누구인지 화제가 폭발하며 스카트의 이름과 「みなと」의 주목도가 동시에 급상승했다."
+        ],
+        "refs": [
+          "r16",
+          "r17",
+          "r106",
+          "r107",
+          "r121"
+        ]
+      },
+      {
+        "id": "artwork-mv",
+        "h": "1933년 영화 스틸 표지와 모노크롬 애니메이션 뮤직비디오",
+        "body": [
+          "싱글 표지 아트 디렉션은 Central67의 기무라 유타카가 맡았고, 1933년 개봉한 일본의 무성·발성 과도기 영화 『音楽喜劇 ほろよひ人生』(감독 기무라 소토지, 주연 지바 사치코·오카와 헤이하치로)의 스틸 사진 한 컷을 흑백 톤으로 채택했다. 구사노 마사무네는 후년 라디오 『ロック大陸漫遊記』에서 이 표지를 두고 지금까지 만든 표지 가운데 영국의 밴드 더 스미스(The Smiths)의 미학에 가장 가까운 작품이라는 취지로 언급했다. 옛 흑백 영화 스틸을 전면에 배치하는 더 스미스 특유의 음반 표지 감각을 일본 쇼와 초기 영화 장면으로 풀어낸 셈이다.",
+          "공식 뮤직비디오는 기타야마 다이스케(THREE IS A MAGIC NUMBER)가 연출을 맡아 2016년 4월 14일 쇼트 버전, 4월 27일 발매 당일 풀 버전(4:32)으로 공개되었다. 스핏츠 멤버 네 명의 연주 장면은 단 하나의 조명만 사용하는 절제된 연출로 촬영했고, 유행하던 드론 촬영을 의도적으로 배제해 1970년대 말〜1980년대 초 음악 영상의 담백한 필름 질감을 살렸다.",
+          "흑백 실사 연주 화면 위로 소녀가 등장하는 손그림 애니메이션을 합성한 이 영상은 표지의 모노크롬 감성과 자연스럽게 호응하며 큰 호평을 얻었다. 2017년 결성 30주년 기념 공식 모바일 MV 인기 투표에서 상위 10편에 이름을 올렸고, YouTube 공식 채널 「spitzclips」에서는 2026년 기준 누적 재생 수 약 1,800만 회(팬 집계 2026년 2월 기준 1,726만 회, 역대 공식 풀 MV 12위권)에 이르는 스테디셀러 영상으로 자리 잡았다."
+        ],
+        "refs": [
+          "r19",
+          "r20",
+          "r21",
+          "r22",
+          "r32",
+          "r65",
+          "r66",
+          "r84",
+          "r86",
+          "r87"
+        ]
+      },
+      {
+        "id": "editions-versions",
+        "h": "발매 사양과 수록 음반·마스터링 계통",
+        "body": [
+          "『みなと』(UPCH-5875, JAN 4988031148426)는 12cm CD 맥시 싱글 단일 형태로 발매되었으며, 발매 당시 정가는 소비세 8% 포함 1,080엔(현행 10% 포함 1,100엔)이다. 별도의 초회 한정반이나 부속 영상 디스크, 보너스 트랙은 없고, 디지털 음원으로는 4월 20일 「みなと」 단곡 선공개에 이어 4월 27일 2곡 구성의 디지털 싱글로 공개되었다.",
+          "수록 2곡은 모두 3개월 뒤 발매된 15집 정규 앨범 『醒めない』(2016년 7월 27일)에 담겼으나, 음원 길이는 곡마다 다른 양상을 보인다. 「みなと」는 싱글 CD 4:30, 디지털 싱글 및 『醒めない』·『CYCLE HIT 2006-2017』 4:31로 표기되며 별도 앨범 믹스 표기 없는 동일 녹음이다. 반면 「ガラクタ」는 싱글 CD 및 디지털 싱글이 3:20인 데 비해 『醒めない』(CD·디지털)는 3:17로 정확히 3초 짧다. 앨범 트랙리스트에 리믹스·에디트 표기가 없어 동일 세션 음원의 앞뒤 여백 또는 페이드 처리 차이로 추정되지만 공식적인 원인 설명은 발표되지 않았다.",
+          "후속 패키지에서는 마스터링·커팅 엔지니어의 분기가 뚜렷하다. 『醒めない』 CD반은 녹음·믹싱을 맡은 다카야마 도루가 마스터링까지 일관 담당했다는 2차 리뷰 기록이 있고, 같은 해 완전 수주 한정 2LP 『醒めない』(UPJH-9017/8)는 아날로그 명장 고테쓰 도루가 커팅했다. 2017년 『CYCLE HIT 2006-2017』은 미국 Marcussen Mastering(스티븐 마커슨)이 2017년 리마스터링을 담당했고, 2026년 데뷔 35주년 1년간 한정 플레이리스트 『CYCLE HIT PLAYLIST 2025→1991』에는 8번째 곡으로 실렸다."
+        ],
+        "table": {
+          "head": [
+            "음반·매체",
+            "발매일",
+            "품번·형태",
+            "「みなと」",
+            "「ガラクタ」",
+            "판본·마스터링 특징"
+          ],
+          "rows": [
+            [
+              "41st Single 『みなと』",
+              "2016-04-27",
+              "UPCH-5875 (CD)",
+              "Tr.01 (4:30)",
+              "Tr.02 (3:20)",
+              "최초 수록. 12cm 맥시 싱글 단일 형태(JAN 4988031148426)"
+            ],
+            [
+              "디지털 싱글 『みなと』",
+              "2016-04-20 선공개 / 04-27 전곡",
+              "AAC / Lossless",
+              "Tr.01 (4:31)",
+              "Tr.02 (3:20)",
+              "Apple Music·OTOTOY 등 현행 제공"
+            ],
+            [
+              "15th Album 『醒めない』",
+              "2016-07-27",
+              "UPCH-2086 등 (CD / 초회 BD·DVD)",
+              "Tr.02 (4:31)",
+              "Tr.10 (3:17)",
+              "「ガラクタ」 3초 차이(원인 미공표). 초회 영상에 「みなと」 MV 수록"
+            ],
+            [
+              "15th Album 『醒めない』 한정 2LP",
+              "2016-07-27",
+              "UPJH-9017/8 (2LP)",
+              "Side A-2",
+              "Side C-2",
+              "완전 수주 한정 생산 중량반. 고테쓰 도루 아날로그 커팅"
+            ],
+            [
+              "『CYCLE HIT 2006-2017』",
+              "2017-07-05",
+              "UPCH-2131 / 3CD BOX / 2LP",
+              "Tr.11 (4:31)",
+              "미수록",
+              "Marcussen Mastering 2017년 리마스터"
+            ],
+            [
+              "『SPITZ JAMBOREE TOUR 2016 “醒めない”』",
+              "2017-05-03",
+              "UPXH-9020 등 (BD/DVD+2CD)",
+              "라이브 수록",
+              "미수록",
+              "2016-09-13 지바현 문화회관 공연 라이브 영상·음원"
+            ],
+            [
+              "『スピッツ コンサート 2020 “猫ちぐらの夕べ”』",
+              "2022-10-19",
+              "UPXH-9032 등 (BD/DVD+2CD)",
+              "15번째 곡",
+              "미수록",
+              "2020-11-26 도쿄 가든 시어터 유관객 공연 라이브"
+            ],
+            [
+              "『CYCLE HIT PLAYLIST 2025→1991』",
+              "2026-03-25〜2027-03-24",
+              "디지털 1년간 한정(51곡)",
+              "8번째 곡 (4:31)",
+              "미수록",
+              "데뷔 35주년 역연대순 싱글 플레이리스트"
+            ]
+          ]
+        },
+        "refs": [
+          "r1",
+          "r3",
+          "r5",
+          "r8",
+          "r9",
+          "r10",
+          "r11",
+          "r13",
+          "r14",
+          "r15",
+          "r127",
+          "r128",
+          "r131",
+          "r154"
+        ]
+      },
+      {
+        "id": "chart-reception",
+        "h": "상업적 성과, 비평 및 드라마 『silent』 재조명",
+        "body": [
+          "오리콘 주간 싱글 랭킹에서는 2016년 5월 9일 자 최고 5위를 기록하고 15주간 차트에 이름을 올렸다(타워레코드 전점 주간 싱글 차트 4월 25일〜5월 1일 집계 7위). 디지털과 라디오를 합산하는 Billboard JAPAN Hot 100에서는 CD 발매 전인 4월 25일 자 29위에서 선공개와 생방송 반향을 타고 5월 2일 자 10위(다운로드 3위, 라디오 7위, Twitter 13위)로 뛰어오른 뒤, CD 판매가 반영된 5월 9일 자에 최고 6위에 올랐다. 이후에도 5월 16일 자 13위, 5월 23일 자 25위, 5월 30일 자 38위로 완만한 추이를 이어 갔고, 분카방송 「文化放送プラスチューン」 선정과 Billboard JAPAN 라디오 송스 3위 등 강력한 라디오 에어플레이가 흥행을 떠받쳤다.",
+          "수록 앨범 『醒めない』는 일본레코드협회(RIAJ) 골드 디스크 인증과 제58회 일본 레코드 대상 우수 앨범상을 받았으나, 싱글 『みなと』 단독의 CD·다운로드·스트리밍 인증 기록은 2026년 기준 공개 자료에서 확인되지 않았다. 반면 평단의 호평은 매우 두터웠다. rockin'on.com(스기우라 미에)은 히라가나 표기 제목과 여백이 빚어내는 투명한 애수를 높이 샀고, SPICE(다케시타 지카라)와 Mikiki(다야마 유시)는 솔직한 멜로디의 「みなと」와 디스토션 펑크 록 질감의 「ガラクタ」가 이루는 대비를 짚었다.",
+          "발매 6년 뒤인 2022년 가을에는 후지TV 목요극장 『silent』를 계기로 젊은 세대에게 재발견되는 인상적인 롱테일 현상이 일어났다. 각본가 우부카타 미쿠가 극 중 주요 인물 도가와 미나토(湊斗)의 이름을 구사노 마사무네의 음악 세계에서 영감을 받아 지었다는 인터뷰가 화제가 된 가운데, 2022년 11월 3일 방송된 제5화에서 미나토의 회상 장면에 「みなと」가 실제로 흘러나오며 SNS와 음원 차트에서 뜨거운 반향을 불러일으켰다."
+        ],
+        "refs": [
+          "r7",
+          "r49",
+          "r60",
+          "r75",
+          "r76",
+          "r79",
+          "r80",
+          "r81",
+          "r83",
+          "r88",
+          "r91",
+          "r92"
+        ]
+      }
+    ]
+  },
+  "creditsSection": {
+    "id": "credits",
+    "title": "제작진 및 참여 크레딧",
+    "toc": "제작진·크레딧",
+    "lede": "공식 디스코그래피와 앨범 『醒めない』 트랙별 크레딧, 제작진·매체 인터뷰에서 확인된 참여진을 곡별 담당 범위와 함께 정리한다.",
+    "groups": [
+      {
+        "category": "musicians",
+        "items": [
+          {
+            "role": "보컬·기타·플렉사톤 (작사·작곡)",
+            "entries": [
+              {
+                "name": "구사노 마사무네",
+                "original": "草野マサムネ / 草野正宗",
+                "works": "전 2곡",
+                "instrument": "Vocals, Guitars (Tr.02 Flexatone)"
+              }
+            ],
+            "refs": [
+              "r4",
+              "r62"
+            ]
+          },
+          {
+            "role": "기타",
+            "entries": [
+              {
+                "name": "미와 데쓰야",
+                "original": "三輪テツヤ",
+                "works": "전 2곡",
+                "instrument": "Guitars"
+              }
+            ],
+            "refs": [
+              "r4",
+              "r104"
+            ]
+          },
+          {
+            "role": "베이스",
+            "entries": [
+              {
+                "name": "다무라 아키히로",
+                "original": "田村明浩",
+                "works": "전 2곡",
+                "instrument": "Bass"
+              }
+            ],
+            "refs": [
+              "r4"
+            ]
+          },
+          {
+            "role": "드럼·삼바 휘슬",
+            "entries": [
+              {
+                "name": "사키야마 다쓰오",
+                "original": "﨑山龍男",
+                "works": "전 2곡",
+                "instrument": "Drums (Tr.02 Samba Whistle)"
+              }
+            ],
+            "refs": [
+              "r4",
+              "r62",
+              "r89"
+            ]
+          }
+        ]
+      },
+      {
+        "category": "support-musicians",
+        "items": [
+          {
+            "role": "휘파람·코러스",
+            "entries": [
+              {
+                "name": "사와베 와타루",
+                "original": "澤部渡 (スカート)",
+                "works": "Tr.01 「みなと」",
+                "note": "2015년 12월 16일 녹음·M스테 생방송 출연"
+              }
+            ],
+            "refs": [
+              "r16",
+              "r106",
+              "r107"
+            ]
+          },
+          {
+            "role": "토이 피아노·소프라노 리코더",
+            "entries": [
+              {
+                "name": "미나가와 마코토",
+                "original": "皆川真人",
+                "works": "Tr.02 「ガラクタ」",
+                "note": "「みなと」 키보드 참여 여부는 1차 부클릿 미대조"
+              }
+            ],
+            "refs": [
+              "r62",
+              "r105"
+            ]
+          }
+        ]
+      },
+      {
+        "category": "recording-sound",
+        "items": [
+          {
+            "role": "프로듀스·편곡",
+            "entries": [
+              {
+                "name": "스핏츠 & 가메다 세이지",
+                "original": "スピッツ & 亀田誠治",
+                "works": "전 2곡"
+              }
+            ],
+            "refs": [
+              "r4",
+              "r54"
+            ]
+          },
+          {
+            "role": "녹음·믹싱",
+            "entries": [
+              {
+                "name": "다카야마 도루",
+                "original": "高山徹",
+                "works": "전 2곡",
+                "note": "『醒めない』 CD 마스터링 겸임 기록(2차 리뷰)"
+              }
+            ],
+            "refs": [
+              "r14",
+              "r58"
+            ]
+          },
+          {
+            "role": "아날로그 커팅 / 리마스터링",
+            "entries": [
+              {
+                "name": "고테쓰 도루",
+                "original": "小鐡徹",
+                "works": "『醒めない』 LP 커팅"
+              },
+              {
+                "name": "스티븐 마커슨",
+                "original": "Stephen Marcussen",
+                "works": "『CYCLE HIT 2006-2017』 리마스터"
+              }
+            ],
+            "refs": [
+              "r12",
+              "r15",
+              "r55"
+            ]
+          }
+        ]
+      },
+      {
+        "category": "artwork-design",
+        "items": [
+          {
+            "role": "아트 디렉션·디자인",
+            "entries": [
+              {
+                "name": "기무라 유타카",
+                "original": "木村豊 (Central67)",
+                "works": "싱글 표지"
+              }
+            ],
+            "refs": [
+              "r65"
+            ]
+          },
+          {
+            "role": "표지 스틸 원작",
+            "entries": [
+              {
+                "name": "영화 『音楽喜劇 ほろよひ人生』 스틸",
+                "original": "1933년·감독 기무라 소토지",
+                "works": "싱글 표지"
+              }
+            ],
+            "refs": [
+              "r66"
+            ]
+          }
+        ]
+      },
+      {
+        "category": "cinematography-post",
+        "items": [
+          {
+            "role": "뮤직비디오 감독",
+            "entries": [
+              {
+                "name": "기타야마 다이스케",
+                "original": "北山大介 (THREE IS A MAGIC NUMBER)",
+                "works": "「みなと」 MV (4:32)"
+              }
+            ],
+            "refs": [
+              "r20",
+              "r21",
+              "r22"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "songs": {
+    "track-01": {
+      "body": [
+        "2016년 4월 27일 발매된 41번째 싱글 표제곡이자 15집 『醒めない』 2번 트랙. 사와베 와타루의 간주 휘파람과 담백한 모노크롬 정서가 어우러져 NTT동일본 CM과 2022년 드라마 『silent』를 관통하는 스테디셀러가 되었다.",
+        "<strong>곡의 탄생과 음악적 특징</strong> — 코드 해석 자료 기준으로 키는 F장조, BPM 104 안팎의 4/4박자 미디엄 템포로 전개된다. 어쿠스틱 기타와 일렉트릭 기타의 맑은 앙상블 위에 사키야마 다쓰오가 35주년 드럼 특집에서 짚었듯 지나치게 과장되지 않으면서도 감정을 정교하게 받쳐 주는 리듬이 깔리고, 중반 간주에서 사와베 와타루의 맑은 휘파람이 등장해 항구 도시의 바람과 여백을 떠올리게 한다.",
+        "곡 제목을 한자 '港'이 아닌 히라가나 「みなと」로 표기한 점은 특정 장소를 넘어 마음에 남아 있는 떠나간 이와의 기억, 오래된 배를 띄워 보려는 체념과 그리움의 풍경을 부드럽게 열어 둔다. 구사노 마사무네는 음악 평론가 다게 히데키의 공식 라이너 노츠에서 이 곡의 정서를 지나간 사랑을 돌아보는 회상에 가까운 감각으로 설명했고, 2022년 TOKYO FM 방송에서도 오래도록 청취자의 기억에 남는 대표곡의 하나로 언급했다.",
+        "<strong>타이업·미디어 노출과 라이브 연주</strong> — 2016년 3월 5일 공개된 NTT동일본 기업 CM 「いっしょに、一生懸命に。」(야구선수 이치로, 배우 이토 쓰요시·신타니 아야카 출연)의 CM송으로 처음 공개되어 발매 전부터 폭넓은 대중적 인지도를 확보했다. 2022년 11월 3일에는 후지TV 드라마 『silent』 제5화 삽입곡으로 쓰여 배역 이름(湊斗)과의 연결고리와 함께 다시 큰 주목을 받았다.",
+        "라이브에서는 2016년 7월 10일 오사카조 홀 『ロックロックこんにちは！ 20th Anniversary Special』을 시작으로 전국 투어 『醒めない』(43공연)의 핵심 곡으로 자리 잡았다. 2016년 9월 13일 지바현 문화회관 공연 실황이 『SPITZ JAMBOREE TOUR 2016 “醒めない”』에, 2020년 11월 26일 도쿄 가든 시어터 유관객 공연 실황이 『スピッツ コンサート 2020 “猫ちぐらの夕べ”』(15번째 곡)에 각각 영상과 CD로 수록되었다. 이후에도 2026년 『ロク漫祭』 등 주요 무대에서 꾸준히 불리고 있다.",
+        "15집 초반부를 여는 2번 트랙으로서의 역할과 앨범 제작 맥락은 <a href=\"../../albums/samenai/index.html#track-02\">15집 『醒めない』</a> 및 <a href=\"../../albums/cyclehit-2006-2017/index.html#track-12\">『CYCLE HIT 2006-2017』</a>에서 확인할 수 있다."
+      ],
+      "refs": [
+        "r4",
+        "r16",
+        "r51",
+        "r53",
+        "r73",
+        "r89",
+        "r91",
+        "r100",
+        "r124",
+        "r127",
+        "r128",
+        "r129",
+        "r130"
+      ]
+    },
+    "track-02": {
+      "body": [
+        "41번째 싱글 커플링곡이자 15집 『醒めない』 10번 트랙. 토이 피아노·리코더·플렉사톤·삼바 휘슬이 어우러진 유쾌한 거라지 펑크 넘버로, 싱글판(3:20)과 앨범판(3:17) 사이에 3초의 길이 차이가 존재한다.",
+        "<strong>특수 악기 편성과 장난기 어린 제작 비화</strong> — 표제곡 「みなと」와 동일한 프로듀스 체제(스핏츠 & 카메다 세이지)로 녹음되었지만 음악적 질감은 180도 다르다. 거칠게 찌그러진 기타 디스토션과 경쾌한 펑크 록 리듬 위에 서포트 연주자 미나가와 마코토의 토이 피아노와 소프라노 리코더, 구사노 마사무네의 플렉사톤(철판을 진동시켜 독특한 파동음을 내는 타악기), 사키야마 다쓰오의 삼바 휘슬이 더해져 장난감 상자를 쏟아 놓은 듯한 기발한 사운드를 완성했다.",
+        "가사와 제목에 관해서는 2018년 3월 25일 방송된 라디오 『ロック大陸漫遊記』 청취 기록과 팬 블로그 등 2차 자료에서 흥미로운 일화가 전해진다. 당시 지바현 후나바시시의 비공식 캐릭터 후낫시(ふなっしー)의 말투에서 힌트를 얻거나 귀에 잘못 들린 말놀이(몬더그린) 감각에서 출발한 경쾌한 창작 비화가 언급되지만, 방송 원문 녹취가 아닌 2차 청취 기록이므로 참고 일화로 구분해 둘 필요가 있다.",
+        "<strong>앨범 수록, 3초 길이 차이 및 라이브 희소성</strong> — 「ガラクタ」는 싱글 발매 석 달 뒤인 2016년 7월 27일 15집 『醒めない』 10번 트랙에 정규 수록되어 이 싱글에는 앨범 미수록곡이 남지 않게 되었다. 다만 싱글 CD와 디지털 싱글의 재생 시간이 3분 20초인 데 반해 『醒めない』 CD·디지털판은 3분 17초로 3초 짧다. 공식 트랙리스트에 별도 믹스나 에디트 표기가 없으므로 마스터링 단계의 무음 조정이나 페이드 처리 차이로 보이지만 확정 원인은 공표되지 않았다.",
+        "타이업이나 공식 뮤직비디오는 제작되지 않았고, 2016년 『醒めない』 투어 본편에서도 연주되지 않았다. 정식 라이브 첫 공개는 발매 2년여 뒤인 2018년 8월 24일 오사카 난바 Hatch에서 열린 『ロックロックこんにちは！ Ver.22』였으며, 라이브 영상 작품에는 아직 수록되지 않아 팬들 사이에서 희귀 라이브곡으로 손꼽힌다.",
+        "싱글판(3:20)과 3초 차이가 나는 앨범 수록 맥락은 <a href=\"../../albums/samenai/index.html#track-10\">15집 『醒めない』 10번 트랙</a>에서 확인할 수 있다."
+      ],
+      "refs": [
+        "r1",
+        "r5",
+        "r9",
+        "r10",
+        "r23",
+        "r24",
+        "r25",
+        "r49",
+        "r62",
+        "r88"
+      ]
+    }
+  },
+  "refs": {
+    "r1": {
+      "title": "みなと | SPITZ OFFICIAL WEB SITE",
+      "pub": "SPITZ OFFICIAL WEB SITE",
+      "url": "https://spitz-web.com/discography/single-41/",
+      "kind": "공식"
+    },
+    "r2": {
+      "title": "ニューシングル、2016年4月27日(水)リリース決定！",
+      "pub": "UNIVERSAL MUSIC JAPAN",
+      "url": "https://www.universal-music.co.jp/spitz/news/2016-03-14/",
+      "kind": "공식"
+    },
+    "r3": {
+      "title": "CYCLE HIT PLAYLIST 2025→1991 Spitz Debut 35th Limited-time Edition",
+      "pub": "SPITZ OFFICIAL WEB SITE",
+      "url": "https://spitz-web.com/discography/album-20/",
+      "kind": "공식"
+    },
+    "r4": {
+      "title": "みなと (スピッツの曲) - Wikipedia",
+      "pub": "Wikipedia(ja)",
+      "url": "https://ja.wikipedia.org/wiki/%E3%81%BF%E3%81%AA%E3%81%A8_(%E3%82%B9%E3%83%94%E3%83%83%E3%83%84%E3%81%AE%E6%9B%B2)",
+      "kind": "2차 백과"
+    },
+    "r5": {
+      "title": "醒めない | SPITZ OFFICIAL WEB SITE",
+      "pub": "SPITZ OFFICIAL WEB SITE",
+      "url": "https://spitz-web.com/discography/album-15/",
+      "kind": "공식"
+    },
+    "r7": {
+      "title": "醒めない - Wikipedia",
+      "pub": "Wikipedia(ja)",
+      "url": "https://ja.wikipedia.org/wiki/%E9%86%92%E3%82%81%E3%81%AA%E3%81%84",
+      "kind": "2차 백과"
+    },
+    "r8": {
+      "title": "みなと/スピッツ",
+      "pub": "TOWER RECORDS (lc.tower.jp)",
+      "url": "https://www.lc.tower.jp/item/4233604",
+      "kind": "스토어·DB"
+    },
+    "r9": {
+      "title": "みなと - Single - スピッツのアルバム - Apple Music",
+      "pub": "Apple Music",
+      "url": "https://music.apple.com/jp/album/minato-single/1445031062",
+      "kind": "스토어·DB"
+    },
+    "r10": {
+      "title": "醒めない - スピッツのアルバム - Apple Music",
+      "pub": "Apple Music",
+      "url": "https://music.apple.com/jp/album/samenai/1440793037",
+      "kind": "스토어·DB"
+    },
+    "r11": {
+      "title": "祝！結成30周年記念！！ 全シングル曲に新曲3曲を加えた“年内期間限定”リリース決定！",
+      "pub": "UNIVERSAL MUSIC JAPAN",
+      "url": "https://www.universal-music.co.jp/spitz/news/2017-04-14/",
+      "kind": "공식"
+    },
+    "r12": {
+      "title": "2017年7月5日(水)に発売された『CYCLE HIT 1991-2017 Spitz Complete Single Collection』関連ニュース",
+      "pub": "UNIVERSAL MUSIC JAPAN",
+      "url": "https://www.universal-music.co.jp/spitz/news/2017-10-02/",
+      "kind": "공식"
+    },
+    "r13": {
+      "title": "醒めない(初回盤)",
+      "pub": "moma-bd (팬 디스코그래피 아카이브)",
+      "url": "https://moma-bd.com/spitz.samenai.htm",
+      "kind": "팬·블로그"
+    },
+    "r14": {
+      "title": "『醒めない』 CDレビュー (macglider.blog.jp)",
+      "pub": "macglider.blog.jp",
+      "url": "https://macglider.blog.jp/archives/5626008.html",
+      "kind": "팬·블로그"
+    },
+    "r15": {
+      "title": "『醒めない』 アナログ盤比較レビュー (ameblo.jp)",
+      "pub": "ameblo.jp",
+      "url": "https://ameblo.jp/supaame/entry-12986033761.html",
+      "kind": "팬·블로그"
+    },
+    "r16": {
+      "title": "スカート 年末スペシャルインタビュー 2016年の澤部渡",
+      "pub": "音楽ナタリー",
+      "url": "https://natalie.mu/music/pp/skirt02",
+      "kind": "보도·매체"
+    },
+    "r17": {
+      "title": "スカート / 10周年記念ニューアルバム「アナザー・ストーリー」特設",
+      "pub": "KAKUBARHYTHM",
+      "url": "https://kakubarhythm.com/special/skirt_anotherstory/",
+      "kind": "공식"
+    },
+    "r19": {
+      "title": "ロック大陸漫遊記「ザ・スミスで漫遊記」聴取記録",
+      "pub": "ameblo.jp",
+      "url": "https://ameblo.jp/ha8chi8no2ha3ri/entry-12675960994.html",
+      "kind": "팬·블로그"
+    },
+    "r20": {
+      "title": "スピッツ、新曲『みなと』MVはアニメーションと実写の融合＆発売記念企画",
+      "pub": "rockin'on.com",
+      "url": "https://rockinon.com/news/detail/141705",
+      "kind": "보도·매체"
+    },
+    "r21": {
+      "title": "スピッツ新曲「みなと」MV公開、演奏シーンとアニメを合成",
+      "pub": "音楽ナタリー",
+      "url": "https://natalie.mu/music/news/183485",
+      "kind": "보도·매체"
+    },
+    "r22": {
+      "title": "スピッツ、新曲「みなと」MV公開（北山大介監督コメント）",
+      "pub": "BARKS",
+      "url": "https://barks.jp/news/765145/",
+      "kind": "보도·매체"
+    },
+    "r23": {
+      "title": "スピッツ歌詞考察（第146回）ガラクタ",
+      "pub": "note",
+      "url": "https://note.com/lygalph/n/nd0665135ec0f",
+      "kind": "팬·블로그"
+    },
+    "r24": {
+      "title": "2018年を駆け抜けた、スピッツの夏",
+      "pub": "BARKS",
+      "url": "https://barks.jp/news/827636/",
+      "kind": "보도·매체"
+    },
+    "r25": {
+      "title": "ロック大陸漫遊記 12@3月25日 | 「とげまるな日々」",
+      "pub": "ameblo.jp",
+      "url": "https://ameblo.jp/honoho-1221/entry-12361213318.html",
+      "kind": "팬·블로그"
+    },
+    "r30": {
+      "title": "ニューシングル『みなと』先行配信決定！(2016-04-14)",
+      "pub": "UNIVERSAL MUSIC JAPAN",
+      "url": "https://www.universal-music.co.jp/spitz/news/2016-04-14/",
+      "kind": "공식"
+    },
+    "r32": {
+      "title": "本日、ニューシングル『みなと』リリース&MV全編公開！",
+      "pub": "UNIVERSAL MUSIC JAPAN",
+      "url": "https://www.universal-music.co.jp/spitz/news/2016-04-27/",
+      "kind": "공식"
+    },
+    "r49": {
+      "title": "開かれたロックアルバムに勇気と初期衝動をみた スピッツ『醒めない』",
+      "pub": "SPICE",
+      "url": "https://spice.eplus.jp/articles/70472",
+      "kind": "보도·매체"
+    },
+    "r51": {
+      "title": "アルバム・ライナーノーツ その1 text by 田家秀樹(音楽評論家)",
+      "pub": "SPITZ mobile",
+      "url": "https://sp.spimo.net/feature/2016album_linernotes1",
+      "kind": "공식"
+    },
+    "r53": {
+      "title": "SUBARU Wonderful Journey 土曜日のエウレカ (2022/04/02)",
+      "pub": "TOKYO FM",
+      "url": "https://www.tfm.co.jp/wonderfuljourney/20220402.html",
+      "kind": "보도·매체"
+    },
+    "r54": {
+      "title": "亀田誠治 Works - 誠屋 -MAKOTOYA- Official WebSite",
+      "pub": "誠屋 -MAKOTOYA-",
+      "url": "https://www.makotoyaweb.com/works/%E7%81%AF%E3%82%92%E8%AD%B7%E3%82%8B/",
+      "kind": "공식"
+    },
+    "r55": {
+      "title": "CYCLE HIT 1991-2017 Spitz Complete Single Collection -30th Anniversary BOX-",
+      "pub": "誠屋 -MAKOTOYA-",
+      "url": "https://www.makotoyaweb.com/works/cycle-hit-1991-2017-spitz-complete-single-collection-30th-anniversary-box/",
+      "kind": "공식"
+    },
+    "r58": {
+      "title": "Recording & Mixing Engineer 高山徹 Works - YouTube Music",
+      "pub": "YouTube Music",
+      "url": "https://music.youtube.com/playlist?list=PL3ADsMJAvloI6XoO6C8_hX2OFrLndydf-",
+      "kind": "스토어·DB"
+    },
+    "r60": {
+      "title": "今週の一枚 スピッツ『みなと』(杉浦美恵)",
+      "pub": "rockin'on.com (RO69+)",
+      "url": "https://rockinon.com/blog/ro69plus/142109",
+      "kind": "보도·매체"
+    },
+    "r62": {
+      "title": "ガラクタ 楽曲解説 - スピッツ大学",
+      "pub": "スピッツ大学 (はてなブログ)",
+      "url": "https://itukamitaniji.hatenablog.com/entry/2018/06/16/232247",
+      "kind": "팬·블로그"
+    },
+    "r65": {
+      "title": "Central67｜スピッツ",
+      "pub": "Central67",
+      "url": "https://www.central67.com/works/music/spitz",
+      "kind": "공식"
+    },
+    "r66": {
+      "title": "音楽喜劇 ほろよひ人生 - Wikipedia",
+      "pub": "Wikipedia(ja)",
+      "url": "https://ja.wikipedia.org/wiki/%E9%9F%B3%E6%A5%BD%E5%96%9C%E5%8A%87_%E3%81%BB%E3%82%8D%E3%82%88%E3%81%B2%E4%BA%BA%E7%94%9F",
+      "kind": "2차 백과"
+    },
+    "r72": {
+      "title": "全国ツアー開催＆新曲「みなと」ラジオ解禁決定！(2016-03-26)",
+      "pub": "UNIVERSAL MUSIC JAPAN",
+      "url": "https://www.universal-music.co.jp/spitz/news/2016-03-26/",
+      "kind": "공식"
+    },
+    "r73": {
+      "title": "NTT東日本 WEB限定CM「いっしょに、一生懸命に。」紹介記事",
+      "pub": "navicon.jp",
+      "url": "https://navicon.jp/news/35932/",
+      "kind": "보도·매체"
+    },
+    "r75": {
+      "title": "5/2付ビルボードジャパンチャートおよび4/18〜4/24 RADIO ON AIR",
+      "pub": "Musicman",
+      "url": "https://www.musicman.co.jp/business/15497",
+      "kind": "보도·매체"
+    },
+    "r76": {
+      "title": "みなと | スピッツ - オリコンニュース（ORICON NEWS）",
+      "pub": "ORICON NEWS",
+      "url": "https://www.oricon.co.jp/prof/96133/products/1175514/1/",
+      "kind": "보도·매체"
+    },
+    "r79": {
+      "title": "5/16付ビルボードジャパンチャート報道",
+      "pub": "Musicman",
+      "url": "https://www.musicman.co.jp/business/15504",
+      "kind": "보도·매체"
+    },
+    "r80": {
+      "title": "全店総合シングル 2016/04/25〜2016/05/01 - チャート",
+      "pub": "TOWER RECORDS ONLINE",
+      "url": "http://tower.jp/chart/5/2016/05/20160425-20160501?wovn=ko",
+      "kind": "스토어·DB"
+    },
+    "r81": {
+      "title": "楽器楽園〜ガキパラ〜 for all music-lovers: 今週のOA楽曲: 2016年5月",
+      "pub": "文化放送 (joqr.co.jp)",
+      "url": "http://www.joqr.co.jp/gakipara/oatunes/2016/05/",
+      "kind": "보도·매체"
+    },
+    "r83": {
+      "title": "A brief description of the Japanese recording industry",
+      "pub": "日本レコード協会(RIAJ)",
+      "url": "https://adm.riaj.or.jp/sites/default/files/2025-06/RYB2000E01.pdf",
+      "kind": "공식"
+    },
+    "r84": {
+      "title": "スピッツ歴代シングル売上・MV再生数ランキング",
+      "pub": "kazeno-yukue (팬 집계)",
+      "url": "https://kazeno-yukue.com/spitz-sales-ranking/",
+      "kind": "팬·블로그"
+    },
+    "r86": {
+      "title": "スピッツ / みなと - YouTube",
+      "pub": "YouTube (spitzclips)",
+      "url": "https://www.youtube.com/watch?v=ZiB3pkyJcRI",
+      "kind": "스토어·DB"
+    },
+    "r87": {
+      "title": "MVランキング【結果発表】 - SPITZ mobile",
+      "pub": "SPITZ mobile",
+      "url": "https://sp.spimo.net/feature/30th_MV_rank",
+      "kind": "공식"
+    },
+    "r88": {
+      "title": "スピッツ『醒めない』レビュー (田山雄士)",
+      "pub": "Mikiki",
+      "url": "https://mikiki.tokyo.jp/articles/-/11836",
+      "kind": "보도·매체"
+    },
+    "r89": {
+      "title": "スピッツ、デビュー35周年記念｜﨑山龍男のドラミングから辿るディスコグラフィ",
+      "pub": "リズム＆ドラム・マガジン",
+      "url": "https://drumsmagazine.jp/special/spitz-tatsuo-sakiyama-discography-2000-onwards/",
+      "kind": "보도·매체"
+    },
+    "r91": {
+      "title": "「silent」坂元裕二脚本との共通点を分析 3つのコンテンツから紐解く",
+      "pub": "モデルプレス",
+      "url": "https://mdpr.jp/drama/detail/3412801",
+      "kind": "보도·매체"
+    },
+    "r92": {
+      "title": "「silent」第5話 スピッツ「みなと」劇中リンク報道",
+      "pub": "モデルプレス",
+      "url": "https://mdpr.jp/drama/detail/3438180",
+      "kind": "보도·매체"
+    },
+    "r100": {
+      "title": "みなと （歌：スピッツ 作詞・作曲：草野正宗） - ChordWiki",
+      "pub": "ChordWiki",
+      "url": "https://ja.chordwiki.org/wiki/%E3%81%BF%E3%81%AA%E3%81%A8",
+      "kind": "스토어·DB"
+    },
+    "r104": {
+      "title": "Gretsch / G6118-60VS / 60s Anniversary入荷！ - イシバシ楽器",
+      "pub": "イシバシ楽器",
+      "url": "https://www.ishibashi.co.jp/sale-event/19264",
+      "kind": "보도·매체"
+    },
+    "r105": {
+      "title": "『みなと/スピッツ』キーボードパート演奏解析",
+      "pub": "YouTube",
+      "url": "https://www.youtube.com/watch?v=vAGL4jU-jMI",
+      "kind": "스토어·DB"
+    },
+    "r106": {
+      "title": "スピッツ『Mステ』出演で話題の“タンバリン男”＝スカート澤部渡インタビュー",
+      "pub": "Real Sound",
+      "url": "https://realsound.jp/2016/05/post-7459.html",
+      "kind": "보도·매체"
+    },
+    "r107": {
+      "title": "works : スカート オフィシャルサイト",
+      "pub": "スカート オフィシャルサイト",
+      "url": "https://skirtskirtskirt.com/works",
+      "kind": "공식"
+    },
+    "r121": {
+      "title": "スピッツ Mステで新曲「みなと」を披露も歌い出しでミスする一幕",
+      "pub": "livedoor News",
+      "url": "https://news.livedoor.com/topics/detail/11447906/",
+      "kind": "보도·매체"
+    },
+    "r124": {
+      "title": "ロックロックこんにちは！ 2016年7月10日 大阪城ホール セットリスト",
+      "pub": "ameblo.jp",
+      "url": "https://ameblo.jp/kazu19920510/entry-12541558737.html",
+      "kind": "팬·블로그"
+    },
+    "r127": {
+      "title": "SPITZ JAMBOREE TOUR 2016 “醒 め な い”",
+      "pub": "SPITZ OFFICIAL WEB SITE",
+      "url": "https://spitz-web.com/discography/video-16/",
+      "kind": "공식"
+    },
+    "r128": {
+      "title": "スピッツ コンサート 2020 “猫ちぐらの夕べ”",
+      "pub": "SPITZ OFFICIAL WEB SITE",
+      "url": "https://spitz-web.com/discography/video-18/",
+      "kind": "공식"
+    },
+    "r129": {
+      "title": "みなと/スピッツ(SPITZ)の演奏されたライブ・コンサート",
+      "pub": "LiveFans",
+      "url": "https://www.livefans.jp/songs/421233",
+      "kind": "스토어·DB"
+    },
+    "r130": {
+      "title": "スピッツ初の海外アーティスト迎えた『ロク漫祭』",
+      "pub": "ORICON NEWS",
+      "url": "https://www.oricon.co.jp/news/2482214/full/",
+      "kind": "보도·매체"
+    },
+    "r131": {
+      "title": "CYCLE HIT 2006-2017 Spitz Complete Single Collection",
+      "pub": "SPITZ OFFICIAL WEB SITE",
+      "url": "https://spitz-web.com/discography/cycle-hit-2006-2017-spitz-complete-single-collection/",
+      "kind": "공식"
+    },
+    "r154": {
+      "title": "醒めない [アナログ盤][完全受注限定生産盤]",
+      "pub": "UNIVERSAL MUSIC JAPAN",
+      "url": "https://www.universal-music.co.jp/spitz/products/upjh-9017/",
+      "kind": "공식"
+    }
+  }
+}

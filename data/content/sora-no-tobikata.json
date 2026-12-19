@@ -1,0 +1,920 @@
+{
+  "slug": "sora-no-tobikata",
+  "updated": "2026-12-17",
+  "intro": [
+    "1994년 2월부터 8월에 걸쳐 그린버드 스기나미(Sound Studio Greenbird Suginami)에서 녹음되고 온쿄 하우스(나카자토 마사오)에서 마스터링된 5집이다. 전작 『Crispy!』에서 지나치게 두꺼워진 외부 장식을 덜어 내고 4인 밴드 앙상블을 중심으로 되돌리면서, 사사지 마사노리 체제에서 익힌 팝적 명쾌함과 하이톤 보컬의 균형을 확립한 '이후 스핏츠의 원형'으로 평가받는다.",
+    "발매 당시 오리콘 주간 14위로 정규 앨범 최초 차트 진입을 이뤘고, 1996년 드라마 『白線流し』 주제가 채택을 계기로 최고 4위에 오르고 58주간 차트에 이름을 올렸으며, 일본레코드협회 플래티넘 인증(1996년 2월, 구 기준 출하 40만 장 이상)을 받은 롱셀러가 되었다. 2024년 30주년 기념반(UPCH-7679) 역시 오리콘 주간 7위·Billboard JAPAN Hot Albums 8위에 올랐다."
+  ],
+  "introRefs": [
+    "official_album",
+    "oricon_album",
+    "jawiki",
+    "discogs_lp97",
+    "mikiki_sora",
+    "bbj_30th"
+  ],
+  "story": {
+    "title": "제작 이야기",
+    "lede": "공식 디스코그래피·뉴스, Discogs 크레딧, 전문 매체 평론 및 2차 자료를 바탕으로 5집의 프로듀스·엔지니어 전환, 사운드 구조, 아트워크와 30년 롱셀러 궤적을 정리했다.",
+    "chapters": [
+      {
+        "id": "story-production",
+        "h": "히지카타 타카유키·사사지 마사노리 체제와 미야지마 테츠히로 믹스 채택",
+        "body": [
+          "선행 싱글 두 장(8th 「空も飛べるはず」·9th 「青い車」 및 각 커플링)을 제작할 당시 사사지 마사노리의 일정이 맞지 않자, 사사지의 오랜 동료인 기타리스트 히지카타 타카유키(土方隆行)가 공동 프로듀서 겸 편곡가로 참여해 섬세한 기타 사운드를 이끌었다. 이후 앨범 본편 제작에서 사사지 마사노리가 복귀해 신곡 9곡(전면 재녹음한 「ベビーフェイス (Album Version)」 포함)을 맡고 히지카타 프로듀스 2곡에도 추가 프로덕션·감수를 더해 선행 관련 3곡을 모두 'Album Version'으로 정비했다.",
+          "이 앨범의 녹음·믹싱은 이후 『ハチミツ』『フェイクファー』 등 황금기 음향을 떠받친 엔지니어 미야지마 테츠히로(宮島哲博)와의 본격 협업 출발점이다. 서적 『旅の途中』을 인용한 2차 자료에 따르면 당초 해외에서 초빙한 엔지니어의 믹스에 멤버들이 납득하지 못하면서도 말을 꺼내지 못하자, 사사지 마사노리가 밴드로서 스스로 책임을 지고 의사를 전하라고 조언했다. 멤버들이 이를 계기로 미야지마의 믹스를 직접 선택하면서 밴드의 주체적 제작 결단이 확립되었다고 전해진다.",
+          "녹음 막바지에 곡 수가 부족해지자 쿠사노는 가제 「中くらいの曲(중간 정도의 곡)」(「たまご」)과 「速い曲(빠른 곡)」(「スパイダー」)을 추가로 가져왔다. 쿠사노는 2024년 라디오 방송에서 두 곡을 두고 첫 트랙을 고민하다 묵직한 「たまご」에서 경쾌한 「スパイダー」로 이어지는 흐름을 택했으며, 들리는 인상과 달리 실제 템포(BPM)는 「たまご」가 더 빠르다고 밝혔다."
+        ],
+        "refs": [
+          "jawiki",
+          "discogs_lp97",
+          "tfm_20240616",
+          "tfm_fan_20240616",
+          "blog_sora_lec"
+        ]
+      },
+      {
+        "id": "story-sound-title",
+        "h": "1994년 시대상과의 공명과 앨범 제목 유래",
+        "body": [
+          "음악 매체 『Mikiki』(2024년 10월)는 블랙 뮤직 기반 J-POP이 대두하던 1994년의 시대 배경 속에서, 스핏츠가 「恋は夕暮れ」「ベビーフェイス」의 혼 섹션, 「ラズベリー」의 스택스 비트, 「サンシャイン」의 붐뱁풍 드러밍으로 시대에 응답하는 한편, 기타 록의 참조점을 라이드·다이너소 주니어에서 픽시스 중심으로 옮겨 동시대 위저(Weezer)와 공명하는 파워 팝·얼터너티브 록을 완성했다고 분석한다.",
+          "제목 『空の飛び方』는 원래 세 글자 가제 '飛び方'였으나 글자 수와 시각적 균형을 고려해 확장되었다고 전해진다. 쿠사노는 발매 당시 인터뷰(2차 인용)에서 처음으로 CD 워크맨으로 들을 수 있는 앨범이 나왔다고 자신감을 보였고, '하늘을 나는 방법'이라는 주제를 망상의 세계를 오가는 재현 필름에 비유했다."
+        ],
+        "refs": [
+          "mikiki_sora",
+          "jawiki",
+          "blog_sora_lec",
+          "samo_kari"
+        ]
+      },
+      {
+        "id": "story-artwork",
+        "h": "기무라 유타카(Central67) 체제 개막과 여성 모델 앨범 아트",
+        "body": [
+          "1집부터 4집까지 이어진 카지타니 요시로 체제가 마무리되고, 선행 8th 싱글 「空も飛べるはず」와 5집 『空の飛び方』부터 디자인 스튜디오 Central67의 기무라 유타카(木村豊)가 아트 디렉터로 합류했다. 기무라는 이후 스핏츠 작품 대부분을 담당하는 확고한 파트너가 되었다.",
+          "이 작품은 스핏츠 정규 앨범 가운데 멤버와 무관한 여성 모델의 초상 사진을 표지 전면에 본격 채택한 첫 사례로, 이후 『ハチミツ』『インディゴ地平線』『フェイクファー』 등으로 이어지는 대표적 시각 포맷을 열었다. Discogs 1997년 LP 크레딧에서 사진 촬영은 요시카와 타다히사(吉川忠久), 모델은 Sherry로 확인된다. '날개를 단 소녀' 아이디어는 쿠사노의 구상에서 비롯되었고, 뒷면 표지의 손 모양 의자와 로고의 세로선 구성 등은 2018년 『スピッツのデザイン』과 2024년 30주년 기념반 미공개 사진 부클릿으로 재조명되었다."
+        ],
+        "refs": [
+          "jawiki",
+          "discogs_lp97",
+          "official_30th_news",
+          "mdn_design"
+        ]
+      },
+      {
+        "id": "story-longseller-30th",
+        "h": "3단계 롱셀러 궤적과 30주년 기념반(2024)",
+        "body": [
+          "『空の飛び方』는 세 차례의 파도를 거쳐 명반으로 자리 잡았다. 1994년 발매 직후 오리콘 주간 14위로 정규 앨범 첫 차트 진입을 이뤘고, 1995년 「ロビンソン」 대히트와 함께 다시 차트에 올라 같은 해 8월 RIAJ 골드 인증 목록에 등재되었다. 이어 1996년 1월 드라마 『白線流し』 주제가로 「空も飛べるはず (Album Version)」가 쓰이면서 앨범은 최고 4위에 오르고 58주간 차트에 이름을 올렸으며, 연간 46위와 1996년 2월 RIAJ 플래티넘 인증(구 기준 출하 40만 장 이상)을 기록했다.",
+          "30주년인 2024년에는 에밀리 라자(Emily Lazar)의 신규 리마스터와 미발표 라이브 음원 3곡, HD 리마스터 MV 3편 및 1994년 11월 28일 시부야 공회당 미발표 실황 2곡을 담은 Blu-ray(UPCH-7679, 2장 합계 86분 24초), 첫 카세트(UPTH-1602), 4면 구성 2LP(UPJH-9096/7)가 한정 발매되어 오리콘 주간 7위·Billboard JAPAN Hot Albums 8위에 올랐다. 2LP 발매 직후인 2024년 12월 9일 자 차트에서도 합산 18위로 재부상했으며, 발매일 30주년인 2024년 9월 21일에는 팬 투표 디지털 컴필레이션 『秋に聴きたいスピッツ』가 연동 공개되었다."
+        ],
+        "refs": [
+          "oricon_album",
+          "jawiki",
+          "official_30th_news",
+          "official_30th_update",
+          "bbj_30th",
+          "oricon_202412",
+          "barks_aki2024",
+          "tower_30th"
+        ]
+      }
+    ],
+    "voices": [
+      {
+        "who": "草野マサムネ",
+        "ko": "쿠사노 마사무네",
+        "part": "Vo·G",
+        "av": "草",
+        "t": "녹음 종반에 곡이 모자라 「たまご」와 「スパイダー」를 가져왔는데, 어느 쪽을 1번 트랙으로 둘지 끝까지 망설인 끝에 묵직한 리듬의 「たまご」에서 경쾌한 「スパイダー」로 잇는 구성을 택했다.",
+        "refs": [
+          "tfm_20240616",
+          "tfm_fan_20240616"
+        ]
+      },
+      {
+        "who": "田村明浩",
+        "ko": "타무라 아키히로",
+        "part": "B",
+        "av": "田",
+        "t": "해외 믹스 대신 미야지마 테츠히로의 믹스를 채택한 결단은, 밴드가 스스로 의사를 갖고 결단해 갈 각오가 생긴 첫 분기점이었다.",
+        "refs": [
+          "blog_sora_lec"
+        ]
+      },
+      {
+        "who": "﨑山龍男",
+        "ko": "사키야마 타츠오",
+        "part": "Dr",
+        "av": "﨑",
+        "t": "전체 사운드를 감싸 안는 존재감 있는 드럼 사운드를 목표로 삼아, 튜닝에 이전보다 한층 더 공을 들였다.",
+        "refs": [
+          "jawiki"
+        ]
+      }
+    ]
+  },
+  "creditsSection": {
+    "id": "credits",
+    "title": "제작진 및 참여 음악가",
+    "toc": "제작진",
+    "lede": "공식 상품 정보, Discogs 크레딧, 일본어 위키백과 등에서 확인된 5집 제작진과 참여 연주자를 구분해 정리했다. 곡별 참여가 확인된 게스트와 앨범 일괄 표기 서포트를 분리했다.",
+    "groups": [
+      {
+        "category": "core-staff",
+        "items": [
+          {
+            "role": "프로듀서 · 편곡",
+            "roleOriginal": "Produced & Arranged by",
+            "entries": [
+              {
+                "name": "사사지 마사노리",
+                "original": "笹路正徳",
+                "note": "트랙 01·02·04~09·11 공동 프로듀스·편곡 / 트랙 03·10 추가 프로덕션·감수"
+              },
+              {
+                "name": "히지카타 타카유키",
+                "original": "土方隆行",
+                "note": "트랙 03·10 및 선행 8th·9th 싱글 공동 프로듀스·편곡"
+              },
+              {
+                "name": "스핏츠",
+                "original": "スピッツ"
+              }
+            ],
+            "refs": [
+              "jawiki",
+              "official_album"
+            ]
+          }
+        ]
+      },
+      {
+        "category": "musicians",
+        "items": [
+          {
+            "role": "보컬",
+            "entries": [
+              {
+                "name": "쿠사노 마사무네",
+                "original": "草野マサムネ",
+                "note": "전곡 작사·작곡 표기 草野正宗"
+              }
+            ],
+            "refs": [
+              "jawiki"
+            ]
+          },
+          {
+            "role": "기타 · 일렉트릭 시타르 · 코러스",
+            "entries": [
+              {
+                "name": "미와 테츠야",
+                "original": "三輪テツヤ"
+              }
+            ],
+            "refs": [
+              "jawiki"
+            ]
+          },
+          {
+            "role": "베이스 · 코러스",
+            "entries": [
+              {
+                "name": "타무라 아키히로",
+                "original": "田村明浩"
+              }
+            ],
+            "refs": [
+              "jawiki"
+            ]
+          },
+          {
+            "role": "드럼 · 시몬스 · 퍼커션 · 코러스",
+            "entries": [
+              {
+                "name": "사키야마 타츠오",
+                "original": "﨑山龍男",
+                "note": "트랙 08 「ヘチマの花」 시몬스 전자 드럼 사용"
+              }
+            ],
+            "refs": [
+              "jawiki"
+            ]
+          }
+        ]
+      },
+      {
+        "category": "support-musicians",
+        "items": [
+          {
+            "role": "듀엣 보컬",
+            "roleOriginal": "Vocal (Duet)",
+            "entries": [
+              {
+                "name": "테라모토 리에코",
+                "original": "寺本りえ子",
+                "affiliation": "トランジスターグラマー",
+                "works": "트랙 08 「ヘチマの花」"
+              }
+            ],
+            "refs": [
+              "jawiki",
+              "teramoto_blog"
+            ]
+          },
+          {
+            "role": "스트링스",
+            "roleOriginal": "Strings",
+            "entries": [
+              {
+                "name": "시노자키 마사츠구 스트링스",
+                "original": "篠崎正嗣ストリングス",
+                "works": "트랙 08 「ヘチマの花」(편곡 시노자키 마사츠구)"
+              }
+            ],
+            "refs": [
+              "jawiki"
+            ]
+          },
+          {
+            "role": "건반 · 신시사이저 · 피아노",
+            "entries": [
+              {
+                "name": "사사지 마사노리",
+                "original": "笹路正徳",
+                "instrument": "Keyboards, Synthesizer, Acoustic Piano"
+              },
+              {
+                "name": "쿠지 히로코",
+                "original": "クジヒロコ",
+                "instrument": "Keyboards, Background Vocal",
+                "works": "2024년 30주년 기념반 보너스 트랙 12~14"
+              }
+            ],
+            "refs": [
+              "discogs_lp97",
+              "jawiki"
+            ]
+          },
+          {
+            "role": "트럼펫 · 플뤼겔호른",
+            "entries": [
+              {
+                "name": "카즈하라 신",
+                "original": "数原晋"
+              },
+              {
+                "name": "하야시 켄이치로",
+                "original": "林研一郎"
+              }
+            ],
+            "refs": [
+              "discogs_lp97"
+            ]
+          },
+          {
+            "role": "트롬본 · 튜바",
+            "entries": [
+              {
+                "name": "키요오카 타로",
+                "original": "清岡太郎",
+                "instrument": "Trombone"
+              },
+              {
+                "name": "마츠모토 오사무",
+                "original": "松本治",
+                "instrument": "Trombone"
+              },
+              {
+                "name": "나카가와 에이지로",
+                "original": "中川英二郎",
+                "instrument": "Trombone"
+              },
+              {
+                "name": "와타나베 이사오",
+                "original": "渡辺功",
+                "instrument": "Tuba"
+              }
+            ],
+            "refs": [
+              "jawiki",
+              "discogs_lp97"
+            ]
+          },
+          {
+            "role": "색소폰",
+            "entries": [
+              {
+                "name": "제이크 H. 콘셉시온",
+                "original": "ジェイク・H・コンセプション",
+                "instrument": "Alto Sax"
+              },
+              {
+                "name": "코이케 오사무",
+                "original": "小池修",
+                "instrument": "Tenor Sax"
+              },
+              {
+                "name": "타카노 마사모토",
+                "original": "高野正幹",
+                "instrument": "Baritone Sax"
+              }
+            ],
+            "refs": [
+              "jawiki"
+            ]
+          }
+        ]
+      },
+      {
+        "category": "recording-sound",
+        "items": [
+          {
+            "role": "레코딩 · 믹싱 엔지니어",
+            "roleOriginal": "Recorded & Mixed by",
+            "entries": [
+              {
+                "name": "미야지마 테츠히로",
+                "original": "宮島哲博",
+                "note": "Sound Studio Greenbird Suginami 녹음"
+              }
+            ],
+            "refs": [
+              "discogs_lp97",
+              "blog_sora_lec"
+            ]
+          },
+          {
+            "role": "마스터링 · LP 커팅",
+            "entries": [
+              {
+                "name": "나카자토 마사오",
+                "original": "中里正男",
+                "affiliation": "Onkio Haus",
+                "note": "1994년 오리지널 초판 CD(POCH-1392)"
+              },
+              {
+                "name": "스티븐 마커슨",
+                "original": "Stephen Marcussen",
+                "note": "2002년 리마스터 CD(UPCH-1186) · 2008년 SHM-CD(UPCH-1676)"
+              },
+              {
+                "name": "고테츠 토오루",
+                "original": "小鐵徹",
+                "note": "2017년 결성 30주년 LP(UPJH-9029) 신규 커팅"
+              },
+              {
+                "name": "에밀리 라자",
+                "original": "Emily Lazar",
+                "note": "2024년 발매 30주년 기념반(UPCH-7679 · UPTH-1602 · UPJH-9096/7)"
+              }
+            ],
+            "refs": [
+              "discogs_lp97",
+              "jawiki",
+              "umj_upjh9029",
+              "official_30th_album"
+            ]
+          }
+        ]
+      },
+      {
+        "category": "artwork-design",
+        "items": [
+          {
+            "role": "아트 디렉션 · 디자인",
+            "roleOriginal": "Art Direction & Design",
+            "entries": [
+              {
+                "name": "기무라 유타카",
+                "original": "木村豊",
+                "affiliation": "Central67"
+              },
+              {
+                "name": "시리아가리 코토부키",
+                "original": "しりあがり寿",
+                "note": "1997년 LP(POJH-1005) 오리지널 만화 동봉"
+              }
+            ],
+            "refs": [
+              "jawiki",
+              "mdn_design"
+            ]
+          },
+          {
+            "role": "사진 · 표지 모델",
+            "entries": [
+              {
+                "name": "요시카와 타다히사",
+                "original": "吉川忠久",
+                "note": "사진 촬영"
+              },
+              {
+                "name": "Sherry",
+                "originalLang": "en",
+                "note": "표지 모델"
+              }
+            ],
+            "refs": [
+              "discogs_lp97"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "songs": {
+    "track-01": {
+      "body": [
+        "녹음 종반에 수록곡이 모자라 쿠사노가 추가로 쓴 두 곡 가운데 하나로, 제작 가제는 「中くらいの曲(중간 정도의 곡)」이었다. 쿠사노는 2024년 6월 16일 『ロック大陸漫遊記』에서 「スパイダー」와 오프닝 자리를 놓고 고민하다 묵직한 리듬의 이 곡을 1번으로 배치했으며, 들리는 인상과 반대로 실제 BPM은 「スパイダー」보다 빠르다고 밝혔다.",
+        "두꺼운 디스토션 기타와 픽시스적 다이내믹스, 후렴 앞의 투명한 기타 아르페지오가 교차하며 전작 『Crispy!』에서 밴드 사운드로 회귀한 5집의 방향을 선언한다. 1997년 LP(POJH-1005)에서는 Side ONE 2번으로 배치되었고, 2024년 에밀리 라자 리마스터반에서는 드럼 질감과 악기 분리가 한층 명료해졌다는 평을 받았다."
+      ],
+      "refs": [
+        "tfm_20240616",
+        "tfm_fan_20240616",
+        "mikiki_sora",
+        "tower_lp97"
+      ]
+    },
+    "track-02": {
+      "body": [
+        "「たまご」와 함께 녹음 막바지에 완성된 곡으로 가제는 「速い曲(빠른 곡)」이었다. 1994년 10월 26일 앨범에서 10th 싱글(8cm: PODH-1227 / 2000년 맥시 POCH-1982, 커플링 「恋は夕暮れ」)로 발매되었으며, 앨범과 싱글이 동일 음원이다(오리콘 주간 최고 34위).",
+        "좌우 어쿠스틱 기타와 16비트 뮤트 기타, 쾌활한 스네어 위에 8분음표 베이스가 어긋나며 입체적 약동감을 만든다. 음악 평론(Mikiki)은 상쾌한 팝 곡조와 불온하고 비약적인 가사 전환의 대비를 핵심 매력으로 분석한다. 닛폰방송 『伊集院光のOh!デカナイト』 오프닝 테마(1994~1995), MBS/TBS 드라마 『伊藤くん A to E』 제3·4화 엔딩(2017) 등으로 쓰였으며, 공식 뮤직비디오는 당시 대부분을 맡던 타케우치 테츠로 대신 이노우에 츠요시(井上強)가 예외적으로 감독해 확성기를 든 쿠사노의 모습을 담았다. 『CYCLE HIT 1991-1997』과 『JAMBOREE 1』·『THIRTY30FIFTY50』에도 수록되었다.",
+        "라디오 반향으로 성사된 싱글 발매 경위, 옥상 MV 촬영지와 마스터링 세대 비교는 <a href=\"../../singles/single-10/index.html#track-01\">10th 싱글 「スパイダー」 문서</a>에서 자세히 다룬다."
+      ],
+      "refs": [
+        "jawiki_spider",
+        "umj_poch1982",
+        "oricon_single10",
+        "mikiki_sora",
+        "jawiki_soratovideo",
+        "official_jamboree1",
+        "official_cyclehit1"
+      ]
+    },
+    "track-03": {
+      "body": [
+        "당초 다른 TV 드라마 주제가 의뢰를 받고 2~3일 만에 쓴 가제 「めざめ」에서 출발했으나 당시에는 채택되지 못했고, 싱글 발매 과정에서 부정적인 어구를 일부 다듬어 1994년 4월 25일 8th 싱글(PODH-1196, 첫 발매 최고 28위)로 발표되었다. 1996년 후지TV 목요극장 『白線流し』 주제가로 쓰인 것은 사사지 마사노리 감수 아래 보컬을 재녹음·리믹스한 5집의 「Album Version」이며, 이 재히트로 싱글이 첫 오리콘 주간 1위·밀리언셀러(누적 약 148만 장, 제8회 더 텔레비전 드라마 아카데미상 주제가상)를 달성했다.",
+        "디지털 시대에도 2023년 2월 RIAJ 다운로드 트리플 플래티넘(75만 DL), 2024년 1월 RIAJ 스트리밍 플래티넘에 이어, 2026년 7월 8일 오리콘 누적 스트리밍 2억 42만 회 돌파(밴드 통산 5번째 2억 회 달성), 2026년 10월 RIAJ 스트리밍 더블 플래티넘(2억 회)을 기록했다. 공식 MV는 타케우치 테츠로가 이바라키현 구 가스미가우라 분원에서 촬영했고 배우 마루야마 에이지가 노신사 역으로 출연했다.",
+        "히지카타 타카유키 프로듀스 오리지널 싱글판(4:30)과 『白線流し』 대역전·첫 주간 1위·밀리언 달성, 기무라 유타카 첫 싱글 표지 및 3단계 판본사는 <a href=\"../../singles/single-08/index.html#track-01\">8th 싱글 「空も飛べるはず」 문서</a>에서 독립적으로 확인할 수 있다(5집 수록본은 별도 Album Version)."
+      ],
+      "table": {
+        "caption": "「空も飛べるはず」 주요 4개 스튜디오 계열 버전 비교",
+        "head": [
+          "버전",
+          "최초 · 주요 수록",
+          "제작 · 편곡",
+          "주요 차이"
+        ],
+        "rows": [
+          [
+            "① 데모 「めざめ」",
+            "『CYCLE HIT 1991-1997』 초회 보너스 12cm CD(사전 안내 8cm에서 발매 전 변경) (2006)",
+            "스핏츠 (1993.12.24 녹음)",
+            "4:28 · 원제 프로토타입, 정식 발매판과 가사·편곡이 다름"
+          ],
+          [
+            "② Single Version",
+            "8th 싱글(1994.04.25), 『RECYCLE』, 『CYCLE HIT』",
+            "히지카타 타카유키 & 스핏츠",
+            "4:31 · 1994년 1~2월 녹음, 싱글 발매 시 가사 수정"
+          ],
+          [
+            "③ Album Version",
+            "5집 『空の飛び方』(1994.09.21), 30주년 기념반",
+            "히지카타 & 스핏츠 (사사지 감수)",
+            "4:31(디지털 4:28) · 보컬 재녹음 및 리믹스, 『白線流し』 주제가 버전"
+          ],
+          [
+            "④ twilight mix",
+            "1994.09.26 닛신 파워스테이션 배포 비매품 8cm CD",
+            "미확인",
+            "어쿠스틱 기타 위주의 이벤트 한정 비매품 버전"
+          ]
+        ]
+      },
+      "refs": [
+        "official_single08",
+        "jawiki_soramo",
+        "jawiki",
+        "oricon_202607",
+        "musicman_202610",
+        "oricon_biz_st",
+        "rockonking_twilight",
+        "tower_cyclehit1"
+      ]
+    },
+    "track-04": {
+      "body": [
+        "전작 『Crispy!』 마지막 곡 「黒い翼」에서 이어지는 세계관을 지닌 파워 팝·록 넘버다. 2차 인용 인터뷰에서 쿠사노는 「黒い翼」의 소년이 현재 어둠 속에 놓인 상황을 상정했다고 설명했다. 도피적 비상에서 벗어나 현실의 어둠 속에서 버티는 태도와 굵은 베이스의 추진력이 두드러진다.",
+        "스튜디오 음원은 1994년 원곡 1종이며 1997년 LP에서는 Side TWO 3번에 놓였다. 『JAMBOREE 1』(1996)에 라이브 영상이 실렸고, 2024년 30주년 기념반 Blu-ray를 통해 1994년 11월 28일 시부야 공회당 미발표 실황 영상이 30년 만에 처음 공개되었다."
+      ],
+      "refs": [
+        "mikiki_sora",
+        "official_jamboree1",
+        "official_30th_news",
+        "jawiki"
+      ]
+    },
+    "track-05": {
+      "body": [
+        "AOR적 윤기와 혼 섹션이 어우러진 5분 길이의 미디엄 넘버로, 1994년 10월 26일 10th 싱글 「スパイダー」의 커플링으로 동일 음원 그대로 수록되었다. 발매 30주년 당일인 2024년 9월 21일 공개된 Polydor 팬 투표 디지털 컴필레이션 『秋に聴きたいスピッツ』에서 『空の飛び方』 수록곡 중 투표 1위에 올라 1번 트랙을 장식했다.",
+        "초기부터 라이브에서 중시되어 『JAMBOREE 1』(1996) 첫 곡을 장식했고, DVD 『JAMBOREE 3 “小さな生き物”』의 간결한 밴드 편성 등 시대에 맞춰 편곡이 변주되었다. 2024년 30주년 기념반 Blu-ray에는 1994년 11월 28일 시부야 공회당 미발표 실황이 수록되었다. 1997년 LP에서는 Side TWO 첫 곡에 배치되었다.",
+        "11인 브라스 편성 상세와 2024년 재조명 흐름은 <a href=\"../../singles/single-10/index.html#track-02\">10th 싱글 커플링 「恋は夕暮れ」 해설</a>에서 이어 읽을 수 있다."
+      ],
+      "refs": [
+        "jawiki",
+        "barks_aki2024",
+        "mikiki_sora",
+        "official_jamboree1",
+        "official_30th_news"
+      ]
+    },
+    "track-06": {
+      "body": [
+        "당초 가제는 「無敵のビーナス」였으나 실제 가창 어감을 고려해 「不死身のビーナス」로 바꿨다고 전해진다. 하드 록·메탈 감각의 두꺼운 디스토션 기타와 캐치한 후렴이 결합해 5집의 록 에너지를 집약한다.",
+        "발매 직후부터 라이브 대표 레퍼토리로 사랑받아 왔으며, 종반 가사의 일부를 공연 개최 지역명으로 바꿔 부르는 무대 연출이 정착했다. 1997년 LP에서는 Side ONE 4번에 수록되었고, 2024년 30주년 기념반 보너스 트랙(M14)에 2023~2024년 『HIMITSU STUDIO』 투어 실황이 추가되었다."
+      ],
+      "refs": [
+        "mikiki_sora",
+        "official_30th_news",
+        "tfm_manyuki_p104",
+        "jawiki"
+      ]
+    },
+    "track-07": {
+      "body": [
+        "여성 보컬리스트가 부르는 팝송을 상상하며 구상한 트랙으로, 팬 아카이브에는 가제 「キョンキョン」이 전해진다. 경쾌하고 사랑스러운 팝 멜로디와 대조적인 관능적 모티프를 배치해 초기 쿠사노의 양면적 작풍을 드러낸다.",
+        "음악 평론(Mikiki)은 솔·R&B 계열의 스택스 비트와 화려한 스트링스 편곡의 결합을 주목한다. 『JAMBOREE 1』(1996) 9번 트랙으로 라이브 영상이 수록되었으며, 2024년 30주년 카세트에서는 SIDE A 마지막(7번), 2LP에서는 SIDE B 3번에 배치되었다."
+      ],
+      "refs": [
+        "mikiki_sora",
+        "official_jamboree1",
+        "rockinon_10list",
+        "tfm_20201122",
+        "official_30th_update"
+      ]
+    },
+    "track-08": {
+      "body": [
+        "수록 시간 3분 05초로 5집 최단곡이다. 3집 코러스에도 참여했던 트랜지스터 글래머의 보컬리스트 테라모토 리에코와의 듀엣 발라드로, 쿠사노의 완성 보컬 테이크 위에 테라모토가 나중에 겹쳐 녹음하는 방식으로 완성되었다. 테라모토 본인도 후년 공식 블로그에서 이 곡을 명곡으로 회고했다.",
+        "시노자키 마사츠구의 스트링스 편곡과 함께, 드러머 사키야마 타츠오가 시몬스(Simmons) 전자 드럼을 사용해 독특한 음향 질감을 만들었다. 1997년 LP에서는 Side ONE 5번, 2024년 카세트에서는 SIDE B 첫 곡, 2LP에서는 SIDE B 마지막(4번)에 놓였다."
+      ],
+      "refs": [
+        "jawiki",
+        "teramoto_blog",
+        "official_30th_news",
+        "official_30th_update"
+      ]
+    },
+    "track-09": {
+      "body": [
+        "선행 8th 싱글 「空も飛べるはず」(1994년 4월 25일)의 커플링곡을 근본적으로 재구성한 앨범 버전이다. 히지카타 타카유키 & 스핏츠 편곡의 싱글 버전(4:16~4:17, 혼 없음·오리지널 앨범 및 『花鳥風月』 미수록)과 달리, 앨범판은 복귀한 사사지 마사노리 & 스핏츠 편곡으로 교체해 혼 섹션을 추가하고 전편을 재녹음했다.",
+        "앨범 버전은 싱글보다 템포가 약간 빨라져 약 5초 짧아졌으며(4:11) 간주 앞 스캣·가사 표현에도 차이가 있다. 『JAMBOREE 1』(1996) 6번으로 라이브 영상이 수록되었고, 2024년 30주년 2LP에서는 SIDE C 첫 곡에 배치되었다.",
+        "5집 수록본은 사사지 마사노리와 전면 재녹음한 Album Version(4:11)이며, 오리지널 히지카타판(4:17)의 희소성과 상세 비교는 <a href=\"../../singles/single-08/index.html#track-02\">8th 싱글 커플링 「ベビーフェイス」 해설</a>에서 확인할 수 있다."
+      ],
+      "refs": [
+        "official_single08",
+        "jawiki",
+        "official_jamboree1",
+        "official_30th_update"
+      ]
+    },
+    "track-10": {
+      "body": [
+        "1994년 7월 20일 발매된 9th 싱글(최고 27위, 2000년 맥시 POCH-1981)의 앨범 버전이다. 두 가지 제작 비화가 널리 알려져 있다. 쿠사노는 원래 느긋한 편곡을 구상했으나 리허설에 늦잠으로 지각하는 바람에 나머지 멤버들이 업템포 편곡을 짜 올렸고 그대로 정식 편곡으로 확정되었다. 또한 9th 싱글은 당초 「猫になりたい」가 A면으로 예정되어 고양이 표지까지 준비되었으나 막판에 「青い車」가 A면으로 승격되었다.",
+        "음원은 3가지 버전으로 구분된다. ① 히지카타 프로듀스의 9th 싱글판(4:59, 페이드인 기타 인트로·긴 아웃트로, 『RECYCLE』·『CYCLE HIT 1991-1997』 수록), ② 사사지 감수로 후렴 화음을 추가하고 아웃트로를 약 20초 단축한 5집 앨범판(4:39), ③ 2024년 30주년 기념반 보너스 트랙(M12)으로 수록된 2021년 『NEW MIKKE』 투어 라이브 음원(기발매 영상 작품 수록본과 카운트·베이스 진입이 다른 별도 음원)이다.",
+        "1994년 TV 아사히 『OH!エルくらぶ』 엔딩에 이어, 발매 30주년인 2024년 8월에는 마이나비 창업 50주년 웹 영화 『ミライヘキミト。』 엔딩 테마로 쓰였다. 공식 MV는 타케우치 테츠로가 감독했다.",
+        "싱글 믹스(히지카타판)와 5집 Album Version의 2버전 비교표, 무산된 칠석 발매 기획과 고양이 표지 유래는 <a href=\"../../singles/single-09/index.html#track-01\">9th 싱글 「青い車」 문서</a>에서 자세히 다룬다."
+      ],
+      "refs": [
+        "official_single09",
+        "jawiki",
+        "jawiki_aoikuruma",
+        "official_bio",
+        "official_30th_news",
+        "tfm_fadein",
+        "jawiki_soratovideo"
+      ]
+    },
+    "track-11": {
+      "body": [
+        "수록 시간 5분 21~25초로 5집 최장 트랙이자 오리지널 CD의 엔딩곡이다. 『Mikiki』 평론은 이 곡에서 1994년 블랙 뮤직 조류에 호응하는 붐뱁풍 드러밍을 지적하며, 부유감 있는 일렉트릭 피아노와 잔향 어린 음색이 따뜻한 여운을 만든다.",
+        "1997년 LP(POJH-1005)에서는 CD 마지막 자리에서 Side ONE 첫 곡으로 앞당겨 배치되어 앨범의 인상을 새롭게 열었다. 1990년대 후반 홋카이도TV방송(HTB) 오프닝 BGM으로 쓰였고(클로징 「恋は夕暮れ」와 대칭), 1996년 헨미 에미리가 앨범 『流れ星』에서 커버했다. 2024년 30주년 기념반 보너스 트랙(M13)에 2023~2024년 『HIMITSU STUDIO』 투어 실황이 추가되었다."
+      ],
+      "refs": [
+        "mikiki_sora",
+        "jawiki",
+        "tower_lp97",
+        "official_30th_news"
+      ]
+    }
+  },
+  "sections": [
+    {
+      "id": "related-singles-cw",
+      "after": "songs",
+      "title": "관련 싱글 커플링 및 파생 음원",
+      "label": "관련 커플링·파생 음원",
+      "body": [
+        "5집 관련 싱글 3장 중 8th 커플링 「ベビーフェイス (Single Version)」와 9th 커플링 「猫になりたい」, 그리고 「空も飛べるはず」의 초기 데모·이벤트 한정 음원은 5집의 제작 맥락을 보완하는 중요 음원이다."
+      ],
+      "subs": [
+        {
+          "id": "rel-nekoninaritai",
+          "h": "「猫になりたい」 (9th 싱글 『青い車』 커플링 · 앨범 미수록)",
+          "body": [
+            "1994년 7월 20일 9th 싱글 「青い車」의 커플링(히지카타 타카유키 & 스핏츠 편곡, 4:58)으로 발표되었다. 본래 9th 싱글 A면으로 예정되어 고양이 모티프 싱글 표지까지 제작되었으나 막판에 「青い車」가 A면이 되며 커플링으로 수록되었다. 5집 본편에는 실리지 않았으나 커플링곡 중 굴지의 인기를 얻어 1999년 『花鳥風月』과 2021년 『花鳥風月＋』에 수록되었고, BS-i 드라마 『恋する日曜日』 주제가 채택과 츠지 아야노 등의 커버로 사랑받았다.",
+            "A면 후보 교체 비화와 판본 상세는 <a href=\"../../singles/single-09/index.html#track-02\">9th 싱글 커플링 「猫になりたい」 해설</a> 및 <a href=\"../kachofugetsu/index.html#track-06\">『花鳥風月』</a>에서 확인할 수 있다."
+          ],
+          "refs": [
+            "official_single09",
+            "jawiki_aoikuruma",
+            "apple_neko",
+            "tower_kachofugetsu_plus"
+          ]
+        },
+        {
+          "id": "rel-sora-variants",
+          "h": "「めざめ(空も飛べるはず)」 및 「空も飛べるはず (twilight mix)」",
+          "body": [
+            "「めざめ」는 1993년 12월 24일 하루 만에 녹음한 「空も飛べるはず」의 원제 프로토타입 데모(4:28)로, 2006년 『CYCLE HIT 1991-1997』 초회한정반 보너스 12cm CD(사전 안내 8cm에서 발매 전 변경)에 처음 수록되었다. 「twilight mix」는 1994년 9월 26일 닛신 파워스테이션 이벤트 『POWER ANTENA』 관람객에게 한정 배포된 비매품 8cm CD에 실린 어쿠스틱 위주 버전이다."
+          ],
+          "refs": [
+            "jawiki_soramo",
+            "tower_cyclehit1",
+            "rockonking_twilight"
+          ]
+        }
+      ]
+    }
+  ],
+  "refs": {
+    "official_album": {
+      "legacy": 1,
+      "short": "스핏츠 공식 5집"
+    },
+    "official_single08": {
+      "legacy": 2,
+      "short": "공식 싱글 空も飛べるはず"
+    },
+    "official_bio": {
+      "legacy": 3,
+      "short": "스핏츠 공식 연혁"
+    },
+    "oricon_album": {
+      "legacy": 5,
+      "short": "오리콘(空の飛び方)"
+    },
+    "umj_upjh9029": {
+      "legacy": 10,
+      "short": "유니버설 뮤직 2017 LP"
+    },
+    "official_30th_news": {
+      "legacy": 11,
+      "short": "30주년 공식 발표"
+    },
+    "official_30th_update": {
+      "legacy": 12,
+      "short": "30주년 공식 변경 공지"
+    },
+    "tfm_20240616": {
+      "legacy": 16,
+      "short": "TOKYO FM 선곡표(2024.06.16)"
+    },
+    "tfm_fan_20240616": {
+      "legacy": 17,
+      "short": "라디오 방송 청취 기록(2024.06.16)"
+    },
+    "mdn_design": {
+      "legacy": 18,
+      "short": "MdN(スピッツのデザイン)"
+    },
+    "oricon_202607": {
+      "legacy": 19,
+      "short": "오리콘 스트리밍 2억 회(2026.07)"
+    },
+    "jawiki": {
+      "legacy": 21,
+      "short": "일본어 위키백과(空の飛び方)"
+    },
+    "official_30th_album": {
+      "title": "空の飛び方 30th Anniversary Edition | SPITZ OFFICIAL WEB SITE",
+      "short": "스핏츠 공식(30주년반)",
+      "pub": "スピッツ公式サイト",
+      "kind": "공식 디스코그래피",
+      "url": "https://spitz-web.com/discography/%E7%A9%BA%E3%81%AE%E9%A3%9B%E3%81%B3%E6%96%B930th-anniversary-edition/"
+    },
+    "official_single09": {
+      "title": "青い車 | SPITZ OFFICIAL WEB SITE",
+      "short": "스핏츠 공식 싱글 青い車",
+      "pub": "スピッツ公式サイト",
+      "kind": "공식 디스코그래피",
+      "url": "https://spitz-web.com/discography/single-09/"
+    },
+    "official_jamboree1": {
+      "title": "JAMBOREE 1 | SPITZ OFFICIAL WEB SITE",
+      "short": "스핏츠 공식(JAMBOREE 1)",
+      "pub": "スピッツ公式サイト",
+      "kind": "공식 디스코그래피",
+      "url": "https://spitz-web.com/discography/video-02/"
+    },
+    "official_cyclehit1": {
+      "title": "CYCLE HIT 1991-1997 Spitz Complete Single Collection",
+      "short": "스핏츠 공식(CYCLE HIT 1991-1997)",
+      "pub": "スピッツ公式サイト",
+      "kind": "공식 디스코그래피",
+      "url": "https://spitz-web.com/discography/cycle-hit-1991-1997-spitz-complete-single-collection/"
+    },
+    "umj_poch1982": {
+      "title": "スパイダー [CD MAXI] (POCH-1982)",
+      "short": "유니버설 뮤직 POCH-1982",
+      "pub": "UNIVERSAL MUSIC JAPAN",
+      "kind": "공식 상품 페이지",
+      "url": "https://www.universal-music.co.jp/spitz/products/poch-1982/"
+    },
+    "bbj_30th": {
+      "title": "スピッツ、アルバム『空の飛び方』30周年記念盤リリース",
+      "short": "Billboard JAPAN 30주년 보도",
+      "pub": "Billboard JAPAN",
+      "date": "2024",
+      "kind": "음악 전문 매체 보도",
+      "url": "https://www.billboard-japan.com/d_news/detail/139395"
+    },
+    "mikiki_sora": {
+      "title": "スピッツ『空の飛び方』論 “スパイダー”における裏切りと断絶",
+      "short": "Mikiki 『空の飛び方』론(2024)",
+      "pub": "Mikiki",
+      "date": "2024.10.21",
+      "kind": "음악 전문 매체 평론",
+      "url": "https://mikiki.tokyo.jp/articles/-/39488"
+    },
+    "barks_aki2024": {
+      "title": "『秋に聴きたいスピッツ』、収録曲決定＆サブスク配信スタート",
+      "short": "BARKS(秋に聴きたいスピッツ)",
+      "pub": "BARKS",
+      "date": "2024.09",
+      "kind": "음악 전문 매체 보도",
+      "url": "https://barks.jp/news/538201/"
+    },
+    "musicman_202610": {
+      "title": "2026年10月度ストリーミング認定",
+      "short": "Musicman RIAJ 2026.10 인증",
+      "pub": "Musicman",
+      "date": "2026.11",
+      "kind": "차트·인증 보도",
+      "url": "https://www.musicman.co.jp/chart/753974"
+    },
+    "oricon_biz_st": {
+      "title": "ヒットがみえる! エンタメマーケット情報サイト ORICON BiZ online",
+      "short": "ORICON BiZ 스트리밍 기록",
+      "pub": "ORICON BiZ",
+      "kind": "차트·인증 보도",
+      "url": "https://biz-m.oricon.co.jp/article/5486/"
+    },
+    "oricon_202412": {
+      "title": "週間 合算アルバムランキング (2024-12-09)",
+      "short": "오리콘 합산 차트(2024.12.09)",
+      "pub": "ORICON NEWS",
+      "date": "2024.12.09",
+      "kind": "차트 기록",
+      "url": "https://www.oricon.co.jp/rank/coa/w/2024-12-09/p/2/"
+    },
+    "oricon_single10": {
+      "title": "スパイダー | スピッツ | ORICON NEWS",
+      "short": "오리콘(スパイダー)",
+      "pub": "ORICON NEWS",
+      "kind": "차트·음반 데이터베이스",
+      "url": "https://www.oricon.co.jp/prof/96133/products/195348/2/"
+    },
+    "rockinon_10list": {
+      "title": "【10リスト】“優しいあの子”だけじゃない。スピッツが女の子を魅力的に描く名曲",
+      "short": "rockin'on 칼럼",
+      "pub": "rockin'on.com",
+      "kind": "음악 전문 매체 기사",
+      "url": "https://rockinon.com/news/detail/186702"
+    },
+    "discogs_lp97": {
+      "title": "Spitz = スピッツ – 空の飛び方 = Solano Tobikata (1997 LP) [r7719501]",
+      "short": "Discogs 1997 LP",
+      "pub": "Discogs",
+      "kind": "음반 데이터베이스",
+      "url": "https://www.discogs.com/ja/release/7719501-Spitz-%E3%82%B9%E3%83%94%E3%83%83%E3%83%84-%E7%A9%BA%E3%81%AE%E9%A3%9B%E3%81%B3%E6%96%B9-Solano-Tobikata"
+    },
+    "tower_lp97": {
+      "title": "空の飛び方 / スピッツ (TOWER RECORDS)",
+      "short": "타워레코드(空の飛び方)",
+      "pub": "TOWER RECORDS",
+      "kind": "음반 판매 DB",
+      "url": "https://tower.jp/item/561870"
+    },
+    "tower_30th": {
+      "title": "空の飛び方 30th Anniversary Edition [SHM-CD+Blu-ray Disc]",
+      "short": "타워레코드 30주년반",
+      "pub": "TOWER RECORDS",
+      "kind": "음반 판매 DB",
+      "url": "https://tower.jp/item/6407062"
+    },
+    "tower_cyclehit1": {
+      "title": "CYCLE HIT 1991-1997 Spitz Complete Single Collection <初回限定盤>",
+      "short": "타워레코드(CYCLE HIT 초회반)",
+      "pub": "TOWER RECORDS",
+      "kind": "음반 판매 DB",
+      "url": "https://tower.jp/item/1900199/CYCLE-HIT-1991-1997-Spitz-Complete-Single-Collection%EF%BC%9C%E5%88%9D%E5%9B%9E%E9%99%90%E5%AE%9A%E7%9B%A4%EF%BC%9E"
+    },
+    "tower_kachofugetsu_plus": {
+      "title": "花鳥風月+ / スピッツ",
+      "short": "타워레코드(花鳥風月＋)",
+      "pub": "TOWER RECORDS",
+      "kind": "음반 판매 DB",
+      "url": "https://tower.jp/item/5195906"
+    },
+    "apple_neko": {
+      "title": "猫になりたい - スピッツ",
+      "short": "Apple Music(猫になりたい)",
+      "pub": "Apple Music",
+      "kind": "공식 음원 배급",
+      "url": "https://music.apple.com/jp/song/%E7%8C%AB%E3%81%AB%E3%81%AA%E3%82%8A%E3%81%9F%E3%81%84/1585118610"
+    },
+    "tfm_manyuki_p104": {
+      "title": "SPITZ 草野マサムネのロック大陸漫遊記 온에어 리스트",
+      "short": "TOKYO FM 온에어 리스트",
+      "pub": "TOKYO FM",
+      "kind": "방송국 공식 기록",
+      "url": "https://www.tfm.co.jp/manyuki/p104"
+    },
+    "tfm_20201122": {
+      "title": "2020年11月22日オンエアリスト | SPITZ 草野マサムネのロック大陸漫遊記",
+      "short": "TOKYO FM(2020.11.22)",
+      "pub": "TOKYO FM",
+      "date": "2020.11.22",
+      "kind": "방송국 공식 기록",
+      "url": "https://www.tfm.co.jp/manyuki/report/46477"
+    },
+    "tfm_fadein": {
+      "title": "イントロにご注目！フェードイン・ソングTOP10",
+      "short": "TOKYO FM 페이드인 특집",
+      "pub": "TOKYO FM",
+      "kind": "방송국 공식 기록",
+      "url": "https://www.tfm.co.jp/clover/archive/59625"
+    },
+    "teramoto_blog": {
+      "title": "本当に何が大切か。 | 寺本りえ子のココダマ",
+      "short": "테라모토 리에코 공식 블로그",
+      "pub": "寺本りえ子 공식 블로그",
+      "date": "2008.11.22",
+      "kind": "참여 음악가 본인 기록",
+      "url": "https://plaza.rakuten.co.jp/riecon/diary/200811220000/"
+    },
+    "jawiki_soramo": {
+      "title": "空も飛べるはず - Wikipedia",
+      "short": "일본어 위키백과(空も飛べるはず)",
+      "pub": "Wikipedia",
+      "kind": "백과 2차 자료",
+      "url": "https://ja.wikipedia.org/wiki/%E7%A9%BA%E3%82%82%E9%A3%9B%E3%81%B9%E3%82%8B%E3%81%AF%E3%81%9A"
+    },
+    "jawiki_aoikuruma": {
+      "title": "青い車 (曲) - Wikipedia",
+      "short": "일본어 위키백과(青い車)",
+      "pub": "Wikipedia",
+      "kind": "백과 2차 자료",
+      "url": "https://ja.wikipedia.org/wiki/%E9%9D%92%E3%81%84%E8%BB%8A_(%E6%9B%B2)"
+    },
+    "jawiki_spider": {
+      "title": "スパイダー (曲) - Wikipedia",
+      "short": "일본어 위키백과(スパイダー)",
+      "pub": "Wikipedia",
+      "kind": "백과 2차 자료",
+      "url": "https://ja.wikipedia.org/wiki/%E3%82%B9%E3%83%91%E3%82%A4%E3%83%80%E3%83%BC_(%E6%9B%B2)"
+    },
+    "jawiki_soratovideo": {
+      "title": "ソラトビデオ - Wikipedia",
+      "short": "일본어 위키백과(ソラトビデオ)",
+      "pub": "Wikipedia",
+      "kind": "백과 2차 자료",
+      "url": "https://ja.wikipedia.org/wiki/%E3%82%BD%E3%83%A9%E3%83%88%E3%83%93%E3%83%87%E3%82%AA"
+    },
+    "blog_sora_lec": {
+      "title": "アルバム講義：5th Album『空の飛び方』",
+      "short": "팬 연구 아카이브(空の飛び方)",
+      "pub": "hatenablog.com",
+      "kind": "2차 연구 자료",
+      "url": "https://itukamitaniji.hatenablog.com/entry/2018/06/02/181406"
+    },
+    "samo_kari": {
+      "title": "仮タイトル集",
+      "short": "팬 가제 아카이브",
+      "pub": "samo.my.coocan.jp",
+      "kind": "팬 아카이브",
+      "url": "https://samo.my.coocan.jp/spitz/title/index.html"
+    },
+    "rockonking_twilight": {
+      "title": "スピッツ 非売品CD 音楽の旅へようこそ / 空も飛べるはず twilight mix",
+      "short": "비매품 8cm CD 기록",
+      "pub": "ROCK ON KING",
+      "kind": "중고 음반 아카이브",
+      "url": "https://www.rockonking.com/2022/02/35336/"
+    }
+  }
+}

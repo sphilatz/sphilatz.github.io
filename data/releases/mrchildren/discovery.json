@@ -1,0 +1,92 @@
+{
+ "id": "discovery",
+ "sources": [
+  "mrc-bio",
+  "mrc-album",
+  "jawiki-discovery",
+  "gen-discovery",
+  "enwiki-disco"
+ ],
+ "info": [
+  [
+   "발매일",
+   "1999.02.03"
+  ],
+  [
+   "레이블",
+   "TOY'S FACTORY"
+  ],
+  [
+   "통산 앨범 번호",
+   "7 — 공식 프로필 표기 「7th Album」"
+  ],
+  [
+   "형태",
+   "CD"
+  ],
+  [
+   "품번",
+   "TFCC-88137"
+  ],
+  [
+   "수록곡",
+   "11곡"
+  ],
+  [
+   "판",
+   "통상반만"
+  ]
+ ],
+ "discs": [
+  {
+   "title": null,
+   "tracks": [
+    {
+     "no": 1,
+     "title": "DISCOVERY"
+    },
+    {
+     "no": 2,
+     "title": "光の射す方へ"
+    },
+    {
+     "no": 3,
+     "title": "Prism"
+    },
+    {
+     "no": 4,
+     "title": "アンダーシャツ"
+    },
+    {
+     "no": 5,
+     "title": "ニシエヒガシエ"
+    },
+    {
+     "no": 6,
+     "title": "Simple"
+    },
+    {
+     "no": 7,
+     "title": "I'll be"
+    },
+    {
+     "no": 8,
+     "title": "#2601"
+    },
+    {
+     "no": 9,
+     "title": "ラララ"
+    },
+    {
+     "no": 10,
+     "title": "終わりなき旅"
+    },
+    {
+     "no": 11,
+     "title": "Image"
+    }
+   ]
+  }
+ ],
+ "editions": []
+}

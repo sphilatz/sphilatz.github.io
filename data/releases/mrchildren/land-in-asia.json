@@ -1,0 +1,171 @@
+{
+ "id": "land-in-asia",
+ "sources": [
+  "jawiki"
+ ],
+ "info": [
+  [
+   "발매일",
+   "1996.01.02"
+  ],
+  [
+   "레이블",
+   "TOY'S FACTORY / Magic Stone"
+  ],
+  [
+   "분류",
+   "Asia Best Album"
+  ],
+  [
+   "품번",
+   "MUS001-2"
+  ],
+  [
+   "수록곡",
+   "12곡"
+  ]
+ ],
+ "discs": [
+  {
+   "tracks": [
+    {
+     "no": 1,
+     "title": "シーソーゲーム 〜勇敢な恋の歌〜",
+     "duration": "4:29",
+     "trackCredits": {
+      "music": [
+       "桜井和寿"
+      ]
+     }
+    },
+    {
+     "no": 2,
+     "title": "Tomorrow never knows",
+     "duration": "5:08",
+     "trackCredits": {
+      "music": [
+       "桜井和寿"
+      ]
+     }
+    },
+    {
+     "no": 3,
+     "title": "Dance Dance Dance",
+     "duration": "4:57",
+     "trackCredits": {
+      "music": [
+       "桜井和寿",
+       "小林武史"
+      ]
+     }
+    },
+    {
+     "no": 4,
+     "title": "ラヴ コネクション",
+     "duration": "4:57",
+     "trackCredits": {
+      "music": [
+       "桜井和寿",
+       "小林武史"
+      ]
+     }
+    },
+    {
+     "no": 5,
+     "title": "抱きしめたい",
+     "duration": "5:28",
+     "trackCredits": {
+      "music": [
+       "桜井和寿"
+      ]
+     }
+    },
+    {
+     "no": 6,
+     "title": "雨のち晴れ",
+     "duration": "5:27",
+     "trackCredits": {
+      "music": [
+       "桜井和寿"
+      ]
+     }
+    },
+    {
+     "no": 7,
+     "title": "everybody goes －秩序のない現代にドロップキック－",
+     "duration": "4:36",
+     "trackCredits": {
+      "music": [
+       "桜井和寿",
+       "小林武史"
+      ]
+     }
+    },
+    {
+     "no": 8,
+     "title": "【es】 〜Theme of es〜",
+     "duration": "5:49",
+     "trackCredits": {
+      "music": [
+       "桜井和寿"
+      ]
+     }
+    },
+    {
+     "no": 9,
+     "title": "Round About 〜孤独の肖像〜",
+     "duration": "5:25",
+     "trackCredits": {
+      "music": [
+       "桜井和寿"
+      ]
+     }
+    },
+    {
+     "no": 10,
+     "title": "クラスメイト",
+     "duration": "5:27",
+     "trackCredits": {
+      "music": [
+       "桜井和寿"
+      ]
+     }
+    },
+    {
+     "no": 11,
+     "title": "CROSS ROAD",
+     "duration": "4:33",
+     "trackCredits": {
+      "music": [
+       "桜井和寿"
+      ]
+     }
+    },
+    {
+     "no": 12,
+     "title": "innocent world",
+     "duration": "5:45",
+     "trackCredits": {
+      "music": [
+       "桜井和寿"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "editions": [
+  {
+   "label": "초회반 (CD)",
+   "date": "1996-01-02",
+   "catalog": "MUS001-2",
+   "note": "아시아 지역 한정 발매"
+  },
+  {
+   "label": "통상반 (CD)",
+   "date": "1996-01-02",
+   "catalog": "MUS007-2",
+   "note": "아시아 지역 한정 발매"
+  }
+ ]
+}

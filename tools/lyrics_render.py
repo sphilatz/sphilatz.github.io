@@ -1,17 +1,22 @@
-"""가사 카드 — 사이트 공통 컴포넌트 (v5.5)
+"""가사 카드 v2 — 사이트 공통 컴포넌트 (STEP AG-04 · Hybrid Refined Editorial)
 
 어느 아티스트·음반에서도 같은 마크업을 쓴다. 데이터 형식은 data/lyrics/<artist>/<slug>.json 의 tracks[].stanzas
 ( [[ [원문, 발음, 번역], ... ], ... ] ). 원문에 {한자|かんじ} 로 적힌 부분은 후리가나(<ruby>)로 표시한다.
 
-공개 범위
-  · 연구용 빌드 : 가사가 있는 모든 곡에 카드를 넣는다.
-  · 공개용 빌드 : data/lyrics-public.json 에 올라 있는(공개 권한이 확인된) 곡만 카드를 넣는다. 나머지 곡은 카드 자체가 없다.
+공개 범위 (단일 사이트 게시 권한 5튜플):
+  · data/publish-policy.json 의 (contentKind='lyrics', artist, workType, slug, itemId) 에 명시적으로 승인된 곡만
+    dist/site HTML에 카드를 렌더링한다.
+  · 기존 data/lyrics-public.json (3튜플)도 하위 호환으로 함께 참조한다.
+  · 승인되지 않은 곡은 CSS 숨김이 아니라 dist/site HTML 출력 자체에서 제외한다.
 """
 import html, json, pathlib, re
 
 HERE = pathlib.Path(__file__).resolve().parent.parent
 RUBY = re.compile(r'\{([^{}|]+)\|([^{}|]+)\}')
 LAYERS = (('o', '원문', '일본어 원문'), ('r', '발음', '한글 발음'), ('k', '번역', '한국어 번역'))
+SVG_CHECK = '<svg class="ic ic--xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 13l4 4L19 7"/></svg>'
+SVG_CIRCLE = '<svg class="ic ic--xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="7"/></svg>'
+SVG_CHEVRON = '<svg class="ic ic--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>'
 
 
 def load(artist, slug):
@@ -21,11 +26,43 @@ def load(artist, slug):
     return {t['track']: t for t in json.loads(p.read_text(encoding='utf-8'))['tracks']}
 
 
+def public_policy_5tuple():
+    """data/publish-policy.json 의 5튜플 (contentKind, artist, workType, slug, itemId) 집합."""
+    p = HERE / 'data/publish-policy.json'
+    out = set()
+    if p.exists():
+        raw = json.loads(p.read_text(encoding='utf-8'))
+        for r in raw.get('rules', []):
+            if not isinstance(r, dict):
+                continue
+            vals = (r.get('contentKind'), r.get('artist'), r.get('workType'), r.get('slug'), r.get('itemId'))
+            if all(isinstance(v, str) and v.strip() for v in vals) and r.get('rightsBasis') and r.get('confirmedOn'):
+                out.add(vals)
+    return out
+
+
 def public_allowlist():
+    """하위 호환 3튜플 (artist, slug, track) 집합 — publish-policy.json + lyrics-public.json 통합."""
+    out = {(a, sl, tr) for ck, a, wt, sl, tr in public_policy_5tuple() if ck == 'lyrics'}
     p = HERE / 'data/lyrics-public.json'
-    if not p.exists():
-        return set()
-    return {(t['artist'], t['slug'], t['track']) for t in json.loads(p.read_text(encoding='utf-8')).get('tracks', [])}
+    if p.exists():
+        for t in json.loads(p.read_text(encoding='utf-8')).get('tracks', []):
+            if isinstance(t, dict) and t.get('artist') and t.get('slug') and t.get('track') and t.get('rightsBasis') and t.get('confirmedOn'):
+                out.add((t['artist'], t['slug'], t['track']))
+    return out
+
+
+def is_lyrics_allowed(artist, work_type, slug, track):
+    """5튜플 게시 권한 확인 (하위 호환 3튜플 포함)."""
+    p5 = public_policy_5tuple()
+    if ('lyrics', artist, work_type, slug, track) in p5:
+        return True
+    p_old = HERE / 'data/lyrics-public.json'
+    if p_old.exists():
+        for t in json.loads(p_old.read_text(encoding='utf-8')).get('tracks', []):
+            if isinstance(t, dict) and (t.get('artist'), t.get('slug'), t.get('track')) == (artist, slug, track) and t.get('rightsBasis') and t.get('confirmedOn'):
+                return True
+    return False
 
 
 def ja(s):
@@ -40,24 +77,90 @@ def ja(s):
 
 
 def card(aid, title, stanzas, legend_note='', title_lang='ja', edition=''):
-    """곡 하나의 가사 카드. 조작 버튼은 스크립트가 켜질 때만 보인다(스크립트가 없으면 세 줄 모두 펼친 상태).
-    edition: 표시 판본(final·site·txt·source) — 화면에는 나오지 않고 data-edition 속성으로만 남긴다(검증·추적용).
-    v5.6: 발음·번역 자료가 없는 줄은 빈 칸을 만들지 않는다(원문만 표시). 없는 줄 수는 legend_note로 알린다."""
+    """곡 하나의 가사 카드 v2 (AG-03 R2 규격 승격).
+    - .lyrics-meta-group + .lyrics-track-ref(접힘 상태에서도 곡명 상시 표시) + .lyrics-legend
+    - 독립 3버튼 토글(✓/○ 아이콘 병기, 색상 비의존) + 접기 버튼(회전 화살표)
+    - 발음/번역 부분 누락 시 빈 span 미생성 + 하단 .lyrics-notice-bar 안내
+    - edition은 data-edition 속성으로 추적 보존."""
     cid = 'lyrics-' + aid
-    body = ''.join('<div class="stanza">%s</div>' % ''.join(
-        '<p class="ln"><span class="o" lang="ja">%s</span>%s%s</p>'
-        % (ja(l[0]), ('<span class="r">%s</span>' % html.escape(l[1])) if l[1] else '', ('<span class="k">%s</span>' % html.escape(l[2])) if l[2] else '')
-        for l in st) for st in stanzas)
-    n = sum(len(st) for st in stanzas)
-    tools = ('<div class="lyrics-tools" hidden><div class="seg lyrics-layers" role="group" aria-label="가사 표시 항목">%s</div>'
-             '<button class="lyrics-fold" type="button" aria-expanded="true" aria-controls="%s-body">접기</button></div>'
-             % (''.join('<button type="button" data-layer="%s" aria-pressed="true" title="%s 표시">%s</button>' % (k, full, short) for k, short, full in LAYERS), cid))
+    total_lines, has_o, has_r, has_k = 0, 0, 0, 0
+    stanza_html = []
+    for si, st in enumerate(stanzas):
+        lns = []
+        for li, l in enumerate(st):
+            total_lines += 1
+            o = l[0] if len(l) > 0 and l[0] else ''
+            r = l[1] if len(l) > 1 and l[1] else ''
+            k = l[2] if len(l) > 2 and l[2] else ''
+            if o:
+                has_o += 1
+            if r:
+                has_r += 1
+            if k:
+                has_k += 1
+            lns.append('<p class="ln" data-stanza="%d" data-line="%d">%s%s%s</p>' % (
+                si, li,
+                ('<span class="o" lang="ja">%s</span>' % ja(o)) if o else '',
+                ('<span class="r">%s</span>' % html.escape(r)) if r else '',
+                ('<span class="k">%s</span>' % html.escape(k)) if k else '',
+            ))
+        stanza_html.append('<div class="stanza">%s</div>' % ''.join(lns))
+    body = ''.join(stanza_html)
+
+    avail = {'o': has_o > 0, 'r': has_r > 0, 'k': has_k > 0}
+    missing_names = []
+    if not avail['r']:
+        missing_names.append('한글 발음')
+    if not avail['k']:
+        missing_names.append('한국어 번역')
+
+    notice = ''
+    if missing_names:
+        notice = '<div class="lyrics-notice-bar" role="note">%s 데이터가 아직 등록되지 않아 제공 가능한 항목만 표시합니다.</div>' % html.escape(' · '.join(missing_names))
+    elif has_r < total_lines or has_k < total_lines:
+        parts = []
+        if total_lines - has_r > 0:
+            parts.append('발음 %d줄' % (total_lines - has_r))
+        if total_lines - has_k > 0:
+            parts.append('번역 %d줄' % (total_lines - has_k))
+        notice = '<div class="lyrics-notice-bar" role="note">일부 행(%s)은 원문만 수록되어 있습니다.</div>' % html.escape(' · '.join(parts))
+
+    legend_parts = []
+    if avail['o']:
+        legend_parts.append('일본어 원문')
+    if avail['r']:
+        legend_parts.append('한글 발음')
+    if avail['k']:
+        legend_parts.append('한국어 번역')
+    legend_text = ' · '.join(legend_parts)
+
+    btns = []
+    for k, short, full in LAYERS:
+        if not avail[k]:
+            btns.append('<button type="button" data-layer="%s" data-unavailable="true" aria-pressed="false" disabled title="%s 데이터 없음"><span class="lyr-chk" aria-hidden="true">%s</span><span>%s</span></button>' % (k, full, SVG_CIRCLE, short))
+        else:
+            btns.append('<button type="button" data-layer="%s" aria-pressed="true" title="%s 표시 전환"><span class="lyr-chk" aria-hidden="true">%s</span><span>%s</span></button>' % (k, full, SVG_CHECK, short))
+
+    tools = (
+        '<div class="lyrics-tools" hidden>'
+        '<div class="lyrics-layers" role="group" aria-label="가사 표시 항목 독립 선택">%s</div>'
+        '<button class="lyrics-fold" type="button" aria-expanded="false" aria-controls="%s-body">'
+        '<span class="fold-label">펼치기</span><span class="fold-chevron" aria-hidden="true">%s</span></button>'
+        '</div>' % (''.join(btns), cid, SVG_CHEVRON)
+    )
+    avail_attr = ''.join(k for k in ('o', 'r', 'k') if avail[k])
     ed = (' data-edition="%s"' % html.escape(edition)) if edition else ''
-    return ('<section class="lyrics" id="%s" aria-labelledby="%s-h" data-lyrics-card data-lines="%d"%s>'
-            '<div class="lyrics-head"><h4 class="lyrics-title" id="%s-h">가사<span class="sr-only"> — <span lang="%s">%s</span></span>'
-            '<small>일본어 원문 · 한글 발음 · 한국어 번역%s</small></h4>%s</div>'
-            '<div class="lyrics-body" id="%s-body">%s</div></section>'
-            % (cid, cid, n, ed, cid, title_lang, html.escape(title), legend_note, tools, cid, body))
+    tref = ('<span class="lyrics-track-ref" lang="%s">%s</span>' % (html.escape(title_lang, quote=True), html.escape(title))) if title else ''
+    return (
+        '<section class="lyrics is-folded" id="%s" aria-labelledby="%s-h" data-lyrics-card data-lines="%d" data-stanzas="%d" data-avail="%s"%s>'
+        '<div class="lyrics-head">'
+        '<div class="lyrics-meta-group">'
+        '<h4 class="lyrics-title" id="%s-h"><span>가사</span>%s</h4>'
+        '<span class="lyrics-legend">%s%s</span>'
+        '</div>%s</div>'
+        '<div class="lyrics-body" id="%s-body" hidden>%s</div>%s</section>'
+        % (cid, cid, total_lines, len(stanzas), avail_attr, ed, cid, tref, html.escape(legend_text), legend_note, tools, cid, body, notice)
+    )
 
 
 def meta_label(rec):

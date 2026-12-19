@@ -1,0 +1,28 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "suzuki-hideya",
+  "primaryName": {
+    "native": "鈴木英哉",
+    "lang": "ja",
+    "reading": "すずき ひでや",
+    "ko": "스즈키 히데야",
+    "en": "Hideya Suzuki"
+  },
+  "nameVariants": [
+    {
+      "name": "JEN",
+      "kind": "alias",
+      "lang": "en",
+      "reading": "ジェン",
+      "note": "애칭"
+    }
+  ],
+  "monogram": "鈴",
+  "primaryInstruments": [
+    "Drums"
+  ],
+  "creditAliases": [
+    "鈴木英哉"
+  ],
+  "summary": "Mr.Children의 드럼 담당."
+}

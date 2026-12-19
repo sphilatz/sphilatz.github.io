@@ -1,0 +1,30 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "kusano-masamune",
+  "primaryName": {
+    "native": "草野マサムネ",
+    "lang": "ja",
+    "reading": "くさの マサムネ",
+    "ko": "쿠사노 마사무네",
+    "en": "Masamune Kusano"
+  },
+  "nameVariants": [
+    {
+      "name": "草野正宗",
+      "kind": "real",
+      "lang": "ja",
+      "reading": "くさの まさむね",
+      "note": "작사·작곡 크레딧 표기"
+    }
+  ],
+  "monogram": "草",
+  "primaryInstruments": [
+    "Vocals",
+    "Guitar"
+  ],
+  "creditAliases": [
+    "草野正宗",
+    "草野マサムネ"
+  ],
+  "summary": "スピッツ의 보컬·기타 및 대부분의 곡 작사·작곡 담당."
+}

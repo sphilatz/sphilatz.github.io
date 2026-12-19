@@ -1,0 +1,604 @@
+{
+  "slug": "single-01",
+  "updated": "2026-12-17",
+  "about": "스핏츠 1st Single 『ヒバリのこころ』 심층 작품 해설·전곡 연구·음원 버전 비교·제작진·참고문헌.",
+  "intro": [
+    "『ヒバリのこころ』는 스핏츠가 1991년 3월 25일 정규 1집 <a href=\"../../albums/spitz/index.html\">『スピッツ』</a>와 동시 발매한 메이저 데뷔 싱글이다. 1990년 3월 21일 인디즈 레이블 미스트랄(MISTRAL)에서 6곡 구성으로 발표했던 동명 미니 앨범 <a href=\"../../albums/hibari-no-kokoro-indies/index.html\">『ヒバリのこころ』</a>(PMC-002)와는 별개의 작품으로, 표제곡을 전면 재편곡·재녹음하고 커플링곡 「ビー玉」와 묶어 8cm CD 싱글(PODH-1033)로 선보였다.",
+    "초판 8cm CD는 2000년 6월 28일 초기 싱글 20작품을 12cm 규격으로 정비한 『Spitz Single Archives』 시리즈 제1탄(POCH-1973)으로 재발매되었으며, 2006년 싱글 컬렉션 <a href=\"../../albums/cyclehit-1991-1997/index.html\">『CYCLE HIT 1991-1997 Spitz Complete Single Collection』</a> 발매와 맞물려 초판·재발매 싱글 모두 제조가 중단되었다. 공식 사이트 디스코그래피에는 2000년 재발매 품번(POCH-1973)이 대표 표기되어 있어 1991년 초판(PODH-1033)과 구분해 이해할 필요가 있다."
+  ],
+  "introRefs": [
+    "page",
+    "umj_poch1973",
+    "jawiki_hibari",
+    "jawiki_hibari_ep"
+  ],
+  "story": {
+    "title": "작품 해설",
+    "toc": "작품 해설",
+    "lede": "인디즈 전환기와 폴리도르 계약 경위, 메이저 데뷔 세션의 녹음 체제, 싱글·앨범·인디즈 음원 계보, 싱글 표지·뮤직비디오·초기 평가를 정리한다.",
+    "chapters": [
+      {
+        "id": "story-debut",
+        "h": "인디즈 전환기에서 폴리도르·로드 앤드 스카이 계약까지",
+        "body": [
+          "1987년 결성된 스핏츠는 초창기 THE BLUE HEARTS로 대표되는 일본 인디즈 비트 펑크의 강한 영향 아래 있었다. 그러나 출연하던 라이브 하우스 시부야 La.mama 스태프의 조언 등을 계기로 1989년 봄 무렵까지 핸드 마이크 위주의 펑크 스타일을 접고, 쿠사노 마사무네가 어쿠스틱 기타를 안고 멜로디를 중심에 두는 포크 지향 작풍으로 노선을 전환했다.",
+          "바로 이 전환기인 1989년 봄, 폴리도르 제작진으로 합류한 타케우치 오사무(竹内修)가 신주쿠 로프트에서 스핏츠를 보고 강한 인상을 받았다. 펑크 밴드가 주류이던 라이브 하우스에서 어쿠스틱 기타를 치며 노래하는 이색적인 모습과 곡의 완성도에 이끌린 타케우치는 전국 공연을 따라다니며 사내에 밴드를 소개했다. 신주쿠 로프트 단독 공연 「鳥になった日」(1989년 7월)와 정기 기획 「鳥になっちゃう日」(1989년 12월~1990년 12월)를 거치는 동안 스핏츠에게는 8개사에 이르는 음반사 영입 제안이 몰렸다.",
+          "멤버들은 먼저 매니지먼트를 결정하기로 하고 타케우치의 소개로 타카하시 노부히코(高橋信彦)가 이끄는 로드 앤드 스카이(Road & Sky) 소속을 확정한 뒤, 록 밴드 실적은 적었지만 디렉터의 열의가 돋보였던 폴리도르와 정식 계약을 맺었다. 계약 약 1년 전인 1989년 9월 폴리도르 사내 프레젠테이션용으로 녹음된 「ヒバリのこころ」와 「僕はジェット」 데모는 계약 성사 후인 1990년 8월 리믹스되어 비매품 업계용 프로모션 CD 『INTRODUCING スピッツ』로 배포되었다.",
+          "메이저 진출을 앞두고 쿠사노 내면에는 갈등도 적지 않았다. 밴드 붐 속에서 다른 밴드들이 메이저 데뷔와 함께 편곡과 시각 이미지를 속되게 바꾸는 모습을 보며 망설였고, 음반사 관계자에게 어떤 밴드가 되고 싶은지 질문을 받았을 때 기존에 없던 밴드가 되고 싶다고 답했다는 회고가 전해진다."
+        ],
+        "refs": [
+          "natalie_60026",
+          "slp_spitz",
+          "yokomiko_2014",
+          "spitzbird_hist",
+          "jawiki_hibari",
+          "bpass_199105"
+        ]
+      },
+      {
+        "id": "story-recording",
+        "h": "녹음 체제와 동시 발매 1집과의 관계",
+        "body": [
+          "1st 싱글 수록곡 「ヒバリのこころ」와 「ビー玉」는 동시 발매된 정규 1집 <a href=\"../../albums/spitz/index.html\">『スピッツ』</a>와 동일한 세션(1990년 10월 23일~11월 20일)에서 녹음되었다. 녹음은 KEY STONE STUDIO, SMILE GARAGE, Sound Inn 세 스튜디오에서 진행되었으며, 프로듀스는 스핏츠와 타카하시 노부히코가 공동으로 맡았다. 폴리도르 제작팀의 아오키 카즈요시(青木和義)와 타케우치 오사무가 음악 디렉터를, 카와이 주리(河合十里)가 믹싱을 담당했다.",
+          "정규 1집에서 12번 마지막 트랙을 장식한 「ヒバリのこころ」를 싱글 표제곡으로, 3번 트랙 「ビー玉」를 커플링으로 짝지은 구성은 메이저 첫 작품부터 스핏츠의 양면성을 선명하게 보여 준다. 개방적이고 질주감 있는 록 넘버 「ヒバリのこころ」와 목가적인 선율에 불온한 사생관을 겹친 「ビー玉」의 대비가 싱글 한 장 안에 응축되어 있다.",
+          "게스트 연주자로는 키보디스트 야시로 츠네히코(矢代恒彦)가 두 곡에 모두 참여해, 표제곡에는 해먼드 B3 오르간으로 웅장한 추동력을, 커플링곡에는 하모니움(Harmonium)으로 소박하고 서늘한 음영을 더했다."
+        ],
+        "refs": [
+          "jawiki_hibari",
+          "jawiki_spitz_album",
+          "discogs_lp97",
+          "official_album1"
+        ]
+      },
+      {
+        "id": "story-artwork-mv",
+        "h": "아트워크 기조, 공식 뮤직비디오와 데뷔 시어터 공연",
+        "body": [
+          "1990년 인디즈 미니 앨범 『ヒバリのこころ』 앞면에 멤버 4명의 얼굴 사진을 실었던 경험 이후, 메이저 데뷔와 함께 스핏츠는 영국 크리에이션 레코드(Creation Records) 미학을 의식해 앞면 표지에 멤버 사진을 배제하는 기조로 전환했다. 정규 1집부터 4집 『Crispy!』까지의 아트 디렉션은 디자이너 카지타니 요시로(梶谷芳郎)가 맡았다. 다만 1st 싱글 초판 8cm와 2000년 12cm 재발매반의 개별 사진가·디자이너 크레딧은 공개 문헌상 별도로 확정되지 않았다.",
+          "표제곡 「ヒバリのこころ」의 공식 뮤직비디오는 이후 스핏츠의 수많은 대표 영상을 연출한 타케우치 테츠로(竹内鉄郎)가 감독했다. 이바라키현의 시골길에서 버스를 달리게 하며 촬영했고, 당시 대학생이던 타케우치 테츠로가 제작에 몰두하느라 졸업 학점을 취득하지 못했다는 일화가 유명하다. 오랫동안 스핏츠의 라이브 사진을 찍어 온 사진가 나이토 준지(内藤順司)가 밴드와 처음 만난 곳도 이 뮤직비디오 촬영 현장이었다.",
+          "이 뮤직비디오는 1995년 VHS 『ソラトビデオ』에는 실리지 않았으나, 2001년 DVD 『ソラトビデオ・カスタム 〜VIDEO CLIP CHRONICLE 1991-2001〜』의 1번 트랙으로 최초 상품화되었고 2011년 <a href=\"../../videos/soratovideo-complete/index.html\">『ソラトビデオCOMPLETE 1991-2011』</a>(DISC 1-01)에도 수록되었다. 프로모션 역시 라이브 하우스 대신 좌석제 극장을 택한 데뷔 기념 공연 『“五千光年の夢” シアターコンサート』(1991년 2~9월)를 전개하며 기존의 록 밴드 관습과 차별화를 꾀했다."
+        ],
+        "refs": [
+          "slp_spitz",
+          "jawiki_hibari",
+          "natalie_60775",
+          "jawiki_soratovideo",
+          "official_video11",
+          "samo_setlist"
+        ]
+      },
+      {
+        "id": "story-editions-reception",
+        "h": "발매 판본 변천, 타이업과 상업적·비평적 평가",
+        "body": [
+          "1991년 3월 25일 8cm CD(PODH-1033)로 첫선을 보인 본 싱글은 2000년 6월 28일 『Spitz Single Archives』 시리즈(POCH-1973, 12cm 맥시 싱글)로 재발매되었다. 초기 생산분에는 로고가 인쇄된 플라스틱 케이스와 20장 수납 박스(『SPITZ Single Archives 20 BOX』) 기획이 뒤따랐으며, 2006년 『CYCLE HIT』 발매 이후 초판과 재발매반 모두 폐반되었다. 2곡 구성의 단독 디지털 싱글 발매나 해외 현지 프레스반은 확인되지 않으며, 현재 스트리밍·다운로드 서비스에서는 싱글 버전 표제곡을 『CYCLE HIT 1991-1997』에서, 앨범 버전과 「ビー玉」를 1집 『スピッツ』에서 감상할 수 있다.",
+          "발매 당시에는 1집 『スピッツ』와 마찬가지로 오리콘 주간 싱글 차트 100위권에 오르지 못했고, 스핏츠는 1st 『ヒバリのこころ』부터 6th 『裸のままで』까지 6작품 연속 차트 권외를 겪었다(첫 100위권 진입은 1993년 10월 7th 싱글 「君が思い出になる前に」). 발매 당시에는 무타이업이었으나 7년 뒤인 1998년 NHK 나가노 동계 올림픽 CM송으로 후속 기용되며 다시 주목받았다.",
+          "초동 판매 부진과는 대조적으로 음악 전문지의 평가는 데뷔 직전부터 매우 높았다. 발매 전인 1991년 1월호 『ROCKIN'ON JAPAN』에 첫 인터뷰가 게재되었고, 편집자 이노우에 다카코(井上貴子)는 편집부에서 늘 스핏츠의 음원이 흘렀을 만큼 독창적 재능으로 주목받았다고 회고했다. 타케우치 오사무는 초기 3장이 팔리지 않던 시기에도 『MUSIC MAGAZINE』 연간 베스트 일본 록 부문 상위권에 오르며 업계 내부의 높은 평가를 받았다고 전했다. 후년 비평에서도 1991년 영국 슈게이징 황금기와 동시대에 데뷔해 일그러진 기타와 순진한 보컬로 ‘죽음과 성’을 승화한 90년대 J-POP사의 원점으로 꾸준히 재평가되고 있다."
+        ],
+        "refs": [
+          "umj_poch1973",
+          "jawiki_works",
+          "aucfan_archives",
+          "jawiki_hibari",
+          "note_entame",
+          "rockinon_198230",
+          "yokomiko_2014",
+          "bpass_199105",
+          "slp_spitz",
+          "apple_cyclehit"
+        ]
+      }
+    ]
+  },
+  "creditsSection": {
+    "id": "credits",
+    "title": "제작진 및 참여진",
+    "toc": "제작진",
+    "lede": "1st 싱글 및 동시 녹음된 1집 『スピッツ』 관련 공식·데이터베이스 자료에서 확인된 주요 제작진, 연주자, 영상·아트워크 참여진을 정리했다.",
+    "groups": [
+      {
+        "category": "core-staff",
+        "items": [
+          {
+            "role": "프로듀서",
+            "roleOriginal": "Produced by",
+            "entries": [
+              {
+                "name": "스핏츠",
+                "original": "スピッツ"
+              },
+              {
+                "name": "타카하시 노부히코",
+                "original": "高橋信彦",
+                "affiliation": "Road & Sky"
+              }
+            ],
+            "refs": [
+              "jawiki_hibari"
+            ]
+          },
+          {
+            "role": "음악 디렉터",
+            "roleOriginal": "Music Director",
+            "entries": [
+              {
+                "name": "아오키 카즈요시",
+                "original": "青木和義",
+                "affiliation": "Polydor"
+              },
+              {
+                "name": "타케우치 오사무",
+                "original": "竹内修",
+                "affiliation": "Polydor"
+              }
+            ],
+            "refs": [
+              "jawiki_hibari",
+              "discogs_lp97"
+            ]
+          },
+          {
+            "role": "작사 · 작곡",
+            "entries": [
+              {
+                "name": "쿠사노 마사무네",
+                "original": "草野正宗",
+                "works": "전곡 (트랙 01~02)"
+              }
+            ],
+            "refs": [
+              "jawiki_hibari"
+            ]
+          },
+          {
+            "role": "편곡",
+            "roleOriginal": "Arranged by",
+            "entries": [
+              {
+                "name": "스핏츠",
+                "original": "スピッツ",
+                "works": "전곡 (트랙 01~02)"
+              }
+            ],
+            "refs": [
+              "jawiki_hibari"
+            ]
+          }
+        ]
+      },
+      {
+        "category": "musicians",
+        "items": [
+          {
+            "role": "스핏츠",
+            "entries": [
+              {
+                "name": "쿠사노 마사무네",
+                "original": "草野正宗",
+                "instrument": "보컬, 리듬 기타"
+              },
+              {
+                "name": "미와 테츠야",
+                "original": "三輪徹也",
+                "instrument": "리드 기타"
+              },
+              {
+                "name": "타무라 아키히로",
+                "original": "田村明浩",
+                "instrument": "베이스 기타"
+              },
+              {
+                "name": "사키야마 타츠오",
+                "original": "﨑山龍男",
+                "instrument": "드럼"
+              }
+            ],
+            "refs": [
+              "jawiki_hibari",
+              "apple_biidama"
+            ]
+          }
+        ]
+      },
+      {
+        "category": "support-musicians",
+        "items": [
+          {
+            "role": "게스트 키보드",
+            "entries": [
+              {
+                "name": "야시로 츠네히코",
+                "original": "矢代恒彦",
+                "instrument": "Hammond B3 Organ (「ヒバリのこころ」), Harmonium (「ビー玉」)"
+              }
+            ],
+            "refs": [
+              "jawiki_hibari",
+              "jawiki_spitz_album"
+            ]
+          }
+        ]
+      },
+      {
+        "category": "recording-sound",
+        "items": [
+          {
+            "role": "믹싱 엔지니어",
+            "roleOriginal": "Mixed by",
+            "entries": [
+              {
+                "name": "카와이 주리",
+                "original": "河合十里"
+              }
+            ],
+            "refs": [
+              "jawiki_hibari",
+              "discogs_lp97"
+            ]
+          },
+          {
+            "role": "녹음 · 믹스 · 마스터링 스튜디오",
+            "entries": [
+              {
+                "name": "KEY STONE STUDIO",
+                "note": "녹음"
+              },
+              {
+                "name": "SMILE GARAGE",
+                "note": "녹음 및 믹싱"
+              },
+              {
+                "name": "Sound Inn",
+                "note": "녹음 (1집 공통 세션)"
+              },
+              {
+                "name": "TOKYU FUN",
+                "note": "1집 공통 세션 마스터링"
+              }
+            ],
+            "refs": [
+              "jawiki_hibari",
+              "discogs_lp97"
+            ]
+          }
+        ]
+      },
+      {
+        "category": "cinematography-post",
+        "items": [
+          {
+            "role": "뮤직비디오 감독",
+            "entries": [
+              {
+                "name": "타케우치 테츠로",
+                "original": "竹内鉄郎",
+                "works": "「ヒバリのこころ」 공식 뮤직비디오"
+              }
+            ],
+            "refs": [
+              "jawiki_hibari",
+              "official_video11"
+            ]
+          }
+        ]
+      },
+      {
+        "category": "production-distribution",
+        "items": [
+          {
+            "role": "레이블 · 발매사",
+            "entries": [
+              {
+                "name": "폴리도르",
+                "original": "Polydor",
+                "note": "1991년 8cm 초판 (PODH-1033 · JAN 4988005077738)"
+              },
+              {
+                "name": "폴리도르 / 유니버설 뮤직 재팬",
+                "original": "Polydor / UNIVERSAL MUSIC JAPAN",
+                "note": "2000년 12cm 재발매반 (POCH-1973 · JAN 4988005248121)"
+              }
+            ],
+            "refs": [
+              "umj_poch1973",
+              "jawiki_hibari"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "songs": {
+    "track-01": {
+      "body": [
+        "스핏츠의 메이저 데뷔를 연 표제곡으로, 인디즈 중기인 1989년 이전부터 신주쿠 로프트 등지에서 연주되던 핵심 레퍼토리다. 1989년 9월 폴리도르 사내 프레젠테이션용 데모와 1990년 3월 인디즈 미니 앨범 수록판을 거쳐, 메이저 데뷔에 맞춰 1990년 가을 세션에서 전면적인 재편곡과 재녹음을 거쳤다. 드럼 사키야마 타츠오가 가장 추억이 깊은 곡으로 자주 꼽을 만큼 밴드 전환기를 상징하는 작품이며, 저작권 코드로는 JASRAC 073-1869-3 및 ISWC T-101.518.546-1이 등록되어 있다.",
+        "음악적으로는 Key=C, 4/4박자, BPM 138~139 안팎의 경쾌하면서도 묵직한 록 넘버다. 인디즈판이 펑크적인 종적 질주감을 앞세웠다면, 메이저판은 드라이브감 있는 정통 록 사운드로 쇄신되었다. 사키야마의 약동하는 드러밍이 곡의 추진력을 이끌고, 아우트로에서 미와 테츠야의 격정적인 기타 솔로와 야시로 츠네히코의 해먼드 B3 오르간이 겹치며 초기 밴드 사운드의 백미를 이룬다.",
+        "데뷔 직후 『バックステージ・パス』 1991년 5월호 인터뷰에서 쿠사노는 가사의 직접적 해석을 단정하지 않으면서도, 체험을 그대로 쓰지 않고 여러 겹의 필터를 거쳐 심상 풍경으로 재구성하는 작사법과 규슈 출신으로서 친숙했던 시인 키타하라 하쿠슈(北原白秋)의 영향력을 언급했다. 평론에서는 폐쇄적·내성적 정서가 짙은 초기작 가운데 예외적으로 바깥을 향해 열린 곡으로 평가하며, 봄의 해빙 이미지에서 출발해 수조 속 열대어를 거쳐 넓은 공간으로 뻗어 나가는 초현실적 비유를 주목한다.",
+        "녹음 시기와 편집에 따라 최소 4가지 주요 음원 버전이 구분된다. 특히 1991년 메이저 싱글 버전(4:21~4:23)은 동시 발매된 1집 <a href=\"../../albums/spitz/index.html#track-12\">『スピッツ』</a> 앨범 버전(4:49~4:51)보다 아우트로 페이드아웃 시작 시점이 약 28~30초 이르다. 싱글 버전은 이후 <a href=\"../../albums/cyclehit-1991-1997/index.html#track-01\">『CYCLE HIT 1991-1997』</a>과 2026년 35주년 기념 플레이리스트에 계승되었으며, 1990년 인디즈판은 2021년 <a href=\"../../albums/kachofugetsu-plus/index.html#track-12\">『花鳥風月+』</a>에서 공식 복각되었다. 라이브에서도 <a href=\"../../videos/thirty30fifty50/index.html\">『THIRTY30FIFTY50』</a>과 18집 <a href=\"../../albums/kettle/index.html\">『kettle』</a> 디럭스 에디션 특전 라이브 CD(2026년 『GO! GO! スカンジナビア vol.9』)에 이르기까지 주요 고비마다 연주되어 왔다."
+      ],
+      "table": {
+        "caption": "「ヒバリのこころ」 주요 4개 음원 버전 비교",
+        "head": [
+          "버전",
+          "녹음 시기",
+          "길이",
+          "최초 수록 · 후속 수록",
+          "확인된 차이"
+        ],
+        "rows": [
+          [
+            "① 1989년 데모(리믹스)",
+            "1989년 9월 녹음 (1990년 8월 리믹스)",
+            "미확인",
+            "업계용 비매품 CD 『INTRODUCING スピッツ』 (상업 미수록)",
+            "인디즈판과 유사한 편곡, 메이저판과 가사 2곳 상이"
+          ],
+          [
+            "② 1990년 인디즈판",
+            "1990년 3월 이전",
+            "4:51",
+            "『ヒバリのこころ』(PMC-002) → 『花鳥風月+』(2021)",
+            "마키노 \"Q\" 에이지 공동 프로듀스, 펑크 기세가 강한 편곡, 메이저판과 가사 1곳 상이"
+          ],
+          [
+            "③ 1991년 메이저 싱글판",
+            "1990년 10~11월",
+            "4:21~4:23",
+            "1st 싱글 (PODH-1033 / POCH-1973) → 『CYCLE HIT 1991-1997』",
+            "전면 재편곡·재녹음, 야시로 츠네히코 해먼드 B3 참여, 앨범판보다 페이드아웃 약 28~30초 이름"
+          ],
+          [
+            "④ 1991년 1집 앨범판",
+            "1990년 10~11월",
+            "4:49~4:51",
+            "1집 『スピッツ』(POCH-1080 / UPCH-1181 등)",
+            "싱글판보다 아우트로 페이드아웃 시작이 늦어 종반 연주가 약 30초 긺"
+          ]
+        ]
+      },
+      "refs": [
+        "jawiki_hibari",
+        "mb_hibari",
+        "chordwiki_hibari",
+        "bpass_199105",
+        "slp_spitz",
+        "fragola_versions",
+        "umj_kachofugetsu_plus",
+        "spimo_kettle",
+        "official_news7980",
+        "official_news5283"
+      ]
+    },
+    "track-02": {
+      "body": [
+        "데뷔 싱글의 커플링곡이자 동시 발매된 정규 1집 <a href=\"../../albums/spitz/index.html#track-03\">『スピッツ』</a>의 3번 트랙이다. 후년 스핏츠가 싱글 커플링곡을 정규 앨범에 싣지 않고 스페셜 앨범(『花鳥風月』·『色色衣』·『おるたな』)에 모으는 방침을 취한 것과 달리, 1st·2nd 싱글의 커플링곡은 모두 1집과 동시 수록되었으며 스페셜 앨범·베스트 앨범에는 실리지 않았다. 싱글판과 1집 앨범판(4:42~4:43) 사이의 별도 믹스·편곡 차이는 확인되지 않아 동일 녹음 음원으로 분류된다.",
+        "음악적으로는 Key=D(카포 2, C폼), 4/4박자, BPM 135 안팎의 담백한 편곡이다. 깨끗한 기타와 가볍게 일그러진 기타가 어우러진 컨트리·목가풍 반주 위에 야시로 츠네히코의 하모니움이 곡 종반부에 소박한 여운을 드리운다. 쿠사노는 데뷔 직후 『バックステージ・パス』 인터뷰에서 그림책 시절과 유리구슬(ビー玉)을 가지고 놀며 공상하던 유년기 체험이 데뷔기 창작의 바탕이 되었다고 밝혔다.",
+        "평론에서는 이 곡을 초기 스핏츠의 핵심 주제인 ‘죽음과 성’ 가운데 생생한 죽음과 무상관을 가장 선명하게 드러낸 대표작으로 꼽는다. 천진한 동요풍 음색과 멜로디 위에 금이 가 흩어지는 절망감과 날카로운 이미지를 겹친 낙차는 『ROCKIN'ON JAPAN』 비평에서도 초현실적인 대비로 주목받았다. 타이업과 공식 뮤직비디오는 제작되지 않았다.",
+        "라이브 연주 이력은 표제곡과 뚜렷한 대조를 이룬다. 세트리스트 아카이브 기록상 1990~1991년과 1993년, 그리고 『インディゴ地平線』 시기 투어 『SPITZ JAMBOREE TOUR '96-'97』(1996년 12월~1997년 5월, 시부야 공회당·오사카 페스티벌홀·나고야 센추리홀·센다이 선플라자홀 등)에서 집중적으로 다시 연주된 이후 1998년 이후 일반 투어 연주나 시판 라이브 영상 수록은 확인되지 않는 희귀 라이브 곡으로 남아 있다."
+      ],
+      "refs": [
+        "jawiki_hibari",
+        "jawiki_spitz_album",
+        "fragola_versions",
+        "jtotal_biidama",
+        "bpass_199105",
+        "slp_spitz",
+        "rockinon_198230",
+        "dam_biidama",
+        "apple_biidama"
+      ]
+    }
+  },
+  "refs": {
+    "umj_poch1973": {
+      "title": "ヒバリのこころ[CD MAXI] - スピッツ - UNIVERSAL MUSIC JAPAN",
+      "pub": "UNIVERSAL MUSIC JAPAN",
+      "url": "https://www.universal-music.co.jp/spitz/products/poch-1973/",
+      "kind": "공식 자료(음반사)",
+      "note": "2000년 12cm 재발매반 품번(POCH-1973)·발매일(2000.06.28)·수록곡 확인"
+    },
+    "official_album1": {
+      "title": "スピッツ | SPITZ OFFICIAL WEB SITE",
+      "pub": "SPITZ OFFICIAL WEB SITE",
+      "url": "https://spitz-web.com/discography/album-01/",
+      "kind": "공식 자료",
+      "note": "동시 발매 1집 수록 위치 확인"
+    },
+    "umj_kachofugetsu_plus": {
+      "title": "9月15日（水）スペシャル・アルバム『花鳥風月』にレア楽曲を加え",
+      "pub": "UNIVERSAL MUSIC JAPAN",
+      "url": "https://www.universal-music.co.jp/spitz/news/2021-05-06/",
+      "kind": "공식 자료(음반사)",
+      "note": "1990년 인디즈 미니 앨범 전곡 『花鳥風月+』 복각 확인"
+    },
+    "official_video11": {
+      "title": "ソラトビデオCOMPLETE 1991-2011 | SPITZ OFFICIAL WEB SITE",
+      "pub": "SPITZ OFFICIAL WEB SITE",
+      "url": "https://spitz-web.com/discography/video-11/",
+      "kind": "공식 자료",
+      "note": "「ヒバリのこころ」 공식 MV 수록 및 감독(竹内鉄郎) 확인"
+    },
+    "official_news5283": {
+      "title": "LIVE DVD & Blu-ray 『SPITZ 30th ANNIVERSARY TOUR",
+      "pub": "SPITZ OFFICIAL WEB SITE",
+      "url": "https://spitz-web.com/news/5283/",
+      "kind": "공식 자료",
+      "note": "30주년 투어 『THIRTY30FIFTY50』 「ヒバリのこころ」 라이브 영상 수록 확인"
+    },
+    "official_news7980": {
+      "title": "デビュー35周年記念 全シングル曲網羅のプレイリスト 期間限定配信",
+      "pub": "SPITZ OFFICIAL WEB SITE",
+      "url": "https://spitz-web.com/news/7980/",
+      "kind": "공식 자료",
+      "note": "데뷔 35주년 플레이리스트 싱글판 수록 확인"
+    },
+    "spimo_kettle": {
+      "title": "18th Album『kettle』｜ SPITZ mobile",
+      "pub": "SPITZ mobile",
+      "url": "https://sp.spimo.net/feature/18thAlbum_kettle",
+      "kind": "공식 자료",
+      "note": "『kettle』 디럭스 에디션 특전 라이브 CD 「ヒバリのこころ」 수록 확인"
+    },
+    "jawiki_hibari": {
+      "title": "ヒバリのこころ - Wikipedia",
+      "pub": "Wikipedia日本語版",
+      "url": "https://ja.wikipedia.org/wiki/%E3%83%92%E3%83%90%E3%83%AA%E3%81%AE%E3%81%93%E3%81%93%E3%82%8D",
+      "kind": "2차 자료(백과사전)",
+      "note": "초판 PODH-1033·녹음 세션·제작진·데모/인디즈/싱글/앨범 버전 계보·MV·1998년 타이업 참고"
+    },
+    "jawiki_hibari_ep": {
+      "title": "ヒバリのこころ (アルバム) - Wikipedia",
+      "pub": "Wikipedia日本語版",
+      "url": "https://ja.wikipedia.org/wiki/%E3%83%92%E3%83%90%E3%83%AA%E3%81%AE%E3%81%93%E3%81%93%E3%82%8D_(%E3%82%A2%E3%83%AB%E3%83%90%E3%83%A0)",
+      "kind": "2차 자료(백과사전)",
+      "note": "1990년 인디즈 미니 앨범 PMC-002 사양 및 구분 참고"
+    },
+    "jawiki_spitz_album": {
+      "title": "スピッツ (アルバム) - Wikipedia",
+      "pub": "Wikipedia日本語版",
+      "url": "https://ja.wikipedia.org/wiki/%E3%82%B9%E3%83%94%E3%83%83%E3%83%84_(%E3%82%A2%E3%83%AB%E3%83%90%E3%83%A0)",
+      "kind": "2차 자료(백과사전)",
+      "note": "1집 세션·게스트 연주자(矢代恒彦)·「ビー玉」 하모니움 크레딧 참고"
+    },
+    "jawiki_works": {
+      "title": "スピッツの作品 - Wikipedia",
+      "pub": "Wikipedia日本語版",
+      "url": "https://ja.wikipedia.org/wiki/%E3%82%B9%E3%83%94%E3%83%83%E3%83%84%E3%81%AE%E4%BD%9C%E5%93%81",
+      "kind": "2차 자료(백과사전)",
+      "note": "Spitz Single Archives 20작품 12cm 재발매 체계 참고"
+    },
+    "jawiki_soratovideo": {
+      "title": "ソラトビデオ - Wikipedia",
+      "pub": "Wikipedia日本語版",
+      "url": "https://ja.wikipedia.org/wiki/%E3%82%BD%E3%83%A9%E3%83%88%E3%83%93%E3%83%87%E3%82%AA",
+      "kind": "2차 자료(백과사전)",
+      "note": "『ソラトビデオ・カスタム』 최초 상품화 이력 참고"
+    },
+    "discogs_lp97": {
+      "title": "スピッツ = Spitz – Vinyl (Clear Blue, LP, Album, Reissue ... - Discogs",
+      "pub": "Discogs",
+      "url": "https://www.discogs.com/ja/release/7715647-%E3%82%B9%E3%83%94%E3%83%83%E3%83%84-Spitz-%E3%82%B9%E3%83%94%E3%83%83%E3%83%84-Spitz",
+      "kind": "음반 데이터베이스",
+      "note": "1집 공통 세션 일정(1990.10.23~11.20)·스튜디오·엔지니어 크레딧 참고"
+    },
+    "mb_hibari": {
+      "title": "Song “ヒバリのこころ” - MusicBrainz",
+      "pub": "MusicBrainz",
+      "url": "http://musicbrainz.org/work/9a946513-8291-33a7-bdb2-740dd87da749",
+      "kind": "음악 데이터베이스",
+      "note": "JASRAC 작품 코드(073-1869-3)·ISWC(T-101.518.546-1) 참고"
+    },
+    "rockinon_198230": {
+      "title": "【JAPAN最新号】スピッツ、祝・デビュー30周年！「4人の30年",
+      "pub": "rockin'on.com",
+      "url": "https://rockinon.com/news/detail/198230",
+      "kind": "음악 매체",
+      "note": "이노우에 다카코 회고·1991년 당시 평가 및 「ビー玉」 비평 참고"
+    },
+    "natalie_60026": {
+      "title": "スピッツライブの裏側に迫るクリエイター証言動画公開 - 音楽ナタリー",
+      "pub": "音楽ナタリー",
+      "url": "https://natalie.mu/music/news/60026",
+      "kind": "음악 매체",
+      "note": "결성 및 초기 활동 배경 참고"
+    },
+    "natalie_60775": {
+      "title": "スピッツを撮り続けてきた写真家が撮影エピソード披露 - 音楽ナタリー",
+      "pub": "音楽ナタリー",
+      "url": "https://natalie.mu/music/news/60775",
+      "kind": "음악 매체",
+      "note": "사진가 나이토 준지와 「ヒバリのこころ」 MV 촬영 현장 첫 만남 참고"
+    },
+    "slp_spitz": {
+      "title": "スピッツ – スピッツ（1991） - Sleep like a pillow",
+      "pub": "Sleep like a pillow",
+      "url": "https://www.sleep-like-a-pillow.com/spitz-spitz/",
+      "kind": "음악 평론",
+      "note": "초기 노선 전환·아트워크 기조·「ビー玉」 사생관 및 후년 재평가 참고"
+    },
+    "bpass_199105": {
+      "title": "バックステージ・パス 91年５月号 - DTI",
+      "pub": "백스테이지 패스 전재 아카이브",
+      "url": "http://www.iris.dti.ne.jp/~potsuko/b_pass.html",
+      "kind": "인터뷰 아카이브(2차 전재)",
+      "note": "쿠사노 마사무네 작사법·키타하라 하쿠슈·유년기 유리구슬 체험 발언 참고"
+    },
+    "yokomiko_2014": {
+      "title": "今回のオンラジは良かったなぁ : 草の花 - ココログ",
+      "pub": "팬 블로그(라디오 요약)",
+      "url": "http://yokomiko.cocolog-nifty.com/blog/2014/09/post-9c77.html",
+      "kind": "2차 자료(방송 발언 요약)",
+      "note": "타케우치 오사무 만남·8개사 영입 경위·로드 앤드 스카이 계약·MUSIC MAGAZINE 평가 요약"
+    },
+    "fragola_versions": {
+      "title": "【2024最新版】スピッツソング バージョン違い一覧まとめ",
+      "pub": "fragolatorta.com",
+      "url": "https://fragolatorta.com/2024%E6%9C%80%E6%96%B0%E7%89%88%E3%82%B9%E3%83%94%E3%83%83%E3%83%84%E3%82%BD%E3%83%B3%E3%82%B0-%E3%83%90%E3%83%BC%E3%82%B8%E3%83%A7%E3%83%B3%E9%81%95%E3%81%84%E4%B8%80%E8%A6%A7%E3%81%BE%E3%81%A8",
+      "kind": "2차 자료(버전 비교)",
+      "note": "「ヒバリのこころ」 싱글/앨범 페이드아웃 차이 및 「ビー玉」 동일 음원 확인 참고"
+    },
+    "note_entame": {
+      "title": "｢スピッツ｣全データ｜エンタメの殿堂",
+      "pub": "note",
+      "url": "https://note.com/entamenodendo/n/n8e7add64e0e4",
+      "kind": "2차 자료(차트 집계)",
+      "note": "초기 6개 싱글 오리콘 100위권 외 이력 참고"
+    },
+    "aucfan_archives": {
+      "title": "極美品 一部未開封 スピッツ「Spitz Single Archives」20枚",
+      "pub": "オークファン",
+      "url": "https://aucview.aucfan.com/yahoo/f1075237178/",
+      "kind": "유통 기록",
+      "note": "Spitz Single Archives 플라스틱 케이스 및 20 BOX 사양 참고"
+    },
+    "spitzbird_hist": {
+      "title": "スピッツ バンドヒストリー",
+      "pub": "spitzbird",
+      "url": "https://spitzbird.web.fc2.com/history/index.html",
+      "kind": "2차 자료(연표)",
+      "note": "신주쿠 로프트 단독 공연 일정 참고"
+    },
+    "samo_setlist": {
+      "title": "セットリスト集",
+      "pub": "samo",
+      "url": "https://samo.my.coocan.jp/spitz/setlistsyuu/index.html",
+      "kind": "2차 자료(공연 기록)",
+      "note": "1991년 『“五千光年の夢” シアターコンサート』 일정 참고"
+    },
+    "chordwiki_hibari": {
+      "title": "歌：スピッツ 作詞・作曲：草野正宗 - ヒバリのこころ - ChordWiki",
+      "pub": "ChordWiki",
+      "url": "https://ja.chordwiki.org/wiki/%E3%83%92%E3%83%90%E3%83%AA%E3%81%AE%E3%81%93%E3%81%93%E3%82%8D",
+      "kind": "악보 데이터베이스",
+      "note": "「ヒバリのこころ」 조성·템포 참고"
+    },
+    "jtotal_biidama": {
+      "title": "ビー玉（スピッツ） / コード譜 / ギター - J-Total Music!",
+      "pub": "J-Total Music!",
+      "url": "https://music.j-total.net/data/013su/003_SPITZ/033.html",
+      "kind": "악보 데이터베이스",
+      "note": "「ビー玉」 조성·카포·템포 참고"
+    },
+    "dam_biidama": {
+      "title": "ビー玉｜カラオケ検索(曲や歌詞をさがす) - DAM",
+      "pub": "DAM",
+      "url": "https://www.clubdam.com/karaokesearch/songleaf.html?requestNo=4037-51",
+      "kind": "음악 데이터베이스",
+      "note": "「ビー玉」 선곡 번호 및 JASRAC 관리 작품 확인"
+    },
+    "apple_biidama": {
+      "title": "ビー玉 - スピッツの曲（歌詞付き）- Apple Music",
+      "pub": "Apple Music",
+      "url": "https://music.apple.com/jp/song/%E3%83%93%E3%83%BC%E7%8E%89/1443091253",
+      "kind": "음원 서비스",
+      "note": "1집 수록 「ビー玉」 크레딧·재생시간 확인"
+    },
+    "apple_cyclehit": {
+      "title": "CYCLE HIT 1991-1997 Spitz Complete Single Collection - スピッツ",
+      "pub": "Apple Music",
+      "url": "https://music.apple.com/jp/album/cycle-hit-1991-1997-spitz-complete-single-collection/1440863443",
+      "kind": "음원 서비스",
+      "note": "「ヒバリのこころ」 싱글판 디지털 수록 확인"
+    }
+  }
+}

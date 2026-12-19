@@ -1,0 +1,169 @@
+{
+ "id": "reflection",
+ "sources": [
+  "mrc-bio",
+  "mrc-album",
+  "tf-disco",
+  "mrc-album-2",
+  "tf-albumlist",
+  "jawiki-reflection",
+  "phileweb-reflection",
+  "hmv-drip",
+  "joshin-drip",
+  "gen-reflection",
+  "enwiki-disco"
+ ],
+ "info": [
+  [
+   "발매일",
+   "2015.06.04"
+  ],
+  [
+   "레이블",
+   "TOY'S FACTORY"
+  ],
+  [
+   "통산 앨범 번호",
+   "18 — 공식 프로필 표기 「18th Album」({Naked}·{Drip}을 한 항목에 함께 적음)"
+  ],
+  [
+   "형태",
+   "{Naked}(USB 23곡 + {Drip} 초회반 CD·DVD) · {Drip}(CD 14곡)"
+  ],
+  [
+   "품번",
+   "TFCC-86555 / TFCC-86543 / TFCC-86544"
+  ],
+  [
+   "수록곡",
+   "23곡"
+  ],
+  [
+   "판본",
+   "{Naked} 23곡(USB) · {Drip} 14곡(CD) — 수록곡 목록은 {Naked} 순서, {Drip} 순서는 아래 「판본별 수록 순서」"
+  ],
+  [
+   "앨범 아트",
+   "{Drip} 앨범 아트"
+  ]
+ ],
+ "discs": [
+  {
+   "title": "REFLECTION {Naked} — 23곡(USB)",
+   "tracks": [
+    {
+     "no": 1,
+     "title": "fantasy"
+    },
+    {
+     "no": 2,
+     "title": "FIGHT CLUB"
+    },
+    {
+     "no": 3,
+     "title": "斜陽"
+    },
+    {
+     "no": 4,
+     "title": "Melody"
+    },
+    {
+     "no": 5,
+     "title": "蜘蛛の糸"
+    },
+    {
+     "no": 6,
+     "title": "I Can Make It"
+    },
+    {
+     "no": 7,
+     "title": "ROLLIN' ROLLING 〜一見は百聞に如かず"
+    },
+    {
+     "no": 8,
+     "title": "放たれる"
+    },
+    {
+     "no": 9,
+     "title": "街の風景"
+    },
+    {
+     "no": 10,
+     "title": "運命"
+    },
+    {
+     "no": 11,
+     "title": "足音 〜Be Strong"
+    },
+    {
+     "no": 12,
+     "title": "忘れ得ぬ人"
+    },
+    {
+     "no": 13,
+     "title": "You make me happy"
+    },
+    {
+     "no": 14,
+     "title": "Jewelry"
+    },
+    {
+     "no": 15,
+     "title": "REM"
+    },
+    {
+     "no": 16,
+     "title": "WALTZ"
+    },
+    {
+     "no": 17,
+     "title": "進化論"
+    },
+    {
+     "no": 18,
+     "title": "幻聴"
+    },
+    {
+     "no": 19,
+     "title": "Reflection"
+    },
+    {
+     "no": 20,
+     "title": "遠くへと"
+    },
+    {
+     "no": 21,
+     "title": "I wanna be there"
+    },
+    {
+     "no": 22,
+     "title": "Starting Over"
+    },
+    {
+     "no": 23,
+     "title": "未完"
+    }
+   ]
+  }
+ ],
+ "editions": [
+  {
+   "label": "{Naked} 완전한정생산반",
+   "date": "2015-06-04",
+   "catalog": "TFCC-86555",
+   "note": "USB 앨범 {Naked}(23곡 · MP3+하이레조) + {Drip} 초회반(CD+다큐멘터리 DVD) + 사진집 80쪽 · 라이너 노트"
+  },
+  {
+   "label": "{Drip} 초회반",
+   "date": "2015-06-04",
+   "catalog": "TFCC-86543",
+   "note": "CD(14곡) + 다큐멘터리 DVD"
+  },
+  {
+   "label": "{Drip} 통상반",
+   "date": "2015-06-04",
+   "catalog": "TFCC-86544",
+   "note": "CD(14곡)"
+  }
+ ]
+}

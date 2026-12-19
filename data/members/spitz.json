@@ -1,0 +1,84 @@
+{
+  "schemaVersion": "2.0.0",
+  "artistId": "spitz",
+  "memberships": [
+    {
+      "id": "spitz--kusano-masamune",
+      "personId": "kusano-masamune",
+      "order": 1,
+      "status": "current",
+      "roles": [
+        "Vocals",
+        "Guitar"
+      ],
+      "periods": [
+        {
+          "start": {
+            "value": "1987",
+            "precision": "year",
+            "display": "1987"
+          },
+          "end": null
+        }
+      ]
+    },
+    {
+      "id": "spitz--miwa-tetsuya",
+      "personId": "miwa-tetsuya",
+      "order": 2,
+      "status": "current",
+      "roles": [
+        "Guitar"
+      ],
+      "periods": [
+        {
+          "start": {
+            "value": "1987",
+            "precision": "year",
+            "display": "1987"
+          },
+          "end": null
+        }
+      ]
+    },
+    {
+      "id": "spitz--tamura-akihiro",
+      "personId": "tamura-akihiro",
+      "order": 3,
+      "status": "current",
+      "roles": [
+        "Bass",
+        "Leader"
+      ],
+      "periods": [
+        {
+          "start": {
+            "value": "1987",
+            "precision": "year",
+            "display": "1987"
+          },
+          "end": null
+        }
+      ]
+    },
+    {
+      "id": "spitz--sakiyama-tatsuo",
+      "personId": "sakiyama-tatsuo",
+      "order": 4,
+      "status": "current",
+      "roles": [
+        "Drums"
+      ],
+      "periods": [
+        {
+          "start": {
+            "value": "1987",
+            "precision": "year",
+            "display": "1987"
+          },
+          "end": null
+        }
+      ]
+    }
+  ]
+}

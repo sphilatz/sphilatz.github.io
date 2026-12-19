@@ -1676,7 +1676,7 @@
      }
     ],
     "common": "하늘을 날 수 있다는 이미지와, 곁에서 웃어 주기를 바라는 소망은 두 판에 똑같이 남아 있다.",
-    "note": "가사 원문을 나란히 싣지 않고, 바뀐 위치와 성격만 이 아카이브의 말로 요약했다(가사 공개 권한 미확인). 해석은 편집자의 독해이며 멤버가 밝힌 제작 의도가 아니다. 녹음·편곡·가창은 비교하지 않았다."
+    "note": "가사 원문을 직접 나란히 싣지 않고, 바뀐 위치와 성격만 요약해 정리했다. 해석은 편집자의 독해이며 멤버가 밝힌 제작 의도가 아니다. 녹음·편곡·가창은 비교하지 않았다."
    }
   },
   {
@@ -2173,7 +2173,7 @@
    },
    "versions": [
     {
-     "label": "-2014mix- (39th, 2014, 배신)",
+     "label": "-2014mix- (39th, 2014, 디지털)",
      "where": [
       "single-39",
       "cyclehit-2006-2017"
@@ -2763,7 +2763,26 @@
     "type": "release",
     "release": "fake-fur",
     "anchor": "track-01"
-   }
+   },
+   "versions": [
+    {
+     "label": "Album Original (『フェイクファー』, 1998)",
+     "where": [
+      "fake-fur"
+     ],
+     "diff": null
+    },
+    {
+     "label": "TANAYAMIX (20th Single 『流れ星』, 1999)",
+     "where": [
+      "single-20"
+     ],
+     "diff": "棚谷祐一(with association of 伊藤俊治(ya-to-i)) 리믹스 · Engineered by 太田桜子 · 三輪テツヤ 기타 참여. 원곡과 별도의 리믹스 버전",
+     "sources": [
+      "primary_single20_1999_booklet"
+     ]
+    }
+   ]
   },
   {
    "id": "センチメンタル",
@@ -6156,7 +6175,7 @@
    },
    "versions": [
     {
-     "label": "Single (40th, 2015, 배신)",
+     "label": "Single (40th, 2015, 디지털)",
      "where": [
       "single-40",
       "cyclehit-2006-2017"
@@ -7531,12 +7550,17 @@
      ],
      "music": [
       "草野正宗"
+     ],
+     "arrangement": [
+      "白井良明",
+      "スピッツ",
+      "クジヒロコ"
      ]
     },
     "sources": [
-     "jawiki_cyclehit"
+     "primary_single20_1999_booklet"
     ],
-    "note": "작사·작곡: 『CYCLE HIT』 수록 디스크의 '全作詞・作曲' 표기. 편곡은 확인하지 못함"
+    "note": null
    }
   },
   {
@@ -7680,7 +7704,7 @@
      }
     ],
     "common": "꿈에서 본 곳을 향해 조금씩 나아간다는 후렴의 뼈대는 두 판이 같다.",
-    "note": "가사 원문을 나란히 싣지 않고, 바뀐 위치와 성격만 이 아카이브의 말로 요약했다(가사 공개 권한 미확인). 해석은 편집자의 독해이며 멤버가 밝힌 제작 의도가 아니다. 녹음·편곡·가창은 비교하지 않았다."
+    "note": "가사 원문을 직접 나란히 싣지 않고, 바뀐 위치와 성격만 요약해 정리했다. 해석은 편집자의 독해이며 멤버가 밝힌 제작 의도가 아니다. 녹음·편곡·가창은 비교하지 않았다."
    }
   },
   {
@@ -8523,7 +8547,7 @@
      "date": "1999-04-28",
      "track": 3,
      "role": "coupling",
-     "version": "LIVE'98 version",
+     "version": "LIVE98 version",
      "cover": "list/single-20.webp",
      "digitalOnly": false
     }
@@ -8532,7 +8556,27 @@
     "type": "release",
     "release": "kachofugetsu",
     "anchor": "track-02"
-   }
+   },
+   "versions": [
+    {
+     "label": "Album Studio Version (『花鳥風月』, 1999)",
+     "where": [
+      "kachofugetsu",
+      "kachofugetsu-plus"
+     ],
+     "diff": "PUFFY 제공곡의 스핏츠 스튜디오 셀프 커버"
+    },
+    {
+     "label": "LIVE98 version (20th Single 『流れ星』, 1999)",
+     "where": [
+      "single-20"
+     ],
+     "diff": "1998년 11월 15일 赤坂BLITZ 라이브 녹음(편곡 スピッツ & クジヒロコ, Recorded & Mixed by 宮島哲博). 앨범 스튜디오판과 별도의 라이브 음원",
+     "sources": [
+      "primary_single20_1999_booklet"
+     ]
+    }
+   ]
   },
   {
    "id": "スピカ",

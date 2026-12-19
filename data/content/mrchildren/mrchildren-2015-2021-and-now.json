@@ -1,0 +1,34 @@
+{
+  "id": "mrchildren-2015-2021-and-now",
+  "intro": [
+    "데뷔 30주년 기념 베스트 앨범 제2탄으로, 『Mr.Children 2011 - 2015』와 동시 발매되었습니다.",
+    "DISC 1(STUDIO盤)에는 2015~2021년 주요곡과 신곡 「永遠」「生きろ」 등 14곡을, DISC 2(LIVE盤)에는 라이브 음원 12곡을 담았습니다. 초회생산한정반에는 토크·다큐멘터리 DVD 「NOW」(42분)가 포함됩니다."
+  ],
+  "introRefs": [
+    "mrc-off",
+    "jawiki"
+  ],
+  "refs": {
+    "mrc-off": {
+      "title": "Mr.Children 공식 디스코그래피 — 『Mr.Children 2015 - 2021 & NOW』",
+      "pub": "Mr.Children Official Website",
+      "url": "https://www.mrchildren.jp/disco/album/album27.html",
+      "kind": "공식 자료",
+      "note": "발매일·품번·판 사양·수록곡 확인 · 페이지 열람 2026.12.10"
+    },
+    "jawiki": {
+      "title": "「Mr.Children 2015-2021 & NOW」 — Wikipedia (일본어)",
+      "pub": "Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/Mr.Children_2015-2021_&_NOW",
+      "kind": "공개 웹 자료",
+      "note": "수록곡 재생 시간·크레딧·판본 보조 확인 · 페이지 열람 2026.12.10"
+    },
+    "tf-30th": {
+      "title": "Mr.Children 30th Anniversary Best Album 특설 페이지",
+      "pub": "TOY'S FACTORY",
+      "url": "https://www.toysfactory.co.jp/artist/mrchildren/20220511/",
+      "kind": "공식 자료",
+      "note": "DISC 1 「生きろ」 공식 MV 및 DISC 2 LIVE 盤 수록곡 공연 출처 확인 · 검색 결과 발췌 2026.12.17"
+    }
+  }
+}

@@ -1,0 +1,709 @@
+{
+  "slug": "single-12",
+  "updated": "2026-12-17",
+  "about": "스핏츠 12th Single 『涙がキラリ☆』 심층 작품 해설·전곡 연구·음원 수록 계보·제작진·참고문헌.",
+  "intro": [
+    "『涙がキラリ☆』는 스핏츠가 1995년 7월 7일(헤이세이 7년 7월 7일) 발표한 12th 싱글이자 정규 6집 <a href=\"../../albums/hachimitsu/index.html\">『ハチミツ』</a>의 두 번째 선행 싱글이다. 전작 <a href=\"../single-11/index.html\">『ロビンソン』</a>으로 밀리언셀러 반열에 오른 직후 발매되어 오리콘 주간 최고 2위(등장 16주, 누계 약 98만 1,320장)를 기록하며 스핏츠 역대 싱글 판매 4위에 올랐고, 두 달 뒤 6집의 첫 앨범 1위를 이끄는 교두보가 되었다.",
+    "초판은 8cm CD(PODH-1265)로 발매되었고, 이듬달 8월 25일에는 『ロビンソン』과 짝을 이룬 한정 7인치 아날로그반(POKH-1001, B면 수록)이 나왔다. 이후 2000년 6월 28일 『Spitz Single Archives』 제12탄(12cm 맥시 싱글, POCH-1984)으로 재발매되었으나 2006년 1월 말 제조가 중단되었다. 표제곡 「涙がキラリ☆」와 커플링곡 「ルナルナ」 모두 6집 『ハチミツ』에 별도 믹스 차이 없는 동일 스튜디오 음원으로 수록되었다."
+  ],
+  "introRefs": [
+    "page",
+    "surugaya_podh1265",
+    "umj_poch1984",
+    "discogs_pokh1001",
+    "oricon_rank",
+    "jawiki_namida",
+    "hmv_cyclehit"
+  ],
+  "story": {
+    "title": "작품 해설",
+    "toc": "작품 해설",
+    "lede": "『ロビンソン』 대히트 직후의 확신과 ‘칠석 발매’ 실현 경위, 사사지 마사노리 체제의 스튜디오 제작·크레딧 검증, 야나기다 요시아키 감독 MV와 30년 수용사를 정리한다.",
+    "chapters": [
+      {
+        "id": "story-tanabata",
+        "h": "『ロビンソン』 직후의 확신과 ‘7월 7일 칠석 발매’ 실현",
+        "body": [
+          "1995년 초 6집 『ハチミツ』 녹음에 돌입할 무렵, 스핏츠는 사사지 마사노리(笹路正徳)와 세 번째 앨범을 함께하며 기술과 자신감 모두 정점에 올라 있었다. 4월 5일 발매된 11th 싱글 『ロビンソン』이 밀리언셀러로 치솟는 한가운데 발표된 12th 싱글 『涙がキラリ☆』는 전작의 이미지에 안주하지 않고 밴드의 폭을 넓히겠다는 의지를 담은 작품이었다. 『GB』 1995년 10월호 인터뷰에서 미와 테츠야가 여러 사운드로 기대를 배반해 가고 싶다고 말하자 사키야마 타츠오가 ‘『涙がキラリ☆』의 스핏츠로 기억되어도 좋다’고 응한 대목에서 당시 밴드의 여유와 확신이 묻어난다.",
+          "이 싱글을 상징하는 기획은 헤이세이 7년(1995년) <strong>7월 7일 칠석 발매</strong>다. 유니버설 뮤직의 2012년 7월 5일 공식 기사에 따르면, 스핏츠는 크리스마스만 연인의 날로 소비되는 분위기에 대한 소소한 반발로 ‘칠석 포교 활동’을 펼쳤다. 전년 9th 싱글 『青い車』에서 불규칙한 발매일이라는 이유로 뜻을 이루지 못했던 7월 7일 발매를 마침내 이 싱글에서 실현했고, 이후 1996년 7인치 『チェリー』, 1997년 『ソラトビデオ2』, 1998년 『楓／スピカ』, 2010년 『ビギナー』까지 이어지는 칠석 발매 전통의 첫 단추가 되었다.",
+          "A면 선정 과정에서는 커플링곡 「ルナルナ」와 끝까지 경합했다는 일화가 여러 2차 자료로 전해지며, 최종적으로 여름 계절감과 칠석 기획에 들어맞는 「涙がキラリ☆」가 표제곡으로 낙점되었다."
+        ],
+        "refs": [
+          "umj_hachimitsu20_concept",
+          "umj_20120705",
+          "jawiki_namida",
+          "spitzuni_namida",
+          "spitzuni_runaruna"
+        ]
+      },
+      {
+        "id": "story-production-credits",
+        "h": "사사지 마사노리 프로덕션과 크레딧 정밀 검증",
+        "body": [
+          "공동 프로듀스와 편곡은 사사지 마사노리 & 스핏츠, 녹음·믹싱 엔지니어는 미야지마 테츠히로(宮島哲博), 디렉터는 폴리도르의 타케우치 오사무(竹内修), 이그제큐티브 프로듀서는 타카하시 노부히코(高橋信彦)가 맡았다. 사사지는 2026년 11월 『Smart FLASH』 인터뷰에서 ‘언더그라운드를 겉으로 드러내지 말 것’, ‘개성보다 먼저 연주 기술을 다질 것’, ‘부드러운 쿠사노의 보컬을 믹스 전면에 세울 것’이라는 원칙을 회고하며 『ハチミツ』 시기 사운드를 지나치게 번쩍이지 않고 은은하게 빛이 바랜 아날로그 질감이라고 평했다.",
+          "사키야마 타츠오는 1994년 가을 투어부터 쓰기 시작한 DW 드럼 세트가 손에 익은 시기의 사운드를 담았고, 6집 녹음에서 쿠사노 마사무네가 기타를 친 곡은 「歩き出せ、クローバー」 한 곡뿐이어서 이 싱글 두 곡의 녹음에서는 쿠사노가 보컬에 전념하고 미와 테츠야가 기타를 책임졌다.",
+          "외부 자료 간에 엇갈리던 연주자 표기도 초판 크레딧 대조로 분명히 가릴 수 있다. 일본어판 Wikipedia 『涙がキラリ☆』는 커플링곡 「ルナルナ」의 트롬본 연주자를 ‘中山英二郎’으로 적고 있으나, 초판 8cm 싱글(PODH-1265) Discogs 크레딧과 『空の飛び方』·『ハチミツ』 등 스핏츠의 다른 작품들을 대조하면 일관되게 <strong>나카가와 에이지로(中川英二郎)</strong>로 확인된다. 또한 6집 본편의 목관 연주자 크레딧은 이 싱글에 포함되지 않으며, 외부 참여진은 「ルナルナ」의 시노자키 스트링스, 트롬본 3명, 프로그래밍 요코야마 츠요시, 키보드 사사지 마사노리로 한정된다."
+        ],
+        "refs": [
+          "smartflash_sasaji",
+          "discogs_podh1265",
+          "discogs_pokh1001",
+          "drumsmag_1990s",
+          "jawiki_hachimitsu",
+          "jawiki_namida",
+          "jawiki_sora"
+        ]
+      },
+      {
+        "id": "story-artwork-mv-live",
+        "h": "아트워크, 야나기다 요시아키 감독 MV와 공연 이력",
+        "body": [
+          "아트워크는 1994년 이후 스핏츠의 시각 작업을 이끈 키무라 유타카(木村豊 / Central67) 체제에 속하나, 8cm 초판(PODH-1265)과 2000년 12cm 재발매반(POCH-1984) 표지의 개별 사진작가·디자이너 인쇄 크레딧은 공개 자료에서 직접 확인되지 않는다. 표지 촬영지는 여러 팬 현지 조사를 통해 도쿄 시부야구 ‘하라주쿠 유치원(原宿幼稚園)’으로 보고되어 있다.",
+          "표제곡 「涙がキラリ☆」의 공식 뮤직비디오는 타케우치 테츠로가 아니라 <strong>야나기다 요시아키(柳田芳明)</strong>가 감독을 맡았다. 연주 장면은 특촬물 촬영지로도 알려진 군마현 다카사키시의 옛 폐공장(다카사키 금속 / 도요열공업 요시이 공장 터)에서 찍었고, 해변 야외 장면은 시즈오카현 이즈 지역으로 조사된다. 이 영상은 칠석 발매작인 1997년 VHS <a href=\"../../videos/soratovideo-2/index.html\">『ソラトビデオ2』</a> 1번 트랙으로 처음 상품화된 뒤 <a href=\"../../videos/soratovideo-custom/index.html\">『ソラトビデオ・カスタム』</a>, <a href=\"../../videos/soratovideo-complete/index.html\">『ソラトビデオCOMPLETE 1991-2011』</a>을 거쳐 2025년 9월 17일 『ハチミツ 30th Anniversary Edition』(UPCH-7779) Blu-ray에 첫 HD 리마스터로 담겼다.",
+          "발매 직후인 1995년 7월 『HEY!HEY!HEY! MUSIC CHAMP』과 『ミュージックステーション』에 출연해 표제곡을 선보였고, 8월 20일에는 신주쿠 리퀴드룸에서 첫 팬클럽 이벤트 『GO!GO!スカンジナビア vol.1』을 열었다. 이어진 전국 투어 『TONGARI '95-'96』의 1996년 2월 17일 NHK 홀 실황 역시 2025년 『ハチミツ』 30주년 기념반 Blu-ray에 공식 수록되었다."
+        ],
+        "refs": [
+          "spiroca_wakaba",
+          "jawiki_soratovideo2",
+          "jawiki_soratovideo_comp",
+          "spiroca_mv",
+          "official_video03",
+          "official_video06",
+          "official_video11",
+          "umj_upch7779",
+          "official_bio",
+          "samo_nenpyou"
+        ]
+      },
+      {
+        "id": "story-commercial-editions",
+        "h": "오리콘 주간 2위·98.1만 장의 연속 히트와 판본 변천",
+        "body": [
+          "같은 날 발매된 B'z의 『love me, I love you』와 맞물려 오리콘 주간 1위는 놓쳤으나, <strong>주간 최고 2위 · 등장 16주 · 1995년 연간 30위 · 누계 98만 1,320장</strong>이라는 압도적인 성적을 거두며 밀리언셀러에 불과 1만 8,680장 차로 육박했다. 오리콘 공식 싱글 판매 순위에서도 『ロビンソン』·『チェリー』·『空も飛べるはず』에 이은 <strong>스핏츠 역대 4위</strong>에 올라 있으며, 7월 월간 3위·8월 월간 9위·9월 월간 20위로 여름 내내 강한 지속력을 발휘했다.",
+          "실물 판본은 1995년 7월 7일 초판 8cm CD(PODH-1265, JAN 4988005164957), 표제곡이 B면에 실린 1995년 8월 25일 한정 7인치 『ロビンソン / 涙がキラリ☆』(POKH-1001), 2000년 6월 28일 12cm 맥시 재발매반(POCH-1984) 세 종으로 발매되었다. 2006년 『CYCLE HIT』 발매에 맞춰 2006년 1월 말 싱글 제조가 중단된 뒤, 2012년 7월 11일 전곡 다운로드 발매와 현행 스트리밍으로 감상 경로가 이어졌다.",
+          "디지털 시대에도 생명력은 여전해 2026년 12월 기준 YouTube 공식 뮤직비디오는 <strong>1,000만 회</strong>, 공식 오디오 영상은 200만 회, Spotify 누적 재생 수는 1,478만 회를 넘어섰으며, 2026년 3월 25일 1년 한정 플레이리스트 <a href=\"../../albums/cyclehit-playlist-2025-1991/index.html\">『CYCLE HIT PLAYLIST 2025→1991』</a>(40번 트랙)에도 수록되었다."
+        ],
+        "refs": [
+          "oricon_rank",
+          "jawiki_namida",
+          "surugaya_podh1265",
+          "umj_poch1984",
+          "hmv_cyclehit",
+          "umj_20120705",
+          "lnk_namida",
+          "kworb_spitz",
+          "official_playlist35"
+        ]
+      }
+    ]
+  },
+  "creditsSection": {
+    "id": "credits",
+    "title": "제작진 및 참여진",
+    "toc": "제작진",
+    "lede": "12th 싱글 초판(PODH-1265) 및 7인치반(POKH-1001) 크레딧에서 확인된 제작진과 연주자 정보다. 「ルナルナ」 트롬본 연주자 오기(中山英二郎)를 초판 크레딧 기준 中川英二郎로 바로잡았다.",
+    "groups": [
+      {
+        "category": "core-staff",
+        "items": [
+          {
+            "role": "프로듀서 · 편곡",
+            "roleOriginal": "Produced & Arranged by",
+            "entries": [
+              {
+                "name": "사사지 마사노리",
+                "original": "笹路正徳",
+                "works": "전곡 (트랙 01~02)"
+              },
+              {
+                "name": "스핏츠",
+                "original": "スピッツ",
+                "works": "전곡 (트랙 01~02)"
+              }
+            ],
+            "refs": [
+              "jawiki_namida",
+              "discogs_podh1265"
+            ]
+          },
+          {
+            "role": "작사 · 작곡",
+            "entries": [
+              {
+                "name": "쿠사노 마사무네",
+                "original": "草野正宗",
+                "works": "전곡 (트랙 01~02)"
+              }
+            ],
+            "refs": [
+              "jawiki_namida"
+            ]
+          },
+          {
+            "role": "디렉터 · 이그제큐티브 프로듀서",
+            "entries": [
+              {
+                "name": "타케우치 오사무",
+                "original": "竹内修",
+                "affiliation": "Polydor",
+                "note": "Director"
+              },
+              {
+                "name": "타카하시 노부히코",
+                "original": "高橋信彦",
+                "affiliation": "Road & Sky",
+                "note": "Executive Producer"
+              }
+            ],
+            "refs": [
+              "recordcity_podh1265",
+              "umj_hachimitsu20_concept"
+            ]
+          }
+        ]
+      },
+      {
+        "category": "musicians",
+        "items": [
+          {
+            "role": "스핏츠",
+            "entries": [
+              {
+                "name": "쿠사노 마사무네",
+                "original": "草野マサムネ",
+                "instrument": "Vocals (『ハチミツ』 세션 중 기타 미참여)"
+              },
+              {
+                "name": "미와 테츠야",
+                "original": "三輪テツヤ",
+                "instrument": "Guitars"
+              },
+              {
+                "name": "타무라 아키히로",
+                "original": "田村明浩",
+                "instrument": "Bass Guitar"
+              },
+              {
+                "name": "사키야마 타츠오",
+                "original": "﨑山龍男",
+                "instrument": "Drums"
+              }
+            ],
+            "refs": [
+              "jawiki_namida",
+              "jawiki_hachimitsu"
+            ]
+          }
+        ]
+      },
+      {
+        "category": "support-musicians",
+        "items": [
+          {
+            "role": "건반 · 프로그래밍",
+            "entries": [
+              {
+                "name": "사사지 마사노리",
+                "original": "笹路正徳",
+                "instrument": "Keyboards"
+              },
+              {
+                "name": "요코야마 츠요시",
+                "original": "横山剛",
+                "instrument": "Programming",
+                "works": "「ルナルナ」 (트랙 02)"
+              }
+            ],
+            "refs": [
+              "jawiki_namida",
+              "discogs_podh1265"
+            ]
+          },
+          {
+            "role": "스트링스 · 트롬본",
+            "entries": [
+              {
+                "name": "시노자키 스트링스",
+                "original": "篠崎ストリングス (篠崎正嗣)",
+                "instrument": "Strings",
+                "works": "「ルナルナ」"
+              },
+              {
+                "name": "나카가와 에이지로",
+                "original": "中川英二郎",
+                "instrument": "Trombone",
+                "works": "「ルナルナ」 (Wikipedia '中山' 오기 정정)"
+              },
+              {
+                "name": "마츠모토 오사무",
+                "original": "松本治",
+                "instrument": "Trombone",
+                "works": "「ルナルナ」"
+              },
+              {
+                "name": "키요오카 타로",
+                "original": "清岡太郎",
+                "instrument": "Trombone",
+                "works": "「ルナルナ」"
+              }
+            ],
+            "refs": [
+              "discogs_podh1265",
+              "jawiki_hachimitsu",
+              "jawiki_namida"
+            ]
+          }
+        ]
+      },
+      {
+        "category": "recording-sound",
+        "items": [
+          {
+            "role": "녹음 · 믹싱 엔지니어",
+            "roleOriginal": "Recorded & Mixed by",
+            "entries": [
+              {
+                "name": "미야지마 테츠히로",
+                "original": "宮島哲博"
+              }
+            ],
+            "refs": [
+              "discogs_pokh1001",
+              "discogs_hachimitsu"
+            ]
+          }
+        ]
+      },
+      {
+        "category": "cinematography-post",
+        "items": [
+          {
+            "role": "뮤직비디오 감독",
+            "entries": [
+              {
+                "name": "야나기다 요시아키",
+                "original": "柳田芳明",
+                "works": "「涙がキラリ☆」 공식 뮤직비디오"
+              }
+            ],
+            "refs": [
+              "jawiki_soratovideo2",
+              "jawiki_soratovideo_comp"
+            ]
+          }
+        ]
+      },
+      {
+        "category": "production-distribution",
+        "items": [
+          {
+            "role": "레이블 · 발매사",
+            "entries": [
+              {
+                "name": "폴리도르",
+                "original": "Polydor",
+                "note": "1995년 8cm 초판(PODH-1265 · JAN 4988005164957) · 관련 7인치(POKH-1001 B면)"
+              },
+              {
+                "name": "폴리도르 / 유니버설 뮤직 재팬",
+                "original": "Polydor / UNIVERSAL MUSIC JAPAN",
+                "note": "2000년 12cm 재발매반(POCH-1984 · 2006.01 제조 중단)"
+              }
+            ],
+            "refs": [
+              "surugaya_podh1265",
+              "discogs_pokh1001",
+              "umj_poch1984",
+              "hmv_cyclehit"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "songs": {
+    "track-01": {
+      "body": [
+        "1995년 7월 7일 칠석 발매에 맞춰 제목 끝에 별표(‘☆’)를 달아 발표한 12th 싱글 표제곡이자 정규 6집 <a href=\"../../albums/hachimitsu/index.html#track-02\">『ハチミツ』</a> 2번 트랙이다(초판 3분 58초, 음반·디지털별 3분 57초~4분 01초, Key=D, BPM 약 98). 1998년 단행본 『スピッツ』의 쿠사노 인터뷰(2차 인용)에 따르면, 후렴의 ‘천사였다면’이라는 구절은 성스러운 마음으로 밤을 보내고 싶지만 엉큼한 마음이 앞서는 열일곱 무렵의 심정을 담았으며, 친밀해지기 직전의 아슬아슬한 거리감을 애달프게 그렸다. ‘유카타’라는 어휘도 칠석 발매가 확정된 뒤 더한 표현으로 전해진다.",
+        "사운드의 얼굴은 서두를 여는 <strong>sus4 기타 인트로</strong>(Dsus4–D–Dadd9–D 계열)다. 2019년 5월 26일 라디오 『ロック大陸漫遊記』(「sus4イントロで漫遊記」)에서 쿠사노는 존 레넌의 「Woman」과 자주 비교되지만 정작 『Double Fantasy』는 별로 듣지 않았고, 굳이 영향을 꼽자면 즐겨 듣던 유라이어 힙(Uriah Heep)의 「Sweet Lorraine」(1972) 쪽일 것이라며 유쾌하게 해명했다. Real Sound(2014)의 고바야시 이쿠타는 일본어의 자연스러운 억양을 해치지 않는 대신 16마디라는 긴 호흡에 걸쳐 음높이의 반복과 도약을 설계해 투명한 선율의 확장을 만들어 낸다고 분석했다.",
+        "TBS 『COUNT DOWN TV』 1995년 7월 오프닝 테마(음악 출판사 니치온 등록), 샤프 MD CM송(1995), MBS·TBS 『世界ウルルン滞在記』 엔딩 테마(2000년 1~3월)로 쓰였다. 커버로는 카이 요시히로(2008)와 10-FEET(2015년 트리뷰트 음반 『JUST LIKE HONEY』 2번 트랙)의 공식 녹음이 있다. 공연에서도 1995년부터 2026년 9월 『ロク漫祭』 아리아케 아리나 공연에 이르기까지 연주율 22~23%의 대표 레퍼토리로 사랑받고 있으며, <a href=\"../../videos/festivarena-2014/index.html\">『FESTIVARENA』</a>와 <a href=\"../../videos/thirty30fifty50/index.html\">『THIRTY30FIFTY50』</a>에 실황이 수록되었다.",
+        "음원 버전 측면에서 초판 8cm, 한정 7인치, 2000년 12cm, 6집 『ハチミツ』, <a href=\"../../albums/recycle-greatest-hits/index.html\">『RECYCLE』</a>, <a href=\"../../albums/cyclehit-1991-1997/index.html#track-12\">『CYCLE HIT 1991-1997』</a> 사이에 별도 녹음이나 믹스 차이는 없는 <strong>동일 스튜디오 원반</strong>이다. 2002년·2017년 스티븐 마커슨 리마스터와 2025년 『ハチミツ 30th Anniversary Edition』 에밀리 라자 리마스터로 음질만 최신화되었다."
+      ],
+      "refs": [
+        "jawiki_namida",
+        "chordwiki_namida",
+        "mb_namida",
+        "spitzuni_namida",
+        "realsound_melody",
+        "umj_10feet",
+        "natalie_kai",
+        "samo_diff",
+        "umj_upch7779",
+        "official_video15",
+        "official_video17",
+        "livefans_teiban3"
+      ]
+    },
+    "track-02": {
+      "body": [
+        "12th 싱글의 커플링으로 처음 공개되고 두 달 반 뒤 정규 6집 <a href=\"../../albums/hachimitsu/index.html#track-04\">『ハチミツ』</a> 4번 트랙에 동일 스튜디오 원반으로 수록된 업템포 팝 록 넘버다(재생시간 3분 39초~3분 41초, 4/4박자, BPM 약 146). 제작 당시 표제곡 자리를 놓고 「涙がキラリ☆」와 막판까지 경합했다고 전해진다. 가제는 「恋のアルマジロ」(사랑의 아르마딜로)였고, 정식 제목 ‘루나루나’는 테즈카 오사무의 만화 『ブラック・ジャック』 제45화 「白いライオン」에 나오는 흰 새끼 사자 이름의 귀여운 어감이 마음에 들어 빌려 왔다.",
+        "쿠사노는 1998년 단행본 『スピッツ』(2차 인용)에서 ‘방 안에 수영장이 있는 호텔이 있다’는 소문을 떠올리며 가사를 썼다고 밝혔다. 실제로 가 본 적 없는 공간에 혼자 찾아가 맥주를 마시며 공상을 부풀리는 ‘결국 혼자의 노래’라는 설명이다. 편곡 면에서는 사사지 마사노리의 키보드, 요코야마 츠요시의 프로그래밍, 시노자키 스트링스의 현악, 나카가와 에이지로·마츠모토 오사무·키요오카 타로의 3트롬본 앙상블이 타무라 아키히로의 도약하는 베이스와 재지한 간주 기타 위로 화려하게 어우러진다. 2018년 9월 라디오 『ロック大陸漫遊記』의 ‘세련된 록’ 특집 첫 곡으로 쿠사노가 직접 선곡하기도 했으며, 2015년 트리뷰트 음반 『JUST LIKE HONEY』에서는 골든 봄버의 키류인 쇼(鬼龍院翔)가 커버했고 교토 밴드 Homecomings도 코드 진행의 영향을 언급했다.",
+        "공연에서는 연주율 1% 안팎으로 좀처럼 듣기 어려운 희귀곡이었다. 2003년 『ロックロックこんにちは!』 이후 약 21년간 무대에 오르지 않다가 <strong>2024년 9월</strong> 오사카·센다이·도쿄 세 차례의 이벤트 공연에서 오랜만에 다시 연주되었다. 그중 <strong>2024년 9월 5일 오사카 Zepp Namba</strong> 『ロックロックこんにちは! Ver.26 -tsumu-』 실황이 2025년 9월 17일 발매된 『ハチミツ 30th Anniversary Edition』 보너스 트랙(15번)에 담기며 발표 30년 만에 첫 공식 라이브 음원으로 발매되었다."
+      ],
+      "refs": [
+        "jawiki_namida",
+        "jawiki_hachimitsu",
+        "chordwiki_runaruna",
+        "spitzuni_runaruna",
+        "note_runaruna",
+        "discogs_podh1265",
+        "samo_diff",
+        "tfm_manyuki_p138",
+        "hobonichi_junaida",
+        "umj_kiryuin",
+        "homecomings_int",
+        "livefans_runaruna",
+        "umj_upch7779",
+        "spice_hachimitsu30"
+      ]
+    }
+  },
+  "refs": {
+    "page": {
+      "title": "涙がキラリ | SPITZ OFFICIAL WEB SITE",
+      "pub": "SPITZ OFFICIAL WEB SITE",
+      "url": "https://spitz-web.com/discography/single-12/",
+      "kind": "공식 자료",
+      "note": "12th 싱글 공식 디스코그래피(발매일·수록곡·재발매 품번 확인)"
+    },
+    "official_bio": {
+      "title": "BIOGRAPHY | SPITZ OFFICIAL WEB SITE",
+      "pub": "SPITZ OFFICIAL WEB SITE",
+      "url": "https://spitz-web.com/profile/biography/",
+      "kind": "공식 자료",
+      "note": "1995.08.20 첫 팬클럽 이벤트 등 연혁 확인"
+    },
+    "official_playlist35": {
+      "title": "CYCLE HIT PLAYLIST 2025→1991 Spitz Debut 35th Limited-time",
+      "pub": "SPITZ OFFICIAL WEB SITE",
+      "url": "https://spitz-web.com/discography/album-20/",
+      "kind": "공식 자료",
+      "note": "2026년 35주년 한정 플레이리스트 40번 트랙 수록 확인"
+    },
+    "official_video03": {
+      "title": "ソラトビデオ2 | SPITZ OFFICIAL WEB SITE",
+      "pub": "SPITZ OFFICIAL WEB SITE",
+      "url": "https://spitz-web.com/discography/video-03/",
+      "kind": "공식 자료",
+      "note": "1997.07.07 VHS 『ソラトビデオ2』 1번 트랙 MV 수록 확인"
+    },
+    "official_video06": {
+      "title": "ソラトビデオ・カスタム | SPITZ OFFICIAL WEB SITE",
+      "pub": "SPITZ OFFICIAL WEB SITE",
+      "url": "https://spitz-web.com/discography/video-06/",
+      "kind": "공식 자료",
+      "note": "『ソラトビデオ・カスタム』 8번 트랙 MV 수록 확인"
+    },
+    "official_video11": {
+      "title": "ソラトビデオCOMPLETE 1991-2011 | SPITZ OFFICIAL WEB SITE",
+      "pub": "SPITZ OFFICIAL WEB SITE",
+      "url": "https://spitz-web.com/discography/video-11/",
+      "kind": "공식 자료",
+      "note": "『ソラトビデオCOMPLETE 1991-2011』 DISC1 8번 트랙 수록 확인"
+    },
+    "official_video15": {
+      "title": "THE GREAT JAMBOREE 2014 “FESTIVARENA” 日本武道館 - Spitz",
+      "pub": "SPITZ OFFICIAL WEB SITE",
+      "url": "https://spitz-web.com/discography/video-15/",
+      "kind": "공식 자료",
+      "note": "무도관 공연 11번 트랙 「涙がキラリ☆」 수록 확인"
+    },
+    "official_video17": {
+      "title": "SPITZ 30th ANNIVERSARY TOUR “THIRTY30FIFTY50”",
+      "pub": "SPITZ OFFICIAL WEB SITE",
+      "url": "https://spitz-web.com/discography/video-17/",
+      "kind": "공식 자료",
+      "note": "30주년 투어 3번 트랙 「涙がキラリ☆」 수록 확인"
+    },
+    "umj_poch1984": {
+      "title": "涙がキラリ [CD MAXI] - スピッツ - UNIVERSAL MUSIC JAPAN",
+      "pub": "UNIVERSAL MUSIC JAPAN",
+      "url": "https://www.universal-music.co.jp/spitz/products/poch-1984/",
+      "kind": "공식 자료(음반사)",
+      "note": "2000년 12cm 재발매반 품번(POCH-1984)·발매일(2000.06.28) 확인"
+    },
+    "umj_20120705": {
+      "title": "公式リリース楽曲全曲配信決定！ ＆ 夏のイベント情報（更新版）",
+      "pub": "UNIVERSAL MUSIC JAPAN",
+      "url": "https://www.universal-music.co.jp/spitz/news/2012-07-0705/",
+      "kind": "공식 자료(음반사)",
+      "note": "칠석 발매 전략 및 2012.07.11 전곡 다운로드 공개 확인"
+    },
+    "umj_hachimitsu20_concept": {
+      "title": "『JUST LIKE HONEY ～ 『ハチミツ』20th Anniversary Tribute",
+      "pub": "UNIVERSAL MUSIC JAPAN",
+      "url": "https://sp.universal-music.co.jp/compi/hachimitsu20/concept.html",
+      "kind": "공식 자료(음반사)",
+      "note": "타케우치 오사무의 1995년 『ハチミツ』 제작기 공식 해설"
+    },
+    "umj_10feet": {
+      "title": "『JUST LIKE HONEY ～ 『ハチミツ』20th Anniversary Tribute",
+      "pub": "UNIVERSAL MUSIC JAPAN",
+      "url": "https://sp.universal-music.co.jp/compi/hachimitsu20/10feet.html",
+      "kind": "공식 자료(음반사)",
+      "note": "10-FEET 「涙がキラリ☆」 트리뷰트 커버 코멘트 확인"
+    },
+    "umj_kiryuin": {
+      "title": "『JUST LIKE HONEY ～ 『ハチミツ』20th Anniversary Tribute",
+      "pub": "UNIVERSAL MUSIC JAPAN",
+      "url": "https://sp.universal-music.co.jp/compi/hachimitsu20/kiryuin.html",
+      "kind": "공식 자료(음반사)",
+      "note": "키류인 쇼 「ルナルナ」 트리뷰트 커버 코멘트 확인"
+    },
+    "umj_upch7779": {
+      "title": "ハチミツ 30th Anniversary Edition [期間限定生産] [SHM-CD]",
+      "pub": "UNIVERSAL MUSIC JAPAN",
+      "url": "https://www.universal-music.co.jp/spitz/products/upch-7779/",
+      "kind": "공식 자료(음반사)",
+      "note": "2025.09.17 30주년반 HD MV · 1996 NHK 홀 · 2024 「ルナルナ」 첫 라이브 음원 확인"
+    },
+    "lnk_namida": {
+      "title": "涙がキラリ",
+      "pub": "SPITZ 공식 Linkfire",
+      "url": "https://spitz.lnk.to/namidagakirari",
+      "kind": "공식 음원 링크",
+      "note": "주요 디지털 스트리밍 플랫폼 공식 링크 확인"
+    },
+    "oricon_rank": {
+      "title": "スピッツのシングル売上TOP20作品",
+      "pub": "ORICON NEWS",
+      "url": "https://www.oricon.co.jp/prof/96133/rank/single/",
+      "kind": "공식 차트 집계",
+      "note": "오리콘 주간 최고 2위·등장 16주·스핏츠 역대 싱글 판매 4위 확인"
+    },
+    "hmv_cyclehit": {
+      "title": "スピッツ、ベスト！2タイトル同時リリース！ - HMV&BOOKS online",
+      "pub": "HMV&BOOKS online",
+      "url": "https://www.hmv.co.jp/news/article/602070039/",
+      "kind": "음악 매체·유통",
+      "note": "2006.01 말 1990년대 싱글 20작 제조 중단 및 『CYCLE HIT』 발매 확인"
+    },
+    "surugaya_podh1265": {
+      "title": "【買取】スピッツ /涙がキラリ /ルナルナ（邦楽） - 駿河屋",
+      "pub": "駿河屋",
+      "url": "https://www.suruga-ya.jp/kaitori/kaitori_detail/250017847",
+      "kind": "유통 데이터베이스",
+      "note": "초판 8cm 품번(PODH-1265)·JAN(4988005164957) 확인"
+    },
+    "discogs_podh1265": {
+      "title": "スピッツ – 涙がキラリ – CD (Mini, Single, Stereo), 1995 [r6595835",
+      "pub": "Discogs",
+      "url": "https://www.discogs.com/ja/release/6595835-%E3%82%B9%E3%83%94%E3%83%83%E3%83%84-%E6%B6%99%E3%81%8C%E3%82%AD%E3%83%A9%E3%83%AA",
+      "kind": "음반 데이터베이스",
+      "note": "초판 8cm 크레딧(「ルナルナ」 트롬본 中川英二郎 확인)"
+    },
+    "discogs_pokh1001": {
+      "title": "Spitz – ロビンソン / 涙がキラリ – Vinyl (7\", Single ... - Discogs",
+      "pub": "Discogs",
+      "url": "https://www.discogs.com/ja/release/10575449-Spitz-%E3%83%AD%E3%83%93%E3%83%B3%E3%82%BD%E3%83%B3-%E6%B6%99%E3%81%8C%E3%82%AD%E3%83%A9%E3%83%AA",
+      "kind": "음반 데이터베이스",
+      "note": "1995.08.25 7인치(POKH-1001) B면 수록 및 미야지마 믹싱 크레딧 확인"
+    },
+    "discogs_hachimitsu": {
+      "title": "スピッツ – ハチミツ – CD (Album), 1995 [r3390211] - Discogs",
+      "pub": "Discogs",
+      "url": "https://www.discogs.com/ja/release/3390211-%E3%82%B9%E3%83%94%E3%83%83%E3%83%84-%E3%83%8F%E3%83%81%E3%83%9F%E3%83%84",
+      "kind": "음반 데이터베이스",
+      "note": "6집 미야지마 테츠히로 녹음·믹스 및 키무라 유타카 아트워크 확인"
+    },
+    "recordcity_podh1265": {
+      "title": "Spitz - Namida Ga Kirari Заказы Records Mail DUB STORE",
+      "pub": "RecordCity",
+      "url": "https://www.recordcity.store/ru/catalog/1267718",
+      "kind": "유통 데이터베이스",
+      "note": "타케우치 오사무·타카하시 노부히코 크레딧 확인"
+    },
+    "mb_namida": {
+      "title": "Release “涙がキラリ☆” by Mashimo - MusicBrainz",
+      "pub": "MusicBrainz",
+      "url": "https://musicbrainz.org/release/2038a299-d351-4596-aec6-b83381f69386",
+      "kind": "음악 데이터베이스",
+      "note": "음악 출판사 니치온(NICHION INC.) 등록 정보 참고"
+    },
+    "smartflash_sasaji": {
+      "title": "スピッツへの最初のアドバイスは「アングラを表に出すな」…“いい",
+      "pub": "Smart FLASH",
+      "url": "https://smart-flash.jp/entertainment/entertainment-news/439844/",
+      "kind": "관계자 인터뷰",
+      "note": "사사지 마사노리 프로듀스 3원칙 및 『ハチミツ』 사운드 회고"
+    },
+    "drumsmag_1990s": {
+      "title": "スピッツ、デビュー35周年記念｜﨑山龍男のドラミングから辿る90",
+      "pub": "リズム＆ドラム・マガジン",
+      "url": "https://drumsmagazine.jp/special/spitz-tatsuo-sakiyama-discography-1990s/",
+      "kind": "전문 매체 인터뷰",
+      "note": "사키야마 타츠오 DW 드럼 세트 도입 확인"
+    },
+    "realsound_melody": {
+      "title": "スピッツのメロディはなぜ美しい？ 現役ミュージシャンが名曲の",
+      "pub": "Real Sound",
+      "url": "https://realsound.jp/2014/07/post-922_2.html",
+      "kind": "음악 분석 칼럼",
+      "note": "고바야시 이쿠타의 16마디 선율 설계 분석"
+    },
+    "spice_hachimitsu30": {
+      "title": "30年前の今日リリースした「涙がキラリ 」や「ロビンソン ... - SPICE",
+      "pub": "SPICE",
+      "url": "https://spice.eplus.jp/articles/339190",
+      "kind": "음악 매체",
+      "note": "2025년 『ハチミツ 30th Anniversary Edition』 발매 보도"
+    },
+    "natalie_kai": {
+      "title": "甲斐よしひろ、福山・CKBらをカバーしたアルバム第2弾 - ナタリー",
+      "pub": "音楽ナタリー",
+      "url": "https://natalie.mu/music/news/4971",
+      "kind": "음악 매체",
+      "note": "카이 요시히로 『TEN STORIES 2』 커버 확인"
+    },
+    "hobonichi_junaida": {
+      "title": "第５回 バンドとは、何か。 | 草野マサムネさんの歌詞からjunaida",
+      "pub": "ほぼ日刊イトイ新聞",
+      "url": "https://www.1101.com/n/s/masamunekusano_junaida/2024-03-17.html",
+      "kind": "대담 기사",
+      "note": "2024년 쿠사노×junaida 대담 속 「ルナルナ」 언급"
+    },
+    "homecomings_int": {
+      "title": "Interview - Homecomings",
+      "pub": "Homecomings Official",
+      "url": "http://homecomings.jp/special/01/04.php",
+      "kind": "아티스트 인터뷰",
+      "note": "Homecomings의 「ルナルナ」 코드 진행 영향 언급"
+    },
+    "tfm_manyuki_p138": {
+      "title": "SPITZ 草野マサムネのロック大陸漫遊記 -TOKYO FM 80.0MHz-",
+      "pub": "TOKYO FM",
+      "url": "https://www.tfm.co.jp/manyuki/p138",
+      "kind": "방송국 아카이브",
+      "note": "2018.09.09 방송 1번 곡 「ルナルナ」 선곡 확인"
+    },
+    "chordwiki_namida": {
+      "title": "歌：スピッツ 作詞・作曲：草野正宗 - 涙がキラリ - ChordWiki",
+      "pub": "ChordWiki",
+      "url": "https://ja.chordwiki.org/wiki/%E6%B6%99%E3%81%8C%E3%82%AD%E3%83%A9%E3%83%AA%E2%98%86",
+      "kind": "음악 데이터베이스",
+      "note": "Key=D · BPM 98 · sus4 인트로 코드 진행 참고"
+    },
+    "chordwiki_runaruna": {
+      "title": "ルナルナ - スピッツ 作詞・作曲：草野正宗 - ChordWiki",
+      "pub": "ChordWiki",
+      "url": "https://ja.chordwiki.org/wiki/%E3%83%AB%E3%83%8A%E3%83%AB%E3%83%8A",
+      "kind": "음악 데이터베이스",
+      "note": "4/4박자 · BPM 146 참고"
+    },
+    "livefans_teiban3": {
+      "title": "スピッツ(SPITZ)のライブ定番ソング - LiveFans",
+      "pub": "LiveFans",
+      "url": "https://www.livefans.jp/artist/songlist/187/page:3",
+      "kind": "공연 데이터베이스",
+      "note": "「涙がキラリ☆」 라이브 연주율 22~23% 참고"
+    },
+    "livefans_runaruna": {
+      "title": "ルナルナ/スピッツ(SPITZ)の演奏されたライブ・コンサート - LiveFans",
+      "pub": "LiveFans",
+      "url": "https://www.livefans.jp/songs/11147",
+      "kind": "공연 데이터베이스",
+      "note": "「ルナルナ」 연주율 1% 및 2024년 9월 21년 만의 부활 일정 확인"
+    },
+    "kworb_spitz": {
+      "title": "SPITZ - Spotify Top Songs - Kworb.net",
+      "pub": "Kworb.net",
+      "url": "https://kworb.net/spotify/artist/5kjGRHClVacSyllOUqU1S0_songs.html",
+      "kind": "스트리밍 집계",
+      "note": "Spotify 누적 1,478만 회 초과 참고"
+    },
+    "jawiki_namida": {
+      "title": "涙がキラリ - Wikipedia",
+      "pub": "Wikipedia(ja)",
+      "url": "https://ja.wikipedia.org/wiki/%E6%B6%99%E3%81%8C%E3%82%AD%E3%83%A9%E3%83%AA%E2%98%86",
+      "kind": "백과 2차 자료",
+      "note": "싱글 전반·타이업·연간 30위·981,320장·MV 다카사키 폐공장 보조"
+    },
+    "jawiki_hachimitsu": {
+      "title": "ハチミツ (アルバム) - Wikipedia",
+      "pub": "Wikipedia(ja)",
+      "url": "https://ja.wikipedia.org/wiki/%E3%83%8F%E3%83%81%E3%83%9F%E3%83%84_(%E3%82%A2%E3%83%AB%E3%83%90%E3%83%A0)",
+      "kind": "백과 2차 자료",
+      "note": "6집 수록·트롬본 中川英二郎·쿠사노 기타 불참 확인"
+    },
+    "jawiki_sora": {
+      "title": "空の飛び方 - Wikipedia",
+      "pub": "Wikipedia(ja)",
+      "url": "https://ja.wikipedia.org/wiki/%E7%A9%BA%E3%81%AE%E9%A3%9B%E3%81%B3%E6%96%B9",
+      "kind": "백과 2차 자료",
+      "note": "트롬본 中川英二郎 크레딧 교차 확인"
+    },
+    "jawiki_soratovideo2": {
+      "title": "ソラトビデオ2 - Wikipedia",
+      "pub": "Wikipedia(ja)",
+      "url": "https://ja.wikipedia.org/wiki/%E3%82%BD%E3%83%A9%E3%83%88%E3%83%93%E3%83%87%E3%82%AA2",
+      "kind": "백과 2차 자료",
+      "note": "야나기다 요시아키 감독 크레딧 및 1997.07.07 VHS 수록 확인"
+    },
+    "jawiki_soratovideo_comp": {
+      "title": "ソラトビデオCOMPLETE 1991-2011 - Wikipedia",
+      "pub": "Wikipedia(ja)",
+      "url": "https://ja.wikipedia.org/wiki/%E3%82%BD%E3%83%A9%E3%83%88%E3%83%93%E3%83%87%E3%82%AACOMPLETE_1991-2011",
+      "kind": "백과 2차 자료",
+      "note": "DISC1 8번 트랙 야나기다 요시아키 감독 교차 확인"
+    },
+    "samo_diff": {
+      "title": "シングル/アルバム バージョン相違点一覧表",
+      "pub": "개인 사이트(samo)",
+      "url": "https://samo.my.coocan.jp/spitz/melody/difference.html",
+      "kind": "팬 음원 검증 자료",
+      "note": "두 곡 모두 싱글=6집 동일 스튜디오 음원 확인"
+    },
+    "samo_nenpyou": {
+      "title": "スピッツ年表",
+      "pub": "개인 사이트(samo)",
+      "url": "https://samo.my.coocan.jp/spitz/nenpyou/index.html",
+      "kind": "팬 연표 자료",
+      "note": "1995년 7월 TV 음악 방송 출연 기록 참고"
+    },
+    "spiroca_mv": {
+      "title": "スピッツMV撮影地一覧 - スピロケ。 - はてなブログ",
+      "pub": "spi-loca.hateblo.jp",
+      "url": "https://spi-loca.hateblo.jp/entry/2021/01/27/132613",
+      "kind": "팬 로케지 검증 자료",
+      "note": "이즈 지역 해변 촬영지 조사 참고"
+    },
+    "spiroca_wakaba": {
+      "title": "若葉 - スピロケ。 - はてなブログ",
+      "pub": "spi-loca.hateblo.jp",
+      "url": "https://spi-loca.hateblo.jp/entry/2021/08/11/132624",
+      "kind": "팬 로케지 검증 자료",
+      "note": "도쿄 시부야구 하라주쿠 유치원 표지 촬영지 조사"
+    },
+    "spitzuni_namida": {
+      "title": "120時限目：涙がキラリ - スピッツ大学 - はてなブログ",
+      "pub": "スピッツ大学",
+      "url": "https://itukamitaniji.hatenablog.com/entry/2016/06/15/010845",
+      "kind": "팬 연구 2차 자료",
+      "note": "단행본 『スピッツ』 가사 발언 인용 및 A면 경합 일화 참고"
+    },
+    "spitzuni_runaruna": {
+      "title": "202時限目：ルナルナ - スピッツ大学 - はてなブログ",
+      "pub": "スピッツ大学",
+      "url": "https://itukamitaniji.hatenablog.com/entry/2018/03/10/231500",
+      "kind": "팬 연구 2차 자료",
+      "note": "「ルナルナ」 수영장 호텔 착상 인용 및 제목 유래 참고"
+    },
+    "note_runaruna": {
+      "title": "スピッツ歌詞考察（第123回）ルナルナ｜のぉ - note",
+      "pub": "note(개인 게시)",
+      "url": "https://note.com/lygalph/n/n9fa211eb65d4",
+      "kind": "2차 해설 자료",
+      "note": "『ブラック・ジャック』 제45화 「白いライオン」 유래 참고"
+    }
+  }
+}

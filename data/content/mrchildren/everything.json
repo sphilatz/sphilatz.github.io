@@ -1,0 +1,40 @@
+{
+  "slug": "everything",
+  "refs": {
+    "mrc-bio": {
+      "title": "Mr.Children BIOGRAPHY",
+      "pub": "Mr.Children 공식 사이트",
+      "url": "https://www.mrchildren.jp/bio/",
+      "kind": "공식 자료(아티스트)",
+      "note": "「1st mini Album」 표기·발매일 확인 · 페이지 열람 · 2026.12.06"
+    },
+    "mrc-album": {
+      "title": "EVERYTHING — DISCOGRAPHY",
+      "pub": "Mr.Children 공식 사이트",
+      "url": "https://www.mrchildren.jp/disco/album/album01.html",
+      "kind": "공식 자료(아티스트)",
+      "note": "발매일·품번·7곡 순서 확인(판 표기 없음) · 페이지 열람 · 2026.12.06"
+    },
+    "jawiki-everything": {
+      "title": "EVERYTHING (アルバム)",
+      "pub": "Wikipedia(일본어판) — 2차 자료",
+      "url": "https://ja.wikipedia.org/wiki/EVERYTHING_(アルバム)",
+      "kind": "백과사전(공동 편집)",
+      "note": "「1枚目のミニ・アルバム」 소개·발매일·품번·곡순 확인 · 페이지 열람 · 2026.12.06"
+    },
+    "jawiki-kindoflove": {
+      "title": "Kind of Love",
+      "pub": "Wikipedia(일본어판) — 2차 자료",
+      "url": "https://ja.wikipedia.org/wiki/Kind_of_Love",
+      "kind": "백과사전(공동 편집)",
+      "note": "「2枚目のオリジナルアルバム」·『EVERYTHING』을 1st 앨범으로 위치 짓는다는 서술·발매일·품번 확인(곡 목록은 추출 결과에서 마지막 곡이 빠짐) · 페이지 열람 · 2026.12.06"
+    },
+    "enwiki-disco": {
+      "title": "Mr. Children discography",
+      "pub": "Wikipedia(영어판) — 2차 자료",
+      "url": "https://en.wikipedia.org/wiki/Mr._Children_discography",
+      "kind": "백과사전(공동 편집)",
+      "note": "정규 앨범·컴필레이션 표의 발매일·품번 확인(일본어판과 독립 근거인지는 확인하지 못함) · 페이지 열람 · 2026.12.06"
+    }
+  }
+}

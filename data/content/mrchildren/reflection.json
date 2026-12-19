@@ -1,0 +1,180 @@
+{
+  "slug": "reflection",
+  "refs": {
+    "mrc-bio": {
+      "title": "Mr.Children BIOGRAPHY",
+      "pub": "Mr.Children 공식 사이트",
+      "url": "https://www.mrchildren.jp/bio/",
+      "kind": "공식 자료(아티스트)",
+      "note": "「18th Album」 표기·발매일 확인 · 페이지 열람 · 2026.12.06"
+    },
+    "mrc-album": {
+      "title": "REFLECTION ｛Naked｝ — DISCOGRAPHY",
+      "pub": "Mr.Children 공식 사이트",
+      "url": "https://www.mrchildren.jp/disco/album/album22.html",
+      "kind": "공식 자료(아티스트)",
+      "note": "{Naked} 품번 TFCC-86555·구성(초회반 CD+다큐멘터리 DVD·USB 앨범·사진집 80쪽·라이너 노트 48쪽) 확인 · 페이지 열람 · 2026.12.06"
+    },
+    "tf-disco": {
+      "title": "REFLECTION ｛Naked｝ 상품 정보",
+      "pub": "TOY'S FACTORY 공식 사이트",
+      "url": "https://www.toysfactory.co.jp/artist/mrchildren/disco/1307",
+      "kind": "공식 자료(레이블)",
+      "note": "{Naked} 품번 TFCC-86555·구성({Drip} 초회반 CD+DVD·USB 앨범 23곡·사진집·라이너 노트)·23곡 순서 확인 · 페이지 열람 · 2026.12.06"
+    },
+    "mrc-album-2": {
+      "title": "REFLECTION ｛Drip｝ — DISCOGRAPHY",
+      "pub": "Mr.Children 공식 사이트",
+      "url": "https://www.mrchildren.jp/disco/album/album23.html",
+      "kind": "공식 자료(아티스트)",
+      "note": "{Drip} 초회한정반 TFCC-86543(다큐멘터리 DVD)·통상반 TFCC-86544·14곡 순서 확인 · 페이지 열람 · 2026.12.06"
+    },
+    "tf-albumlist": {
+      "title": "Mr.Children DISCOGRAPHY(앨범 목록)",
+      "pub": "TOY'S FACTORY 공식 사이트",
+      "url": "https://www.toysfactory.co.jp/artist/mrchildren/disco",
+      "kind": "공식 자료(레이블)",
+      "note": "｛Naked｝(完全限定生産盤) TFCC-86555 · ｛Drip｝初回盤 TFCC-86543 · 通常盤 TFCC-86544 확인 — 목록 20건(「もっと見る」 뒤는 미열람) · 페이지 열람 · 2026.12.06"
+    },
+    "jawiki-reflection": {
+      "title": "REFLECTION (Mr.Childrenのアルバム)",
+      "pub": "Wikipedia(일본어판) — 2차 자료",
+      "url": "https://ja.wikipedia.org/wiki/REFLECTION_(Mr.Childrenのアルバム)",
+      "kind": "백과사전(공동 편집)",
+      "note": "통산 18번째·{Naked}(TFCC-86545 — 공식 표기 TFCC-86555와 다름)·{Drip} 초회반(TFCC-86543)·통상반(TFCC-86544)·{Drip} 14곡 순서 확인 · 페이지 열람 · 2026.12.06"
+    },
+    "phileweb-reflection": {
+      "title": "ミスチル最新作「REFLECTION」はハイレゾ収録USBとCDで発売",
+      "pub": "PHILE WEB(2015.03.13)",
+      "url": "https://www.phileweb.com/news/d-av/201503/13/36484.html",
+      "kind": "언론 기사",
+      "note": "{Naked}·{Drip} 형태·가격·{Naked} 23곡 순서와 {Drip} 미수록 표시 확인 · 페이지 열람 · 2026.12.06"
+    },
+    "hmv-drip": {
+      "title": "REFLECTION {Drip} 상품 정보(초회반·통상반)",
+      "pub": "HMV&BOOKS online",
+      "url": "https://www.hmv.co.jp/artist_Mr-Children_000000000012920/item_REFLECTION-Drip-CD-DVD-%E3%80%90%E5%88%9D%E5%9B%9E%E7%9B%A4%E3%80%91_6310790",
+      "kind": "판매처",
+      "note": "{Drip} 초회반 품번 TFCC-86543·14곡 순서 확인 · 검색 결과 발췌만 확인(원문 페이지 미열람) · 2026.12.06"
+    },
+    "joshin-drip": {
+      "title": "REFLECTION{Drip}(通常盤) 상품 정보",
+      "pub": "Joshin web",
+      "url": "https://joshinweb.jp/dp/4988061865447.html",
+      "kind": "판매처",
+      "note": "{Drip} 통상반 품번 TFCC-86544·발매일 확인 · 검색 결과 발췌만 확인(원문 페이지 미열람) · 2026.12.06"
+    },
+    "gen-reflection": {
+      "title": "REFLECTION",
+      "pub": "generasia — 팬 데이터베이스(2차 자료)",
+      "url": "https://www.generasia.com/wiki/Reflection_(Mr.Children)",
+      "kind": "팬 데이터베이스",
+      "note": "{Naked} 곡순 확인 — {Naked} 품번 TFCC-86555는 공식 표기와 같음 · 검색 결과 발췌만 확인(원문 페이지 미열람) · 2026.12.06"
+    },
+    "enwiki-disco": {
+      "title": "Mr. Children discography",
+      "pub": "Wikipedia(영어판) — 2차 자료",
+      "url": "https://en.wikipedia.org/wiki/Mr._Children_discography",
+      "kind": "백과사전(공동 편집)",
+      "note": "정규 앨범·컴필레이션 표의 발매일·품번 확인(일본어판과 독립 근거인지는 확인하지 못함) · 페이지 열람 · 2026.12.06"
+    }
+  },
+  "sections": [
+    {
+      "id": "edition-tracks",
+      "after": "tracks",
+      "title": "판본별 수록 순서",
+      "label": "판본별 수록 순서",
+      "body": [
+        "CD로 나온 {Drip}은 {Naked}의 23곡 가운데 14곡을 다른 순서로 실었다. {Naked}에서 마지막 곡인 「未完」이 {Drip}에서는 첫 곡이다."
+      ],
+      "refs": [
+        "mrc-album-2",
+        "tf-disco",
+        "phileweb-reflection",
+        "jawiki-reflection"
+      ],
+      "table": {
+        "caption": "REFLECTION {Drip} 수록 순서",
+        "head": [
+          "{Drip}",
+          "곡",
+          "{Naked} 위치"
+        ],
+        "rows": [
+          [
+            "1",
+            "<span lang=\"ja\">未完</span>",
+            "<a href=\"#track-23\">{Naked} 23번</a>"
+          ],
+          [
+            "2",
+            "<span lang=\"ja\">FIGHT CLUB</span>",
+            "<a href=\"#track-02\">{Naked} 2번</a>"
+          ],
+          [
+            "3",
+            "<span lang=\"ja\">斜陽</span>",
+            "<a href=\"#track-03\">{Naked} 3번</a>"
+          ],
+          [
+            "4",
+            "<span lang=\"ja\">Melody</span>",
+            "<a href=\"#track-04\">{Naked} 4번</a>"
+          ],
+          [
+            "5",
+            "<span lang=\"ja\">蜘蛛の糸</span>",
+            "<a href=\"#track-05\">{Naked} 5번</a>"
+          ],
+          [
+            "6",
+            "<span lang=\"ja\">Starting Over</span>",
+            "<a href=\"#track-22\">{Naked} 22번</a>"
+          ],
+          [
+            "7",
+            "<span lang=\"ja\">忘れ得ぬ人</span>",
+            "<a href=\"#track-12\">{Naked} 12번</a>"
+          ],
+          [
+            "8",
+            "<span lang=\"ja\">Reflection</span>",
+            "<a href=\"#track-19\">{Naked} 19번</a>"
+          ],
+          [
+            "9",
+            "<span lang=\"ja\">fantasy</span>",
+            "<a href=\"#track-01\">{Naked} 1번</a>"
+          ],
+          [
+            "10",
+            "<span lang=\"ja\">REM</span>",
+            "<a href=\"#track-15\">{Naked} 15번</a>"
+          ],
+          [
+            "11",
+            "<span lang=\"ja\">WALTZ</span>",
+            "<a href=\"#track-16\">{Naked} 16번</a>"
+          ],
+          [
+            "12",
+            "<span lang=\"ja\">進化論</span>",
+            "<a href=\"#track-17\">{Naked} 17번</a>"
+          ],
+          [
+            "13",
+            "<span lang=\"ja\">幻聴</span>",
+            "<a href=\"#track-18\">{Naked} 18번</a>"
+          ],
+          [
+            "14",
+            "<span lang=\"ja\">足音 〜Be Strong</span>",
+            "<a href=\"#track-11\">{Naked} 11번</a>"
+          ]
+        ],
+        "note": "{Naked}에만 있는 곡: 「I Can Make It」「ROLLIN' ROLLING 〜一見は百聞に如かず」「放たれる」「街の風景」「運命」「You make me happy」「Jewelry」「遠くへと」「I wanna be there」"
+      }
+    }
+  ]
+}

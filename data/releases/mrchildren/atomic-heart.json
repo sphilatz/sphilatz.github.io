@@ -1,0 +1,93 @@
+{
+ "id": "atomic-heart",
+ "sources": [
+  "mrc-bio",
+  "mrc-album",
+  "jawiki-atomicheart",
+  "gen-atomicheart",
+  "enwiki-disco"
+ ],
+ "info": [
+  [
+   "발매일",
+   "1994.09.01"
+  ],
+  [
+   "레이블",
+   "TOY'S FACTORY"
+  ],
+  [
+   "통산 앨범 번호",
+   "4 — 공식 프로필 표기 「4th Album」"
+  ],
+  [
+   "형태",
+   "CD"
+  ],
+  [
+   "품번",
+   "TFCC-88052"
+  ],
+  [
+   "수록곡",
+   "12곡"
+  ]
+ ],
+ "discs": [
+  {
+   "title": null,
+   "tracks": [
+    {
+     "no": 1,
+     "title": "Printing"
+    },
+    {
+     "no": 2,
+     "title": "Dance Dance Dance"
+    },
+    {
+     "no": 3,
+     "title": "ラヴ コネクション"
+    },
+    {
+     "no": 4,
+     "title": "innocent world"
+    },
+    {
+     "no": 5,
+     "title": "クラスメイト"
+    },
+    {
+     "no": 6,
+     "title": "CROSS ROAD"
+    },
+    {
+     "no": 7,
+     "title": "ジェラシー"
+    },
+    {
+     "no": 8,
+     "title": "Asia (エイジア)",
+     "song": "Asia (エイジア)"
+    },
+    {
+     "no": 9,
+     "title": "Rain"
+    },
+    {
+     "no": 10,
+     "title": "雨のち晴れ"
+    },
+    {
+     "no": 11,
+     "title": "Round About 〜孤独の肖像〜"
+    },
+    {
+     "no": 12,
+     "title": "Over"
+    }
+   ]
+  }
+ ],
+ "editions": []
+}

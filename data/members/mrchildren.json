@@ -1,0 +1,83 @@
+{
+  "schemaVersion": "2.0.0",
+  "artistId": "mrchildren",
+  "memberships": [
+    {
+      "id": "mrchildren--sakurai-kazutoshi",
+      "personId": "sakurai-kazutoshi",
+      "order": 1,
+      "status": "current",
+      "roles": [
+        "Vocals",
+        "Guitar"
+      ],
+      "periods": [
+        {
+          "start": {
+            "value": "1989",
+            "precision": "year",
+            "display": "1989"
+          },
+          "end": null
+        }
+      ]
+    },
+    {
+      "id": "mrchildren--tahara-kenichi",
+      "personId": "tahara-kenichi",
+      "order": 2,
+      "status": "current",
+      "roles": [
+        "Guitar"
+      ],
+      "periods": [
+        {
+          "start": {
+            "value": "1989",
+            "precision": "year",
+            "display": "1989"
+          },
+          "end": null
+        }
+      ]
+    },
+    {
+      "id": "mrchildren--nakagawa-keisuke",
+      "personId": "nakagawa-keisuke",
+      "order": 3,
+      "status": "current",
+      "roles": [
+        "Bass"
+      ],
+      "periods": [
+        {
+          "start": {
+            "value": "1989",
+            "precision": "year",
+            "display": "1989"
+          },
+          "end": null
+        }
+      ]
+    },
+    {
+      "id": "mrchildren--suzuki-hideya",
+      "personId": "suzuki-hideya",
+      "order": 4,
+      "status": "current",
+      "roles": [
+        "Drums"
+      ],
+      "periods": [
+        {
+          "start": {
+            "value": "1989",
+            "precision": "year",
+            "display": "1989"
+          },
+          "end": null
+        }
+      ]
+    }
+  ]
+}

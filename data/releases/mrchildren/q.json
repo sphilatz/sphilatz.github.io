@@ -1,0 +1,100 @@
+{
+ "id": "q",
+ "sources": [
+  "mrc-bio",
+  "mrc-album",
+  "jawiki-q",
+  "gen-q",
+  "enwiki-disco"
+ ],
+ "info": [
+  [
+   "발매일",
+   "2000.09.27"
+  ],
+  [
+   "레이블",
+   "TOY'S FACTORY"
+  ],
+  [
+   "통산 앨범 번호",
+   "9 — 공식 프로필 표기 「9th Album」"
+  ],
+  [
+   "형태",
+   "CD"
+  ],
+  [
+   "품번",
+   "TFCC-88166"
+  ],
+  [
+   "수록곡",
+   "13곡"
+  ],
+  [
+   "판",
+   "통상반만"
+  ]
+ ],
+ "discs": [
+  {
+   "title": null,
+   "tracks": [
+    {
+     "no": 1,
+     "title": "CENTER OF UNIVERSE"
+    },
+    {
+     "no": 2,
+     "title": "その向こうへ行こう"
+    },
+    {
+     "no": 3,
+     "title": "NOT FOUND"
+    },
+    {
+     "no": 4,
+     "title": "スロースターター"
+    },
+    {
+     "no": 5,
+     "title": "Surrender"
+    },
+    {
+     "no": 6,
+     "title": "つよがり"
+    },
+    {
+     "no": 7,
+     "title": "十二月のセントラルパークブルース"
+    },
+    {
+     "no": 8,
+     "title": "友とコーヒーと嘘と胃袋"
+    },
+    {
+     "no": 9,
+     "title": "ロードムービー"
+    },
+    {
+     "no": 10,
+     "title": "Everything is made from a dream"
+    },
+    {
+     "no": 11,
+     "title": "口笛"
+    },
+    {
+     "no": 12,
+     "title": "Hallelujah"
+    },
+    {
+     "no": 13,
+     "title": "安らげる場所"
+    }
+   ]
+  }
+ ],
+ "editions": []
+}

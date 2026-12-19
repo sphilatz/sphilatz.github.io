@@ -1,0 +1,94 @@
+{
+ "id": "kind-of-love",
+ "sources": [
+  "mrc-bio",
+  "mrc-album",
+  "tf-disco",
+  "jawiki-kindoflove",
+  "gen-kindoflove",
+  "enwiki-disco"
+ ],
+ "info": [
+  [
+   "발매일",
+   "1992.12.01"
+  ],
+  [
+   "레이블",
+   "TOY'S FACTORY"
+  ],
+  [
+   "통산 앨범 번호",
+   "2 — 공식 프로필 표기 「2nd Album」"
+  ],
+  [
+   "형태",
+   "CD"
+  ],
+  [
+   "품번",
+   "TFCC-88026"
+  ],
+  [
+   "수록곡",
+   "11곡"
+  ],
+  [
+   "판",
+   "초회한정반(슬리브 케이스 등 포장 차이)이 있었다고 알려짐 — 품번 구분 미확인"
+  ]
+ ],
+ "discs": [
+  {
+   "title": null,
+   "tracks": [
+    {
+     "no": 1,
+     "title": "虹の彼方へ"
+    },
+    {
+     "no": 2,
+     "title": "All by myself"
+    },
+    {
+     "no": 3,
+     "title": "BLUE"
+    },
+    {
+     "no": 4,
+     "title": "抱きしめたい"
+    },
+    {
+     "no": 5,
+     "title": "グッバイ・マイ・グルーミーデイズ"
+    },
+    {
+     "no": 6,
+     "title": "Distance"
+    },
+    {
+     "no": 7,
+     "title": "車の中でかくれてキスをしよう"
+    },
+    {
+     "no": 8,
+     "title": "思春期の夏 〜君との恋が今も牧場に〜"
+    },
+    {
+     "no": 9,
+     "title": "星になれたら"
+    },
+    {
+     "no": 10,
+     "title": "ティーンエイジ・ドリーム（I〜II）",
+     "song": "ティーンエイジ・ドリーム（I〜II）"
+    },
+    {
+     "no": 11,
+     "title": "いつの日にか二人で"
+    }
+   ]
+  }
+ ],
+ "editions": []
+}

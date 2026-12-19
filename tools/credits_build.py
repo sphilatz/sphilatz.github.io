@@ -8,8 +8,13 @@
 역할별로 ①→②→③ 순서로 값을 정하고, 서로 다르면 conflicts 에 남긴다(기존 표기를 바꾸지 않는다).
 어느 출처에도 없는 역할은 비워 두고 status 를 'partial'/'unconfirmed' 로 표시한다 — 추정하지 않는다.
 
-사용:  python3 tools/credits_build.py <기존 저장소 경로>     → data/credits/spitz.json
+사용:  python3 tools/credits_build.py <기존 저장소 경로>     → data/credits/spitz.json  (스핏츠 — 옛 페이지 크레딧 보존)
        python3 tools/credits_build.py --report <출력.md>   → 크레딧 감사 보고서(TRACK_CREDIT_AUDIT.md)
+       python3 tools/credits_build.py --artist <id>         → data/credits/<id>.json  (v8.0 새 아티스트 — 옛 페이지 없이 자료 파일만)
+
+v8.0 새 아티스트 자료 파일 data/credits/<id>-sources.json 형식:
+  {"albums": {"<음반 또는 싱글 ID>": {"source": "출처(문헌·열람일)", "tracks": {"track-01": {"lyrics": ["이름"], "music": ["이름"], "arrangement": ["이름"]}}}}}
+  · 이름은 원어 표기. 출처에 없는 역할은 쓰지 않는다(추정 금지). 앵커는 페이지 앵커와 같다(track-NN · dN-track-NN · bonus-NN).
 표준 라이브러리만 사용한다.
 """
 import html, json, pathlib, re, sys
@@ -157,7 +162,7 @@ def main(repo):
     doc = {'about': '곡별 크레딧(작사·작곡·편곡). tools/credits_build.py 생성 — 기존 페이지 표기 우선, 없는 값만 프로젝트 자료로 보충. 표시 형식: 작사·작곡 / 작사 / 작곡 / 편곡 순, 이름은 원어 표기.',
            'generatedBy': 'tools/credits_build.py', 'albums': albums, 'summary': tot}
     out = HERE / 'data/credits/spitz.json'
-    out.write_text(json.dumps(doc, ensure_ascii=False, indent=1) + '\n', encoding='utf-8')
+    out.write_text(json.dumps(doc, ensure_ascii=False, indent=1) + '\n', encoding='utf-8', newline='\n')
     print('작성:', out, tot)
 
 
@@ -213,12 +218,33 @@ def report(out):
     md += ['- %s: %s' % (k, v['source']) for k, v in S['albums'].items()]
     md += ['- 기존 페이지: 기존 공개 저장소 `spitz/albums/<slug>/index.html`(곡 상세 크레딧·수록곡 표)', '',
            '자료는 2차 문헌(위키백과·나무위키)이다. 음반 부클릿 원본과의 대조는 하지 않았다.', '']
-    pathlib.Path(out).write_text('\n'.join(md), encoding='utf-8')
+    pathlib.Path(out).write_text('\n'.join(md), encoding='utf-8', newline='\n')
     print('작성:', out, T)
 
 
+def main_sources(artist):
+    """v8.0: 자료 파일만으로 크레딧 데이터를 만든다(옛 페이지가 없는 새 아티스트). 값은 자료 그대로, 빈 역할은 비워 둔다."""
+    src = json.loads((HERE / 'data/credits' / (artist + '-sources.json')).read_text(encoding='utf-8'))
+    albums = []
+    for slug, a in src.get('albums', {}).items():
+        tracks = []
+        for aid, roles in a.get('tracks', {}).items():
+            roles = {k: v for k, v in roles.items() if k in ('lyrics', 'music', 'arrangement', 'orchestration') and v}
+            m = re.search(r'(\d+)$', aid)
+            tracks.append({'track': aid, 'no': int(m.group(1)) if m else None, 'roles': roles, 'from': {k: 'source' for k in roles}, 'conflicts': [],
+                           'legacyText': [], 'flags': [], 'origin': 'source' if roles else 'none',
+                           'status': 'complete' if all(roles.get(k) for k in ('lyrics', 'music', 'arrangement')) else ('partial' if roles else 'unconfirmed')})
+        albums.append({'slug': slug, 'source': a.get('source', ''), 'tracks': tracks})
+    out = {'about': '곡별 크레딧(v8.0 자료 전용) — tools/credits_build.py --artist %s 생성. data/credits/%s-sources.json을 고친 뒤 다시 만든다.' % (artist, artist),
+           'artist': artist, 'albums': albums}
+    (HERE / 'data/credits' / (artist + '.json')).write_text(json.dumps(out, ensure_ascii=False, indent=1) + '\n', encoding='utf-8', newline='\n')
+    print('작성: data/credits/%s.json' % artist, sum(len(a['tracks']) for a in albums), '곡')
+
+
 if __name__ == '__main__':
-    if '--report' in sys.argv:
+    if '--artist' in sys.argv:
+        main_sources(sys.argv[sys.argv.index('--artist') + 1])
+    elif '--report' in sys.argv:
         report(sys.argv[sys.argv.index('--report') + 1])
     else:
         main(sys.argv[1])

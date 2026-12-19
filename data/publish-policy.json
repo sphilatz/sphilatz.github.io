@@ -1,0 +1,8 @@
+{
+  "schemaVersion": "2.0.0",
+  "about": "SPHILATZ 단일 사이트 게시 권한 정책(AG-04). 모든 제한 콘텐츠의 공개 여부는 5튜플 (contentKind, artist, workType, slug, itemId) 단위로 관리하며, 명시적으로 승인된 항목만 dist/site에 포함한다.",
+  "tupleFields": ["contentKind", "artist", "workType", "slug", "itemId"],
+  "allowedContentKinds": ["lyrics", "translation", "book_excerpt", "interview_transcript"],
+  "allowedWorkTypes": ["album", "single", "video", "book", "interview"],
+  "rules": []
+}

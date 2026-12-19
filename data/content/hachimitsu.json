@@ -1,0 +1,943 @@
+{
+  "slug": "hachimitsu",
+  "updated": "2026-12-17",
+  "intro": [
+    "1995년 1월부터 7월에 걸쳐 도쿄의 5개 스튜디오(Sound Studio Greenbird Suginami, Crescente Studio, Hitokuchi-Zaka Studio, Studio Take One, Onkio Haus)에서 미야지마 테츠히로가 녹음·믹싱을 맡아 제작되었고, Sony Music Shinanomachi Studio의 타나카 미츠카즈(田中三一)가 마스터링한 6집이다. 선행 싱글 「ロビンソン」(4월 5일)과 「涙がキラリ☆」(7월 7일)의 연이은 대히트 속에서 완성되어 밴드의 대중적 정점을 열었다.",
+    "발매 직후 1995년 10월 2일 자 오리콘 주간 앨범 차트에서 밴드 최초의 1위에 올라 통산 57주간 차트에 이름을 올렸고, 1995년 연간 12위와 오리콘 추정 누적 169만 410장(정규 앨범 최고 기록)을 기록했다. 30년이 지난 2025년 9월 15일 「ロビンソン」 공식 MV가 1990년대 발표곡 최초로 YouTube 2억 회를 돌파한 데 이어, 2026년 12월 2일 발표 오리콘 주간 스트리밍 랭킹에서는 누적 3억 33.3만 회를 넘어 밴드 통산 세 번째 3억 회 돌파곡이 되었다."
+  ],
+  "introRefs": [
+    "official_disc",
+    "jawiki",
+    "discogs_cd95",
+    "musicman_300m",
+    "jawiki_1995"
+  ],
+  "story": {
+    "title": "제작 이야기",
+    "lede": "공식 디스코그래피·30주년 안내, Discogs 실물 크레딧, 사사지 마사노리·아사카와 히데로 인터뷰, 전문 매체 기사 및 2차 자료를 바탕으로 6집의 제작 배경, 아트워크, 문화적 파급을 정리했다.",
+    "chapters": [
+      {
+        "id": "story-1995-peak",
+        "h": "1995년의 현실과 마주한 '생애 한 번뿐인 절정'",
+        "body": [
+          "녹음이 진행된 1995년 1월부터 7월은 한신·아와지 대지진(1월 17일)과 지하철 사린 사건(3월)이 잇달아 발생한 시기였다. 특히 선행 싱글 「ロビンソン」의 상징적인 인트로는 대지진 발생 당일인 1월 17일에 녹음되었으며, 사사지 마사노리는 스튜디오에서 피해 뉴스를 보면서도 자신들이 할 수 있는 일을 하자며 예정대로 녹음을 마쳤다고 증언한다. 이러한 시대적 충격은 「歩き出せ、クローバー」 등에서 기존의 닫힌 세계관을 넘어 현실 바깥으로 걸어 나오는 태도로 이어졌다.",
+          "제작 당시 사사지는 쿠사노 외 멤버에게도 작곡을 권해 타무라 아키히로의 첫 자작곡이 수록 후보에 올랐으나 다음 앨범 『インディゴ地平線』의 「ほうき星」로 미뤄졌고, 훗날 2001년 싱글이 되는 「遥か」의 원형도 이 무렵 이미 만들어져 있었다. 선행 싱글 커플링 가운데 「涙がキラリ☆」의 B면 「ルナルナ」는 본편 4번 트랙에 수록된 반면, 「ロビンソン」의 B면 「俺のすべて」는 정규 앨범 미수록으로 남았다.",
+          "사사지는 후년 인터뷰에서 『ハチミツ』의 사운드를 '좋은 의미로 바랜 아날로그 소리'라 평하며 두려움 없이 밀어붙인 멤버들의 기세가 고스란히 담겼다고 돌아보았다. 쿠사노 역시 『色色衣』 좌담회(2차 인용)에서 밴드와 사사지·미야지마 모두가 절정에 오른 순간이 우연히 겹친 '『ハチミツ』라는 벽'으로 회고했다."
+        ],
+        "refs": [
+          "nippon1242_sasaji",
+          "smartflash_sasaji",
+          "jawiki",
+          "jawiki_haruka",
+          "blog_hachimitsu_lec"
+        ],
+        "quote": {
+          "text": "1995년 초의 스핏츠는 기술적으로도 정신적으로도 비약적인 성장기에 있었고, 데뷔 이래 처음으로 자신들이 하는 일이 틀리지 않았다는 확실한 자신감이 싹트기 시작했다.",
+          "who": "타케우치 오사무 (담당 디렉터 · 2015년 『JUST LIKE HONEY』 공식 라이너 노트 요약)"
+        }
+      },
+      {
+        "id": "story-artwork-title",
+        "h": "'녹아 어우러지다'와 기무라 유타카·아사카와 히데로의 첫 협업",
+        "body": [
+          "제목 『ハチミツ』는 두 가지 맥락에서 비롯되었다. 발매 당시 인터뷰(2차 인용)에서 쿠사노는 자신의 2대 키워드인 '날다'와 '녹아 어우러지다' 가운데 전작 『空の飛び方』가 '날다'에 치우쳤으므로 이번에는 마음과 마음이 녹아드는 '꿀(ハチミツ)'을 택했다고 밝혔고, 2024년 라디오 방송에서는 1번 트랙 「ハチミツ」가 이견 없이 정해지면서 자연스럽게 앨범 제목으로 이어졌다고 회고했다.",
+          "아트워크는 디자인의 기무라 유타카(Central67)와 사진가 아사카와 히데로(浅川英郎)가 스핏츠와 처음 호흡을 맞춘 전환점이다. 두 사람이 작업한 피시만즈의 『Neo Yankees' Holiday』 앨범 아트를 마음에 들어 한 쿠사노가 직접 의뢰하며 성사되었고, 이후 『インディゴ地平線』(파랑)·『フェイクファー』(하양)로 이어지는 '색상 키워드'의 첫 테마 컬러로 '초록'이 설정되었다.",
+          "당시 밴드 멤버 외 일본인 여성 모델을 앞면에 세우는 일이 드물었음에도, 익명성이 강한 서양 모델이나 아동 사진 관례에 반발한 쿠사노의 의지로 모델 모리야 \"Melon\" 아야코(守屋綾子)가 기용되었다. 기무라는 구도와 미묘한 이질감을 살리기 위해 사진의 좌우 반전을 과감히 채택했으며, 1995년 초판 CD(POCH-1527)에는 내부 케이스와 다른 표지 사진을 쓴 슬립케이스 사양이 존재했다. 당시 촬영에 쓰인 실물 기타는 2025년 30주년 기념반 발매에 맞춰 타워레코드 시부야점에 전시되었다."
+        ],
+        "refs": [
+          "pia_asakawa",
+          "doingart_design",
+          "discogs_cd95",
+          "official_30th_poster",
+          "tfm_fan_20240616",
+          "blog_summerblue"
+        ]
+      },
+      {
+        "id": "story-legacy-archive",
+        "h": "30년 롱런 기록과 1996년 미공개 실황의 복원",
+        "body": [
+          "『ハチミツ』는 1995년 제37회 일본 레코드대상 베스트 앨범상과 「ロビンソン」 금상(우수작품상)을 수상했고, 1997년 4월 일본레코드협회 쿼드러플 플래티넘 인증을 받았다. 2015년 20주년 트리뷰트 앨범 『JUST LIKE HONEY 〜『ハチミツ』20th Anniversary Tribute〜』(오리콘 주간 15위)에서 소카베 케이이치, 고토 마사후미(ASIAN KUNG-FU GENERATION), 타키 요시미츠(9mm Parabellum Bullet) 등은 1995년 당시 네 멤버의 치열한 앙상블이 후속 세대에 남긴 충격을 증언했다. 만화 『ハチミツとクローバー』 제목 유래는 물론, 『SPY×FAMILY』 작가 엔도 타츠야의 오마주 일러스트 등 문화 전반으로 파급되었다.",
+          "1996년 발매된 1st 라이브 비디오 『JAMBOREE 1』(POVH-1052)에는 『TONGARI '95-'96』 NHK홀 공연이 포함되었으나 정작 『ハチミツ』 본편 수록곡은 담기지 않았다. 그로부터 약 30년 뒤인 2025년 9월 17일 『ハチミツ 30th Anniversary Edition』(에밀리 라자 리마스터) 부속 Blu-ray를 통해 1996년 2월 17일 NHK홀의 「涙がキラリ☆」「歩き出せ、クローバー」「ハチミツ」 3곡과 1996년 8월 31일 시도초 야외음악광장 테아트론의 「トンガリ'95」 미공개 실황이 마침내 정식으로 발매되었다."
+        ],
+        "refs": [
+          "jacompa_37",
+          "jawiki",
+          "realsound_tribute",
+          "barks_tribute",
+          "barks_hachikuro",
+          "jawiki_jamboree1",
+          "umj_upch7779"
+        ]
+      }
+    ],
+    "voices": [
+      {
+        "who": "草野マサムネ",
+        "ko": "쿠사노 마사무네",
+        "part": "Vo·G",
+        "av": "草",
+        "t": "1번 트랙 「ハチミツ」는 스핏츠 특유의 비틀린 팝이 잘 드러나 이견 없이 바로 정해졌다. 후년에도 『ハチミツ』는 밴드뿐 아니라 사사지와 미야지마까지 모두가 한창 물이 올랐을 때 맞아떨어진 ‘벽’ 같은 작품으로 남아 있다.",
+        "refs": [
+          "tfm_fan_20240616",
+          "blog_hachimitsu_lec"
+        ]
+      }
+    ]
+  },
+  "creditsSection": {
+    "id": "credits",
+    "title": "제작진 및 참여 음악가",
+    "toc": "제작진",
+    "lede": "1995년 오리지널 초판 CD(POCH-1527), 1997년 LP(POJH-1004), 12th 싱글 및 재발매반 크레딧에서 확인된 멤버 사용 장비, 서포트 뮤지션, 녹음·스튜디오, 아트워크 진용을 정리했다.",
+    "groups": [
+      {
+        "category": "core-staff",
+        "items": [
+          {
+            "role": "프로듀서 · 편곡",
+            "roleOriginal": "Produced & Arranged by",
+            "entries": [
+              {
+                "name": "사사지 마사노리",
+                "original": "笹路正徳"
+              },
+              {
+                "name": "스핏츠",
+                "original": "スピッツ"
+              }
+            ],
+            "refs": [
+              "jawiki",
+              "discogs_cd95"
+            ]
+          },
+          {
+            "role": "제작총지휘 · 디렉터",
+            "entries": [
+              {
+                "name": "타카하시 노부히코",
+                "original": "高橋信彦",
+                "affiliation": "Road & Sky",
+                "note": "Executive Producer"
+              },
+              {
+                "name": "타케우치 오사무",
+                "original": "竹内修",
+                "affiliation": "Polydor K.K.",
+                "note": "Directed By"
+              }
+            ],
+            "refs": [
+              "discogs_cd95"
+            ]
+          },
+          {
+            "role": "매니지먼트 · 프로모션",
+            "entries": [
+              {
+                "name": "사카구치 유지 · 오쿠라 시게루",
+                "original": "坂口優治 · 大倉茂",
+                "affiliation": "Road & Sky",
+                "note": "Personal Manager (오쿠라: Drum Tech 겸임)"
+              },
+              {
+                "name": "카타야마 준지 · 코바야시 마사키",
+                "original": "片山順二 · 小林正樹",
+                "affiliation": "Team Active",
+                "note": "Guitar & Bass Tech"
+              },
+              {
+                "name": "타카무라 히로시 · 모토키 나오미",
+                "original": "高村宏 · 本木奈保美",
+                "note": "Coordinator"
+              },
+              {
+                "name": "나카가와 히로유키 · 야마모토 노리코 · 오노즈카 린코",
+                "original": "中川浩之 · 山本典子 · 小野塚倫子",
+                "note": "Promotion"
+              }
+            ],
+            "refs": [
+              "discogs_cd95"
+            ]
+          }
+        ]
+      },
+      {
+        "category": "musicians",
+        "items": [
+          {
+            "role": "보컬 · 기타(트랙 03)",
+            "entries": [
+              {
+                "name": "쿠사노 마사무네",
+                "original": "草野マサムネ",
+                "instrument": "Vocals (Neumann U-87i, U-47 Tube), Guitar (트랙 03 인트로 프레이즈 한정)",
+                "note": "전곡 작사·작곡 표기 草野正宗"
+              }
+            ],
+            "refs": [
+              "discogs_cd95"
+            ]
+          },
+          {
+            "role": "기타 · 일렉트릭 시타르",
+            "entries": [
+              {
+                "name": "미와 테츠야",
+                "original": "三輪テツヤ",
+                "instrument": "Gibson Les Paul, Fender Stratocaster, Rickenbacker, 12strings Martin D-35, Electric Sitar"
+              }
+            ],
+            "refs": [
+              "discogs_cd95"
+            ]
+          },
+          {
+            "role": "베이스",
+            "entries": [
+              {
+                "name": "타무라 아키히로",
+                "original": "田村明浩",
+                "instrument": "Fender Precision, Art Tech Jazz Bass, Hofner, Rickenbacker 4001"
+              }
+            ],
+            "refs": [
+              "discogs_cd95"
+            ]
+          },
+          {
+            "role": "드럼 · 퍼커션",
+            "entries": [
+              {
+                "name": "사키야마 타츠오",
+                "original": "﨑山龍男",
+                "instrument": "DW Drums, DW/Pearl Maple & Brealy Snare, K Zildjian/Paiste/Sabian Cymbal, Shaker, Tambourine",
+                "note": "초판 표기 崎山龍男"
+              }
+            ],
+            "refs": [
+              "discogs_cd95"
+            ]
+          }
+        ]
+      },
+      {
+        "category": "support-musicians",
+        "items": [
+          {
+            "role": "건반 · 타악 · 리듬 기타",
+            "entries": [
+              {
+                "name": "사사지 마사노리",
+                "original": "笹路正徳",
+                "instrument": "Keyboards, Synthesizer, Vibraphone, Xylophone, Tambourine, Claves, Soulful Rhythm Guitar",
+                "works": "Soulful Rhythm Guitar: 트랙 05 「愛のことば」"
+              }
+            ],
+            "refs": [
+              "discogs_cd95",
+              "discogs_lp97"
+            ]
+          },
+          {
+            "role": "스트링스",
+            "entries": [
+              {
+                "name": "시노자키 스트링스",
+                "original": "篠崎ストリングス",
+                "note": "12th 싱글 크레딧상 「ルナルナ」에 Strings: 篠崎正嗣 명기"
+              }
+            ],
+            "refs": [
+              "jawiki",
+              "jawiki_namida"
+            ]
+          },
+          {
+            "role": "트롬본",
+            "roleOriginal": "Trombone",
+            "entries": [
+              {
+                "name": "나카가와 에이지로",
+                "original": "中川英二郎"
+              },
+              {
+                "name": "마츠모토 오사무",
+                "original": "松本治"
+              },
+              {
+                "name": "키요오카 타로",
+                "original": "清岡太郎"
+              }
+            ],
+            "refs": [
+              "jawiki",
+              "discogs_single12"
+            ]
+          },
+          {
+            "role": "목관악기",
+            "roleOriginal": "Woodwinds",
+            "entries": [
+              {
+                "name": "노다 유스케",
+                "original": "野田祐介",
+                "instrument": "Clarinet"
+              },
+              {
+                "name": "와키오카 소이치",
+                "original": "脇岡総一",
+                "instrument": "Oboe"
+              },
+              {
+                "name": "이시바시 마사카즈",
+                "original": "石橋雅一",
+                "instrument": "English Horn"
+              },
+              {
+                "name": "오카모토 마사유키 · 토쿠히사 히데키",
+                "original": "岡本正之 · 徳久英樹",
+                "instrument": "Fagotto (Bassoon)"
+              }
+            ],
+            "refs": [
+              "jawiki"
+            ]
+          },
+          {
+            "role": "배킹 보컬 · 프로그래밍",
+            "entries": [
+              {
+                "name": "사카이 리에코",
+                "original": "坂井利依子",
+                "instrument": "Backing Vocals",
+                "works": "트랙 06 「トンガリ'95」"
+              },
+              {
+                "name": "요코야마 \"Kame\" 츠요시",
+                "original": "横山 \"Kame\" 剛",
+                "instrument": "Computer Programming"
+              }
+            ],
+            "refs": [
+              "jawiki",
+              "discogs_cd95"
+            ]
+          }
+        ]
+      },
+      {
+        "category": "recording-sound",
+        "items": [
+          {
+            "role": "레코딩 · 믹싱 엔지니어",
+            "entries": [
+              {
+                "name": "미야지마 테츠히로",
+                "original": "宮島哲博",
+                "note": "Recorded & Mixed By"
+              },
+              {
+                "name": "사토 이사오",
+                "original": "佐藤勲",
+                "affiliation": "Onkio Haus",
+                "note": "Additional Engineer"
+              },
+              {
+                "name": "타카야마 토오루",
+                "original": "高山徹",
+                "note": "「愛のことば -2014mix-」 리믹스 (2014년 5월)"
+              }
+            ],
+            "refs": [
+              "discogs_cd95",
+              "jawiki"
+            ]
+          },
+          {
+            "role": "녹음 스튜디오 · 어시스턴트",
+            "entries": [
+              {
+                "name": "Sound Studio Greenbird Suginami",
+                "note": "어시스턴트 요시카와 유타카(吉川豊)"
+              },
+              {
+                "name": "Crescente Studio",
+                "note": "어시스턴트 사와노보리 미츠오(澤登満雄)"
+              },
+              {
+                "name": "Hitokuchi-Zaka Studio",
+                "note": "어시스턴트 코나가야 마사미(小長谷正美)"
+              },
+              {
+                "name": "Studio Take One",
+                "note": "어시스턴트 타오다 카즈테루(峠田和輝) · 히로타 테츠야(広田哲也)"
+              },
+              {
+                "name": "Onkio Haus",
+                "note": "어시스턴트 나루세 타츠히토(成瀬達仁)"
+              }
+            ],
+            "refs": [
+              "discogs_cd95"
+            ]
+          },
+          {
+            "role": "마스터링 · LP 커팅",
+            "entries": [
+              {
+                "name": "타나카 미츠카즈",
+                "original": "田中三一",
+                "affiliation": "Sony Music Shinanomachi Studio",
+                "note": "1995년 초판 CD(POCH-1527)"
+              },
+              {
+                "name": "스티븐 마커슨",
+                "original": "Stephen Marcussen",
+                "note": "2002년 리마스터 CD(UPCH-1187) · 2008년 SHM-CD(UPCH-1677)"
+              },
+              {
+                "name": "고테츠 토오루",
+                "original": "小鐵徹",
+                "note": "2017년 결성 30주년 LP(UPJH-9030) 신규 커팅"
+              },
+              {
+                "name": "에밀리 라자",
+                "original": "Emily Lazar",
+                "note": "2025년 발매 30주년 기념반(UPCH-7779 · UPJH-9101/2 · UPTH-1603)"
+              }
+            ],
+            "refs": [
+              "discogs_cd95",
+              "jawiki",
+              "umj_upjh9030",
+              "umj_upch7779"
+            ]
+          }
+        ]
+      },
+      {
+        "category": "artwork-design",
+        "items": [
+          {
+            "role": "아트 디렉션 · 사진 · 모델",
+            "entries": [
+              {
+                "name": "기무라 유타카",
+                "original": "木村豊",
+                "affiliation": "Central67",
+                "note": "Art Direction & Design"
+              },
+              {
+                "name": "아사카와 히데로",
+                "original": "浅川英郎",
+                "note": "Photography"
+              },
+              {
+                "name": "모리야 \"Melon\" 아야코",
+                "original": "守屋 \"Melon\" 綾子",
+                "affiliation": "SOS",
+                "note": "Model"
+              },
+              {
+                "name": "야마다 나이토",
+                "original": "やまだないと",
+                "note": "1997년 LP(POJH-1004) 오리지널 만화 동봉"
+              }
+            ],
+            "refs": [
+              "discogs_cd95",
+              "pia_asakawa",
+              "jawiki"
+            ]
+          },
+          {
+            "role": "스타일링 · 헤어 메이크업",
+            "entries": [
+              {
+                "name": "미야자키 마도카 · 오하시 마리",
+                "original": "宮崎まどか · 大橋真理",
+                "note": "Styling"
+              },
+              {
+                "name": "타나카 다이사쿠 · 요다 유타카",
+                "original": "田中大作 · 依田豊",
+                "note": "Hair & Make-up"
+              }
+            ],
+            "refs": [
+              "discogs_cd95"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "songs": {
+    "track-01": {
+      "body": [
+        "신곡 아이디어를 멤버들과 맞춰 보았을 때 프로듀서 사사지 마사노리가 드물게도 이런 곡을 연주할 수 있는 밴드는 달리 없다고 극찬한 곡이다. 처음에는 기타 커팅만으로 구성되어 있었으나 미와 테츠야가 아르페지오를 덧붙이면서 곡 전체가 반짝이는 인상으로 바뀌었다는 편곡 비화가 전해진다. 상쾌한 팝 멜로디 속에 A멜로디의 변박 구성을 교묘히 엮어 쿠사노가 말한 '비틀린 팝'을 구현했다.",
+        "공식 뮤직비디오는 타케우치 테츠로가 감독하고 앨범 아트 모델 모리야 아야코가 출연했으며, 『ソラトビデオ2』·『ソラトビデオCOMPLETE 1991-2011』·2025년 30주년 Blu-ray(HD 리마스터)에 수록되었다. 1996년 2월 17일 NHK홀 실황이 30주년 Blu-ray에 담겼고 『横浜サンセット2013』 등 주요 무대에서도 연주되었다. 2015년 트리뷰트에서는 아카이코엔(편곡 츠노 마이사)이 커버했다."
+      ],
+      "refs": [
+        "tfm_fan_20240616",
+        "jawiki",
+        "umj_upch7779",
+        "barks_yokohama2013",
+        "barks_tribute"
+      ]
+    },
+    "track-02": {
+      "body": [
+        "1995년 5월 녹음되어 칠석 당일인 7월 7일 12th 싱글(8cm: PODH-1265 / 2000년 맥시 POCH-1984)로 발매되었다. 오리콘 주간 최고 2위(월간 3위·연간 30위)·누적 98.1만 장·RIAJ 트리플 플래티넘을 기록했으며, 싱글(3:58)과 앨범(3:59)의 1초 표기 차이 외에 믹스 차이는 없는 동일 음원이다.",
+        "쿠사노는 칠석이 크리스마스보다 로맨틱하다는 생각에서 칠석 응원가로 구상해 제목 끝에 '☆'를 붙였고, 17세 무렵 소년의 순수함과 수줍은 사념을 견우·직녀에 겹쳐 썼으며 칠석 발매가 확정된 뒤 계절감을 위해 '유카타'라는 어구를 덧붙였다고 전해진다. 공식 MV는 이 시기 다른 3편(타케우치 테츠로)과 달리 야나기다 요시아키(柳田芳明)가 감독해 군마현 다카사키의 폐공장 '타카사키 금속'에서 촬영했다. 1996년 NHK홀 실황이 30주년 Blu-ray에 수록되었고 2015년 트리뷰트에서는 10-FEET가 커버했다.",
+        "칠석 발매 전통의 실현, sus4 인트로 해명과 1995년 8cm·2000년 12cm 판본·차트 상세는 <a href=\"../../singles/single-12/index.html#track-01\">12th 싱글 「涙がキラリ☆」 문서</a>에서 확인할 수 있다."
+      ],
+      "refs": [
+        "jawiki_namida",
+        "jawiki_soratovideo2",
+        "umj_upch7779",
+        "barks_tribute",
+        "blog_summerblue"
+      ]
+    },
+    "track-03": {
+      "body": [
+        "POCH-1527 실물 크레딧에 'Guitar [Phrase On Introduction Of] – 草野マサムネ'로 명시된, 6집 11곡 가운데 유일하게 쿠사노가 레코딩에서 기타를 연주한 트랙이다. 당시 쿠사노가 보컬에 전념하고 미와가 기타를 전담하던 체제 속에서 인트로 기타 프레이즈를 쿠사노가 직접 연주한 이례적 기록이다.",
+        "영화 『포레스트 검프』의 전장 장면과 1995년 한신·아와지 대지진·지하철 사린 사건이라는 현실을 겹쳐 쓰면서, 평온한 일상 속 아픔과 회복을 향해 '아는 사람만 아는 음악'에서 바깥세상으로 한 걸음 내디딘 상징적 곡으로 평가받는다. 1996년 NHK홀 실황이 30주년 Blu-ray에 수록되었고, 2025년 Polydor 팬 투표 '新しい季節に聴きたいスピッツ' 상위에도 올랐다. 2015년 트리뷰트에서는 NICO Touches the Walls가 커버했다."
+      ],
+      "refs": [
+        "discogs_cd95",
+        "blog_hachimitsu_lec",
+        "umj_upch7779",
+        "jawiki_works",
+        "barks_tribute"
+      ]
+    },
+    "track-04": {
+      "body": [
+        "12th 싱글 「涙がキラリ☆」의 커플링이자 본편 4번 트랙이다(싱글·앨범 동일 음원). 제목은 데즈카 오사무의 만화 『블랙 잭』에 등장하는 하얀 새끼 사자의 이름에서 빌려 왔으며, 쿠사노는 2차 인용 인터뷰에서 수영장이 있는 러브호텔에 홀로 간 듯한 사이키델릭한 몽상을 소재로 언급한 바 있다.",
+        "12th 싱글 크레딧에는 시노자키 마사츠구의 스트링스가 명기되어 있으며 혼 편곡과 간주 어쿠스틱 기타 솔로가 어우러진다. 2018년 9월 9일 『ロック大陸漫遊記』(세련된 록 특집)에서 쿠사노가 첫 곡으로 선곡했고, 2024년 9월 Zepp Namba 『ロックロックこんにちは！Ver.26 -tsumu-』 실황이 2025년 30주년 기념반 보너스(Track 15)로 수록되었다. 2015년 트리뷰트에서는 키류인 쇼가 커버했다.",
+        "트롬본(나카가와 에이지로)을 포함한 초판 크레딧 검증과 싱글 커플링 해설은 <a href=\"../../singles/single-12/index.html#track-02\">12th 싱글 커플링 「ルナルナ」 해설</a>에서 이어 읽을 수 있다."
+      ],
+      "refs": [
+        "jawiki",
+        "jawiki_namida",
+        "tfm_20180909",
+        "umj_upch7779",
+        "realsound_tribute"
+      ]
+    },
+    "track-05": {
+      "body": [
+        "POCH-1527 및 1997년 LP 크레딧에서 프로듀서 사사지 마사노리가 'Soulful Rhythm Guitar'를 직접 연주한 사실이 확인된다. 사사지는 이 곡에서 키보드·비브라폰·실로폰·리듬 기타까지 폭넓게 맡아 밴드와의 농밀한 협업을 들려준다. 공식 MV는 타케우치 테츠로가 감독했다.",
+        "발표 19년 뒤인 2014년, 후지TV 드라마 『あすなろ三三七拍子』 편성 기획 미즈노 아야코가 스핏츠 멤버에게 보낸 자필 편지를 계기로 투어 중이던 네 멤버가 호텔 방에서 이를 읽고 주제가 채택을 흔쾌히 수락했다. 2005년 『スーベニア』 이후 호흡을 맞춰 온 엔지니어 타카야마 토오루가 2014년 5월 새롭게 믹싱한 디지털 싱글 「愛のことば -2014mix-」(7월 15일 발매)는 드라마 OST(UPCH-1996)를 거쳐 2017년 『CYCLE HIT 2006-2017』에서 스핏츠 명의로 처음 CD에 수록되었다. 2015년 트리뷰트에서는 7집 제목을 밴드명으로 삼은 indigo la End가 커버했다.",
+        "1995년 6집 원곡과 2014년 타카야마 토오루 리믹스의 음원 계보 분리, 드라마 자필 편지 성사 비화와 디지털 싱글 기록은 <a href=\"../../singles/single-39/index.html#track-01\">39th 디지털 싱글 「愛のことば -2014mix-」 문서</a>에서 독립적으로 다룬다."
+      ],
+      "refs": [
+        "discogs_cd95",
+        "discogs_lp97",
+        "jawiki",
+        "mikiki_hachimitsu",
+        "umj_upch7779",
+        "realsound_tribute"
+      ]
+    },
+    "track-06": {
+      "body": [
+        "독일어로 '뾰족하다'를 뜻하는 밴드명 'Spitz'와 발매 연도 1995년을 결합한 제목으로, 쿠사노가 '우리 밴드의 테마곡'이라 부르며 앨범 투어명 『TONGARI '95-'96』의 어원이 되었다. 온화한 멜로디 중심의 6집에서 「グラスホッパー」와 함께 격렬한 디스토션 기타와 미와의 하이 포지션 아르페지오·속주가 폭발하는 펑크 록 트랙이다.",
+        "초판(POCH-1527) 개별 크레딧에 사카이 리에코(坂井利依子, 훗날 8집 「謝々！」 코러스에도 참여)의 배킹 보컬이 명기되어 있다. 1997년 LP(POJH-1004)에서는 Side A 첫 곡으로 앞당겨 배치되었고, 1996년 8월 31일 시도초 야외음악광장 테아트론 실황 영상이 2025년 30주년 Blu-ray의 대미를 장식했다. 2015년 트리뷰트에서는 LAMP IN TERREN이 커버했다."
+      ],
+      "refs": [
+        "jawiki",
+        "discogs_cd95",
+        "jawiki_fakefur",
+        "umj_upch7779",
+        "barks_tribute"
+      ]
+    },
+    "track-07": {
+      "body": [
+        "수록 시간 5분 14초로 6집 최장 트랙이다. 인트로부터 반복되는 신시사이저 프레이즈로 막을 여는 '비의 노래'로, 프로그레시브한 질감과 쇼와 가요적 애수가 어우러진다. 쿠사노는 2024년 라디오에서 만약 이 곡이 1번 트랙이었다면 앨범 제목도 『あじさい通り』가 되었을지 모른다고 언급했으며, 가사 속 'あの娘(그 아이)'라는 어감이 지닌 다가갈 수 없는 거리감에 대해 이야기한 바 있다.",
+        "풀 버전 공식 MV는 없으나 앨범 발매 홍보용 15초 TV SPOT이 제작되어 1997년 VHS 『ソラトビデオ2』에 수록되었다. 2020년 『スピッツ コンサート 2020 “猫ちぐらの夕べ”』 4번 곡으로 연주되었고, 2015년 트리뷰트에서 크리프하이프가, 2023년에는 피아노 자매 듀오 Kitri가 커버했다."
+      ],
+      "refs": [
+        "jawiki",
+        "jawiki_soratovideo2",
+        "jawiki_nekochigura",
+        "realsound_tribute",
+        "realsound_kitri",
+        "tfm_fan_20240616"
+      ]
+    },
+    "track-08": {
+      "body": [
+        "1995년 4월 5일 발매된 11th 싱글(커플링 「俺のすべて」 앨범 미수록, 2000년 맥시 POCH-1983)로, 오리콘 첫 톱10(초동 9위·최고 4위)·누적 162.4만 장의 밴드 최대 히트 싱글이다. 2025년 9월 15일 공식 MV YouTube 조회 수 2억 회 돌파(1990년대 곡 최초), 같은 달 RIAJ 스트리밍 더블 플래티넘에 이어, 2026년 12월 2일 발표 오리콘 주간 스트리밍 랭킹에서 누적 3억 33.3만 회를 돌파해 밴드 세 번째 3억 회 달성곡이 되었다.",
+        "프로듀서 사사지 마사노리의 인터뷰로 4가지 결정적 제작 사실이 확인된다. ① 인상적인 인트로는 한신·아와지 대지진 당일인 1995년 1월 17일에 녹음되었고, ② 기존 3분대 원칙을 깨고 쿠사노의 흥얼거림을 살려 16마디의 긴 인트로를 붙였으며, ③ 곡의 얼굴인 기타 아르페지오는 미와 테츠야가 8할가량을 직접 고안했고, ④ 스핏츠 최초로 팔세토(가성)를 도입한 보컬은 쿠사노의 향상된 가창력 덕에 거의 한 번 만에 베스트 테이크가 완성되었다.",
+        "발매 당시 후지TV 『今田耕司のシブヤ系うらりんご』 테마곡을 비롯해 『白線流し』 제5화(1996)·기린 오후의 홍차 CM·영화 『海でのはなし。』 등에 쓰였다. 타케우치 테츠로 감독 MV와 표지에는 일본 컬럼비아 휴대용 레코드플레이어 'GP-3'가 소품으로 등장한다. 2015년 트리뷰트의 9mm Parabellum Bullet, 쿠와타 케이스케 등 수많은 커버가 이어졌다.",
+        "1995년 1월 17일 녹음 경위, 3가지 실물 판본(8cm·7인치·12cm), 오리콘 주간 최고 4위(통산 3주)·누적 162.4만 장과 2026년 스트리밍 3억 회 돌파 상세는 <a href=\"../../singles/single-11/index.html#track-01\">11th 싱글 「ロビンソン」 문서</a>에서 확인할 수 있다."
+      ],
+      "refs": [
+        "official_single11",
+        "jawiki_robinson",
+        "musicman_300m",
+        "nippon1242_sasaji",
+        "smartflash_sasaji",
+        "tower_robinson200m",
+        "cdjournal_robinson",
+        "barks_tribute"
+      ]
+    },
+    "track-09": {
+      "body": [
+        "「ロビンソン」의 여운을 이어받아 앨범 후반의 공기를 차분히 가라앉히는 발라드다. 절제된 A멜로디에서 후렴의 어쿠스틱 기타로 열리는 전개와 간주의 목관악기 앙상블(클라리넷·오보에·잉글리시 호른·바순)이 깊은 여운을 남긴다.",
+        "1996년 후지TV 드라마 『白線流し』 최종화에 단 한 번 삽입되었을 때 시청자 문의가 쇄도할 만큼 큰 반향을 얻었고, 2005년 애니메이션 『ハチミツとクローバー』에도 삽입되었다. 1997년 LP(POJH-1004)에서는 Side B 첫 곡으로 배치되어 「愛のことば」로 이어지는 흐름을 만들었다. 2002년 트리뷰트 『一期一会』에서 GOING UNDER GROUND, 2015년 『JUST LIKE HONEY』에서 GOOD ON THE REEL이 커버했다."
+      ],
+      "refs": [
+        "jawiki",
+        "soundsdetour_hachimitsu",
+        "barks_tribute"
+      ]
+    },
+    "track-10": {
+      "body": [
+        "훗날 로드 앤드 스카이에서 분사한 스핏츠 전속 매니지먼트사 '주식회사 그래스호퍼(株式会社グラスホッパー, 대표 사카구치 유지)'의 사명이 된 업템포 록 넘버다.",
+        "2020년 12월 27일 『ロック大陸漫遊記』(일렉트릭 피아노 특집)에서 쿠사노가 첫 곡으로 선곡해 직접 밝힌 편곡 사실에 따르면, 전편에 걸쳐 70년대풍으로 디스토션을 건 일렉트릭 피아노(사사지 마사노리 연주)가 깔려 있으며 스테레오 믹스상 오른쪽 채널에서 들리는 소리가 바로 그 일렉트릭 피아노다. 2인칭 '君(너)'가 한 번도 등장하지 않는 독특한 가사 구조도 특징이다. 2015년 트리뷰트에서는 ASIAN KUNG-FU GENERATION이 커버했다."
+      ],
+      "refs": [
+        "jawiki",
+        "discogs_cd95",
+        "note_manyuki_ep",
+        "barks_tribute"
+      ]
+    },
+    "track-11": {
+      "body": [
+        "오리지널 CD의 곡 순서를 전면 재편한 1997년 한정 아날로그 LP(POJH-1004)에서조차 유일하게 마지막 트랙(Side B 6번) 자리를 지킨, 모든 판본에서 변함없는 엔딩곡이다. 애수 어린 어쿠스틱 기타와 클린 톤 기타 솔로 위에 일상과 몽상이 교차하는 여운을 남긴다.",
+        "앨범 클로징 곡이면서도 팬 인기가 높아 팬클럽 투어 『GO!GO!スカンジナビア vol.8』에서는 본편 첫 곡(오프닝)으로 발탁되었고, 이 실황 음원이 2025년 30주년 기념반 보너스 트랙(Track 14)으로 정식 수록되었다. 2024~2025년 봄 테마 팬 투표 상위권과 2026년 5월 『ロック大陸漫遊記』 첫 곡 선곡 등 봄을 대표하는 곡으로 사랑받고 있으며, 2015년 트리뷰트에서는 과거 스핏츠가 「初恋に捧ぐ」를 커버했던 인연으로 初恋の嵐 feat. 曽我部恵一가 커버해 화제를 모았다."
+      ],
+      "refs": [
+        "jawiki",
+        "official_gosca8",
+        "umj_upch7779",
+        "vocalmag_2024",
+        "tfm_manyuki_p9",
+        "realsound_tribute"
+      ]
+    }
+  },
+  "sections": [
+    {
+      "id": "related-singles-cw",
+      "after": "songs",
+      "title": "관련 싱글 커플링곡 (앨범 미수록)",
+      "label": "관련 커플링곡",
+      "body": [
+        "선행 12th 싱글 커플링 「ルナルナ」는 6집 4번 트랙에 수록된 반면, 11th 싱글 「ロビンソン」의 커플링 「俺のすべて」는 정규 앨범 미수록으로 남았다."
+      ],
+      "subs": [
+        {
+          "id": "rel-orenosubete",
+          "h": "「俺のすべて」 (11th 싱글 『ロビンソン』 커플링)",
+          "body": [
+            "1995년 4월 5일 11th 싱글 「ロビンソン」의 커플링으로 발표되어 1995년 시기 스핏츠 라이브를 대표하는 핵심 곡으로 자리 잡았다. 6집 본편에는 실리지 않았으나 1999년 스페셜 앨범 『花鳥風月』에 수록되었고, 2015년 20주년 트리뷰트 앨범 『JUST LIKE HONEY』에도 본편 11곡에 이은 12번째 보너스 트랙(Scott Murphy 커버)으로 포함되었다.",
+            "싱글판(간주 무음 1.41초)과 『花鳥風月』·『花鳥風月＋』 판본 차이 및 제작 비화는 <a href=\"../../singles/single-11/index.html#track-02\">11th 싱글 커플링 「俺のすべて」 해설</a> 및 <a href=\"../kachofugetsu/index.html#track-05\">『花鳥風月』</a>에서 확인할 수 있다."
+          ],
+          "refs": [
+            "official_single11",
+            "umj_h20",
+            "barks_tribute"
+          ]
+        }
+      ]
+    }
+  ],
+  "refs": {
+    "official_disc": {
+      "legacy": 1,
+      "short": "스핏츠 공식 디스코그래피"
+    },
+    "umj_h20": {
+      "legacy": 10,
+      "short": "20주년 트리뷰트 공식 특설"
+    },
+    "jacompa_37": {
+      "legacy": 13,
+      "short": "제37회 일본 레코드대상"
+    },
+    "jawiki": {
+      "legacy": 14,
+      "short": "일본어 위키백과(ハチミツ)"
+    },
+    "tfm_fan_20240616": {
+      "legacy": 16,
+      "short": "라디오 방송 청취 기록(2024.06.16)"
+    },
+    "tower_robinson200m": {
+      "legacy": 18,
+      "short": "타워레코드 MV 2억 회 보도"
+    },
+    "umj_upch7779": {
+      "title": "ハチミツ 30th Anniversary Edition [期間限定生産] (UPCH-7779)",
+      "short": "유니버설 뮤직 UPCH-7779",
+      "pub": "UNIVERSAL MUSIC JAPAN",
+      "date": "2025.09",
+      "kind": "공식 상품 페이지",
+      "url": "https://www.universal-music.co.jp/spitz/products/upch-7779/"
+    },
+    "umj_upjh9030": {
+      "title": "ハチミツ [完全受注限定生産] [アナログ] (UPJH-9030)",
+      "short": "유니버설 뮤직 UPJH-9030",
+      "pub": "UNIVERSAL MUSIC JAPAN",
+      "kind": "공식 상품 페이지",
+      "url": "https://www.universal-music.co.jp/spitz/products/upjh-9030/"
+    },
+    "official_30th_poster": {
+      "title": "『ハチミツ 30th Anniversary Edition』リリース記念 復刻ポスター掲示・ギター展示",
+      "short": "스핏츠 공식 30주년 전시 안내",
+      "pub": "スピッツ公式サイト",
+      "date": "2025.09",
+      "kind": "공식 뉴스",
+      "url": "https://spitz-web.com/news/7771/"
+    },
+    "official_single11": {
+      "title": "ロビンソン | SPITZ OFFICIAL WEB SITE",
+      "short": "스핏츠 공식 싱글 ロビンソン",
+      "pub": "スピッツ公式サイト",
+      "kind": "공식 디스코그래피",
+      "url": "https://spitz-web.com/discography/single-11/"
+    },
+    "official_gosca8": {
+      "title": "Spitzbergen 30th Anniversary Tour “GO!GO!スカンジナビア vol.8”",
+      "short": "스핏츠 공식(GO!GO!スカンジナビア vol.8)",
+      "pub": "スピッツ公式サイト",
+      "kind": "공식 디스코그래피",
+      "url": "https://spitz-web.com/discography/video-20/"
+    },
+    "musicman_300m": {
+      "title": "オリコン週間ストリーミングランキング 累積再生数3億回突破 (2026.12.02)",
+      "short": "Musicman 스트리밍 3억 회 보도",
+      "pub": "Musicman",
+      "date": "2026.12.02",
+      "kind": "차트·음악 매체 보도",
+      "url": "https://www.musicman.co.jp/chart/754416"
+    },
+    "nippon1242_sasaji": {
+      "title": "スピッツ『ロビンソン』の創作秘話 プロデューサー・笹路正徳インタビュー",
+      "short": "닛폰방송 사사지 인터뷰",
+      "pub": "ニッポン放送 NEWS ONLINE",
+      "kind": "관계자 인터뷰",
+      "url": "https://news.1242.com/article/128071"
+    },
+    "smartflash_sasaji": {
+      "title": "スピッツへの最初のアドバイスは「アングラを表に出すな」…笹路正徳回想",
+      "short": "Smart FLASH 사사지 인터뷰",
+      "pub": "Smart FLASH",
+      "date": "2026.11.22",
+      "kind": "관계자 인터뷰",
+      "url": "https://smart-flash.jp/entertainment/entertainment-news/439844/"
+    },
+    "pia_asakawa": {
+      "title": "音楽シーンを撮り続ける人々 第9回 浅川英郎インタビュー",
+      "short": "피아 아사카와 히데로 인터뷰",
+      "pub": "ぴあ",
+      "kind": "관계자 인터뷰",
+      "url": "https://lp.p.pia.jp/article/news/46092/index.html"
+    },
+    "mikiki_hachimitsu": {
+      "title": "スピッツ『ハチミツ』に見る瞳の詩学 “愛のことば”",
+      "short": "Mikiki 『ハチミツ』 평론",
+      "pub": "Mikiki",
+      "kind": "음악 전문 매체 평론",
+      "url": "https://mikiki.tokyo.jp/articles/-/42958"
+    },
+    "realsound_tribute": {
+      "title": "スピッツ、トリビュートアルバム詳細発表",
+      "short": "Real Sound 트리뷰트 보도",
+      "pub": "Real Sound",
+      "date": "2015.12",
+      "kind": "음악 전문 매체 보도",
+      "url": "https://realsound.jp/2015/12/post-5435.html"
+    },
+    "realsound_kitri": {
+      "title": "（スピッツは）「大好きが故に怖くてカバーできずにいたバンド」 Kitriインタビュー",
+      "short": "Real Sound Kitri 인터뷰",
+      "pub": "Real Sound",
+      "date": "2023.11",
+      "kind": "음악 전문 매체 인터뷰",
+      "url": "https://realsound.jp/2023/11/post-1492260_2.html"
+    },
+    "barks_tribute": {
+      "title": "スピッツ『ハチミツ』トリビュート盤クイズ解答発表",
+      "short": "BARKS 트리뷰트 보도",
+      "pub": "BARKS",
+      "kind": "음악 전문 매체 보도",
+      "url": "https://barks.jp/news/756993/"
+    },
+    "barks_hachikuro": {
+      "title": "人気コミック「ハチクロ」映画化でスピッツ、嵐、スガがコラボ",
+      "short": "BARKS(ハチクロ)",
+      "pub": "BARKS",
+      "kind": "음악 전문 매체 보도",
+      "url": "https://barks.jp/news/584917/"
+    },
+    "barks_yokohama2013": {
+      "title": "【ライブレポート】スピッツ、16年ぶり単独野外ライブに15000人",
+      "short": "BARKS 横浜サンセット 리포트",
+      "pub": "BARKS",
+      "kind": "음악 전문 매체 리포트",
+      "url": "https://barks.jp/news/703550/"
+    },
+    "cdjournal_robinson": {
+      "title": "CDJournal リサーチ — スピッツ「ロビンソン」",
+      "short": "CDJournal(ロビンソン)",
+      "pub": "CDJournal",
+      "kind": "음악 전문 매체 자료",
+      "url": "https://www.cdjournal.com/main/research/spitz/9511"
+    },
+    "vocalmag_2024": {
+      "title": "『春に聴きたいスピッツ』収録曲発表！",
+      "short": "Vocal Magazine(春に聴きたいスピッツ)",
+      "pub": "Vocal Magazine Web",
+      "date": "2024.03.25",
+      "kind": "음악 전문 매체 보도",
+      "url": "https://vocalmagazine.jp/news/release/240325_spitz/"
+    },
+    "tfm_20180909": {
+      "title": "2018年9月9日 オンエアリスト | SPITZ 草野マサムネのロック大陸漫遊記",
+      "short": "TOKYO FM(2018.09.09)",
+      "pub": "TOKYO FM",
+      "date": "2018.09.09",
+      "kind": "방송국 공식 기록",
+      "url": "https://www.tfm.co.jp/manyuki/report/46610"
+    },
+    "tfm_manyuki_p9": {
+      "title": "SPITZ 草野マサムネのロック大陸漫遊記 온에어 리스트",
+      "short": "TOKYO FM 온에어 리스트",
+      "pub": "TOKYO FM",
+      "kind": "방송국 공식 기록",
+      "url": "https://www.tfm.co.jp/manyuki/p9"
+    },
+    "discogs_cd95": {
+      "title": "スピッツ – ハチミツ – CD (Album), 1995 [r3390211]",
+      "short": "Discogs 1995 CD",
+      "pub": "Discogs",
+      "kind": "음반 데이터베이스",
+      "url": "https://www.discogs.com/release/3390211-%E3%82%B9%E3%83%94%E3%83%83%E3%83%84-%E3%83%8F%E3%83%81%E3%83%9F%E3%83%84"
+    },
+    "discogs_lp97": {
+      "title": "Spitz = スピッツ – Hachimitsu = ハチミツ (1997 LP) [r7160402]",
+      "short": "Discogs 1997 LP",
+      "pub": "Discogs",
+      "kind": "음반 데이터베이스",
+      "url": "https://www.discogs.com/release/7160402-Spitz-%E3%82%B9%E3%83%94%E3%83%83%E3%83%84-Hachimitsu-%E3%83%8F%E3%83%81%E3%83%9F%E3%83%84"
+    },
+    "discogs_single12": {
+      "title": "スピッツ – 涙がキラリ☆ – 8cm CD (1995) [r6595835]",
+      "short": "Discogs 12th 싱글",
+      "pub": "Discogs",
+      "kind": "음반 데이터베이스",
+      "url": "https://www.discogs.com/ja/release/6595835-%E3%82%B9%E3%83%94%E3%83%83%E3%83%84-%E6%B6%99%E3%81%8C%E3%82%AD%E3%83%A9%E3%83%AA"
+    },
+    "jawiki_namida": {
+      "title": "涙がキラリ☆ - Wikipedia",
+      "short": "일본어 위키백과(涙がキラリ☆)",
+      "pub": "Wikipedia",
+      "kind": "백과 2차 자료",
+      "url": "https://ja.wikipedia.org/wiki/%E6%B6%99%E3%81%8C%E3%82%AD%E3%83%A9%E3%83%AA%E2%98%86"
+    },
+    "jawiki_robinson": {
+      "title": "ロビンソン (曲) - Wikipedia",
+      "short": "일본어 위키백과(ロビンソン)",
+      "pub": "Wikipedia",
+      "kind": "백과 2차 자료",
+      "url": "https://ja.wikipedia.org/wiki/%E3%83%AD%E3%83%93%E3%83%B3%E3%82%BD%E3%83%B3_(%E6%9B%B2)"
+    },
+    "jawiki_haruka": {
+      "title": "遥か (スピッツの曲) - Wikipedia",
+      "short": "일본어 위키백과(遥か)",
+      "pub": "Wikipedia",
+      "kind": "백과 2차 자료",
+      "url": "https://ja.wikipedia.org/wiki/%E9%81%A5%E3%81%8B_(%E3%82%B9%E3%83%94%E3%83%83%E3%83%84%E3%81%AE%E6%9B%B2)"
+    },
+    "jawiki_1995": {
+      "title": "1995年の音楽 - Wikipedia",
+      "short": "일본어 위키백과(1995년 음악)",
+      "pub": "Wikipedia",
+      "kind": "백과 2차 자료",
+      "url": "https://ja.wikipedia.org/wiki/1995%E5%B9%B4%E3%81%AE%E9%9F%B3%E6%A5%BD"
+    },
+    "jawiki_jamboree1": {
+      "title": "JAMBOREE 1 - Wikipedia",
+      "short": "일본어 위키백과(JAMBOREE 1)",
+      "pub": "Wikipedia",
+      "kind": "백과 2차 자료",
+      "url": "https://ja.wikipedia.org/wiki/JAMBOREE_1"
+    },
+    "jawiki_soratovideo2": {
+      "title": "ソラトビデオ2 - Wikipedia",
+      "short": "일본어 위키백과(ソラトビデオ2)",
+      "pub": "Wikipedia",
+      "kind": "백과 2차 자료",
+      "url": "https://ja.wikipedia.org/wiki/%E3%82%BD%E3%83%A9%E3%83%88%E3%83%93%E3%83%87%E3%82%AA2"
+    },
+    "jawiki_fakefur": {
+      "title": "フェイクファー (アルバム) - Wikipedia",
+      "short": "일본어 위키백과(フェイクファー)",
+      "pub": "Wikipedia",
+      "kind": "백과 2차 자료",
+      "url": "https://ja.wikipedia.org/wiki/%E3%83%95%E3%82%A7%E3%82%A4%E3%82%AF%E3%83%95%E3%82%A1%E3%83%BC_(%E3%82%A2%E3%83%AB%E3%83%90%E3%83%A0)"
+    },
+    "jawiki_nekochigura": {
+      "title": "スピッツ コンサート 2020 \"猫ちぐらの夕べ\" - Wikipedia",
+      "short": "일본어 위키백과(猫ちぐらの夕べ)",
+      "pub": "Wikipedia",
+      "kind": "백과 2차 자료",
+      "url": "https://ja.wikipedia.org/wiki/%E3%82%B9%E3%83%94%E3%83%83%E3%83%84_%E3%82%B3%E3%83%B3%E3%82%B5%E3%83%BC%E3%83%88_2020_%22%E7%8C%AB%E3%81%A1%E3%81%90%E3%82%89%E3%81%AE%E5%A4%95%E3%81%B9%22"
+    },
+    "jawiki_works": {
+      "title": "スピッツの作品 - Wikipedia",
+      "short": "일본어 위키백과(스핏츠 작품 목록)",
+      "pub": "Wikipedia",
+      "kind": "백과 2차 자료",
+      "url": "https://ja.wikipedia.org/wiki/%E3%82%B9%E3%83%94%E3%83%83%E3%83%84%E3%81%AE%E4%BD%9C%E5%93%81"
+    },
+    "doingart_design": {
+      "title": "デザイナーが選ぶジャケットデザインと解説【スピッツのアートワーク】",
+      "short": "디자인 해설(기무라 유타카)",
+      "pub": "doing-art.co.jp",
+      "kind": "디자인 해설 기사",
+      "url": "https://doing-art.co.jp/designofspitz"
+    },
+    "blog_hachimitsu_lec": {
+      "title": "アルバム講義：6th Album『ハチミツ』",
+      "short": "팬 연구 아카이브(ハチミツ)",
+      "pub": "hatenablog.com",
+      "kind": "2차 연구 자료",
+      "url": "https://itukamitaniji.hatenablog.com/entry/2018/06/09/195153"
+    },
+    "blog_summerblue": {
+      "title": "『ハチミツ』 - Summer BLUE",
+      "short": "팬 해설 아카이브(ハチミツ)",
+      "pub": "hatenadiary.com",
+      "kind": "2차 연구 자료",
+      "url": "https://blueprint.hatenadiary.com/entry/20101111/1289401200"
+    },
+    "soundsdetour_hachimitsu": {
+      "title": "CD スピッツ「ハチミツ」 - 音の寄り道",
+      "short": "음색 분석(ハチミツ)",
+      "pub": "sounds-detour.com",
+      "kind": "음악 리뷰",
+      "url": "https://sounds-detour.com/2018/11/24/cd-%E3%82%B9%E3%83%94%E3%83%83%E3%83%84%E3%80%8C%E3%83%8F%E3%83%81%E3%83%9F%E3%83%84%E3%80%8D/"
+    },
+    "note_manyuki_ep": {
+      "title": "ロック大陸漫遊記文字起こし【エレピが効いてるナンバーで漫遊記】",
+      "short": "라디오 방송 요약(2020.12.27)",
+      "pub": "note.com",
+      "kind": "팬 청취 기록",
+      "url": "https://note.com/right8883/n/n0d0b829fc8b9"
+    }
+  }
+}

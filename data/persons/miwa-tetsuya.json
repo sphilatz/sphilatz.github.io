@@ -1,0 +1,29 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "miwa-tetsuya",
+  "primaryName": {
+    "native": "三輪テツヤ",
+    "lang": "ja",
+    "reading": "みわ テツヤ",
+    "ko": "미와 테츠야",
+    "en": "Tetsuya Miwa"
+  },
+  "nameVariants": [
+    {
+      "name": "三輪徹也",
+      "kind": "real",
+      "lang": "ja",
+      "reading": "みわ てつや",
+      "note": "작곡 크레딧 표기"
+    }
+  ],
+  "monogram": "三",
+  "primaryInstruments": [
+    "Guitar"
+  ],
+  "creditAliases": [
+    "三輪テツヤ",
+    "三輪徹也"
+  ],
+  "summary": "スピッツ의 기타 담당."
+}

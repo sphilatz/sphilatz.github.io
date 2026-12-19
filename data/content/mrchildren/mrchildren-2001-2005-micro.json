@@ -1,0 +1,27 @@
+{
+  "id": "mrchildren-2001-2005-micro",
+  "intro": [
+    "메이저 데뷔 20주년 기념일(2012년 5월 10일)에 『Mr.Children 2005-2010 <macro>』와 동시 발매된 베스트 앨범입니다.",
+    "2001년 「優しい歌」부터 2005년 「ランニングハイ」까지 리마스터링된 15곡을 수록했으며, 초회한정반에는 뮤직비디오 10편(52분)을 담은 DVD가 포함됩니다."
+  ],
+  "introRefs": [
+    "mrc-off",
+    "jawiki"
+  ],
+  "refs": {
+    "mrc-off": {
+      "title": "Mr.Children 공식 디스코그래피 — 『Mr.Children 2001-2005 <micro>』",
+      "pub": "Mr.Children Official Website",
+      "url": "https://www.mrchildren.jp/disco/album/album19.html",
+      "kind": "공식 자료",
+      "note": "발매일·품번·판 사양·수록곡 확인 · 페이지 열람 2026.12.10"
+    },
+    "jawiki": {
+      "title": "「Mr.Children 2001-2005 ＜micro＞」 — Wikipedia (일본어)",
+      "pub": "Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/Mr.Children_2001-2005_＜micro＞",
+      "kind": "공개 웹 자료",
+      "note": "수록곡 재생 시간·크레딧·판본 보조 확인 · 페이지 열람 2026.12.10"
+    }
+  }
+}

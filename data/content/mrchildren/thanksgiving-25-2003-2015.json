@@ -1,0 +1,27 @@
+{
+  "id": "thanksgiving-25-2003-2015",
+  "intro": [
+    "데뷔 25주년을 기념하여 『Mr.Children 1992-2002 Thanksgiving 25』와 동시 공개된 디지털 전용 베스트 앨범입니다.",
+    "2003년 「掌」「くるみ」부터 2015년 『REFLECTION』 수록곡 「未完」까지 25곡을 모았습니다."
+  ],
+  "introRefs": [
+    "mrc-off",
+    "jawiki"
+  ],
+  "refs": {
+    "mrc-off": {
+      "title": "Mr.Children 공식 디스코그래피 — 『Mr.Children 2003-2015 Thanksgiving 25』",
+      "pub": "Mr.Children Official Website",
+      "url": "https://www.mrchildren.jp/disco/download/download08.html",
+      "kind": "공식 자료",
+      "note": "발매일·품번·판 사양·수록곡 확인 · 페이지 열람 2026.12.10"
+    },
+    "jawiki": {
+      "title": "「Mr.Children 2003-2015 Thanksgiving 25」 — Wikipedia (일본어)",
+      "pub": "Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/Mr.Children_2003-2015_Thanksgiving_25",
+      "kind": "공개 웹 자료",
+      "note": "수록곡 재생 시간·크레딧·판본 보조 확인 · 페이지 열람 2026.12.10"
+    }
+  }
+}

@@ -1,0 +1,834 @@
+{
+  "slug": "crispy",
+  "updated": "2026-12-17",
+  "intro": [
+    "초기 3부작의 셀프 프로듀스 체제에서 벗어나 첫 외부 공동 프로듀서 사사지 마사노리(笹路正徳)를 맞이한 전환기 작품이다. 소속사 로드 앤드 스카이 대표 타카하시 노부히코는 이 작품의 선행 싱글 「裸のままで」부터 이그제큐티브 프로듀서로 자리를 옮겼고, 녹음·믹싱은 모리야마 야스유키(森山恭行)가 맡았다.",
+    "발매 직후에는 오리콘 100위권에 들지 못했으나, 후속 싱글 「君が思い出になる前に」(최고 33위)로 첫 차트 진입에 성공했고, 1997년 드라마 『ふたり』 주제가로 재탄생한 「夢じゃない 〜remix〜」(최고 6위)의 히트와 맞물려 앨범 역시 주간 최고 27위(통산 17주 진입)까지 역주행했다. 공식 상품 데이터에서는 『CRISPY!』 표기도 함께 쓰이며, 2019년 10월 9일 전곡 스트리밍이 공개되었다."
+  ],
+  "introRefs": [
+    "official_album",
+    "official_bio",
+    "oricon_crispy",
+    "jawiki_hadaka",
+    "jawiki_indigo",
+    "rockinon_subsc2019"
+  ],
+  "story": {
+    "title": "제작 이야기",
+    "lede": "공식 디스코그래피, 사사지 마사노리 인터뷰, 국립민족학박물관 음향 자료 목록, 전문 매체 기사 및 2차 자료를 바탕으로 4집의 팝 노선 전환, 아트워크, 장기 재평가 과정을 정리했다.",
+    "chapters": [
+      {
+        "id": "story-sasaji-shift",
+        "h": "사사지 마사노리 영입과 '만화경 팝'으로의 대전환",
+        "body": [
+          "3집 『惑星のかけら』까지 초기 표현 욕구를 쏟아낸 뒤에도 상업적 성과가 따르지 않자, 멤버들은 밴드를 지속하고 스태프에게 보답하기 위해 대중과 만나는 팝 노선을 선택했다. 유니콘과 프린세스 프린세스의 히트를 이끈 사사지 마사노리는 초기 4작품(미니 앨범 포함)을 들은 뒤 곡 자체의 강점을 높이 평가하면서도, '언더그라운드 색채를 표면에 드러내지 말라'고 조언하며 의식 전환을 이끌었다.",
+          "가장 큰 변화는 보컬과 앙상블 지도였다. 그동안 자신의 높은 음색을 쑥스러워해 낮은 키와 작은 보컬 음량을 고집하던 쿠사노에게 사사지는 진성 음역의 투명함을 살려 키를 올리도록 주문했고, 믹싱에서도 부드러운 음색이 묻히지 않도록 보컬 음량을 끝까지 끌어올렸다. 연주 면에서는 '개성 이전에 기술'을 내걸어 리듬의 윤곽과 음압을 다듬고, 현악기·관악기·각종 키보드·프로그래밍을 대담하게 더해 공식 연혁이 '만화경 팝 월드'라 부르는 화려한 음향을 완성했다.",
+          "이후 차기작 『空の飛び方』에서는 『Crispy!』에서 익힌 하이톤 보컬과 관현악 운용을 계승하되, 다소 화려했던 편곡을 정돈해 밴드 사운드와 팝의 균형을 확립했다."
+        ],
+        "table": {
+          "caption": "초기 3부작 · 『Crispy!』 · 『空の飛び方』 제작 노선 비교",
+          "head": [
+            "비교 축",
+            "초기 3부작 (1991–1992)",
+            "『Crispy!』 (1993 · 전환기)",
+            "『空の飛び方』 (1994 · 원형 확립)"
+          ],
+          "rows": [
+            [
+              "프로듀스",
+              "셀프 프로듀스 (스핏츠 & 타카하시 노부히코)",
+              "첫 외부 공동 프로듀스 (사사지 마사노리 & 스핏츠)",
+              "사사지 마사노리 & 스핏츠 지속 (1곡 히지카타 타카유키 공동 편곡)"
+            ],
+            [
+              "보컬 방향",
+              "낮은 음역·작은 음량으로 연주에 묻히기 쉬움",
+              "키 상향·하이톤 전면화·믹스 음량 강화",
+              "하이톤 보컬 정착 (「空も飛べるはず」 등 결실)"
+            ],
+            [
+              "편곡·사운드",
+              "4인 밴드 중심·언더그라운드 록 지향",
+              "관현악·건반·프로그래밍 대폭 도입 ('만화경 팝')",
+              "디스토션 기타 복귀와 팝 편곡의 균형 확립"
+            ],
+            [
+              "아트워크",
+              "카지타니 요시로 (멤버 비노출 원칙)",
+              "카지타니 요시로 마지막 작품 (유일한 쿠사노 표지)",
+              "디자이너 교체 · 멤버 비노출 원칙 회귀"
+            ]
+          ]
+        },
+        "refs": [
+          "smartflash_sasaji",
+          "nippon1242_sasaji",
+          "drumsmag_1990s",
+          "mikiki_sora",
+          "jawiki"
+        ],
+        "quote": {
+          "text": "언더그라운드는 좋아하지만 ‘팔리는 언더그라운드’란 없다. 뿌리에 깔린 기질은 자연히 배어 나오니 겉으로 드러내지 말고, 좋은 멜로디를 투명한 하이 톤으로 제대로 전달하자고 조언했다.",
+          "who": "사사지 마사노리 (공동 프로듀서 · Smart FLASH·닛폰방송 인터뷰 요약)"
+        }
+      },
+      {
+        "id": "story-recording-artwork",
+        "h": "1993년 녹음 체제와 유일하게 멤버가 등장한 앨범 아트",
+        "body": [
+          "녹음은 1993년 4월부터 7월까지 진행되었으며 엔지니어 모리야마 야스유키가 녹음·믹싱을 담당했다. 확인되는 녹음·믹스 거점으로는 1993년 4월 GREENBIRD SUGINAMI(「君が思い出になる前に」 믹싱)와 6~7월 GREEN BIRD SUGINAMI 및 ONKIO HAUS(「夢じゃない」 녹음) 기록이 남아 있다. 이 작품부터 베이시스트 타무라가 크레딧 표기를 가타카나 '田村アキヒロ'에서 본명 '田村明浩'로 변경했다.",
+          "아트 디렉션과 디자인은 1집부터 4작품 연속으로 참여한 카지타니 요시로의 마지막 정규 앨범 작업이 되었다. 스핏츠 정규 앨범 가운데 유일하게 멤버 본인(쿠사노 마사무네의 눈가)이 앞면 표지에 등장하는 이례적 디자인으로, 작업 당시에는 전문가의 풀 메이크업을 한 쿠사노의 여장 컷 등 여러 시안도 촬영되었다가 폐기되었고 훗날 『スピッツのデザイン』에 미공개 컷으로 실렸다.",
+          "앨범 제목 'Crispy'는 영어로 '바삭바삭한'을 뜻하며, 쿠사노가 'sp' 음 배열을 좋아해 한때 스핏츠의 밴드명 후보로도 올랐던 단어다."
+        ],
+        "refs": [
+          "jawiki",
+          "jawiki_yumejanai",
+          "discogs_recycle",
+          "minpaku_kimidake",
+          "rockinon_design"
+        ]
+      },
+      {
+        "id": "story-reception-arc",
+        "h": "발매 직후의 슬럼프와 1997년 역주행 재평가",
+        "body": [
+          "발매에 맞춰 음반사는 대대적인 매체 프로모션을 펼쳤고 데뷔 싱글 이후 중단됐던 뮤직비디오 제작도 선행 6th 싱글 「裸のままで」부터 재개했다. 그러나 「裸のままで」와 앨범 모두 발매 직후 오리콘 차트 순위권 밖에 머물렀다. 다행히 한 달 뒤 앨범에서 7th 싱글로 발매된 「君が思い出になる前に」가 주간 33위로 밴드 첫 차트 진입을 이루며 1994년 1월 『ミュージックステーション』 첫 출연과 공연 관객 증가의 물꼬를 텄다.",
+          "기대만큼 즉각적인 돌파가 이루어지지 않은 여파로 쿠사노는 일시적인 작곡 슬럼프를 겪었으나, 이를 뚫고 탄생한 「空も飛べるはず」와 차기작 『空の飛び方』(1994), 그리고 1995년 대히트를 거치며 이 작품도 재조명되었다. 일본어 위키백과 기록에 따르면 1996년 7월 일본레코드협회 골드 인증을 받았고, 1997년 「夢じゃない 〜remix〜」의 히트와 「君が思い出になる前に」의 CM 재발매가 겹치며 앨범은 최고 27위에 오르며 통산 17주간 차트에 이름을 올렸다. 2002년 리마스터 CD에는 음악 평론가 타이에 히데키(田家秀樹)의 라이너 노트가 실렸다."
+        ],
+        "refs": [
+          "jawiki",
+          "jawiki_kimi",
+          "jawiki_yumejanai",
+          "oricon_crispy",
+          "hmv_upch1675"
+        ]
+      }
+    ],
+    "voices": [
+      {
+        "who": "草野マサムネ",
+        "ko": "쿠사노 마사무네",
+        "part": "Vo·G",
+        "av": "草",
+        "t": "슬슬 팔리지 않으면 안 된다는 위기감과 스태프에 대한 보은 의식에서 철저한 팝 노선을 택했다. 당시에는 표지에 직접 나오지 않으면 안 팔리나 싶은 초조함도 있었지만, 지금 다시 만들 수 있다면 작은 새 사진 같은 것으로 바꾸고 싶다.",
+        "refs": [
+          "tfm_20240616",
+          "rockinon_design"
+        ]
+      }
+    ]
+  },
+  "creditsSection": {
+    "id": "credits",
+    "title": "제작진 및 참여 음악가",
+    "toc": "제작진",
+    "lede": "일본어 위키백과, 국립민족학박물관 음향 자료 목록, 싱글·컴필레이션 크레딧에서 확인된 제작진과 연주자 정보를 역할별로 정리했다. 곡별 배정이 개별 확인된 항목만 참여 곡을 분리 표기했다.",
+    "groups": [
+      {
+        "category": "core-staff",
+        "items": [
+          {
+            "role": "프로듀서 · 편곡",
+            "roleOriginal": "Produced & Arranged by",
+            "entries": [
+              {
+                "name": "사사지 마사노리",
+                "original": "笹路正徳"
+              },
+              {
+                "name": "스핏츠",
+                "original": "スピッツ"
+              }
+            ],
+            "refs": [
+              "jawiki"
+            ]
+          },
+          {
+            "role": "제작총지휘",
+            "roleOriginal": "Executive Producer",
+            "entries": [
+              {
+                "name": "타카하시 노부히코",
+                "original": "高橋信彦",
+                "affiliation": "Road & Sky"
+              }
+            ],
+            "refs": [
+              "jawiki_hadaka"
+            ]
+          }
+        ]
+      },
+      {
+        "category": "musicians",
+        "items": [
+          {
+            "role": "보컬 · 어쿠스틱 기타",
+            "entries": [
+              {
+                "name": "쿠사노 마사무네",
+                "original": "草野マサムネ",
+                "note": "전곡 작사·작곡 표기 草野正宗"
+              }
+            ],
+            "refs": [
+              "jawiki"
+            ]
+          },
+          {
+            "role": "기타 · 일렉트릭 시타르 · 코러스",
+            "entries": [
+              {
+                "name": "미와 테츠야",
+                "original": "三輪テツヤ",
+                "note": "트랙 04 일렉트릭 시타르, 트랙 10 배킹 보컬 확인"
+              }
+            ],
+            "refs": [
+              "jawiki"
+            ]
+          },
+          {
+            "role": "베이스",
+            "entries": [
+              {
+                "name": "타무라 아키히로",
+                "original": "田村明浩",
+                "note": "이 작품부터 본명 한자 표기 전환"
+              }
+            ],
+            "refs": [
+              "jawiki"
+            ]
+          },
+          {
+            "role": "드럼 · 퍼커션",
+            "entries": [
+              {
+                "name": "사키야마 타츠오",
+                "original": "﨑山龍男",
+                "note": "초판 표기 崎山龍男"
+              }
+            ],
+            "refs": [
+              "jawiki"
+            ]
+          }
+        ]
+      },
+      {
+        "category": "support-musicians",
+        "items": [
+          {
+            "role": "건반 · 비브라폰",
+            "roleOriginal": "Keyboards & Vibraphone",
+            "entries": [
+              {
+                "name": "사사지 마사노리",
+                "original": "笹路正徳",
+                "instrument": "Hammond Organ, Rhodes, Wurlitzer, Acoustic Piano, Synthesizers, Vibraphone"
+              }
+            ],
+            "refs": [
+              "jawiki",
+              "jawiki_kimi",
+              "jawiki_yumejanai"
+            ]
+          },
+          {
+            "role": "스트링스",
+            "roleOriginal": "Strings",
+            "entries": [
+              {
+                "name": "시노자키 마사츠구 스트링스",
+                "original": "篠崎正嗣ストリングス"
+              }
+            ],
+            "refs": [
+              "jawiki"
+            ]
+          },
+          {
+            "role": "트럼펫 · 플뤼겔호른",
+            "roleOriginal": "Trumpet & Flugel Horn",
+            "entries": [
+              {
+                "name": "카즈하라 신",
+                "original": "数原晋"
+              },
+              {
+                "name": "하야시 켄이치로",
+                "original": "林研一郎"
+              },
+              {
+                "name": "카와히가시 노부오",
+                "original": "河東伸夫"
+              }
+            ],
+            "refs": [
+              "jawiki"
+            ]
+          },
+          {
+            "role": "트롬본",
+            "roleOriginal": "Trombone",
+            "entries": [
+              {
+                "name": "나카가와 에이지로",
+                "original": "中川英二郎"
+              },
+              {
+                "name": "키요오카 타로",
+                "original": "清岡太郎"
+              },
+              {
+                "name": "오카다 스미오",
+                "original": "岡田澄雄"
+              }
+            ],
+            "refs": [
+              "jawiki"
+            ]
+          },
+          {
+            "role": "색소폰",
+            "roleOriginal": "Saxophone",
+            "entries": [
+              {
+                "name": "제이크 H. 콘셉시온",
+                "original": "ジェイク・H・コンセプション"
+              },
+              {
+                "name": "히라하라 마코토",
+                "original": "平原まこと"
+              }
+            ],
+            "refs": [
+              "jawiki"
+            ]
+          },
+          {
+            "role": "배킹 보컬",
+            "roleOriginal": "Backing Vocals",
+            "entries": [
+              {
+                "name": "마치시 칸지",
+                "original": "町支寛二",
+                "works": "트랙 10 「黒い翼」"
+              },
+              {
+                "name": "유키 아야코",
+                "original": "柚木彩子",
+                "works": "트랙 10 「黒い翼」"
+              }
+            ],
+            "refs": [
+              "jawiki"
+            ]
+          },
+          {
+            "role": "컴퓨터 프로그래밍",
+            "roleOriginal": "Computer Programming",
+            "entries": [
+              {
+                "name": "후지이 마사오",
+                "original": "藤井理央",
+                "note": "트랙 06 「夢じゃない」 개별 확인"
+              }
+            ],
+            "refs": [
+              "jawiki",
+              "jawiki_yumejanai"
+            ]
+          }
+        ]
+      },
+      {
+        "category": "recording-sound",
+        "items": [
+          {
+            "role": "레코딩 · 믹싱 엔지니어",
+            "roleOriginal": "Recorded & Mixed by",
+            "entries": [
+              {
+                "name": "모리야마 야스유키",
+                "original": "森山恭行",
+                "note": "1993년 오리지널 녹음·믹싱 (GREEN BIRD SUGINAMI · ONKIO HAUS 확인)"
+              },
+              {
+                "name": "사카모토 미츠히로",
+                "original": "坂本充弘",
+                "note": "1997년 싱글 「夢じゃない 〜remix〜」 리믹스·추가 더빙"
+              }
+            ],
+            "refs": [
+              "minpaku_kimidake",
+              "jawiki_yumejanai",
+              "discogs_recycle"
+            ]
+          },
+          {
+            "role": "리마스터링 · LP 커팅",
+            "entries": [
+              {
+                "name": "스티븐 마커슨",
+                "original": "Stephen Marcussen",
+                "note": "2002년 리마스터 CD(UPCH-1185)"
+              },
+              {
+                "name": "고테츠 토오루",
+                "original": "小鐵徹",
+                "note": "2017년 30주년 중량반 LP(UPJH-9028) 신규 커팅"
+              }
+            ],
+            "refs": [
+              "jawiki",
+              "umj_upjh9028"
+            ]
+          }
+        ]
+      },
+      {
+        "category": "artwork-design",
+        "items": [
+          {
+            "role": "아트 디렉션 · 디자인",
+            "roleOriginal": "Art Direction & Design",
+            "entries": [
+              {
+                "name": "카지타니 요시로",
+                "original": "梶谷芳郎",
+                "note": "1집~4집을 연속 담당한 마지막 작품"
+              },
+              {
+                "name": "오자와 마리",
+                "original": "小沢真理",
+                "note": "1997년 LP(POJH-1006) 오리지널 만화 동봉"
+              }
+            ],
+            "refs": [
+              "rockinon_design",
+              "jawiki"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "songs": {
+    "track-01": {
+      "body": [
+        "3분 남짓한 간결한 러닝타임에 튀는 리듬과 경쾌한 팝 멜로디를 응축한 표제곡이다. 쿠사노는 2024년 6월 라디오 방송에서 당시 음반 매장의 청음기로 첫 곡을 듣고 구매를 결정하는 청취자가 많았던 점을 떠올리며, 새 청취자의 귀를 단번에 사로잡을 알기 쉬운 업템포 곡으로 1번 트랙을 골랐다고 회고했다.",
+        "1993년 가을 『Spitz Crispy! Amazing Tour』의 오프닝곡으로 자주 연주되었고, 1998년 10월 28일 히로시마 우편저금홀 실황 영상이 DVD 『ジャンボリー・デラックス』에 수록되었다. 2019년 라디오에서 쿠사노는 더 컬렉터스(THE COLLECTORS)의 커버 버전이 강렬한 인상을 남겼다고 언급하기도 했다. 1997년 LP(POJH-1006)에서는 Side TWO 첫 곡으로 이동했다."
+      ],
+      "refs": [
+        "tfm_20240616",
+        "drumsmag_1990s",
+        "setlistfm_1993",
+        "note_manyuki201901",
+        "jawiki"
+      ]
+    },
+    "track-02": {
+      "body": [
+        "혼 섹션, 스트링스, 건반이 겹쳐지는 AOR·시티 팝 질감의 미디엄 넘버로, 미와 테츠야는 가사가 붙기 전 단계부터 기존 스핏츠에 없던 신선함을 느꼈다고 전해진다. 『リズム＆ドラム・マガジン』은 사키야마 타츠오의 연주가 곡의 정감을 차분히 떠받친다고 평가한다.",
+        "앨범 발매 한 달 뒤인 1993년 10월 25일 7th 싱글 「君が思い出になる前に」(PODH-1170 / 2000년 맥시 POCH-1979)의 커플링으로 동일 음원이 수록되었다. 1997년 LP(POJH-1006)에서는 10곡 가운데 유일하게 CD와 같은 2번 트랙(Side ONE 2번) 자리를 유지했으며, 2013년 『横浜サンセット2013』에서 약 20년 만에 연주되는 등 늦여름의 대표곡으로 회자된다.",
+        "싱글 커플링 수록 경위와 계절 편성·크레딧 상세는 <a href=\"../../singles/single-07/index.html#track-02\">7th 싱글 커플링 「夏が終わる」 해설</a>에서 확인할 수 있다."
+      ],
+      "refs": [
+        "jawiki",
+        "drumsmag_1990s",
+        "official_single07",
+        "spimo_yss2013"
+      ]
+    },
+    "track-03": {
+      "body": [
+        "1993년 7월 25일 발매된 6th 싱글(PODH-1155 / 2000년 맥시 POCH-1978, 커플링 「心の底から」)로, 사사지 마사노리와 처음으로 녹음한 곡이자 타카하시 노부히코가 이그제큐티브 프로듀서로 이름을 올린 첫 싱글이다. 화려한 혼 섹션과 경쾌한 추진력이 돋보이며 싱글과 앨범은 동일 음원이다.",
+        "1st 싱글 「ヒバリのこころ」 이후 중단됐던 공식 뮤직비디오 제작이 이 곡에서 재개되어 타케우치 테츠로 감독이 모교 와코대학에서 촬영했다. 뮤직비디오에는 편집 차이가 있어, 1995년 VHS 『ソラトビデオ』에는 화면을 좌우 대칭 2분할로 재편집한 판본이 실렸고 오리지널 편집판은 2001년 DVD 『ソラトビデオ・カスタム』에 수록되었다. 1997년 LP(POJH-1006)에서는 Side ONE 첫 곡으로 앞당겨 배치되었다.",
+        "하트 스티커 패키지 사양, FM802 두 번째 헤비 로테이션과 싱글 편곡·MV 제작 비화는 <a href=\"../../singles/single-06/index.html#track-01\">6th 싱글 「裸のままで」 문서</a>에서 자세히 다룬다."
+      ],
+      "refs": [
+        "official_single06",
+        "jawiki_hadaka",
+        "jawiki_soratovideo",
+        "drumsmag_1990s",
+        "official_cyclehit_pl"
+      ]
+    },
+    "track-04": {
+      "body": [
+        "곡명은 요시다 타쿠로(吉田拓郎)의 1972년 발표곡 「春だったね」 첫 구절에서 빌려온 것으로 알려져 있으며, 1993년 4월 GREENBIRD SUGINAMI에서 믹싱되었다. 인트로와 아웃트로의 서정적인 음색은 미와 테츠야가 연주한 일렉트릭 시타르로, 사사지 마사노리가 1960~70년대 아메리칸 솔 사운드를 염두에 두고 도입한 편곡이며 사사지는 어쿠스틱 피아노와 신시사이저도 연주했다.",
+        "앨범 발매 한 달 뒤인 1993년 10월 25일 7th 싱글(PODH-1170, 앨범과 동일 음원)로 발매되어 TV 도쿄 『もっと素敵に!』 테마송으로 쓰였고, 오리콘 주간 최고 33위로 스핏츠 첫 차트 진입을 기록했다. 1997년 아지노모토 기프트 CM송으로 다시 쓰이며 새 표지 디자인의 8cm 싱글로 재발매되어 다시 차트에 진입했다(누적 12.3만 장). 타케우치 테츠로 감독의 공식 뮤직비디오가 제작되었으며, rieco·미우라 토코·Ms.OOJA 등이 커버했다.",
+        "『ミュージックステーション』 첫 출연, 1997년 CM 역주행과 3단계 싱글 판본 변천사는 <a href=\"../../singles/single-07/index.html#track-01\">7th 싱글 「君が思い出になる前に」 문서</a>에서 독립적으로 정리되어 있다."
+      ],
+      "refs": [
+        "official_single07",
+        "oricon_single07",
+        "jawiki_kimi",
+        "discogs_recycle",
+        "jawiki_takeuchi",
+        "natalie_rieco"
+      ]
+    },
+    "track-05": {
+      "body": [
+        "지미 헨드릭스를 의식해 만든 블루스·로큰롤 기반의 펑키한 트랙으로 제작 당시 가제는 「ジミヘン」이었다. 쿠사노는 후년 『ロック大陸漫遊記』에서 록의 기본 3코드 진행을 활용한 A멜로디를 언급하며 이 곡을 여러 차례 선곡했다.",
+        "스튜디오 음원은 1993년 원곡 1종뿐이나, 1994년 11월 28일 시부야 공회당 공연 실황이 1st 비디오 클립집 『ソラトビデオ』(1995, VHS)에 보너스 라이브 트랙으로 수록되었다. 이 실황 영상은 후속 DVD 『ソラトビデオ・カスタム』과 『ソラトビデオCOMPLETE 1991-2011』에는 포함되지 않았다. 1997년 LP에서는 Side ONE 4번에 배치되었다."
+      ],
+      "refs": [
+        "jawiki",
+        "tfm_manyuki_p41",
+        "official_soratovideo",
+        "jawiki_soratovideo"
+      ]
+    },
+    "track-06": {
+      "body": [
+        "일상적인 어휘와 친화적인 멜로디로 훗날의 대중적 히트곡들을 예고한 트랙이다. 오리지널 버전(4:27)은 1993년 6~7월 GREEN BIRD SUGINAMI와 ONKIO HAUS에서 모리야마 야스유키가 녹음·믹싱을 맡아 완성되었다.",
+        "이 앨범 수록곡 가운데 유일하게 두 개의 스튜디오 버전이 존재한다. 1997년 4월 TV 아사히 드라마 『ふたり』 주제가로 발탁되면서 1997년 3월 PolyGram STUDIOS에서 엔지니어 사카모토 미츠히로가 간주 신시사이저 프로그래밍을 교체하고 추가 더빙·리믹스를 거친 「夢じゃない 〜remix〜」(4:39)가 제작되어 16th 싱글(PODH-1355 / 2000년 맥시 POCH-1988)로 발매되었다. 따라서 1993년 모리야마 믹스 원곡은 정규 4집 『Crispy!』에서만 들을 수 있으며, 싱글·『RECYCLE』·『CYCLE HIT 1997-2005』에는 모두 1997년 리믹스가 실려 있다.",
+        "16th 싱글은 오리콘 주간 최고 6위(누적 33.9만 장, 일본레코드협회 플래티넘 인증·위키백과 기록)를 달성해 정규 앨범 『Crispy!』의 재부상을 이끌었다. 마나베 히로시가 싱글 표지 일러스트를 그렸고, 타케우치 테츠로 감독의 미니어처 인형 애니메이션 MV가 제작되었다. 1996년 헨미 에미리에 이어 1998년 로라 피지의 영어 커버 등 다수 커버 기록이 남아 있으며, 니혼TV 『有吉ゼミ』 코너 삽입곡으로도 꾸준히 쓰였다.",
+        "1993년 앨범 원곡과 사카모토 미츠히로의 추가 더빙·리믹스(1997년 싱글판)의 음원 차이, 드라마 역주행과 스톱모션 MV 상세는 <a href=\"../../singles/single-16/index.html#track-01\">16th 싱글 「夢じゃない 〜remix〜」 문서</a>에서 확인할 수 있다."
+      ],
+      "table": {
+        "caption": "「夢じゃない」 오리지널판 vs 1997년 싱글 리믹스판 비교",
+        "head": [
+          "구분",
+          "1993년 앨범 오리지널",
+          "1997년 싱글 리믹스 (「夢じゃない 〜remix〜」)"
+        ],
+        "rows": [
+          [
+            "수록 음반",
+            "4집 『Crispy!』 (CD·LP·SHM-CD·스트리밍)",
+            "16th 싱글(PODH-1355/POCH-1988), 『RECYCLE』, 『CYCLE HIT 1997-2005』"
+          ],
+          [
+            "녹음 · 믹스",
+            "1993년 6~7월 · 모리야마 야스유키",
+            "1997년 3월 PolyGram STUDIOS · 사카모토 미츠히로 리믹스 및 추가 더빙"
+          ],
+          [
+            "길이 · 차이",
+            "4분 27초 (원래 프로그래밍·믹스)",
+            "4분 39초 (밴드 재녹음 없이 간주 신시사이저 교체 및 리믹스)"
+          ]
+        ]
+      },
+      "refs": [
+        "official_single16",
+        "jawiki_yumejanai",
+        "jawiki",
+        "jawiki_soratovideo2",
+        "drumsmag_1990s"
+      ]
+    },
+    "track-07": {
+      "body": [
+        "수록 시간 5분 25~26초로 4집 최장 트랙이다. 미와 테츠야가 '메탈 발라드'라 표현한 중후한 록 발라드 골격에 스트링스가 어우러지며, 1993년 모리야마 야스유키가 녹음·믹싱한 사실이 국립민족학박물관 음향 자료 목록에서 확인된다.",
+        "1997년 드라마 『ふたり』 삽입곡으로 쓰이며 16th 싱글 「夢じゃない」의 커플링으로 재수록되었는데, 리믹스된 표제곡과 달리 이 곡은 1993년 앨범 원곡 그대로 수록되었다. 라이브에서는 2020년 11월 26일 도쿄 가든 시어터 단독 공연 『スピッツ コンサート 2020 “猫ちぐらの夕べ”』 10번 곡으로 연주되어 공식 영상 작품에 담겼다. 1997년 LP에서는 Side TWO 4번에 배치되었다.",
+        "1997년 드라마 삽입 경위와 싱글 커플링·라이브 수록 상세는 <a href=\"../../singles/single-16/index.html#track-02\">16th 싱글 커플링 「君だけを」 해설</a>에서 이어 읽을 수 있다."
+      ],
+      "refs": [
+        "minpaku_kimidake",
+        "jawiki",
+        "official_single16",
+        "spimo_nekochigura",
+        "umj_20220715"
+      ]
+    },
+    "track-08": {
+      "body": [
+        "흐르는 듯한 기타 아르페지오를 앞세운 기타 팝 넘버로, '모성'을 주제로 삼았으며 제작 당시 모리타카 치사토(森高千里)의 곡 분위기에서 착안해 가제를 「森高」로 붙였다. 이 곡부터 「多摩川」「黒い翼」로 이어지는 종반 3곡은 밝고 화려한 전반부와 대비되는 내성적이고 묵직한 정서를 형성한다.",
+        "나라TV방송 『気ままに駅サイト!』 엔딩 테마(후속 엔딩은 Mr.Children 「星になれたら」)로 쓰였다. 1997년 LP(POJH-1006)에서는 앨범 전체를 마무리하는 Side TWO 마지막(5번)에 배치되었다."
+      ],
+      "refs": [
+        "jawiki"
+      ]
+    },
+    "track-09": {
+      "body": [
+        "전편을 잔잔한 기타 아르페지오로 채운 3분 28초의 목가적 슬로 넘버다. 당시 쿠사노의 거주지에서 가장 가까웠던 도쿄·가나가와의 타마강(多摩川)에서 제목을 따왔으며, 화려한 혼과 신시사이저가 두드러진 전반부와 선명한 여백의 대비를 이룬다.",
+        "발표 12년 뒤인 2005년 5월 27일 방송된 후지TV 노이타미나 애니메이션 『ハチミツとクローバー』 제7화 삽입곡으로 쓰이며 새로운 시청자층에 각인되었다. 1997년 LP에서는 Side TWO 3번에 수록되었다."
+      ],
+      "refs": [
+        "jawiki"
+      ]
+    },
+    "track-10": {
+      "body": [
+        "오리지널 CD의 막을 내리는 5분 19~20초의 중후한 클로징 트랙이다. 스트링스와 두터운 코러스가 장대한 분위기를 만들며, 곡별 고유 배킹 보컬로 소속사 선배 하마다 쇼고의 오랜 동료 마치시 칸지(町支寛二), 여성 보컬 유키 아야코(柚木彩子), 멤버 미와 테츠야가 이름을 올리고 있다.",
+        "스핏츠 작품에 반복 등장하는 '날다' 모티프와 반대로 하늘로 떨어져 내리는 이미지를 그렸으며, 후속작 『空の飛び方』의 「迷子の兵隊」가 이 곡에서 떨어진 뒤의 세계로 이어진다는 해석이 2차 리뷰에서 언급된다. 1997년 LP(POJH-1006)에서는 면을 넘어 Side ONE 마지막(5번)으로 옮겨졌다."
+      ],
+      "refs": [
+        "jawiki",
+        "ameblo_tobi",
+        "blog_sora"
+      ]
+    }
+  },
+  "sections": [
+    {
+      "id": "related-singles-cw",
+      "after": "songs",
+      "title": "관련 싱글 커플링곡 (앨범 미수록)",
+      "label": "관련 커플링곡",
+      "body": [
+        "4집 관련 싱글 3장 중 7th 커플링 「夏が終わる」와 16th 커플링 「君だけを」는 앨범 본편 수록곡이며, 선행 6th 싱글 커플링 「心の底から」만 정규 앨범 미수록곡이다."
+      ],
+      "subs": [
+        {
+          "id": "rel-kokoro",
+          "h": "「心の底から」 (6th 싱글 『裸のままで』 커플링)",
+          "body": [
+            "1993년 7월 25일 선행 6th 싱글 「裸のままで」(PODH-1155 / 2000년 맥시 POCH-1978)의 커플링으로 발표된 4분 28초 트랙이다. 사사지 마사노리 공동 프로듀스 초기에 제작되었으며 쿠사노가 키치조지(吉祥寺)를 산책하다 멜로디를 떠올렸다고 전해진다. 휘파람과 혼 섹션을 더한 경쾌한 정통 팝 편곡으로, 오랜 기간 앨범 미수록곡이었다가 1999년 스페셜 앨범 『花鳥風月』과 2021년 『花鳥風月＋』에 수록되었다.",
+            "관악 편성과 제작 비화 상세는 <a href=\"../../singles/single-06/index.html#track-02\">6th 싱글 커플링 「心の底から」 해설</a> 및 <a href=\"../kachofugetsu/index.html#track-07\">『花鳥風月』</a>에서 확인할 수 있다."
+          ],
+          "refs": [
+            "official_single06",
+            "jawiki_hadaka",
+            "note_manyuki_hinyari"
+          ]
+        }
+      ]
+    }
+  ],
+  "refs": {
+    "official_album": {
+      "legacy": 1,
+      "short": "스핏츠 공식 4집"
+    },
+    "official_bio": {
+      "legacy": 2,
+      "short": "스핏츠 공식 연혁"
+    },
+    "umj_upjh9028": {
+      "legacy": 6,
+      "short": "유니버설 뮤직 UPJH-9028"
+    },
+    "official_single06": {
+      "legacy": 9,
+      "short": "공식 싱글 裸のままで"
+    },
+    "official_single07": {
+      "legacy": 10,
+      "short": "공식 싱글 君が思い出になる前に"
+    },
+    "official_single16": {
+      "legacy": 11,
+      "short": "공식 싱글 夢じゃない"
+    },
+    "oricon_single07": {
+      "legacy": 12,
+      "short": "오리콘(君が思い出になる前に)"
+    },
+    "smartflash_sasaji": {
+      "legacy": 14,
+      "short": "Smart FLASH 사사지 인터뷰"
+    },
+    "nippon1242_sasaji": {
+      "legacy": 15,
+      "short": "닛폰방송 사사지 인터뷰"
+    },
+    "tfm_20240616": {
+      "legacy": 16,
+      "short": "TOKYO FM 선곡표(2024.06.16)"
+    },
+    "jawiki": {
+      "legacy": 18,
+      "short": "일본어 위키백과(Crispy!)"
+    },
+    "oricon_crispy": {
+      "title": "Crispy! | スピッツ | ORICON NEWS",
+      "short": "오리콘(Crispy!)",
+      "pub": "ORICON NEWS",
+      "kind": "차트·음반 데이터베이스",
+      "url": "https://www.oricon.co.jp/prof/96133/products/194729/1/"
+    },
+    "minpaku_kimidake": {
+      "title": "A02 君だけを - 音響資料曲目データベース",
+      "short": "국립민족학박물관 음향 목록",
+      "pub": "国立民族学博物館",
+      "kind": "공공 아카이브 DB",
+      "url": "https://htq-fs.minpaku.ac.jp/trackInfo/P36638A02"
+    },
+    "discogs_recycle": {
+      "title": "Recycle - Greatest Hits Of Spitz [r23555123]",
+      "short": "Discogs(RECYCLE)",
+      "pub": "Discogs",
+      "kind": "음반 데이터베이스",
+      "url": "https://www.discogs.com/release/23555123-Spitz-Recycle-Greatest-Hits-Of-Spitz"
+    },
+    "hmv_upch1675": {
+      "title": "Crispy! : スピッツ (UPCH-1675)",
+      "short": "HMV / CDJournal DB",
+      "pub": "HMV&BOOKS",
+      "kind": "음반·비평 데이터베이스",
+      "url": "https://www.hmv.co.jp/artist_%E3%82%B9%E3%83%94%E3%83%83%E3%83%84_000000000012708/item_Crispy_2810199"
+    },
+    "drumsmag_1990s": {
+      "title": "スピッツ、デビュー35周年記念｜﨑山龍男のドラミングから辿る90年代ディスコグラフィ",
+      "short": "드럼 매거진 1990년대 특집",
+      "pub": "リズム＆ドラム・マガジン",
+      "kind": "음악 전문지 특집",
+      "url": "https://drumsmagazine.jp/special/spitz-tatsuo-sakiyama-discography-1990s/"
+    },
+    "mikiki_sora": {
+      "title": "スピッツ『空の飛び方』論 “スパイダー”における裏切りと断絶",
+      "short": "Mikiki 『空の飛び方』론",
+      "pub": "Mikiki",
+      "kind": "음악 전문 매체 평론",
+      "url": "https://mikiki.tokyo.jp/articles/-/39488"
+    },
+    "rockinon_design": {
+      "title": "『スピッツのデザイン』はスピッツの30年超の偉大な歩みをアートワークから辿る",
+      "short": "rockin'on(スピッツのデザイン)",
+      "pub": "rockin'on.com",
+      "kind": "음악 전문 매체 기사",
+      "url": "https://rockinon.com/news/detail/173148"
+    },
+    "rockinon_subsc2019": {
+      "title": "デビューアルバムから本日発売の『見っけ』までサブスク解禁",
+      "short": "rockin'on 스트리밍 공개 보도",
+      "pub": "rockin'on.com",
+      "date": "2019.10.09",
+      "kind": "음악 전문 매체 보도",
+      "url": "https://rockinon.com/news/detail/189797"
+    },
+    "natalie_rieco": {
+      "title": "rieco「信じて」インタビュー (2/2)",
+      "short": "음악 나탈리(rieco 인터뷰)",
+      "pub": "音楽ナタリー",
+      "kind": "음악 전문 매체 인터뷰",
+      "url": "https://natalie.mu/music/pp/rieco03/page/2"
+    },
+    "official_soratovideo": {
+      "title": "ソラトビデオ | SPITZ OFFICIAL WEB SITE",
+      "short": "스핏츠 공식(ソラトビデオ)",
+      "pub": "スピッツ公式サイト",
+      "kind": "공식 디스코그래피",
+      "url": "https://spitz-web.com/discography/video-01/"
+    },
+    "official_cyclehit_pl": {
+      "title": "CYCLE HIT PLAYLIST 2025→1991 Spitz Debut 35th Limited-time Edition",
+      "short": "스핏츠 공식(35주년 플레이리스트)",
+      "pub": "スピッツ公式サイト",
+      "kind": "공식 디스코그래피",
+      "url": "https://spitz-web.com/discography/album-20/"
+    },
+    "umj_20220715": {
+      "title": "スピッツ 5年ぶりのライヴ映像作品 2作同時リリース決定！",
+      "short": "유니버설 뮤직(2022.07.15)",
+      "pub": "UNIVERSAL MUSIC JAPAN",
+      "date": "2022.07.15",
+      "kind": "공식 뉴스",
+      "url": "https://www.universal-music.co.jp/spitz/news/2022-07-15/"
+    },
+    "spimo_nekochigura": {
+      "title": "VIDEO/DVD/Blu-ray — SPITZ mobile Discography",
+      "short": "SPITZ mobile(猫ちぐらの夕べ)",
+      "pub": "SPITZ mobile",
+      "kind": "공식 모바일 디스코그래피",
+      "url": "https://sp.spimo.net/discography/detail/93/"
+    },
+    "spimo_yss2013": {
+      "title": "Spitz Sunset 2013 Special Feature",
+      "short": "SPITZ mobile(横浜サンセット2013)",
+      "pub": "SPITZ mobile",
+      "kind": "공식 모바일 특집",
+      "url": "https://sp.spimo.net/feature/yss2013_specialquestion_answer"
+    },
+    "tfm_manyuki_p41": {
+      "title": "SPITZ 草野マサムネのロック大陸漫遊記 온에어 리스트",
+      "short": "TOKYO FM 온에어 리스트",
+      "pub": "TOKYO FM",
+      "kind": "방송국 공식 기록",
+      "url": "https://www.tfm.co.jp/manyuki/p41"
+    },
+    "jawiki_hadaka": {
+      "title": "裸のままで - Wikipedia",
+      "short": "일본어 위키백과(裸のままで)",
+      "pub": "Wikipedia",
+      "kind": "백과 2차 자료",
+      "url": "https://ja.wikipedia.org/wiki/%E8%A3%B8%E3%81%AE%E3%81%BE%E3%81%BE%E3%81%A7"
+    },
+    "jawiki_kimi": {
+      "title": "君が思い出になる前に - Wikipedia",
+      "short": "일본어 위키백과(君が思い出になる前に)",
+      "pub": "Wikipedia",
+      "kind": "백과 2차 자료",
+      "url": "https://ja.wikipedia.org/wiki/%E5%90%9B%E3%81%8C%E6%80%9D%E3%81%84%E5%87%BA%E3%81%AB%E3%81%AA%E3%82%8B%E5%89%8D%E3%81%AB"
+    },
+    "jawiki_yumejanai": {
+      "title": "夢じゃない - Wikipedia",
+      "short": "일본어 위키백과(夢じゃない)",
+      "pub": "Wikipedia",
+      "kind": "백과 2차 자료",
+      "url": "https://ja.wikipedia.org/wiki/%E5%A4%A2%E3%81%98%E3%82%83%E3%81%AA%E3%81%84"
+    },
+    "jawiki_indigo": {
+      "title": "インディゴ地平線 - Wikipedia",
+      "short": "일본어 위키백과(インディゴ地平線)",
+      "pub": "Wikipedia",
+      "kind": "백과 2차 자료",
+      "url": "https://ja.wikipedia.org/wiki/%E3%82%A4%E3%83%B3%E3%83%87%E3%82%A3%E3%82%B4%E5%9C%B0%E5%B9%B3%E7%B7%9A"
+    },
+    "jawiki_takeuchi": {
+      "title": "竹内鉄郎 - Wikipedia",
+      "short": "일본어 위키백과(타케우치 테츠로)",
+      "pub": "Wikipedia",
+      "kind": "백과 2차 자료",
+      "url": "https://ja.wikipedia.org/wiki/%E7%AB%B9%E5%86%85%E9%89%84%E9%83%8E"
+    },
+    "jawiki_soratovideo": {
+      "title": "ソラトビデオ - Wikipedia",
+      "short": "일본어 위키백과(ソラトビデオ)",
+      "pub": "Wikipedia",
+      "kind": "백과 2차 자료",
+      "url": "https://ja.wikipedia.org/wiki/%E3%82%BD%E3%83%A9%E3%83%88%E3%83%93%E3%83%87%E3%82%AA"
+    },
+    "jawiki_soratovideo2": {
+      "title": "ソラトビデオ2 - Wikipedia",
+      "short": "일본어 위키백과(ソラトビデオ2)",
+      "pub": "Wikipedia",
+      "kind": "백과 2차 자료",
+      "url": "https://ja.wikipedia.org/wiki/%E3%82%BD%E3%83%A9%E3%83%88%E3%83%93%E3%83%87%E3%82%AA2"
+    },
+    "setlistfm_1993": {
+      "title": "Spitz Average Setlists of year: 1993",
+      "short": "setlist.fm(1993)",
+      "pub": "setlist.fm",
+      "kind": "공연 데이터베이스",
+      "url": "https://www.setlist.fm/stats/average-setlist/spitz-53d4c361.html?year=1993"
+    },
+    "note_manyuki201901": {
+      "title": "【まとめ】ロック大陸漫遊記（2019年1月20日分）",
+      "short": "라디오 방송 요약(2019.01.20)",
+      "pub": "note.com",
+      "kind": "팬 청취 기록",
+      "url": "https://note.com/kimura511_output/n/n139d568af1c1"
+    },
+    "note_manyuki_hinyari": {
+      "title": "ロック大陸漫遊記文字起こし「ヒンヤリしたロックナンバーで漫遊記」",
+      "short": "라디오 청취 기록",
+      "pub": "note.com",
+      "kind": "팬 청취 기록",
+      "url": "https://note.com/right8883/n/nb4bf0a3c3f8a"
+    },
+    "ameblo_tobi": {
+      "title": "ロック大陸漫遊記「スピッツのとび曲で漫遊記！」",
+      "short": "라디오 청취 기록(とび曲 특집)",
+      "pub": "ameblo.jp",
+      "kind": "팬 청취 기록",
+      "url": "https://ameblo.jp/spzdsk/entry-12910788650.html"
+    },
+    "blog_sora": {
+      "title": "スピッツ「空の飛び方」(改訂版)",
+      "short": "팬 리뷰(空の飛び方)",
+      "pub": "livedoor blog",
+      "kind": "팬 평론",
+      "url": "https://megane0924.blog.jp/archives/5718756.html"
+    }
+  }
+}

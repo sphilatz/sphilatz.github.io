@@ -1,0 +1,722 @@
+{
+  "slug": "single-09",
+  "updated": "2026-12-17",
+  "about": "스핏츠 9th Single 『青い車』 심층 작품 해설·전곡 연구·음원 버전 비교·제작진·참고문헌.",
+  "intro": [
+    "『青い車』는 스핏츠가 1994년 7월 20일 발표한 9th 싱글로, 두 달 뒤인 9월 21일 발매된 정규 5집 <a href=\"../../albums/sora-no-tobikata/index.html\">『空の飛び方』</a>의 두 번째 선행 싱글이다. 초판은 단책형 8cm CD(PODH-1210)로 나왔고, 2000년 6월 28일 『Spitz Single Archives』 시리즈(12cm 맥시 싱글, POCH-1981)로 재발매되었다.",
+    "전작 8th 싱글 <a href=\"../single-08/index.html\">『空も飛べるはず』</a>와 마찬가지로 기타리스트 히지카타 타카유키(土方隆行)가 공동 프로듀스와 편곡을 맡았다. 원래는 커플링곡 「猫になりたい」를 표제곡으로 내세울 예정이었으나 발매 직전 「青い車」와 자리를 맞바꾸었다. 그 흔적은 고양이 모티프를 그대로 살린 초판 싱글 표지에 남았다. 표제곡 「青い車」는 사사지 마사노리(笹路正徳)가 복귀한 5집 앨범판과 믹스·길이에서 뚜렷한 차이를 보인다. 반면 커플링곡 「猫になりたい」는 정규 앨범에 실리지 않아 약 4년 8개월 동안 싱글에서만 들을 수 있었고, 1999년 <a href=\"../../albums/kachofugetsu/index.html\">『花鳥風月』</a>에 이르러 처음 앨범에 수록되었다."
+  ],
+  "introRefs": [
+    "page",
+    "discogs_podh1210",
+    "umj_poch1981",
+    "jawiki_aoikuruma"
+  ],
+  "story": {
+    "title": "작품 해설",
+    "toc": "작품 해설",
+    "lede": "1994년 히지카타 타카유키 프로듀스 체제의 배경, 무산된 ‘칠석 발매’ 기획과 A면·B면 교체 일화, 싱글 표지·뮤직비디오·공연, 30년을 넘긴 재평가 흐름을 정리한다.",
+    "chapters": [
+      {
+        "id": "story-production",
+        "h": "1994년 사운드의 전환점과 히지카타 타카유키 세션",
+        "body": [
+          "스핏츠는 1993년 4집 『Crispy!』에서 외부 프로듀서 사사지 마사노리를 맞아 팝 지향 편곡을 시도했고, 7th 싱글 「君が思い出になる前に」로 처음 오리콘 차트에 이름을 올렸다. 이어 1994년 봄 투어 『spitz live scramble '94 “Spring Has Come!”』을 마친 뒤 5집 『空の飛び方』 제작에 들어갔다. 음악 평론가 후시미 슌은 2024년 Mikiki 논고에서 1994년의 5집 시기를 팝의 친화력과 밴드 본래의 록 사운드 사이에서 균형점을 찾아 이후 스핏츠의 원형을 세운 전환기로 짚는다. 드러머 사키야마 타츠오 역시 『ドラム・マガジン』 1994년 11월호 인터뷰에서 전체 사운드를 감싸면서도 존재감 있는 드럼 튜닝을 의식했다고 돌아보았다.",
+          "이처럼 사사지 마사노리와 호흡을 맞추던 시기였지만, 8th 싱글 『空も飛べるはず』와 9th 싱글 『青い車』 두 작품만은 기타리스트이자 프로듀서인 히지카타 타카유키(土方隆行)가 공동 프로듀스와 편곡을 맡았다. 녹음 당시 사사지의 일정이 맞지 않아 대역으로 합류한 체제였다. 베스트 음반 『RECYCLE Greatest Hits of SPITZ』의 곡별 녹음 크레딧에 따르면 전작 「空も飛べるはず」가 1994년 1~2월 BAYBRIDGE STUDIO에서 녹음된 반면, 「青い車」는 1994년 2월 CRESCENT STUDIO에서 엔지니어 미야지마 테츠히로(宮島哲博)가 녹음과 믹스를 맡았다.",
+          "이후 5집 본편 녹음에서 사사지가 복귀하면서 히지카타 세션 4곡 가운데 3곡(「空も飛べるはず」·「ベビーフェイス」·「青い車」)은 사사지의 추가 프로덕션을 거쳐 앨범 버전으로 새로 다듬어졌고, 「猫になりたい」만 정규 앨범 수록에서 제외되어 훗날 『花鳥風月』로 이어졌다."
+        ],
+        "refs": [
+          "mikiki_sora",
+          "drumsmag_1990s",
+          "discogs_podh1210",
+          "discogs_recycle",
+          "jawiki_aoikuruma"
+        ]
+      },
+      {
+        "id": "story-tanabata-artwork",
+        "h": "무산된 ‘칠석 발매’ 기획과 고양이 표지의 유래",
+        "body": [
+          "이 싱글의 발매 과정에는 두 가지 인상적인 일화가 얽혀 있다. 첫째는 7월 7일 칠석 발매가 무산된 사연이다. 유니버설 뮤직 공식 사이트의 2012년 7월 5일 기사(디렉터 타케우치 오사무 코멘트 수록)에 따르면, 7월에 결성된 스핏츠는 1990년대 중반 크리스마스가 연인의 날로 소비되는 분위기에 대한 소소한 반발로 ‘칠석이야말로 일본의 연인의 날’이라는 이른바 ‘칠석 포교 활동’을 펼쳤다. 이 구상에 따라 9th 싱글을 1994년 7월 7일에 내고자 했으나 통상 발매일과 어긋난다는 이유로 성사되지 못해 7월 20일로 밀렸다. 칠석 발매의 바람은 이듬해 1995년 7월 7일 12th 싱글 『涙がキラリ☆』에서 비로소 실현되었다. 대신 발매 당일인 7월 20일 시부야 공회당과 7월 27일 난바 W'OHOL 단독 공연에 『たなばたの夜はクライマックス〜星空の底へ逃げ込め！』라는 제목을 붙여 칠석 콘셉트를 살렸다.",
+          "둘째는 A면과 B면의 막판 교체다. 『花鳥風月』 초회반 부클릿 대담에서 비롯되어 여러 방송과 자료로 전해진 바에 따르면, 원래 9th 싱글 표제곡으로 예정된 곡은 「猫になりたい」였다. 싱글 표지 역시 「猫になりたい」에 맞춰 고양이를 모티프로 미리 제작했으나, 발매 직전 표제곡이 「青い車」로 바뀌고 나서도 표지를 새로 찍지 않고 그대로 『青い車』 앞면에 썼다.",
+          "아트 디렉션과 디자인은 전작 『空も飛べるはず』부터 스핏츠와 오랜 협업을 시작한 키무라 유타카(木村豊 / Central67) 체제에 속하며, 2000년 12cm 재발매반(POCH-1981)의 Discogs 크레딧에서도 Central67 명의가 확인된다. 다만 초판 8cm 싱글의 개별 사진작가와 고양이 조형물 담당자는 공개 자료에서 확인되지 않는다."
+        ],
+        "refs": [
+          "umj_20120705",
+          "jawiki_aoikuruma",
+          "official_bio",
+          "tfm_neko",
+          "discogs_poch1981"
+        ]
+      },
+      {
+        "id": "story-mv-live",
+        "h": "타케우치 테츠로의 뮤직비디오, 투어와 영상 수록",
+        "body": [
+          "표제곡 「青い車」의 공식 뮤직비디오는 스핏츠의 수많은 대표 영상을 연출한 타케우치 테츠로(竹内鉄郎)가 감독했다. 고글을 쓰고 바람을 가르거나 쌍안경을 들여다보며 노래하는 쿠사노 마사무네의 장면이 강렬한 인상을 남겼으며, 2007년 싱글 『ルキンフォー』 뮤직비디오에서 과거 대표작들을 오마주할 때도 ‘쌍안경을 든 쿠사노’ 장면으로 다시 등장했다. 이 뮤직비디오는 1995년 VHS <a href=\"../../videos/soratovideo/index.html\">『ソラトビデオ』</a>에 처음 실렸고, <a href=\"../../videos/soratovideo-custom/index.html\">『ソラトビデオ・カスタム』</a>(2001)과 <a href=\"../../videos/soratovideo-complete/index.html\">『ソラトビデオCOMPLETE 1991-2011』</a>을 거쳐 2024년 9월 18일 발매된 『空の飛び方 30th Anniversary Edition』(UPCH-7679) 부속 Blu-ray에 첫 HD 리마스터판으로 수록되었다.",
+          "발매 직후인 1994년 여름에는 7월 20일 시부야 공회당과 7월 27일 난바 W'OHOL 단독 공연, 7월 31일 『蒜山ロックフェスティバル '94』 등에서 「青い車」를 선보였고, 11~12월에는 전국 13곳을 도는 『スピッツ “空飛び” JAMBOREE TOUR '94』를 개최했다. 이후에도 두 곡 모두 주요 공연의 핵심 레퍼토리로 남아 <a href=\"../../videos/hourou-hayabusa/index.html\">『放浪隼純情双六 Live 2000-2003』</a>, <a href=\"../../videos/thirty30fifty50/index.html\">『THIRTY30FIFTY50』</a>, <a href=\"../../videos/nekochigura-2020/index.html\">『猫ちぐらの夕べ』</a>, <a href=\"../../videos/new-mikke-2021/index.html\">『NEW MIKKE』</a> 등 여러 공식 라이브 영상 작품에 꾸준히 담겼다."
+        ],
+        "refs": [
+          "jawiki_soratovideo",
+          "jawiki_soratovideo_comp",
+          "weblio_lookinfor",
+          "official_bio",
+          "official_video04",
+          "official_video07",
+          "official_video17",
+          "official_video18",
+          "official_video19",
+          "official_video20",
+          "umj_20151023"
+        ]
+      },
+      {
+        "id": "story-editions-reception",
+        "h": "차트 성적, 판본 변천과 30년에 걸친 문화적 파급",
+        "body": [
+          "1994년 발매 당시 오리콘 주간 싱글 차트에서는 최고 27위, 등장 6회, 연간 329위를 기록하며 전작 『空も飛べるはず』의 1994년 초판 성적(28위)을 근소하게 웃돌았다. 브레이크 이전이라 단독 싱글 인증 기록은 없지만, 1999년 베스트 음반 <a href=\"../../albums/recycle-greatest-hits/index.html\">『RECYCLE Greatest Hits of SPITZ』</a>와 2006년 공식 싱글 컬렉션 <a href=\"../../albums/cyclehit-1991-1997/index.html\">『CYCLE HIT 1991-1997』</a>을 통해 표제곡이 널리 정착했고 커플링곡 「猫になりたい」 역시 『花鳥風月』에 수록되고 드라마 주제가로 쓰이면서 두터운 팬층을 얻었다.",
+          "판본은 1994년 7월 20일 초판 8cm CD(PODH-1210, JAN 4988005143969)와 2000년 6월 28일 12cm 재발매반(POCH-1981, JAN 4988005248206) 두 종이며, 오리지널 가라오케 트랙과 영상 특전은 모두 포함되지 않았다. 스핏츠 공식 사이트의 싱글 페이지에는 초판 발매일과 재발매 품번(POCH-1981)이 함께 적혀 있고, 오리콘·MusicBrainz 일부 항목에는 재발매일이 2000년 2월 6일로 잘못 등록되어 있으나 유니버설 뮤직 공식과 주요 음반 데이터베이스가 일치하는 2000년 6월 28일이 정확하다.",
+          "디지털 음원은 2012년 7월 11일 전곡 다운로드 발매와 2019년 10월 9일 스트리밍 공개를 통해 감상 환경이 열렸고, 2024년 마이나비 창업 50주년 웹 영화 『ミライヘキミト。』 엔딩 테마 기용, 2026년 3월 25일 데뷔 35주년 1년 한정 플레이리스트 <a href=\"../../albums/cyclehit-playlist-2025-1991/index.html\">『CYCLE HIT PLAYLIST 2025→1991』</a> 수록까지 30년을 넘어 꾸준한 사랑을 받고 있다."
+        ],
+        "refs": [
+          "jawiki_works",
+          "jawiki_aoikuruma",
+          "umj_poch1981",
+          "oricon_poch1981",
+          "umj_20120705",
+          "jawiki_band",
+          "official_mirai",
+          "official_playlist35",
+          "riaj_st"
+        ]
+      }
+    ]
+  },
+  "creditsSection": {
+    "id": "credits",
+    "title": "제작진 및 참여진",
+    "toc": "제작진",
+    "lede": "9th 싱글 초판(PODH-1210)·2000년 재발매반(POCH-1981) 및 관련 공식·Discogs 크레딧에서 확인된 제작진과 연주자 정보다.",
+    "groups": [
+      {
+        "category": "core-staff",
+        "items": [
+          {
+            "role": "프로듀서 · 편곡",
+            "roleOriginal": "Produced & Arranged by",
+            "entries": [
+              {
+                "name": "히지카타 타카유키",
+                "original": "土方隆行",
+                "works": "전곡 (트랙 01~02)"
+              },
+              {
+                "name": "스핏츠",
+                "original": "スピッツ",
+                "works": "전곡 (트랙 01~02)"
+              }
+            ],
+            "refs": [
+              "discogs_podh1210",
+              "jawiki_aoikuruma"
+            ]
+          },
+          {
+            "role": "작사 · 작곡",
+            "entries": [
+              {
+                "name": "쿠사노 마사무네",
+                "original": "草野正宗",
+                "works": "전곡 (트랙 01~02)"
+              }
+            ],
+            "refs": [
+              "discogs_podh1210"
+            ]
+          },
+          {
+            "role": "디렉터 · 이그제큐티브 프로듀서 · 매니저",
+            "entries": [
+              {
+                "name": "타케우치 오사무",
+                "original": "竹内修",
+                "affiliation": "Polydor",
+                "note": "Director"
+              },
+              {
+                "name": "타카하시 노부히코",
+                "original": "高橋信彦",
+                "affiliation": "Road & Sky",
+                "note": "Executive Producer"
+              },
+              {
+                "name": "사카구치 유지",
+                "original": "坂口優治",
+                "note": "Personal Manager"
+              }
+            ],
+            "refs": [
+              "discogs_podh1210"
+            ]
+          }
+        ]
+      },
+      {
+        "category": "musicians",
+        "items": [
+          {
+            "role": "스핏츠",
+            "entries": [
+              {
+                "name": "쿠사노 마사무네",
+                "original": "草野マサムネ",
+                "instrument": "Vocals"
+              },
+              {
+                "name": "미와 테츠야",
+                "original": "三輪テツヤ",
+                "instrument": "Guitars"
+              },
+              {
+                "name": "타무라 아키히로",
+                "original": "田村明浩",
+                "instrument": "Bass Guitar"
+              },
+              {
+                "name": "사키야마 타츠오",
+                "original": "﨑山龍男",
+                "instrument": "Drums"
+              }
+            ],
+            "refs": [
+              "discogs_podh1210",
+              "jawiki_aoikuruma"
+            ]
+          }
+        ]
+      },
+      {
+        "category": "support-musicians",
+        "items": [
+          {
+            "role": "게스트 키보드",
+            "entries": [
+              {
+                "name": "후지이 리오",
+                "original": "藤井理央",
+                "instrument": "Keyboards",
+                "works": "「猫になりたい」 (트랙 02 고유 크레딧)"
+              }
+            ],
+            "refs": [
+              "discogs_podh1210"
+            ]
+          }
+        ]
+      },
+      {
+        "category": "recording-sound",
+        "items": [
+          {
+            "role": "녹음 · 믹싱 엔지니어",
+            "roleOriginal": "Recorded & Mixed by",
+            "entries": [
+              {
+                "name": "미야지마 테츠히로",
+                "original": "宮島哲博"
+              }
+            ],
+            "refs": [
+              "discogs_podh1210",
+              "discogs_recycle"
+            ]
+          },
+          {
+            "role": "녹음 · 믹스 스튜디오",
+            "entries": [
+              {
+                "name": "CRESCENT STUDIO",
+                "note": "1994년 2월 「青い車」 녹음·믹스"
+              }
+            ],
+            "refs": [
+              "discogs_recycle"
+            ]
+          }
+        ]
+      },
+      {
+        "category": "artwork-design",
+        "items": [
+          {
+            "role": "아트 디렉션 · 디자인",
+            "roleOriginal": "Art Direction & Design",
+            "entries": [
+              {
+                "name": "키무라 유타카",
+                "original": "木村豊",
+                "affiliation": "Central67",
+                "note": "2000년 재발매반(POCH-1981) 크레딧 확인 포함"
+              }
+            ],
+            "refs": [
+              "discogs_poch1981"
+            ]
+          }
+        ]
+      },
+      {
+        "category": "cinematography-post",
+        "items": [
+          {
+            "role": "뮤직비디오 감독",
+            "entries": [
+              {
+                "name": "타케우치 테츠로",
+                "original": "竹内鉄郎",
+                "works": "「青い車」 공식 뮤직비디오"
+              }
+            ],
+            "refs": [
+              "jawiki_soratovideo",
+              "jawiki_soratovideo_comp"
+            ]
+          }
+        ]
+      },
+      {
+        "category": "production-distribution",
+        "items": [
+          {
+            "role": "레이블 · 발매사",
+            "entries": [
+              {
+                "name": "폴리도르",
+                "original": "Polydor",
+                "note": "1994년 8cm 초판 (PODH-1210 · JAN 4988005143969)"
+              },
+              {
+                "name": "폴리도르 / 유니버설 뮤직 재팬",
+                "original": "Polydor / UNIVERSAL MUSIC JAPAN",
+                "note": "2000년 12cm 재발매반 (POCH-1981 · JAN 4988005248206)"
+              }
+            ],
+            "refs": [
+              "discogs_podh1210",
+              "umj_poch1981",
+              "tower_podh1210",
+              "tower_poch1981"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "songs": {
+    "track-01": {
+      "body": [
+        "5집 <a href=\"../../albums/sora-no-tobikata/index.html#track-10\">『空の飛び方』</a>에서 두 번째 선행 싱글로 발매된 표제곡이다. 4/4박자, A장조(나란한조 F#m), BPM 122 안팎의 경쾌한 기타 팝으로, 소리가 조용히 떠오르는 페이드인 인트로가 돋보인다. 1994년 2월 CRESCENT STUDIO에서 히지카타 타카유키 공동 프로듀스, 미야지마 테츠히로 녹음·믹스로 완성되었다.",
+        "제작 비화로는 쿠사노 마사무네의 지각 일화가 유명하다. 다만 자료에 따라 두 갈래로 전해진다. Wikipedia 등 2차 자료에서는 쿠사노가 리허설에 지각한 사이 다른 멤버들이 원래 구상보다 경쾌한 템포로 편곡을 마쳐 버렸다고 전한다. 반면 2023년 10월 15일 라디오 『SPITZ 草野マサムネのロック大陸漫遊記』(청취자 녹취 기록)에서 쿠사노 본인은 녹음 스튜디오에 지각했을 때 이미 기타 솔로 녹음이 끝나 있어 미안한 마음에 말을 꺼내지 못했으나, 나중에 다시 들어 보니 멋진 솔로여서 오히려 지각하길 잘했다고 회고했다.",
+        "가사는 상쾌한 기타 팝 사운드와 대조되는 서늘하고 환상적인 심상으로 오랫동안 해석이 갈렸다. Mikiki(2024)의 평론가 후시미 슌은 의미의 안착을 거부하는 잔혹함과 단절에 주목했고, CDJournal(2025)은 미숙함과 우울에서 벗어나 마음의 재생으로 향하는 여정으로 읽었다. 1994년 TV 아사히 『OH!エルくらぶ』 엔딩 테마, 2006년 영화 『海でのはなし。』 삽입곡, 2024년 마이나비 웹 영화 『ミライヘキミト。』 엔딩 테마로 이어졌으며, 만화가 요시모토 요시토모의 단편집 『青い車』(1996, 2004년 영화화) 제목과 2025년 영화 『楓』 속 ‘푸른 차’ 모티프에도 직접 영향을 주었다. 트리뷰트 음반 『一期一会 Sweets for my SPITZ』의 겐토우키(ゲントウキ), bird, Lisa Halim 등의 커버도 있다.",
+        "스튜디오 음원은 <strong>Single Version</strong>(4분 58초~5분 00초)과 5집 <strong>Album Version</strong>(4분 39초~4분 42초)이 뚜렷이 갈린다. 히지카타 프로듀스 싱글판은 C멜로디 보컬에 이펙트를 걸고 아우트로 프레이즈를 4회 반복하는 반면, 사사지가 추가 프로덕션·리믹스를 맡은 5집 앨범판은 후렴 화음을 보강하고 C멜로디 이펙트를 덜어 낸 뒤 아우트로를 2회로 줄여 약 19~20초 짧다. <a href=\"../../albums/recycle-greatest-hits/index.html\">『RECYCLE』</a>과 <a href=\"../../albums/cyclehit-1991-1997/index.html#track-09\">『CYCLE HIT 1991-1997』</a>(2006·2017 스티븐 마커슨 리마스터)은 싱글판을, 2024년 『空の飛び方 30th Anniversary Edition』(에밀리 라자 리마스터)은 앨범판을 수록했다."
+      ],
+      "table": {
+        "caption": "「青い車」 스튜디오 음원 버전 및 주요 수록 계보",
+        "head": [
+          "버전",
+          "길이",
+          "최초 수록 · 주요 후속 수록",
+          "확인된 차이"
+        ],
+        "rows": [
+          [
+            "Single Version (오리지널 믹스)",
+            "4:58~5:00",
+            "9th 싱글(PODH-1210 / POCH-1981) → 『RECYCLE』(1999) → 『CYCLE HIT 1991-1997』(2006·2017)",
+            "히지카타 타카유키 & 스핏츠 프로듀스, C멜로디 보컬 이펙트 유지, 아우트로 4회 반복"
+          ],
+          [
+            "Album Version (사사지 추가 프로덕션)",
+            "4:39~4:42",
+            "5집 『空の飛び方』(1994) → 『空の飛び方 30th Anniversary Edition』(2024, 에밀리 라자 리마스터)",
+            "후렴 화음 추가, C멜로디 보컬 이펙트 제거, 아우트로 2회로 단축(싱글판보다 약 19~20초 짧음)"
+          ]
+        ]
+      },
+      "refs": [
+        "discogs_podh1210",
+        "discogs_recycle",
+        "chordwiki_aoikuruma",
+        "jawiki_aoikuruma",
+        "kakera_guitar2023",
+        "mikiki_sora",
+        "cdjournal_spitz",
+        "utanet_aoikuruma",
+        "official_mirai",
+        "natalie_wowow",
+        "oricon_kaede2025",
+        "cdjournal_ichigo",
+        "spitzasia_diff",
+        "jawiki_sora_album",
+        "tower_cyclehit2017"
+      ]
+    },
+    "track-02": {
+      "body": [
+        "9th 싱글의 커플링으로 처음 발표되어 정규 앨범에는 실리지 않은 대표 B면곡이다(재생시간 약 4분 58초, 4/4박자, BPM 약 110). 히지카타 타카유키 & 스핏츠 공동 프로듀스, 미야지마 테츠히로 녹음·믹스로 제작되었으며, 키보디스트 후지이 리오(藤井理央)가 이 곡 고유의 게스트 연주자로 참여했다. 발매 직전까지 표제곡 후보였기 때문에 초판 싱글 표지에 고양이 모티프가 남았다.",
+        "음악적으로는 담백한 가창 속에 절묘한 리듬 감속을 심어 둔 후렴 구조가 높이 평가받는다. 8분음표에서 4분음표, 2분음표로 음가가 단계적으로 느려지며 마디 경계를 넘는 싱커페이션이 독특한 여운과 흡인력을 만든다. 묘원 곁 어둑한 아파트의 풍경에 ‘고양이가 되어 곁에 있고 싶다’는 간절한 애착을 겹쳐 놓은 가사도 깊은 여운을 남긴다. 2025년 5월 라디오 『ロック大陸漫遊記』에서는 쿠사노가 가사 속 시칠리아 그림엽서를 계기로 이 곡을 직접 선곡해 소개하기도 했다. 2020년 3월 방송에서는 사이토 카즈요시가 스핏츠의 동명곡 때문에 자작곡 제목을 바꾼 사연이 소개되기도 했다.",
+        "정규 5집 수록이 보류되면서 약 4년 8개월간 8cm 싱글에서만 접할 수 있었으나, 1999년 3월 25일 스페셜 앨범 <a href=\"../../albums/kachofugetsu/index.html#track-06\">『花鳥風月』</a>(6번 트랙)으로 처음 앨범에 담겼고 2021년 9월 15일 <a href=\"../../albums/kachofugetsu-plus/index.html#track-06\">『花鳥風月+』</a>에서 스티븐 마커슨 리마스터(CD)와 고테츠 토오루 커팅(2LP)으로 복각되었다. 싱글판과 『花鳥風月』판은 기본적으로 동일 테이크·믹스이나, 일부 팬 검증 사이트에서는 마지막 후렴 직전 무음 구간의 미세한 단축을 지적해 이설이 존재한다.",
+        "2003년 BS-i 드라마 『恋する日曜日』 제25화 「猫」(주연 마에다 아키)의 주제가로 쓰였고, 공식 팬클럽 이벤트 『GO!GO!スカンジナビア』 연주 희망곡 설문에서 압도적 1위를 이어 가며 첫 명예의 전당에 올랐다. 트리뷰트 음반 『一期一会 Sweets for my SPITZ』에서는 츠지 아야노(つじあやの)가 커버했고, 스핏츠 자신의 공식 라이브 영상도 <a href=\"../../videos/jamboree-2/index.html\">『JAMBOREE 2』</a>, <a href=\"../../videos/jamboree-deluxe/index.html\">『ジャンボリー・デラックス』</a>, <a href=\"../../videos/thirty30fifty50/index.html\">『THIRTY30FIFTY50』</a>, <a href=\"../../videos/nekochigura-2020/index.html\">『猫ちぐらの夕べ』</a>, <a href=\"../../videos/go-go-scandinavia-8/index.html\">『GO!GO!スカンジナビア vol.8』</a> 등에 두루 수록되어 있다."
+      ],
+      "refs": [
+        "discogs_podh1210",
+        "jawiki_aoikuruma",
+        "jawiki_kachofugetsu",
+        "chordwiki_neko",
+        "tfm_neko",
+        "tfm_manyuki_p27",
+        "kakera_202003",
+        "tvdrama_neko",
+        "livefans_gosuka7",
+        "umj_kachofugetsu_plus",
+        "moma_kachofugetsu",
+        "official_video04",
+        "official_video07",
+        "official_video17",
+        "official_video18",
+        "official_video20"
+      ]
+    }
+  },
+  "refs": {
+    "page": {
+      "title": "青い車 | SPITZ OFFICIAL WEB SITE",
+      "pub": "SPITZ OFFICIAL WEB SITE",
+      "url": "https://spitz-web.com/discography/single-09/",
+      "kind": "공식 자료",
+      "note": "9th 싱글 공식 디스코그래피(발매일·수록곡·재발매 품번 확인)"
+    },
+    "umj_poch1981": {
+      "title": "青い車[CD MAXI] - スピッツ - UNIVERSAL MUSIC JAPAN",
+      "pub": "UNIVERSAL MUSIC JAPAN",
+      "url": "https://www.universal-music.co.jp/spitz/products/poch-1981/",
+      "kind": "공식 자료(음반사)",
+      "note": "2000년 12cm 재발매반 품번(POCH-1981)·발매일(2000.06.28) 확인"
+    },
+    "umj_20120705": {
+      "title": "公式リリース楽曲全曲配信決定！ ＆ 夏のイベント情報（更新版）",
+      "pub": "UNIVERSAL MUSIC JAPAN",
+      "url": "https://www.universal-music.co.jp/spitz/news/2012-07-0705/",
+      "kind": "공식 자료(음반사)",
+      "note": "타케우치 오사무 코멘트(칠석 포교 활동) 및 2012.07.11 전곡 다운로드 공개 확인"
+    },
+    "umj_20151023": {
+      "title": "2016年1月1日発売映像商品『THE GREAT JAMBOREE 2014",
+      "pub": "UNIVERSAL MUSIC JAPAN",
+      "url": "https://www.universal-music.co.jp/spitz/news/2015-10-23/",
+      "kind": "공식 자료(음반사)",
+      "note": "FESTIVARENA 디럭스 특전 라이브 CD 「青い車」 수록 확인"
+    },
+    "umj_kachofugetsu_plus": {
+      "title": "9月15日（水）スペシャル・アルバム『花鳥風月』にレア楽曲を加え",
+      "pub": "UNIVERSAL MUSIC JAPAN",
+      "url": "https://www.universal-music.co.jp/spitz/news/2021-05-06/",
+      "kind": "공식 자료(음반사)",
+      "note": "2021년 『花鳥風月+』 스티븐 마커슨 리마스터·고테츠 토오루 커팅 확인"
+    },
+    "official_bio": {
+      "title": "BIOGRAPHY | SPITZ OFFICIAL WEB SITE",
+      "pub": "SPITZ OFFICIAL WEB SITE",
+      "url": "https://spitz-web.com/profile/biography/",
+      "kind": "공식 자료",
+      "note": "1994년 단독 공연(칠석 공연명) 및 가을 투어 연혁 확인"
+    },
+    "official_mirai": {
+      "title": "オリジナルWEB映画『ミライヘキミト。』 エンディング・テーマに",
+      "pub": "SPITZ OFFICIAL WEB SITE",
+      "url": "https://spitz-web.com/news/7489/",
+      "kind": "공식 자료",
+      "note": "2024년 마이나비 창업 50주년 웹 영화 엔딩 테마 기용 확인"
+    },
+    "official_playlist35": {
+      "title": "CYCLE HIT PLAYLIST 2025→1991 Spitz Debut 35th Limited-time",
+      "pub": "SPITZ OFFICIAL WEB SITE",
+      "url": "https://spitz-web.com/discography/album-20/",
+      "kind": "공식 자료",
+      "note": "2026년 3월 25일 1년간 한정 플레이리스트 43번 트랙 수록 확인"
+    },
+    "official_video04": {
+      "title": "JAMBOREE 2 | SPITZ OFFICIAL WEB SITE",
+      "pub": "SPITZ OFFICIAL WEB SITE",
+      "url": "https://spitz-web.com/discography/video-04/",
+      "kind": "공식 자료",
+      "note": "『JAMBOREE 2』 「猫になりたい」 라이브 수록 확인"
+    },
+    "official_video07": {
+      "title": "ジャンボリー・デラックス | SPITZ OFFICIAL WEB SITE",
+      "pub": "SPITZ OFFICIAL WEB SITE",
+      "url": "https://spitz-web.com/discography/video-07/",
+      "kind": "공식 자료",
+      "note": "『ジャンボリー・デラックス』 「猫になりたい」 라이브 수록 확인"
+    },
+    "official_video17": {
+      "title": "SPITZ 30th ANNIVERSARY TOUR “THIRTY30FIFTY50”",
+      "pub": "SPITZ OFFICIAL WEB SITE",
+      "url": "https://spitz-web.com/discography/video-17/",
+      "kind": "공식 자료",
+      "note": "2017 요코하마 아리나 「猫になりたい」 수록 확인"
+    },
+    "official_video18": {
+      "title": "スピッツ コンサート 2020 “猫ちぐらの夕べ” | SPITZ OFFICIAL WEB",
+      "pub": "SPITZ OFFICIAL WEB SITE",
+      "url": "https://spitz-web.com/discography/video-18/",
+      "kind": "공식 자료",
+      "note": "2020 도쿄 가든 시어터 「猫になりたい」 수록 확인"
+    },
+    "official_video19": {
+      "title": "LIVE Blu-ray & DVD - SPITZ JAMBOREE TOUR 2021 “NEW MIKKE”",
+      "pub": "SPITZ OFFICIAL WEB SITE",
+      "url": "https://spitz-web.com/discography/video-19/",
+      "kind": "공식 자료",
+      "note": "2021 피아 아리나 MM 「青い車」 수록 확인"
+    },
+    "official_video20": {
+      "title": "Spitzbergen 30th Anniversary Tour “GO!GO!スカンジナビア vol.8”",
+      "pub": "SPITZ OFFICIAL WEB SITE",
+      "url": "https://spitz-web.com/discography/video-20/",
+      "kind": "공식 자료",
+      "note": "『GO!GO!スカンジナビア vol.8』 「猫になりたい」 수록 확인"
+    },
+    "riaj_st": {
+      "title": "ストリーミング認定 | 一般社団法人 日本レコード協会 (RIAJ)",
+      "pub": "일본레코드협회(RIAJ)",
+      "url": "https://www.riaj.or.jp/data/st/",
+      "kind": "공식 집계(협회)",
+      "note": "단독 인증 미등재 확인"
+    },
+    "discogs_podh1210": {
+      "title": "スピッツ – 青い車 – CD (Mini, Single), 1994 [r5981425] | Discogs",
+      "pub": "Discogs",
+      "url": "https://www.discogs.com/release/5981425-%E3%82%B9%E3%83%94%E3%83%83%E3%83%84-%E9%9D%92%E3%81%84%E8%BB%8A",
+      "kind": "음반 데이터베이스",
+      "note": "초판 8cm(PODH-1210) JAN·프로듀스·엔지니어·후지이 리오 키보드 크레딧 확인"
+    },
+    "discogs_poch1981": {
+      "title": "スピッツ – 青い車 – CD (Single, Reissue, Stereo), 2000 [r37317111",
+      "pub": "Discogs",
+      "url": "https://www.discogs.com/it/release/37317111-%E3%82%B9%E3%83%94%E3%83%83%E3%83%84-%E9%9D%92%E3%81%84%E8%BB%8A",
+      "kind": "음반 데이터베이스",
+      "note": "2000년 재발매반 Central67 아트 디렉션·디자인 크레딧 확인"
+    },
+    "discogs_recycle": {
+      "title": "Recycle - Greatest Hits Of Spitz - Discogs",
+      "pub": "Discogs",
+      "url": "https://www.discogs.com/release/23555123-Spitz-Recycle-Greatest-Hits-Of-Spitz",
+      "kind": "음반 데이터베이스",
+      "note": "「青い車」 1994년 2월 CRESCENT STUDIO 녹음·믹스 및 싱글판 수록 확인"
+    },
+    "tower_podh1210": {
+      "title": "青い車/スピッツ",
+      "pub": "TOWER RECORDS ONLINE",
+      "url": "https://tower.jp/item/561567",
+      "kind": "유통 데이터베이스",
+      "note": "초판 8cm(PODH-1210) 서지 확인"
+    },
+    "tower_poch1981": {
+      "title": "青い車/スピッツ",
+      "pub": "TOWER RECORDS ONLINE",
+      "url": "https://tower.jp/item/556061",
+      "kind": "유통 데이터베이스",
+      "note": "2000년 12cm(POCH-1981) 서지 확인"
+    },
+    "tower_cyclehit2017": {
+      "title": "CYCLE HIT 1991～1997 Spitz Complete Single Collection＜通常盤",
+      "pub": "TOWER RECORDS ONLINE",
+      "url": "https://tower.jp/item/4497277",
+      "kind": "유통 데이터베이스",
+      "note": "2017년 스티븐 마커슨 리마스터 사양 확인"
+    },
+    "oricon_poch1981": {
+      "title": "青い車 | スピッツ - オリコンニュース（ORICON NEWS）",
+      "pub": "ORICON NEWS",
+      "url": "https://www.oricon.co.jp/prof/96133/products/195347/1/",
+      "kind": "음악 매체·DB",
+      "note": "재발매일 2000.02.06 오기 존재 확인(정규일은 2000.06.28)"
+    },
+    "oricon_kaede2025": {
+      "title": "映画『楓』副音声上映が決定 福士蒼汰「登場人物の“秘密”も味わって",
+      "pub": "ORICON NEWS",
+      "url": "https://www.oricon.co.jp/news/2427059/full/",
+      "kind": "음악·영화 매체",
+      "note": "2025년 영화 『楓』의 「青い車」 모티프 반영 확인"
+    },
+    "mikiki_sora": {
+      "title": "スピッツ『空の飛び方』論 “スパイダー”における裏切りと断絶 - Mikiki",
+      "pub": "Mikiki",
+      "url": "https://mikiki.tokyo.jp/articles/-/39488",
+      "kind": "음악 평론",
+      "note": "1994년 5집 시기의 음악사적 위치 및 「青い車」 가사 평론"
+    },
+    "drumsmag_1990s": {
+      "title": "スピッツ、デビュー35周年記念｜﨑山龍男のドラミングから辿る90",
+      "pub": "リズム＆ドラム・マガジン",
+      "url": "https://drumsmagazine.jp/special/spitz-tatsuo-sakiyama-discography-1990s/",
+      "kind": "전문 매체 인터뷰",
+      "note": "사키야마 타츠오 1994년 드럼 사운드 의도 확인"
+    },
+    "cdjournal_spitz": {
+      "title": "誰にも真似できない魔法のコトバ スピッツ草野マサムネの優しくて",
+      "pub": "CDJournal",
+      "url": "https://www.cdjournal.com/main/research/spitz/9492",
+      "kind": "음악 평론",
+      "note": "「青い車」 가사 해석 평론"
+    },
+    "cdjournal_ichigo": {
+      "title": "『一期一会』参加アーティストが次々と新曲を - CDJournal ニュース",
+      "pub": "CDJournal",
+      "url": "https://www.cdjournal.com/main/news/-/3834",
+      "kind": "음악 매체",
+      "note": "트리뷰트 음반 『一期一会』 겐토우키·츠지 아야노 커버 확인"
+    },
+    "natalie_wowow": {
+      "title": "「スピッツ 猫ちぐらの夕べ WOWOWスペシャルエディション」特集",
+      "pub": "音楽ナタリー",
+      "url": "https://natalie.mu/music/pp/wowow_spitz",
+      "kind": "음악 매체",
+      "note": "요시모토 요시토모 만화집 『青い車』 유래 등 문화적 파급 확인"
+    },
+    "tfm_neko": {
+      "title": "4月13日O.A.〜J-POP Memories〜「猫になりたい」スピッツ",
+      "pub": "TOKYO FM",
+      "url": "https://www.tfm.co.jp/song/smartphone/archive/64989",
+      "kind": "방송국 아카이브",
+      "note": "「猫になりたい」 A면 후보 경위 및 가사 수용 확인"
+    },
+    "tfm_manyuki_p27": {
+      "title": "SPITZ 草野マサムネのロック大陸漫遊記 -TOKYO FM 80.0MHz-",
+      "pub": "TOKYO FM",
+      "url": "https://www.tfm.co.jp/manyuki/p27",
+      "kind": "방송국 아카이브",
+      "note": "2025년 5월 방송 시칠리아 관련 「猫になりたい」 선곡 확인"
+    },
+    "tvdrama_neko": {
+      "title": "恋する日曜日 LOVE ON SUNDAY(1)（第25回）猫 - ドラマ詳細データ",
+      "pub": "テレビドラマデータベース",
+      "url": "https://www.tvdrama-db.com/drama_info/p/id-36968",
+      "kind": "방송 데이터베이스",
+      "note": "2003년 BS-i 드라마 『恋する日曜日』 제25화 주제가 확인"
+    },
+    "chordwiki_aoikuruma": {
+      "title": "青い車 - スピッツ 作詞・作曲：草野正宗 - ChordWiki",
+      "pub": "ChordWiki",
+      "url": "https://ja.chordwiki.org/wiki/%E9%9D%92%E3%81%84%E8%BB%8A",
+      "kind": "음악 데이터베이스",
+      "note": "조성(A장조)·박자·BPM 122 참고"
+    },
+    "chordwiki_neko": {
+      "title": "スピッツ 作詞：作曲：草野正宗 - 猫になりたい （歌 - ChordWiki",
+      "pub": "ChordWiki",
+      "url": "https://ja.chordwiki.org/wiki/%E7%8C%AB%E3%81%AB%E3%81%AA%E3%82%8A%E3%81%9F%E3%81%84%28%E3%82%B9%E3%83%94%E3%83%83%E3%83%84%29",
+      "kind": "음악 데이터베이스",
+      "note": "「猫になりたい」 4/4박자·BPM 110 참고"
+    },
+    "utanet_aoikuruma": {
+      "title": "スピッツ 青い車 歌詞 - 歌ネット",
+      "pub": "歌ネット",
+      "url": "https://www.uta-net.com/song/10049/",
+      "kind": "음악 데이터베이스",
+      "note": "영화 『海でのはなし。』 등 타이업 이력 참고"
+    },
+    "livefans_gosuka7": {
+      "title": "Spitzbergen tour 2018 \"GO!GO!スカンジナビア vol.7\" - LiveFans",
+      "pub": "LiveFans",
+      "url": "https://www.livefans.jp/groups/125029",
+      "kind": "공연 데이터베이스",
+      "note": "팬클럽 투어 연주 이력 참고"
+    },
+    "jawiki_aoikuruma": {
+      "title": "青い車 (曲) - Wikipedia",
+      "pub": "Wikipedia(ja)",
+      "url": "https://ja.wikipedia.org/wiki/%E9%9D%92%E3%81%84%E8%BB%8A_(%E6%9B%B2)",
+      "kind": "백과 2차 자료",
+      "note": "싱글 전반 개요·타이업·표지·버전 비교 보조"
+    },
+    "jawiki_works": {
+      "title": "スピッツの作品 - Wikipedia",
+      "pub": "Wikipedia(ja)",
+      "url": "https://ja.wikipedia.org/wiki/%E3%82%B9%E3%83%94%E3%83%83%E3%83%84%E3%81%AE%E4%BD%9C%E5%93%81",
+      "kind": "백과 2차 자료",
+      "note": "오리콘 최고 27위·등장 6회·1994 연간 329위 확인"
+    },
+    "jawiki_band": {
+      "title": "スピッツ (バンド) - Wikipedia",
+      "pub": "Wikipedia(ja)",
+      "url": "https://ja.wikipedia.org/wiki/%E3%82%B9%E3%83%94%E3%83%83%E3%83%84_(%E3%83%90%E3%83%B3%E3%83%89)",
+      "kind": "백과 2차 자료",
+      "note": "2019.10.09 전곡 스트리밍 공개일 확인"
+    },
+    "jawiki_sora_album": {
+      "title": "空の飛び方 - Wikipedia",
+      "pub": "Wikipedia(ja)",
+      "url": "https://ja.wikipedia.org/wiki/%E7%A9%BA%E3%81%AE%E9%A3%9B%E3%81%B3%E6%96%B9",
+      "kind": "백과 2차 자료",
+      "note": "5집 수록 Album Version 및 30주년 기념반 사양 보조"
+    },
+    "jawiki_kachofugetsu": {
+      "title": "花鳥風月 (スピッツのアルバム) - Wikipedia",
+      "pub": "Wikipedia(ja)",
+      "url": "https://ja.wikipedia.org/wiki/%E8%8A%B1%E9%B3%A5%E9%A2%A8%E6%9C%88_(%E3%82%B9%E3%83%94%E3%83%83%E3%83%84%E3%81%AE%E3%82%A2%E3%83%AB%E3%83%90%E3%83%A0)",
+      "kind": "백과 2차 자료",
+      "note": "「猫になりたい」 최초 앨범 수록 및 재생시간 보조"
+    },
+    "jawiki_soratovideo": {
+      "title": "ソラトビデオ - Wikipedia",
+      "pub": "Wikipedia(ja)",
+      "url": "https://ja.wikipedia.org/wiki/%E3%82%BD%E3%83%A9%E3%83%88%E3%83%93%E3%83%87%E3%82%AA",
+      "kind": "백과 2차 자료",
+      "note": "타케우치 테츠로 MV 감독 및 1995년 VHS 수록 확인"
+    },
+    "jawiki_soratovideo_comp": {
+      "title": "ソラトビデオCOMPLETE 1991-2011 - Wikipedia",
+      "pub": "Wikipedia(ja)",
+      "url": "https://ja.wikipedia.org/wiki/%E3%82%BD%E3%83%A9%E3%83%88%E3%83%93%E3%83%87%E3%82%AACOMPLETE_1991-2011",
+      "kind": "백과 2차 자료",
+      "note": "2011년 MV 전집 수록 확인"
+    },
+    "weblio_lookinfor": {
+      "title": "ルキンフォーとは？ わかりやすく解説 - Weblio辞書",
+      "pub": "Weblio",
+      "url": "https://www.weblio.jp/content/%E3%83%AB%E3%82%AD%E3%83%B3%E3%83%95%E3%82%A9%E3%83%BC",
+      "kind": "2차 자료",
+      "note": "『ルキンフォー』 MV 오마주 장면 참고"
+    },
+    "spitzasia_diff": {
+      "title": "原曲とミックス曲の違いについて - FC2",
+      "pub": "spitzasia.web.fc2.com",
+      "url": "https://spitzasia.web.fc2.com/album_different.html",
+      "kind": "팬 음원 검증 자료",
+      "note": "「青い車」 싱글판 vs 5집 앨범판 3대 차이점 정리"
+    },
+    "moma_kachofugetsu": {
+      "title": "花鳥風月+",
+      "pub": "개인 사이트(moma-bd)",
+      "url": "https://moma-bd.com/spitz.katyouhugetsu.htm",
+      "kind": "팬 음원 검증 자료",
+      "note": "「猫になりたい」 후렴 전 무음 구간 미세 단축 이설 참고"
+    },
+    "kakera_guitar2023": {
+      "title": "ギターソロは「歌やメロディーで表現できない風景を表現するんだ",
+      "pub": "kakera-dx.hatenablog.com",
+      "url": "https://kakera-dx.hatenablog.com/entry/25379ff3d7bd5503fb2474781f62371e",
+      "kind": "라디오 방송 청취 기록",
+      "note": "2023.10.15 『ロック大陸漫遊記』 기타 솔로 지각 회고 녹취"
+    },
+    "kakera_202003": {
+      "title": "心躍る、ツェッペリン風味の楽曲たち・・・で漫遊記 - 隠れ家",
+      "pub": "kakera-dx.hatenablog.com",
+      "url": "https://kakera-dx.hatenablog.com/entry/eb7074fa2f3fab2670fb13fb98e43eac",
+      "kind": "라디오 방송 청취 기록",
+      "note": "2020.03.01 사이토 카즈요시 곡명 중복 일화 녹취"
+    }
+  }
+}

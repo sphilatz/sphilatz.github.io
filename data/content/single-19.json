@@ -1,0 +1,830 @@
+{
+  "slug": "single-19",
+  "updated": "2026-12-17",
+  "about": "스핏츠 19th Single 『楓／スピカ』 심층 작품 해설·양A면 전곡 연구·28년 3단계 롱테일 수용·제작진·참고문헌.",
+  "intro": [
+    "『楓／スピカ』는 스핏츠가 1998년 7월 7일(칠석) 발매한 19th 싱글이자 전작 <a href=\"../single-18/index.html\">『冷たい頬／謝々！』</a>에 이은 두 번째 양A면(더블 A면) 싱글이다. 정규 8집 <a href=\"../../albums/fake-fur/index.html\">『フェイクファー』</a>에서 발라드 <strong>「楓」</strong>를 선별하고, 8집 세션에서 가장 먼저 녹음되었으나 앨범 본편에는 실리지 않았던 신곡 <strong>「スピカ」</strong>를 짝지어 발표했다.",
+    "초판은 앞·뒤 배치가 서로 다른 두 가지 양면 표지 사양의 8cm CD(PODH-1424)로 발매되었고(같은 날 『フェイクファー』 한정 아날로그 LP도 동시 발매), 2000년 6월 28일 『Spitz Single Archives』 제19탄 12cm 맥시 싱글(POCH-1991)로 재발매되었다. 발매 당시에는 오리콘 주간 최고 <strong>10위</strong>(등장 8주, 2차 집계 약 14.2만 장)로 차분한 출발을 보였으나, 이후 「楓」가 1999년 드라마 『Over Time』, 2017년 CM 커버, 2022년 드라마 『silent』, 2025년 12월 개봉한 스핏츠 사상 첫 곡 원안 영화 『楓』을 거치며 세대를 넘어 확산되었다. 그 결과 2026년에는 <strong>오리콘 누적 스트리밍 2억 회와 RIAJ 더블 플래티넘</strong>, YouTube MV 1억 회를 돌파하며 28년에 걸친 이례적 장기 비약을 이루었다."
+  ],
+  "introRefs": [
+    "page",
+    "umj_poch1991",
+    "discogs_podh1424",
+    "oricon_podh1424",
+    "jawiki_kaede",
+    "oricon_200m",
+    "prtimes_202607_st",
+    "toei_kaede"
+  ],
+  "story": {
+    "title": "작품 해설",
+    "toc": "작품 해설",
+    "lede": "셀프 프로듀스 과도기인 1997~1998년 두 곡의 서로 다른 탄생 시점, 칠석 발매와 양면 2종 표지 사양, 서로 다른 두 감독의 뮤직비디오, 그리고 발매 28년에 걸친 3단계 장기 수용사를 정리한다.",
+    "chapters": [
+      {
+        "id": "story-production",
+        "h": "서로 다른 시점에 녹음된 두 곡과 양A면 결합의 경위",
+        "body": [
+          "사사지 마사노리 체제를 마무리하고 타나야 유이치(棚谷祐一)를 공동 프로듀서 겸 키보디스트로 맞은 8집 『フェイクファー』 제작기(1997년 가을~1998년 초)는 스핏츠의 창작 방식이 크게 바뀐 전환기였다. 쿠사노 마사무네는 오랜만에 녹음에서 직접 기타를 잡기 시작했고, 후년 『フェイクファー』를 돌아보며 시행착오와 자기 회의가 깊었던 시기였다고 솔직히 밝혔다. 음악 평론가 나가세 노보루(rockinon.com)는 오히려 이 과도기의 생생한 흔들림이 「楓」에 과거와 이별하고 미래로 나아가는 절실한 울림을 새겨 넣었다고 평했다.",
+          "한 장에 묶인 두 곡은 녹음 시점과 출발점이 완전히 다르다. 「スピカ」는 1997년 10월 8집 세션에서 <strong>가장 먼저 녹음</strong>되어 17th 선행 싱글 자리를 놓고 「運命の人」와 경합했으나, 앨범 색채와 맞지 않는다는 이유로 8집 수록까지 보류되었던 미발표 신곡이었다. 반면 「楓」는 세션 종반인 1998년 1~2월 녹음(2월 히토쿠치자카 스튜디오 믹스)되어 8집 6번 트랙으로 먼저 발표된 발라드다. 1998년 여름 「スピカ」가 일본항공(JAL) 『リゾッチャ』 CM송으로, 「楓」가 TBS 『COUNT DOWN TV』 오프닝 테마로 나란히 결정되면서 두 곡을 결합한 19th 양A면 싱글이 1998년 7월 7일 칠석에 탄생했다."
+        ],
+        "refs": [
+          "official_bio",
+          "jawiki_kaede",
+          "jawiki_fakefur",
+          "rockinon_fakefur",
+          "tfm_kaede",
+          "discogs_podh1424"
+        ]
+      },
+      {
+        "id": "story-editions-artwork",
+        "h": "칠석 발매 전통, 양면 2종 표지와 8cm·12cm 판본",
+        "body": [
+          "발매일 1998년 7월 7일은 1995년 『涙がキラリ☆』, 1996년 7인치 『チェリー』, 1997년 『ソラトビデオ2』에 이어 스핏츠가 소중히 이어 온 칠석 발매 계보의 한 축이다(같은 날 8집 『フェイクファー』 한정 화이트 클리어 LP POJH-1022도 함께 출시되었다). 초판 8cm CD(PODH-1424, JAN 4988005218322, 발매 당시 5% 세금 포함 1,020엔·세금 별도 971엔)의 패키지는 양A면 성격을 그대로 살려 앞표지(「楓」)와 뒤표지(「スピカ」) 모두 독립된 표지로 꾸몄고, 앞뒤 배치가 뒤집힌 두 종류가 함께 유통되었다(개별 아트 디렉터·일러스트레이터 1차 크레딧은 공개 자료 미확인).",
+          "2000년 6월 28일에는 『Spitz Single Archives』 제19탄 12cm 맥시 싱글(POCH-1991, JAN 4988005248305, 리뉴얼 표지·초회 스핏츠 로고 플라스틱 케이스)로 재발매되었으며 두 판본 모두 보너스 트랙이나 가라오케 없는 순수 2곡 구성이다. 스핏츠 공식 사이트에는 초판 발매일에 재발매 품번 POCH-1991이 병기되어 있어 초판 PODH-1424와 구분해야 한다. 두 실물 판본은 모두 폐반되었고, 디지털 음원은 2012년 7월 11일 전곡 다운로드와 2019년 10월 9일 스트리밍 공개를 거쳐 각 수록 앨범 경유로 제공되고 있다."
+        ],
+        "refs": [
+          "page",
+          "umj_poch1991",
+          "umj_20120705",
+          "discogs_podh1424",
+          "neowing_poch1991",
+          "jawiki_kaede",
+          "jawiki_fakefur",
+          "jawiki_spitz_works",
+          "samo_singles",
+          "mercari_podh1424",
+          "prtimes_202607_pdf"
+        ]
+      },
+      {
+        "id": "story-mv-live",
+        "h": "서로 다른 두 감독의 뮤직비디오와 라이브·팬 투표 위상",
+        "body": [
+          "양A면 두 곡 모두 공식 뮤직비디오가 제작되었으나 연출자는 다르다. 「楓」는 타케우치 테츠로(竹内鉄郎)가 연출해 플라네타륨 객석에서 3D 안경을 쓰고 밤하늘을 바라보는 멤버들과 우주복을 입은 쿠사노를 담아냈으며, YouTube 공식 채널 @spitzclips에서 <strong>1억 300만 회 이상</strong> 재생되었다(1998년 『CDTV』 오프닝용 별도 클립도 존재한다). 반면 「スピカ」는 유라유라 제국 등의 영상으로 알려진 <strong>야마구치 야스유키(山口保幸)</strong>가 감독해 들판 연주에 사이키델릭한 색감을 입혔고, 공식 YouTube에서 900만 회 이상 재생되고 있다. 두 영상 모두 <a href=\"../../videos/soratovideo-3/index.html\">『ソラトビデオ3』</a>(2000)과 <a href=\"../../videos/soratovideo-complete/index.html\">『ソラトビデオCOMPLETE 1991-2011』</a>(2011)에 나란히 수록되었다.",
+          "이 싱글이 나온 1998년 5~12월 61회 장기 투어 『SPITZ JAMBOREE TOUR '98 \"fake fur\"』부터 서포트 키보디스트 쿠지 히로코가 합류하며 두 곡의 라이브 연주 기반이 확립되었다. 이후 「楓」는 『JAMBOREE TOUR 2009』, 『FESTIVARENA』, 『醒めない』, 『THIRTY30FIFTY50』, 『猫ちぐらの夕べ』, 『NEW MIKKE』, 그리고 2026년 18집 『kettle』 디럭스 LIVE CD에 이르기까지 공연의 핵심 하이라이트로 자리 잡았다. 「スピカ」 역시 팬클럽 투어 『GO!GO!スカンジナビア』 인기 투표 최상위권의 단골곡으로, 『JAMBOREE TOUR 2009』 초회 보너스 DVD와 『JAMBOREE 3』, 2023년 『ひみつスタジオ』 부속 LIVE CD, 『GO!GO!スカンジナビア vol.8』에 수록되었다."
+        ],
+        "refs": [
+          "jawiki_kaede",
+          "jawiki_spitz_band",
+          "jawiki_soratovideo3",
+          "jawiki_soratovideo_comp",
+          "jawiki_takeuchi",
+          "jawiki_yamaguchi",
+          "umj_upbh1009",
+          "umj_upbh1278",
+          "official_video11",
+          "official_video14",
+          "official_video15",
+          "official_video16",
+          "official_video17",
+          "official_video18",
+          "official_video20",
+          "spimo_kettle",
+          "umj_himitsu",
+          "ongakutohito_2021"
+        ]
+      },
+      {
+        "id": "story-three-waves",
+        "h": "28년에 걸친 3단계 장기 비약과 2025년 영화 『楓』·2억 회 돌파",
+        "body": [
+          "이미 70만 장 이상 팔린 8집 『フェイクファー』에서 뽑아낸 싱글이었던 탓에 1998년 초동은 오리콘 주간 최고 <strong>10위</strong>(등장 8주, 월간 17위, 연간 152위, 2차 집계 누계 약 14만 2,060장)로 소박했다. 그러나 이 싱글의 진가는 발매 뒤 28년간 세 차례의 큰 물결을 타며 세대를 넘어 확장된 전례 없는 장기 수용에 있다.",
+          "<strong>첫째 물결(1999년)</strong>은 후지TV 월요 드라마 『Over Time』 삽입곡 채택과 200만 장을 넘긴 베스트 음반 『RECYCLE』 수록으로 대중적 인지도를 굳힌 시기다. <strong>둘째 물결(2017~2024년)</strong>은 2017년 12월 카미시라이시 모카(adieu)의 기린 『午後の紅茶』 겨울 CM 커버로 Billboard JAPAN Hot 100 최고 9위까지 역주행하고, 2022년 드라마 『silent』 제1화 삽입과 제작진의 언급이 젊은 세대의 스트리밍을 끌어올려 2024년 1월도 <strong>RIAJ 스트리밍 플래티넘(1억 회 이상)</strong>을 달성한 시기다.",
+          "<strong>셋째 물결(2025~2026년)</strong>은 데뷔 34년 만의 스핏츠 사상 첫 곡 원안 장편 영화 <strong>『楓』</strong>(2025년 12월 19일 개봉, 유키사다 이사오 감독·후쿠시 소타/후쿠하라 하루카 주연)의 개봉이다. 2018년 기획 제안부터 약 7년에 걸쳐 완성된 이 영화의 열기에 힘입어 2026년 「楓」는 오리콘 스트리밍 누적 2억 회(팀 통산 4번째)를 돌파했고, <strong>2026년 8월 27일 발표 RIAJ 7월도 스트리밍 더블 플래티넘(2억 회 이상)</strong> 인증을 받았다."
+        ],
+        "refs": [
+          "oricon_podh1424",
+          "oricon_200m",
+          "prtimes_202607_st",
+          "prtimes_202607_pdf",
+          "toei_kaede",
+          "mezamashi_silent",
+          "audiotechnica_kaede",
+          "jawiki_kaede",
+          "jawiki_recycle",
+          "tfm_kaede"
+        ]
+      }
+    ]
+  },
+  "creditsSection": {
+    "id": "credits",
+    "title": "제작진 및 참여진",
+    "toc": "제작진",
+    "lede": "초판 8cm 싱글(PODH-1424) 음반면 크레딧 및 8집 『フェイクファー』·『花鳥風月』 개별 크레딧에서 확인된 제작진과 연주자 정보다. 타무라 겐이치의 페달 스틸은 「楓」 단독 참여다.",
+    "groups": [
+      {
+        "category": "core-staff",
+        "items": [
+          {
+            "role": "프로듀서 · 편곡",
+            "roleOriginal": "Produced & Arranged by",
+            "entries": [
+              {
+                "name": "스핏츠",
+                "original": "スピッツ",
+                "works": "전곡 (트랙 01~02)"
+              },
+              {
+                "name": "타나야 유이치",
+                "original": "棚谷祐一",
+                "note": "Co-Produced & Arranged",
+                "works": "전곡 (트랙 01~02)"
+              }
+            ],
+            "refs": [
+              "discogs_podh1424",
+              "jawiki_kaede"
+            ]
+          },
+          {
+            "role": "작사 · 작곡",
+            "entries": [
+              {
+                "name": "쿠사노 마사무네",
+                "original": "草野正宗",
+                "works": "전곡 (트랙 01~02)"
+              }
+            ],
+            "refs": [
+              "discogs_podh1424"
+            ]
+          },
+          {
+            "role": "디렉터 · 이그제큐티브 프로듀서",
+            "entries": [
+              {
+                "name": "타케우치 오사무 · 사카구치 유지",
+                "original": "竹内修 (Polydor), 坂口優治 (Road & Sky)",
+                "note": "Directed By"
+              },
+              {
+                "name": "타카하시 노부히코",
+                "original": "高橋信彦 (Road & Sky)",
+                "note": "Executive Producer"
+              }
+            ],
+            "refs": [
+              "discogs_podh1424"
+            ]
+          }
+        ]
+      },
+      {
+        "category": "musicians",
+        "items": [
+          {
+            "role": "스핏츠",
+            "entries": [
+              {
+                "name": "쿠사노 마사무네",
+                "original": "草野マサムネ",
+                "instrument": "Vocals, Acoustic Guitar (「楓」) / Vocals, Guitars (「スピカ」)"
+              },
+              {
+                "name": "미와 테츠야",
+                "original": "三輪テツヤ",
+                "instrument": "Guitars"
+              },
+              {
+                "name": "타무라 아키히로",
+                "original": "田村明浩",
+                "instrument": "Bass Guitar"
+              },
+              {
+                "name": "사키야마 타츠오",
+                "original": "﨑山龍男",
+                "instrument": "Drums"
+              }
+            ],
+            "refs": [
+              "jawiki_kaede",
+              "discogs_podh1424"
+            ]
+          }
+        ]
+      },
+      {
+        "category": "support-musicians",
+        "items": [
+          {
+            "role": "건반 · 페달 스틸",
+            "entries": [
+              {
+                "name": "타나야 유이치",
+                "original": "棚谷祐一",
+                "instrument": "Acoustic Piano (「楓」) / Keyboards (「スピカ」)"
+              },
+              {
+                "name": "타무라 겐이치",
+                "original": "田村玄一",
+                "instrument": "Pedal Steel Guitar",
+                "works": "「楓」 (트랙 01 단독 참여; 「スピカ」 불참)"
+              }
+            ],
+            "refs": [
+              "jawiki_kaede"
+            ]
+          }
+        ]
+      },
+      {
+        "category": "recording-sound",
+        "items": [
+          {
+            "role": "녹음 · 믹싱 엔지니어",
+            "roleOriginal": "Recorded & Mixed by",
+            "entries": [
+              {
+                "name": "미야지마 테츠히로",
+                "original": "宮島哲博",
+                "note": "「楓」 1998년 1~2월 녹음·2월 HITOKUCHI-ZAKA STUDIO 믹스 / 「スピカ」 1997년 10월 녹음 (음반면 1차 크레딧 기준)"
+              }
+            ],
+            "refs": [
+              "discogs_podh1424",
+              "jawiki_kaede"
+            ]
+          }
+        ]
+      },
+      {
+        "category": "cinematography-post",
+        "items": [
+          {
+            "role": "뮤직비디오 감독",
+            "entries": [
+              {
+                "name": "타케우치 테츠로",
+                "original": "竹内鉄郎",
+                "works": "「楓」 공식 뮤직비디오"
+              },
+              {
+                "name": "야마구치 야스유키",
+                "original": "山口保幸",
+                "works": "「スピカ」 공식 뮤직비디오"
+              }
+            ],
+            "refs": [
+              "jawiki_soratovideo3",
+              "jawiki_soratovideo_comp",
+              "jawiki_takeuchi",
+              "jawiki_yamaguchi"
+            ]
+          }
+        ]
+      },
+      {
+        "category": "production-distribution",
+        "items": [
+          {
+            "role": "레이블 · 발매사",
+            "entries": [
+              {
+                "name": "폴리도르",
+                "original": "Polydor K.K. / PolyGram K.K.",
+                "note": "1998년 8cm 초판(PODH-1424 · JAN 4988005218322)"
+              },
+              {
+                "name": "폴리도르 / 유니버설 뮤직 재팬",
+                "original": "Polydor / UNIVERSAL MUSIC JAPAN",
+                "note": "2000년 12cm 재발매반(POCH-1991 · JAN 4988005248305)"
+              }
+            ],
+            "refs": [
+              "discogs_podh1424",
+              "umj_poch1991",
+              "neowing_poch1991"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "songs": {
+    "track-01": {
+      "body": [
+        "1998년 3월 25일 8집 <a href=\"../../albums/fake-fur/index.html#track-06\">『フェイクファー』</a> 6번 트랙으로 처음 발표된 뒤 같은 해 7월 7일 19th 양A면 첫 곡으로 발매된 스핏츠 대표 발라드다. 재생시간 5분 24~25초, 내림가장조(A♭장조), BPM 80의 느린 4/4박자이며 2차 자료상 JASRAC 057-3238-7·NexTone N00001454·ISWC T-101.424.893-0이 확인된다. 인트로부터 곡 전체의 정서를 이끄는 타나야 유이치의 소박한 어쿠스틱 피아노 위에 타무라 겐이치의 페달 스틸 기타가 아련한 여운을 더하고, 남성 보컬로서 대단히 높은 음역에서 터져 나오는 쿠사노의 투명하고 절박한 하이톤이 곡의 중심을 이룬다.",
+        "쿠사노 마사무네 본인은 2025년 영화 『楓』 개봉 당시 ‘원래는 앨범 속 차분한 분위기를 담당하는 한 곡에 불과했던 곡에 새로운 존재 의의를 주셔서 감격스럽다’고 회고했고, 편곡·피아노를 맡은 타나야 유이치 역시 시대를 넘어 사랑받는 이유를 ‘곡 자체의 힘’으로 꼽았다. 가사에는 ‘단풍나무’라는 단어가 한 번도 나오지 않으며, 시간이 흘러도 잊지 않겠다는 독백과 ‘너의 목소리를 안고 걸어가겠다’는 이별의 수용이 폭넓은 해석을 열어 두어 드라마 『Over Time』(1999)·『お母さんの最後の一日』(2010)·『ザンビ』(2019)·『silent』(2022)과 2025년 영화 『楓』까지 세대를 잇는 창작의 원천이 되었다.",
+        "스튜디오 음원은 8집 『フェイクファー』, 19th 싱글(PODH-1424 / POCH-1991), <a href=\"../../albums/recycle-greatest-hits/index.html\">『RECYCLE』</a>, <a href=\"../../albums/cyclehit-1997-2005/index.html#track-04\">『CYCLE HIT 1997-2005』</a>, 2025년 『映画『楓』オリジナル・サウンドトラック』(UPCH-2288, M19) 전반에서 <strong>동일 녹음·동일 믹스</strong>를 유지하며 마스터링 세대만 구분된다. 커버도 유난히 많아 2002년 트리뷰트 음반 『一期一会』의 마츠토야 유미를 시작으로 크리스 하트(2013), 카미시라이시 모카/adieu와 Uru(2017), Crystal Kay(2021), 그리고 2025년 영화 『楓』 OST의 시부야 류타(SUPER BEAVER)와 토아카에 이르기까지 장르를 넘나들며 불렸다."
+      ],
+      "table": {
+        "caption": "「楓」 vs 「スピカ」 19th 양A면 두 곡 핵심 사양·수록 대조",
+        "head": [
+          "항목",
+          "01. 楓",
+          "02. スピカ"
+        ],
+        "rows": [
+          [
+            "최초 수록",
+            "8집 『フェイクファー』 Track 06 (1998.03.25) → 19th 싱글 선별 발매",
+            "19th 싱글 Track 02 (1998.07.07) — 정규 앨범 미수록 신곡"
+          ],
+          [
+            "녹음 시점 · 고유 연주",
+            "1998년 1~2월 녹음 / 타나야 유이치(피아노)·타무라 겐이치(페달 스틸)",
+            "1997년 10월 녹음(8집 세션 첫 녹음곡) / 타나야 유이치(키보드, 페달 스틸 불참)"
+          ],
+          [
+            "키 · BPM · 길이",
+            "A♭장조 · BPM 80 · 5:24~5:25 (가제 미확인)",
+            "D장조 · BPM 107 · 4:22(싱글) / 4:19(앨범·디지털) (가제 「粉のように」)"
+          ],
+          [
+            "베스트·스페셜 수록",
+            "『RECYCLE』·『CYCLE HIT 1997-2005』·영화 『楓』 OST 수록",
+            "『RECYCLE』·『CYCLE HIT』 미수록 → 『花鳥風月』(1999)·『花鳥風月+』(2021)"
+          ],
+          [
+            "공식 MV 감독",
+            "타케우치 테츠로 (1억 300만 회+ · CDTV 별도 클립 존재)",
+            "야마구치 야스유키 (900만 회+)"
+          ]
+        ]
+      },
+      "refs": [
+        "jawiki_kaede",
+        "tfm_kaede",
+        "samo_diff",
+        "chordwiki_kaede",
+        "soundcharts_kaede",
+        "toei_kaede",
+        "natalie_kaede_movie",
+        "jumonji_tanaya",
+        "mezamashi_silent",
+        "audiotechnica_kaede",
+        "rockinon_okaasan",
+        "firsttimes_shibuya",
+        "hmv_kaede_ost",
+        "discogs_ichigo",
+        "official_cyclehit2",
+        "umj_upch1189",
+        "umj_upjh9032"
+      ]
+    },
+    "track-02": {
+      "body": [
+        "19th 양A면 싱글의 두 번째 표제곡으로 세상에 처음 공개된 <strong>정규 앨범 미수록 신곡</strong>이다. D장조, BPM 107, 4/4박자에 싱글 표기 4분 22초(앨범·디지털 4분 19초)이며 ISUM 등록 번호는 32441425다. 『花鳥風月』 초회반 부클릿 대담을 인용한 기록에 따르면 1997년 10월 8집 『フェイクファー』 세션에서 가장 먼저 녹음된 곡으로, 17th 선행 싱글 자리를 놓고 「運命の人」와 경합하다가 8집의 차분한 톤과 맞지 않아 본편 수록까지 보류되었다. 이후 1998년 여름 일본항공(JAL) 『リゾッチャ』 CM송 채택을 계기로 봉인이 풀리며 「楓」와 짝을 이뤄 발표되었다.",
+        "강렬한 기타 피드백과 디스토션 기타 인트로로 치고 들어오는 굵직한 록 넘버로, 「楓」의 정적인 발라드와 선명한 대비를 이룬다(페달 스틸 불참, 밴드 4명+타나야 유이치 키보드 5인 편성). 가제는 후렴 첫머리에서 딴 <strong>「粉のように」(가루처럼)</strong>였으며 최종 제목은 처녀자리 1등성 별 이름인 ‘스피카’로 정해졌다. 완벽한 행복 대신 ‘행복은 끊기면서도 이어진다’는 현실적 긍정을 건네는 종반 구절이 스핏츠 가사 중에서도 손꼽히는 명구로 사랑받는다.",
+        "정규 앨범뿐 아니라 베스트 음반 『RECYCLE』·『CYCLE HIT 1997-2005』에도 실리지 않았으나, 1999년 3월 25일 스페셜 앨범 <a href=\"../../albums/kachofugetsu/index.html#track-03\">『花鳥風月』</a> 3번 트랙(동일 믹스)과 2021년 9월 15일 <a href=\"../../albums/kachofugetsu-plus/index.html#track-03\">『花鳥風月+』</a>(스티븐 마커슨 리마스터 CD·고테츠 토오루 2LP)에 수록되었다. 2005년 애니메이션 『ハチミツとクローバー』 제1기 최종 24화 삽입곡으로 쓰였고, 2002년 트리뷰트 음반 『一期一会 Sweets for my SPITZ』에서는 시이나 링고가 오프닝 1번 트랙으로 커버했다. 2024년 『春に聴きたいスピッツ』 8번 트랙 및 팬클럽 리퀘스트 투표 최상위권의 단골곡으로 ‘카에데파·스피카파’라는 말까지 낳을 만큼 독보적 팬층을 유지하고 있다."
+      ],
+      "refs": [
+        "page",
+        "jawiki_kaede",
+        "jawiki_kachofugetsu",
+        "official_kachofugetsu",
+        "samo_diff",
+        "isum_spica",
+        "chordwiki_spica",
+        "utanet_spica",
+        "barks_kachofugetsu_plus",
+        "barks_haru2024",
+        "discogs_ichigo",
+        "tfm_manyuki_p68",
+        "natalie_2008dl",
+        "oricon_daikobutsu",
+        "note_gosca9",
+        "yt_spica_topic"
+      ]
+    }
+  },
+  "refs": {
+    "page": {
+      "title": "楓／スピカ | SPITZ OFFICIAL WEB SITE",
+      "pub": "SPITZ OFFICIAL WEB SITE",
+      "url": "https://spitz-web.com/discography/single-19/",
+      "kind": "공식 자료",
+      "note": "19th 양A면 공식 표기·발매일·수록곡 확인"
+    },
+    "official_bio": {
+      "title": "BIOGRAPHY | SPITZ OFFICIAL WEB SITE",
+      "pub": "SPITZ OFFICIAL WEB SITE",
+      "url": "https://spitz-web.com/profile/biography/",
+      "kind": "공식 자료",
+      "note": "1998년 『フェイクファー』기 투어 및 발매 연혁"
+    },
+    "official_kachofugetsu": {
+      "title": "花鳥風月 | SPITZ OFFICIAL WEB SITE",
+      "pub": "SPITZ OFFICIAL WEB SITE",
+      "url": "https://spitz-web.com/discography/album-kachoufugetsu/",
+      "kind": "공식 자료",
+      "note": "『花鳥風月』 「スピカ」 3번 트랙 앨범 첫 수록 확인"
+    },
+    "official_cyclehit2": {
+      "title": "CYCLE HIT 1997-2005 Spitz Complete Single Collection",
+      "pub": "SPITZ OFFICIAL WEB SITE",
+      "url": "https://spitz-web.com/discography/album-cyclehit-1997-2005/",
+      "kind": "공식 자료",
+      "note": "「楓」 4번 트랙 수록 및 「スピカ」 미수록 확인"
+    },
+    "official_video11": {
+      "title": "ソラトビデオCOMPLETE 1991-2011 | SPITZ OFFICIAL WEB SITE",
+      "pub": "SPITZ OFFICIAL WEB SITE",
+      "url": "https://spitz-web.com/discography/video-11/",
+      "kind": "공식 자료",
+      "note": "두 곡 MV 동시 수록 확인"
+    },
+    "official_video14": {
+      "title": "LIVE Blu-ray & DVD - JAMBOREE 3 “小さな生き物” - Spitz",
+      "pub": "SPITZ OFFICIAL WEB SITE",
+      "url": "https://spitz-web.com/discography/video-14/",
+      "kind": "공식 자료",
+      "note": "「スピカ」 라이브 수록 확인"
+    },
+    "official_video15": {
+      "title": "THE GREAT JAMBOREE 2014 “FESTIVARENA” 日本武道館 - Spitz",
+      "pub": "SPITZ OFFICIAL WEB SITE",
+      "url": "https://spitz-web.com/discography/video-15/",
+      "kind": "공식 자료",
+      "note": "「楓」 라이브 수록 확인"
+    },
+    "official_video16": {
+      "title": "SPITZ JAMBOREE TOUR 2016 “醒 め な い”",
+      "pub": "SPITZ OFFICIAL WEB SITE",
+      "url": "https://spitz-web.com/discography/video-16/",
+      "kind": "공식 자료",
+      "note": "「楓」 라이브 수록 확인"
+    },
+    "official_video17": {
+      "title": "SPITZ 30th ANNIVERSARY TOUR “THIRTY30FIFTY50”",
+      "pub": "SPITZ OFFICIAL WEB SITE",
+      "url": "https://spitz-web.com/discography/video-17/",
+      "kind": "공식 자료",
+      "note": "「楓」 라이브 수록 확인"
+    },
+    "official_video18": {
+      "title": "スピッツ コンサート 2020 “猫ちぐらの夕べ” | SPITZ OFFICIAL WEB",
+      "pub": "SPITZ OFFICIAL WEB SITE",
+      "url": "https://spitz-web.com/discography/video-18/",
+      "kind": "공식 자료",
+      "note": "「楓」 14번 트랙 수록 확인"
+    },
+    "official_video20": {
+      "title": "Spitzbergen 30th Anniversary Tour “GO!GO!スカンジナビア vol.8”",
+      "pub": "SPITZ OFFICIAL WEB SITE",
+      "url": "https://spitz-web.com/discography/video-20/",
+      "kind": "공식 자료",
+      "note": "「スピカ」 18번 트랙 수록 확인"
+    },
+    "spimo_kettle": {
+      "title": "18th Album『kettle』｜ SPITZ mobile",
+      "pub": "SPITZ mobile",
+      "url": "https://sp.spimo.net/feature/18thAlbum_kettle",
+      "kind": "공식 모바일",
+      "note": "2026년 18집 디럭스 LIVE CD 「楓」 수록 확인"
+    },
+    "umj_poch1991": {
+      "title": "楓/スピカ[CD MAXI] - スピッツ - UNIVERSAL MUSIC JAPAN",
+      "pub": "UNIVERSAL MUSIC JAPAN",
+      "url": "https://www.universal-music.co.jp/spitz/products/poch-1991/",
+      "kind": "공식 자료(음반사)",
+      "note": "2000.06.28 12cm 재발매반(POCH-1991) 확인"
+    },
+    "umj_20120705": {
+      "title": "公式リリース楽曲全曲配信決定！ ＆ 夏のイベント情報（更新版）",
+      "pub": "UNIVERSAL MUSIC JAPAN",
+      "url": "https://www.universal-music.co.jp/spitz/news/2012-07-0705/",
+      "kind": "공식 자료(음반사)",
+      "note": "칠석 발매 전통 및 2012.07.11 전곡 다운로드 공개 확인"
+    },
+    "umj_upbh1009": {
+      "title": "ソラトビデオ3[DVD] - スピッツ - UNIVERSAL MUSIC JAPAN",
+      "pub": "UNIVERSAL MUSIC JAPAN",
+      "url": "https://www.universal-music.co.jp/spitz/products/upbh-1009/",
+      "kind": "공식 자료(음반사)",
+      "note": "『ソラトビデオ3』 두 곡 MV 수록 확인"
+    },
+    "umj_upbh1278": {
+      "title": "ソラトビデオCOMPLETE 1991‐2011 [通常盤][DVD] - スピッツ",
+      "pub": "UNIVERSAL MUSIC JAPAN",
+      "url": "https://www.universal-music.co.jp/spitz/products/upbh-1278/",
+      "kind": "공식 자료(음반사)",
+      "note": "『ソラトビデオCOMPLETE』 두 곡 MV 수록 확인"
+    },
+    "umj_upch1189": {
+      "title": "フェイクファー[CD] - スピッツ - UNIVERSAL MUSIC JAPAN",
+      "pub": "UNIVERSAL MUSIC JAPAN",
+      "url": "https://www.universal-music.co.jp/spitz/products/upch-1189/",
+      "kind": "공식 자료(음반사)",
+      "note": "2002년 8집 리마스터반 확인"
+    },
+    "umj_upjh9032": {
+      "title": "フェイクファー [完全受注限定生産][アナログ] - スピッツ",
+      "pub": "UNIVERSAL MUSIC JAPAN",
+      "url": "https://www.universal-music.co.jp/spitz/products/upjh-9032/",
+      "kind": "공식 자료(음반사)",
+      "note": "2017년 8집 30주년 LP 확인"
+    },
+    "umj_himitsu": {
+      "title": "スピッツ 「美しい鰭」「ひみつスタジオ」 特設サイト",
+      "pub": "UNIVERSAL MUSIC JAPAN",
+      "url": "https://sp.universal-music.co.jp/spitz/2023/0517/",
+      "kind": "공식 자료(음반사)",
+      "note": "『ひみつスタジオ』 부속 LIVE CD 「スピカ」 수록 확인"
+    },
+    "oricon_podh1424": {
+      "title": "楓/スピカ | スピッツ - オリコンニュース（ORICON NEWS）",
+      "pub": "ORICON NEWS",
+      "url": "https://www.oricon.co.jp/prof/96133/products/195357/1/",
+      "kind": "공식 차트·매체",
+      "note": "오리콘 주간 최고 10위·등장 8주 확인"
+    },
+    "oricon_200m": {
+      "title": "スピッツ、「楓」が自身4作目の累積再生数2億回突破【オリコン",
+      "pub": "ORICON NEWS",
+      "url": "https://www.oricon.co.jp/news/2448900/full/",
+      "kind": "공식 차트 보도",
+      "note": "2026년 오리콘 누적 스트리밍 2억 회 돌파(팀 4번째) 확인"
+    },
+    "oricon_daikobutsu": {
+      "title": "スピッツ、あなたの“大好物”な1曲教えてください！ 恋に落ちた瞬間",
+      "pub": "ORICON NEWS",
+      "url": "https://www.oricon.co.jp/special/58007/",
+      "kind": "음악 특집",
+      "note": "「スピカ」 MV 연출 및 팬 평가 참고"
+    },
+    "prtimes_202607_st": {
+      "title": "7月度ストリーミング認定～YOASOBI「勇者」がトリプル",
+      "pub": "PR TIMES (RIAJ)",
+      "url": "https://prtimes.jp/main/html/rd/p/000000675.000010908.html",
+      "kind": "공식 보도자료(협회)",
+      "note": "2026년 7월도(8/27 공표) RIAJ 스트리밍 더블 플래티넘 확인"
+    },
+    "prtimes_202607_pdf": {
+      "title": "2026年7月度ストリーミング認定 - PR TIMES",
+      "pub": "PR TIMES (RIAJ)",
+      "url": "https://prtimes.jp/a/?c=10908&r=675&f=d10908-675-3c5a6ed509a8e0f612733d30eee74aef.pdf",
+      "kind": "공식 보도자료(협회)",
+      "note": "스트리밍 공개일(2019.10.09) 및 더블 플래티넘 인증 확인"
+    },
+    "toei_kaede": {
+      "title": "映画『楓』 原案・主題歌 スピッツ「楓」 × 監督 行定勲 あの名曲が",
+      "pub": "東映",
+      "url": "https://www.toei.co.jp/entertainment/news/detail/1246260_3483.html",
+      "kind": "공식 영화 발표",
+      "note": "2025.12.19 영화 『楓』 원안·주제가 및 유키사다 감독 코멘트"
+    },
+    "jumonji_tanaya": {
+      "title": "社会情報デザイン学科 棚谷 祐一 教授が音楽で関わった映画が2作品",
+      "pub": "十文字学園女子大学",
+      "url": "https://www.jumonji-u.ac.jp/info/2025koukai/",
+      "kind": "관계자 공식 코멘트",
+      "note": "타나야 유이치 영화 『楓』 코멘트 확인(발매 순서 오기는 holds 구분)"
+    },
+    "natalie_kaede_movie": {
+      "title": "福士蒼汰・福原遥らが楽曲「楓」への思い語る - ナタリー",
+      "pub": "映画ナタリー",
+      "url": "https://natalie.mu/eiga/news/645398",
+      "kind": "영화 매체",
+      "note": "쿠사노 마사무네 영화 『楓』 공식 코멘트 보도"
+    },
+    "natalie_2008dl": {
+      "title": "スピッツ全シングル33曲がメロディコールで配信開始 - 音楽ナタリー",
+      "pub": "音楽ナタリー",
+      "url": "https://natalie.mu/music/news/8031",
+      "kind": "음악 매체",
+      "note": "양A면 1번/2번 디지털 취급 차이 보도"
+    },
+    "firsttimes_shibuya": {
+      "title": "SUPER BEAVER渋谷龍太、映画『楓』でスピッツの「楓」をカバー",
+      "pub": "THE FIRST TIMES",
+      "url": "https://www.thefirsttimes.jp/news/0000713976/",
+      "kind": "음악 매체",
+      "note": "2025년 영화 『楓』 극중 커버 보도"
+    },
+    "mezamashi_silent": {
+      "title": "あの考察の真相は？スピッツとの関連は？村瀬健Pが明かす『silent",
+      "pub": "めざましmedia",
+      "url": "https://mezamashi.media/articles/-/22768",
+      "kind": "방송 인터뷰",
+      "note": "드라마 『silent』 무라세 켄 PD·우부카타 미쿠 각본가의 「楓」 언급"
+    },
+    "audiotechnica_kaede": {
+      "title": "映画『楓』のプロデューサーが語る、スピッツ・草野マサムネから",
+      "pub": "Always Listening (Audio-Technica)",
+      "url": "https://www.audio-technica.co.jp/always-listening/articles/kusano-masamune-words/",
+      "kind": "제작진 인터뷰",
+      "note": "영화 『楓』 프로듀서 기획 경위 인터뷰"
+    },
+    "rockinon_fakefur": {
+      "title": "スピッツ全アルバムレビュー 8th『フェイクファー』【『醒めない",
+      "pub": "rockin'on.com",
+      "url": "https://rockinon.com/blog/ro69plus/145859",
+      "kind": "음악 평론",
+      "note": "나가세 노보루 8집·「楓」 평론"
+    },
+    "rockinon_okaasan": {
+      "title": "ドラマスペシャル「お母さんの最後の一日」の主題歌にスピッツの“楓”",
+      "pub": "rockin'on.com",
+      "url": "https://rockinon.com/news/detail/40108",
+      "kind": "음악 매체",
+      "note": "2010년 드라마 스페셜 주제가 보도"
+    },
+    "ongakutohito_2021": {
+      "title": "スピッツの本質を捉えたドキュメンタリー。現在公開中の ... - 音楽と人",
+      "pub": "音楽と人",
+      "url": "https://ongakutohito.com/2021/01/09/spitz_livereport/",
+      "kind": "음악 전문지",
+      "note": "2020년 『猫ちぐらの夕べ』 「楓」 가창 리포트"
+    },
+    "barks_kachofugetsu_plus": {
+      "title": "花鳥風月＋』発売決定＋スペシャルアルバムがアナログ化 - BARKS",
+      "pub": "BARKS",
+      "url": "https://barks.jp/news/896583/",
+      "kind": "음악 매체",
+      "note": "2021년 『花鳥風月+』 마커슨 리마스터·2LP 사양 보도"
+    },
+    "barks_haru2024": {
+      "title": "2024年春限定デジタルコンピ盤『春に聴きたいスピッツ』収録全10",
+      "pub": "BARKS",
+      "url": "https://barks.jp/news/528419/",
+      "kind": "음악 매체",
+      "note": "『春に聴きたいスピッツ』 「スピカ」 8번 수록 보도"
+    },
+    "tfm_kaede": {
+      "title": "11月9日O.A.〜J-POP Memories〜「楓」スピッツ",
+      "pub": "TOKYO FM",
+      "url": "https://www.tfm.co.jp/song/smartphone/archive/65100",
+      "kind": "방송 아카이브",
+      "note": "타나야 유이치 피아노 편곡 및 8집 수록 경위 해설"
+    },
+    "tfm_manyuki_p68": {
+      "title": "SPITZ 草野マサムネのロック大陸漫遊記 -TOKYO FM 80.0MHz-",
+      "pub": "TOKYO FM",
+      "url": "https://www.tfm.co.jp/manyuki/p68",
+      "kind": "공식 방송 기록",
+      "note": "2022.12.18 라디오 「スピカ」 선곡 확인"
+    },
+    "discogs_podh1424": {
+      "title": "スピッツ – 楓 / スピカ - Discogs",
+      "pub": "Discogs",
+      "url": "https://www.discogs.com/ja/release/12247721-%E3%82%B9%E3%83%94%E3%83%83%E3%83%84-%E6%A5%93-%E3%82%B9%E3%83%94%E3%82%AB",
+      "kind": "음반 데이터베이스",
+      "note": "초판 8cm(PODH-1424)·JAN(4988005218322)·음반면 크레딧 확인"
+    },
+    "discogs_ichigo": {
+      "title": "一期一会 Sweets For My Spitz - Discogs",
+      "pub": "Discogs",
+      "url": "https://www.discogs.com/ja/release/7779298-Various-%E4%B8%80%E6%9C%9F%E4%B8%80%E4%BC%9A-Sweets-For-My-Spitz",
+      "kind": "음반 데이터베이스",
+      "note": "시이나 링고 「スピカ」(M1)·마츠토야 유미 「楓」(M3) 확인"
+    },
+    "neowing_poch1991": {
+      "title": "楓/スピカ スピッツ CDアルバム - Neowing",
+      "pub": "Neowing",
+      "url": "https://www.neowing.co.jp/product/POCH-1991",
+      "kind": "유통 데이터베이스",
+      "note": "2000년 12cm JAN(4988005248305)·초회 로고 케이스·폐반 확인"
+    },
+    "hmv_kaede_ost": {
+      "title": "映画『楓』オリジナル・サウンドトラック - HMV&BOOKS online",
+      "pub": "HMV&BOOKS online",
+      "url": "https://www.hmv.co.jp/artist_Soundtrack_000000000000041/item_%E6%98%A0%E7%94%BB%E3%80%8E%E6%A5%93%E3%80%8F%E3%82%AA%E3%83%AA%E3%82%B8%E3%83%8A%E3%83%AB%E3%83%BB%E3%82%B5%E3%82%A6%E3%83%B3%E3%83%89%E3%83%88%E3%83%A9%E3%83%83%E3%82%AF_16357609",
+      "kind": "유통 데이터베이스",
+      "note": "2025.12.17 영화 『楓』 OST(UPCH-2288) 트랙 사양 확인"
+    },
+    "isum_spica": {
+      "title": "スピカ/スピッツ 楽曲詳細 - ISUM",
+      "pub": "ISUM",
+      "url": "https://isum.or.jp/music/detail/index.html?isum=32441425",
+      "kind": "저작권 데이터베이스",
+      "note": "「スピカ」 ISUM ID 32441425 확인"
+    },
+    "soundcharts_kaede": {
+      "title": "SPITZ の 楓 — 統計とチャート - Soundcharts",
+      "pub": "Soundcharts",
+      "url": "https://soundcharts.com/ja/song/11e82622-02e7-848c-b68e-aa1c026db3d8",
+      "kind": "음악 데이터 분석",
+      "note": "ISRC 참고"
+    },
+    "chordwiki_kaede": {
+      "title": "楓 - スピッツ 作詞・作曲：草野正宗 - ChordWiki",
+      "pub": "ChordWiki",
+      "url": "https://ja.chordwiki.org/wiki/%E6%A5%93",
+      "kind": "음악 데이터베이스",
+      "note": "A♭장조·BPM 80·JASRAC 057-3238-7 참고"
+    },
+    "chordwiki_spica": {
+      "title": "スピカ - スピッツ 作詞・作曲：草野正宗 - ChordWiki",
+      "pub": "ChordWiki",
+      "url": "https://ja.chordwiki.org/wiki/%E3%82%B9%E3%83%94%E3%82%AB%EF%BC%8F%E3%82%B9%E3%83%94%E3%83%83%E3%83%84",
+      "kind": "음악 데이터베이스",
+      "note": "D장조·BPM 107 참고"
+    },
+    "utanet_spica": {
+      "title": "スピッツ スピカ 歌詞 - 歌ネット",
+      "pub": "歌ネット",
+      "url": "https://www.uta-net.com/song/10486/",
+      "kind": "가사 데이터베이스",
+      "note": "「スピカ」 가사 서지 참고"
+    },
+    "yt_spica_topic": {
+      "title": "Supica - YouTube",
+      "pub": "YouTube",
+      "url": "https://www.youtube.com/watch?v=5TzoyAD8vdk",
+      "kind": "공식 자동 생성 음원",
+      "note": "「スピカ」 공식 오디오 확인"
+    },
+    "jawiki_kaede": {
+      "title": "楓/スピカ - Wikipedia",
+      "pub": "Wikipedia(ja)",
+      "url": "https://ja.wikipedia.org/wiki/%E6%A5%93/%E3%82%B9%E3%83%94%E3%82%AB",
+      "kind": "백과 2차 자료",
+      "note": "양면 2종 표지·녹음 시점·가제·CDTV 별도 클립·커버·타이업 보조"
+    },
+    "jawiki_fakefur": {
+      "title": "フェイクファー (アルバム) - Wikipedia",
+      "pub": "Wikipedia(ja)",
+      "url": "https://ja.wikipedia.org/wiki/%E3%83%95%E3%82%A7%E3%82%A4%E3%82%AF%E3%83%95%E3%82%A1%E3%83%BC_(%E3%82%A2%E3%83%AB%E3%83%90%E3%83%A0)",
+      "kind": "백과 2차 자료",
+      "note": "1998.07.07 한정 LP 동시 발매 및 세션 배경 보조"
+    },
+    "jawiki_kachofugetsu": {
+      "title": "花鳥風月 (スピッツのアルバム) - Wikipedia",
+      "pub": "Wikipedia(ja)",
+      "url": "https://ja.wikipedia.org/wiki/%E8%8A%B1%E9%B3%A5%E9%A2%A8%E6%9C%88_(%E3%82%B9%E3%83%94%E3%83%83%E3%83%84%E3%81%AE%E3%82%A2%E3%83%AB%E3%83%90%E3%83%A0)",
+      "kind": "백과 2차 자료",
+      "note": "『花鳥風月』 수록 및 초회 대담 경위 보조"
+    },
+    "jawiki_recycle": {
+      "title": "RECYCLE Greatest Hits of SPITZ - Wikipedia",
+      "pub": "Wikipedia(ja)",
+      "url": "https://ja.wikipedia.org/wiki/RECYCLE_Greatest_Hits_of_SPITZ",
+      "kind": "백과 2차 자료",
+      "note": "『RECYCLE』 「楓」 수록·누계 200만 장 보조"
+    },
+    "jawiki_spitz_works": {
+      "title": "スピッツの作品 - Wikipedia",
+      "pub": "Wikipedia(ja)",
+      "url": "https://ja.wikipedia.org/wiki/%E3%82%B9%E3%83%94%E3%83%83%E3%83%84%E3%81%AE%E4%BD%9C%E5%93%81",
+      "kind": "백과 2차 자료",
+      "note": "18th에 이은 연속 양A면 계보 확인"
+    },
+    "jawiki_spitz_band": {
+      "title": "スピッツ (バンド) - Wikipedia",
+      "pub": "Wikipedia(ja)",
+      "url": "https://ja.wikipedia.org/wiki/%E3%82%B9%E3%83%94%E3%83%83%E3%83%84_(%E3%83%90%E3%83%B3%E3%83%89)",
+      "kind": "백과 2차 자료",
+      "note": "1998년 fake fur 투어 쿠지 히로코 합류 보조"
+    },
+    "jawiki_soratovideo3": {
+      "title": "ソラトビデオ3 - Wikipedia",
+      "pub": "Wikipedia(ja)",
+      "url": "https://ja.wikipedia.org/wiki/%E3%82%BD%E3%83%A9%E3%83%88%E3%83%93%E3%83%87%E3%82%AA3",
+      "kind": "백과 2차 자료",
+      "note": "두 곡 MV 감독 확인"
+    },
+    "jawiki_soratovideo_comp": {
+      "title": "ソラトビデオCOMPLETE 1991-2011 - Wikipedia",
+      "pub": "Wikipedia(ja)",
+      "url": "https://ja.wikipedia.org/wiki/%E3%82%BD%E3%83%A9%E3%83%88%E3%83%93%E3%83%87%E3%82%AACOMPLETE_1991-2011",
+      "kind": "백과 2차 자료",
+      "note": "MV 전집 감독 확인"
+    },
+    "jawiki_takeuchi": {
+      "title": "竹内鉄郎 - Wikipedia",
+      "pub": "Wikipedia(ja)",
+      "url": "https://ja.wikipedia.org/wiki/%E7%AB%B9%E5%86%85%E9%89%84%E9%83%8E",
+      "kind": "백과 2차 자료",
+      "note": "「楓」 MV 감독 필모그래피"
+    },
+    "jawiki_yamaguchi": {
+      "title": "山口保幸 - Wikipedia",
+      "pub": "Wikipedia(ja)",
+      "url": "https://ja.wikipedia.org/wiki/%E5%B1%B1%E5%8F%A3%E4%BF%9D%E5%B9%B8",
+      "kind": "백과 2차 자료",
+      "note": "「スピカ」 MV 감독 필모그래피"
+    },
+    "samo_diff": {
+      "title": "シングル/アルバム バージョン相違点一覧表",
+      "pub": "개인 사이트(samo)",
+      "url": "https://samo.my.coocan.jp/spitz/melody/difference.html",
+      "kind": "팬 음반 검증 자료",
+      "note": "두 곡 모두 싱글=앨범 동일 믹스 확인"
+    },
+    "samo_singles": {
+      "title": "スピッツシングルＣＤ",
+      "pub": "개인 사이트(samo)",
+      "url": "https://samo.my.coocan.jp/spitz/single/index.htm",
+      "kind": "팬 음반 검증 자료",
+      "note": "발매 당시 세율별 가격 기록"
+    },
+    "mercari_podh1424": {
+      "title": "【中古】シングルCD スピッツ / 楓/スピカ - メルカリ",
+      "pub": "メルカリ",
+      "url": "https://jp.mercari.com/shops/product/2JHcwGsL7Kddp4rWvgxtd8",
+      "kind": "실물 유통 기록",
+      "note": "PODH-1424 양면 표지 2종 유통 실태 확인"
+    },
+    "note_gosca9": {
+      "title": "スピッツについて勝手に語る003～ゴースカvol.9札幌公演の素直な感想",
+      "pub": "note(개인 게시)",
+      "url": "https://note.com/irohajiki/n/nf801eefb3924",
+      "kind": "공연 감상 기록",
+      "note": "2026년 『GO!GO!スカンジナビア vol.9』 투표 상위 기록"
+    }
+  }
+}

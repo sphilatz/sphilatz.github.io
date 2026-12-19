@@ -28,7 +28,14 @@
 - `data/` 원본 JSON (수정 후 `python3 tools/build.py`)
   - `data/releases/spitz/` 비정규 음반 곡순·판 · `data/singles/spitz.json` 싱글 · `data/songs/spitz.json` 곡 데이터(`tools/songs_build.py`로 생성) · `data/covers/spitz-covers.json` 재킷 원본 목록(`tools/covers_build.py`)
   - 상세 페이지 생성: 정규 앨범 `tools/migrate_album.py`, 비정규 음반·싱글 `tools/release_render.py`
-- `tools/` 생성·변환·검사 도구 (Python 표준 라이브러리. test_site.py는 Playwright, cover_report.py는 Pillow 필요)
+- `tools/` 생성·변환·검사 도구 (Python 표준 라이브러리. test_site.py는 Playwright, covers_build.py·cover_report.py는 Pillow 필요)
+
+## 다중 아티스트 (v8.0)
+- 아티스트 등록부 `data/artists.json` — `status: active`인 아티스트만 페이지를 만든다. 경로·이름공간 규칙은 `tools/artist_profile.py`.
+- 새 아티스트는 `<artist>/` 아래에 페이지가 생기고, 테마 키는 `<artist>--<작품 ID>`, 해설·시리즈는 `data/content/<artist>/`·`data/series/<artist>/`.
+  정규 앨범도 데이터(`data/releases/<artist>/<id>.json`)에서 만든다 — 옛 페이지 변환은 스핏츠 정규 앨범 18장 전용.
+- 스핏츠는 호환 모드(`site.layout: legacy-v6`)로 v6.0.4와 같은 주소·마크업을 유지한다.
+- 시험: `python3 tools/test_site.py` = 공통 시험(`test_common.py`) + 아티스트별 시험(`test_artist_<id>.py`).
 
 ## 공개 배포 전 확인
 ```

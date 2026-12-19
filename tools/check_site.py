@@ -9,6 +9,11 @@
 """
 import html, json, pathlib, re, sys
 
+if hasattr(sys.stdout, 'reconfigure'):
+    sys.stdout.reconfigure(encoding='utf-8', errors='replace')
+if hasattr(sys.stderr, 'reconfigure'):
+    sys.stderr.reconfigure(encoding='utf-8', errors='replace')
+
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 HERE = ROOT                     # 데이터(data/lyrics) 위치 — 다른 빌드를 ROOT 로 바꿔 검사해도 원본 데이터를 본다
 RUBY = re.compile(r'\{([^{}|]+)\|([^{}|]+)\}')
@@ -17,24 +22,54 @@ from migrate_album import normalize_legacy
 SKIP = ('http://', 'https://', 'mailto:', 'data:', 'javascript:')
 
 
+def _allowed_hashes():
+    out = {'all', 'studio', 'special', 'cyclehit', 'ep', 'other', 'singles', 'live-video', 'live', 'compilation'}
+    for p in (ROOT / 'data').glob('*-discography.json'):
+        try:
+            for c in json.loads(p.read_text(encoding='utf-8')).get('categories', []):
+                if c.get('id'):
+                    out.add(c['id'])
+        except Exception:
+            pass
+    return out
+
+
 def links():
     bad = []
-    for f in ROOT.rglob('*.html'):
-        if '_private' in f.parts:
-            continue
+    ok_hashes = _allowed_hashes()
+    html_files = [f for f in sorted(ROOT.rglob('*.html')) if '_private' not in f.parts]
+    ids_by_file = {}
+    for f in html_files:
         s = f.read_text(encoding='utf-8')
-        ids = set(re.findall(r'\sid="([^"]+)"', s))
+        raw_ids = re.findall(r'\sid="([^"]+)"', s)
+        seen_ids = set()
+        for i in raw_ids:
+            if i in seen_ids:
+                bad.append((str(f.relative_to(ROOT)), '#' + i, '중복 ID'))
+            seen_ids.add(i)
+        ids_by_file[f.resolve()] = seen_ids
+    for f in html_files:
+        s = f.read_text(encoding='utf-8')
+        ids = ids_by_file[f.resolve()]
         for attr, url in re.findall(r'\s(href|src)="([^"]+)"', s):
             if url.startswith(SKIP) or '${' in url or url.startswith('{'):
                 continue
             if url.startswith('#'):
-                if len(url) > 1 and url[1:] not in ids and url[1:] not in ('all', 'studio', 'special', 'cyclehit', 'ep'):
+                if len(url) > 1 and url[1:] not in ids and url[1:] not in ok_hashes:
                     bad.append((str(f.relative_to(ROOT)), url, '앵커 없음'))
                 continue
-            path = url.split('#')[0].split('?')[0]
+            parts = url.split('#', 1)
+            path = parts[0].split('?')[0]
+            frag = parts[1] if len(parts) > 1 else ''
             base = ROOT if path.startswith('/') else f.parent   # 404.html은 루트 기준 절대경로 사용
-            if path and not (base / path.lstrip('/')).resolve().exists():
+            target = (base / path.lstrip('/')).resolve() if path else f.resolve()
+            if path and not target.exists():
                 bad.append((str(f.relative_to(ROOT)), url, '파일 없음'))
+                continue
+            if frag and target in ids_by_file:
+                trel = target.relative_to(ROOT).as_posix()
+                if frag not in ids_by_file[target] and not (trel.endswith('/discography/index.html') and frag in ok_hashes):
+                    bad.append((str(f.relative_to(ROOT)), url, '교차 페이지 앵커 없음'))
     return bad
 
 
@@ -154,19 +189,81 @@ def lyrics_preserved(repo):
             out[(slug, aid)] = [sum(map(len, o)), sum(map(len, n)), bool(ja_ok and fin_ok and kept), ja_ok, fin_ok, kept]
     return out
 
+def editorial_html_check():
+    """AG-06 R1 공개 렌더링 HTML·JS 편집 표준 회귀 검사:
+    - 공개 본문(참고문헌 외부 원제 제외) 및 assets/data/*.js에서 U+FF5E(～) 0건
+    - 지정 곡명(everybody goes / 花 －Memento-Mori－) 비표준 표기 0건"""
+    EG_STD = 'everybody goes \uff0d秩序のない現代にドロップキック\uff0d'
+    HANA_STD = '花 \uff0dMemento-Mori\uff0d'
+    bad = []
+    src_sec_re = re.compile(r'<section\b[^>]*\bid="sources"[^>]*>.*?</section>', re.S)
+    tag_strip = re.compile(r'<[^>]+>')
+    eg_re = re.compile(r'everybody\s+goes[^\n"<>\r「」]{0,45}', re.I)
+    hana_re = re.compile(r'花[^\n"<>\r「」]{0,25}m[eé]mento[\s\-－—―–]*mori[^\n"<>\r「」]{0,6}', re.I)
+    wave_sub_nospace_re = re.compile(r'(?:Pink|夏が終わる|HERO|HOPE|大抽選会|シーソーゲーム|【es】|Round About|思春期の夏|ありふれたLove Story|風)\u301c')
+    wave_sub_innerspace_re = re.compile(r'\u301c\s+FINAL IN TOKYO DOME\s+\u301c')
+    for f in sorted(ROOT.rglob('*')):
+        if not f.is_file() or '_private' in f.parts:
+            continue
+        rel = f.relative_to(ROOT).as_posix()
+        if f.suffix == '.html':
+            raw = f.read_text(encoding='utf-8', errors='ignore')
+            # 참고문헌(sources) 섹션 및 외부 참조 목록(references 페이지)은 외부 문헌 실제 원제 보존 영역이므로 제외
+            body = src_sec_re.sub('', raw)
+            if rel.endswith('/references/index.html'):
+                continue
+            inline_strip = re.compile(r'</?(?:span|b|strong|em|i|a|small|code|ruby|rt|rp)\b[^>]*>', re.I)
+            plain = html.unescape(tag_strip.sub('\n', inline_strip.sub('', body)))
+            if '\uff5e' in plain or '\u223c' in plain or '\u3030' in plain:
+                bad.append((rel, '비표준 물결표(U+FF5E 등) 발견'))
+            for m in wave_sub_nospace_re.finditer(plain):
+                bad.append((rel, '波ダッシュ 부제목 공백 누락: ' + m.group(0)))
+            for m in wave_sub_innerspace_re.finditer(plain):
+                bad.append((rel, '波ダッシュ 부제목 내부 공백: ' + m.group(0)))
+            for m in eg_re.finditer(plain):
+                s = m.group(0)
+                if not s.startswith(EG_STD):
+                    bad.append((rel, '지정 곡명 불일치(EG): ' + s[:50]))
+            for m in hana_re.finditer(plain):
+                s = m.group(0)
+                if not s.startswith(HANA_STD):
+                    bad.append((rel, '지정 곡명 불일치(HANA): ' + s[:40]))
+        elif rel.startswith('assets/data/') and f.suffix == '.js':
+            txt = f.read_text(encoding='utf-8', errors='ignore')
+            if '\uff5e' in txt or '\u223c' in txt or '\u3030' in txt:
+                bad.append((rel, 'JS 데이터 내 비표준 물결표(U+FF5E 등) 발견'))
+            for m in wave_sub_nospace_re.finditer(txt):
+                bad.append((rel, 'JS 데이터 波ダッシュ 부제목 공백 누락: ' + m.group(0)))
+    return bad
+
+
 if __name__ == '__main__':
+    if '--root' in sys.argv:
+        ROOT = pathlib.Path(sys.argv[sys.argv.index('--root') + 1]).resolve()
     b = links()
     print('링크·이미지·앵커 오류: %d건' % len(b))
     for x in b:
         print('  ', *x)
-    if len(sys.argv) > 1:
-        for slug, miss in preserved(sys.argv[1]).items():
+    has_err = bool(b)
+    ed_bad = editorial_html_check()
+    print('편집 표준(지정 곡명·波ダッシュ) 오류: %d건' % len(ed_bad))
+    for x in ed_bad[:10]:
+        print('  ', *x)
+    if ed_bad:
+        has_err = True
+    repo_arg = next((a for i, a in enumerate(sys.argv[1:], 1) if not a.startswith('--') and sys.argv[i - 1] not in ('--lyrics-json', '--root')), None)
+    if repo_arg:
+        for slug, miss in preserved(repo_arg).items():
             print('콘텐츠 보존 %-22s 누락 조각 %d개' % (slug, len(miss)), ('· ' + ' | '.join(miss[:6])) if miss else '')
-        lp = lyrics_preserved(sys.argv[1])
+            if miss:
+                has_err = True
+        lp = lyrics_preserved(repo_arg)
         shown = {k: v for k, v in lp.items() if v[2] is not None}
         bad = [k for k, v in shown.items() if not v[2]]
+        if bad:
+            has_err = True
         print('가사 원본 보존(기존 페이지 → 카드): 기존 가사 %d곡 · 카드 표시 %d곡 · 글자·연 일치 %d곡 · 불일치 %d곡 · 카드 없음 %d곡(공개용은 권한 확인 전까지 정상)'
               % (len(lp), len(shown), len(shown) - len(bad), len(bad), len(lp) - len(shown)), bad[:5])
         if '--lyrics-json' in sys.argv:
-            import json
-            pathlib.Path(sys.argv[sys.argv.index('--lyrics-json') + 1]).write_text(json.dumps({'%s/%s' % k: v for k, v in lp.items()}, ensure_ascii=False), encoding='utf-8')
+            pathlib.Path(sys.argv[sys.argv.index('--lyrics-json') + 1]).write_text(json.dumps({'%s/%s' % k: v for k, v in lp.items()}, ensure_ascii=False), encoding='utf-8', newline='\n')
+    sys.exit(1 if has_err else 0)

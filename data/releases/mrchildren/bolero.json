@@ -1,0 +1,98 @@
+{
+ "id": "bolero",
+ "sources": [
+  "mrc-bio",
+  "mrc-album",
+  "jawiki-bolero",
+  "enwiki-disco"
+ ],
+ "info": [
+  [
+   "발매일",
+   "1997.03.05"
+  ],
+  [
+   "레이블",
+   "TOY'S FACTORY"
+  ],
+  [
+   "통산 앨범 번호",
+   "6 — 공식 프로필 표기 「6th Album」"
+  ],
+  [
+   "형태",
+   "CD"
+  ],
+  [
+   "품번",
+   "TFCC-88099"
+  ],
+  [
+   "수록곡",
+   "12곡"
+  ],
+  [
+   "판",
+   "통상반만"
+  ]
+ ],
+ "discs": [
+  {
+   "title": null,
+   "tracks": [
+    {
+     "no": 1,
+     "title": "prologue"
+    },
+    {
+     "no": 2,
+     "title": "Everything (It's you)",
+     "song": "Everything (It's you)"
+    },
+    {
+     "no": 3,
+     "title": "タイムマシーンに乗って"
+    },
+    {
+     "no": 4,
+     "title": "Brandnew my lover"
+    },
+    {
+     "no": 5,
+     "title": "【es】 〜Theme of es〜"
+    },
+    {
+     "no": 6,
+     "title": "シーソーゲーム 〜勇敢な恋の歌〜"
+    },
+    {
+     "no": 7,
+     "title": "傘の下の君に告ぐ"
+    },
+    {
+     "no": 8,
+     "title": "ALIVE"
+    },
+    {
+     "no": 9,
+     "title": "幸せのカテゴリー"
+    },
+    {
+     "no": 10,
+     "title": "everybody goes －秩序のない現代にドロップキック－"
+    },
+    {
+     "no": 11,
+     "title": "ボレロ"
+    },
+    {
+     "no": 12,
+     "title": "Tomorrow never knows (remix)",
+     "song": "Tomorrow never knows",
+     "version": "remix"
+    }
+   ]
+  }
+ ],
+ "editions": []
+}

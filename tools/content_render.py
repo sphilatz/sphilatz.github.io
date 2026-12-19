@@ -11,19 +11,23 @@ migrate_album.py가 불러 쓴다. 표준 라이브러리만 사용.
 - 같은 장문을 여러 음반에 반복하지 않는다. '이어지는 이야기'는 data/series/<id>.json의 음반별 문단 중
   현재 음반의 것만 펼치고, 나머지는 한 줄 제목과 링크만 보인다.
 """
-import html, json, pathlib, re
+import html, json, pathlib, re, sys
 
 HERE = pathlib.Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(HERE / 'tools'))
+import artist_profile as AP
 esc = html.escape
+# v8.0: 경로는 지금 렌더링 중인 아티스트(artist_profile.cur())를 따른다.
+#   스핏츠(호환 모드) data/content/<slug>.json · data/series/<id>.json — 새 아티스트 data/content/<artist>/<slug>.json · data/series/<artist>/<id>.json
 
 
 def load(slug):
-    p = HERE / 'data/content' / (slug + '.json')
+    p = AP.cur().content_path(slug)
     return json.loads(p.read_text(encoding='utf-8')) if p.exists() else None
 
 
 def load_series(sid):
-    p = HERE / 'data/series' / (sid + '.json')
+    p = AP.cur().series_dir / (sid + '.json')
     return json.loads(p.read_text(encoding='utf-8')) if p.exists() else None
 
 
@@ -131,8 +135,8 @@ def hold_box(items, research):
 def figure(f, R):
     if not f:
         return ''
-    return ('<figure class="story-figure%s"><img src="%sassets/covers/spitz/%s" alt="%s" width="%d" height="%d" loading="lazy" decoding="async">'
-            '<figcaption>%s</figcaption></figure>' % (' story-figure--portrait' if f.get('h', 1) > f.get('w', 1) else '', R, esc(f['src'], quote=True),
+    return ('<figure class="story-figure%s"><img src="%sassets/covers/%s/%s" alt="%s" width="%d" height="%d" loading="lazy" decoding="async">'
+            '<figcaption>%s</figcaption></figure>' % (' story-figure--portrait' if f.get('h', 1) > f.get('w', 1) else '', R, AP.cur().id, esc(f['src'], quote=True),
                                                      esc(f['alt'], quote=True), f.get('w', 800), f.get('h', 800), f['caption']))
 
 
@@ -203,7 +207,7 @@ def extra_sections(c, refs, R, research):
 def series_for(slug):
     """이 음반이 속한 연결 시리즈(data/series/*.json, steps[].members 기준) — v5.3"""
     out = []
-    for f in sorted((HERE / 'data/series').glob('*.json')):
+    for f in sorted(AP.cur().series_dir.glob('*.json')):
         ser = json.loads(f.read_text(encoding='utf-8'))
         if any(slug in st.get('members', [st.get('slug')]) for st in ser['steps']):
             out.append(ser)
@@ -224,18 +228,20 @@ def connections(c, works, refs, R, slug=None):
         for st in ser['steps']:
             mem = st.get('members', [st.get('slug')])
             me = slug in mem
-            anchor = st.get('anchor') or ser.get('anchor', 'overview')
+            # v8.0: 새 아티스트 기본 앵커는 각 음반 페이지에 반드시 생기는 「이어지는 이야기」(#connections) — 소개가 없는 음반도 있으므로
+            anchor = st.get('anchor') or ser.get('anchor') or ('overview' if AP.cur().legacy else 'connections')
             first = by[mem[0]]
             href = '#%s' % anchor if me else '../%s/index.html#%s' % (mem[0], anchor)
             cover_w = by[slug] if me else first
-            img = '<img src="%sassets/covers/spitz/%s" alt="" width="64" height="64" loading="lazy">' % (R, cover_w['cover'])
+            # v8.0: 재킷이 없는 작품은 이미지 없이(빈 경로를 만들지 않는다)
+            img = ('<img src="%s" alt="" width="64" height="64" loading="lazy">' % AP.cur().cover_url(R, cover_w['cover'])) if cover_w.get('cover') else ''
             if st.get('slug'):            # 음반 단위 단계(재킷 시리즈)
                 bold, sub = '<b lang="ja">%s</b>' % esc(first['title']), esc(st['line'])
             else:                          # 시기 단위 단계(프로듀서 시리즈)
                 rng = '『%s』' % by[mem[0]]['title'] if len(mem) == 1 else '『%s』~『%s』' % (by[mem[0]]['title'], by[mem[-1]]['title'])
                 bold, sub = '<b>%s</b>' % esc(st['line']), '<span lang="ja">%s</span>' % esc(rng)
             steps.append('<li class="series-step"%s data-album="%s"><a href="%s">%s<span><small>%s · %s</small>%s<span class="k">%s</span></span></a></li>'
-                         % (' aria-current="true"' if me else '', cover_w['id'], href, img, st['year'], esc(st['label']), bold, sub))
+                         % (' aria-current="true"' if me else '', AP.cur().theme_key(cover_w['id']), href, img, st['year'], esc(st['label']), bold, sub))
             if me:
                 cur = st
         text = attach(paras(cur['body']), refs.line(cur.get('refs'), '이어지는 이야기')) if cur and cur.get('body') else ''
@@ -260,3 +266,160 @@ def research_holds(c, research):
     return ('<section class="section wrap" id="holds" data-status="draft" aria-labelledby="h-holds"><div class="section-head"><h2 id="h-holds">공개 보류 목록</h2>'
             '<span class="badge badge--draft">연구본 전용</span></div><ul class="bullets">%s</ul></section>'
             % ''.join('<li><b>%s</b> %s — <span class="muted">%s</span></li>' % (esc(h['where']), h['text'], esc(h['reason'])) for h in c['holds']))
+
+
+def messages_section(obj, refs):
+    """공통 메시지 카드 섹션(부클릿 메시지·라이너 노트·제작 후기·기고문 등 재사용 컴포넌트).
+    data/live/<artist>.json 작품 항목 또는 data/content/<artist>/<slug>.json 의 'messages' 필드를 렌더링한다."""
+    m = (obj or {}).get('messages')
+    if not m or not m.get('items'):
+        return '', None
+    sec_id = m.get('id') or 'messages'
+    title = m.get('title') or '부클릿 메시지'
+    toc_label = m.get('toc') or title
+    items = [it for it in m['items'] if not it.get('hold')]
+    if not items:
+        return '', None
+    cards = []
+    for idx, it in enumerate(items, 1):
+        cid = it.get('id') or ('msg-%02d' % idx)
+        where = '%s – %s' % (title, it.get('author') or ('메시지 %d' % idx))
+        head_h = ('<h3 class="msg-title" id="%s-t">%s</h3>' % (esc(cid, quote=True), esc(it['title']))) if it.get('title') else ''
+        body_p = ''.join('<p>%s</p>' % p for p in it.get('body', []))
+        quote_h = ''
+        if it.get('quote'):
+            q = it['quote']
+            if isinstance(q, dict):
+                qt = esc(q.get('text', ''))
+                ql = ('<span class="msg-quote-note">%s</span>' % esc(q['note'])) if q.get('note') else ''
+                quote_h = '<blockquote class="msg-quote"><p>%s</p>%s</blockquote>' % (qt, ql)
+            else:
+                quote_h = '<blockquote class="msg-quote"><p>%s</p></blockquote>' % esc(str(q))
+        author = esc(it.get('author', ''))
+        author_ko = (' <span class="msg-author-ko">(%s)</span>' % esc(it['authorKo'])) if it.get('authorKo') else ''
+        role = ('<span class="msg-role">%s</span>' % esc(it['role'])) if it.get('role') else ''
+        ref_marks = refs.line(it.get('refs'), where) if refs else ''
+        src_txt = esc(it.get('sourceNote') or '')
+        src_h = ('<span class="msg-src">%s%s</span>' % (src_txt, (' ' + ref_marks) if (src_txt and ref_marks) else ref_marks)) if (src_txt or ref_marks) else ''
+        foot = ('<footer class="msg-foot">'
+                '<span class="msg-sign"><span class="msg-dash" aria-hidden="true">―</span> <span lang="ja">%s</span>%s</span>'
+                '%s%s</footer>') % (author, author_ko, role, src_h)
+        aria = (' aria-labelledby="%s-t"' % esc(cid, quote=True)) if it.get('title') else (' aria-label="%s 메시지"' % esc(it.get('author', ''), quote=True))
+        cards.append('<article class="msg-card" id="%s"%s>%s<div class="msg-body">%s%s</div>%s</article>' % (
+            esc(cid, quote=True), aria, head_h, body_p, quote_h, foot))
+    lede = ('<p class="tracklist-note msg-lede">%s</p>' % esc(m['lede'])) if m.get('lede') else ''
+    note = ('<p class="tracklist-note msg-note">%s</p>' % esc(m['note'])) if m.get('note') else ''
+    html_ = ('<section class="section wrap messages-sec" id="%s" aria-labelledby="h-%s">'
+             '<div class="section-head"><h2 id="h-%s">%s</h2><span class="meta">%d편</span></div>'
+             '%s<div class="msg-stack">%s</div>%s</section>') % (
+        esc(sec_id, quote=True), esc(sec_id, quote=True), esc(sec_id, quote=True),
+        esc(title), len(cards), lede, ''.join(cards), note)
+    return html_, (sec_id, toc_label)
+
+
+CREDIT_CATEGORIES = {
+    'core-staff': '주요 제작진',
+    'musicians': '참여 음악가',
+    'support-musicians': '서포트 뮤지션',
+    'recording-sound': '녹음 및 음향',
+    'cinematography-post': '촬영 및 후반 제작',
+    'artwork-design': '아트워크 및 디자인',
+    'production-distribution': '제작 및 배급',
+}
+_JA_RE = re.compile(r'[\u3040-\u30ff\u4e00-\u9fff]')
+
+
+def _fmt_credit_entry(ent):
+    """단일 인물/단체 크레딧 항목 렌더링: 한국어 인명 중심 + 원어명·소속사·담당·참여작은 보조 텍스트로 분리."""
+    name = esc(ent.get('name', ''))
+    name_lang = ' lang="ja"' if (not ent.get('original') and _JA_RE.search(ent.get('name', ''))) else ''
+    name_h = '<span class="cr-name"%s>%s</span>' % (name_lang, name)
+    sub_parts = []
+    orig = ent.get('original')
+    if orig:
+        olang = ent.get('originalLang') or ('ja' if _JA_RE.search(orig) else '')
+        sub_parts.append('<span class="cr-orig"%s>%s</span>' % ((' lang="%s"' % esc(olang, quote=True)) if olang else '', esc(orig)))
+    aff = ent.get('affiliation')
+    if aff:
+        alang = ' lang="ja"' if _JA_RE.search(aff) else ''
+        sub_parts.append('<span class="cr-affil"%s>%s</span>' % (alang, esc(aff)))
+    sub_h = ('<span class="cr-sub">%s</span>' % '<span class="cr-sep" aria-hidden="true"> · </span>'.join(sub_parts)) if sub_parts else ''
+    meta_parts = []
+    if ent.get('instrument'):
+        meta_parts.append('<span class="cr-meta-item"><b>담당</b> %s</span>' % esc(ent['instrument']))
+    if ent.get('works'):
+        wval = ', '.join(ent['works']) if isinstance(ent['works'], list) else str(ent['works'])
+        meta_parts.append('<span class="cr-meta-item"><b>참여</b> %s</span>' % esc(wval))
+    if ent.get('note'):
+        meta_parts.append('<span class="cr-meta-item">%s</span>' % esc(ent['note']))
+    meta_h = ('<div class="cr-meta">%s</div>' % ''.join(meta_parts)) if meta_parts else ''
+    return '<div class="cr-entry"><div class="cr-person-main">%s%s</div>%s</div>' % (name_h, sub_h, meta_h)
+
+
+def credits_section(obj, refs):
+    """공통 제작진·참여진 섹션 (AG-06 R1).
+    data/live/<artist>.json 작품 항목 또는 data/content/<artist>/<slug>.json 의 'creditsSection' 필드를 렌더링한다.
+    자료가 없는 분류는 생성하지 않으며, 직책·한국어 인명을 중심으로 원어명·소속사·담당·참여작·출처를 보조 표기로 분리한다."""
+    c = (obj or {}).get('creditsSection')
+    if not isinstance(c, dict) or not c.get('groups'):
+        return '', None
+    sec_id = c.get('id') or 'credits'
+    title = c.get('title') or '제작진'
+    toc_label = c.get('toc') or title
+    groups_html = []
+    total_items = 0
+    for gi, grp in enumerate(c.get('groups', []), 1):
+        if not isinstance(grp, dict) or grp.get('hold'):
+            continue
+        items = [it for it in (grp.get('items') or []) if isinstance(it, dict) and not it.get('hold')]
+        if not items:
+            continue
+        cat_id = grp.get('category') or grp.get('id') or ('group-%02d' % gi)
+        g_id = grp.get('id') or cat_id
+        g_title = grp.get('title') or CREDIT_CATEGORIES.get(cat_id, cat_id)
+        where = '%s – %s' % (title, g_title)
+        g_refs = refs.line(grp.get('refs'), where) if (refs and grp.get('refs')) else ''
+        rows = []
+        for it in items:
+            total_items += 1
+            role_ko = esc(it.get('role', ''))
+            role_orig = ('<span class="cr-role-orig">%s</span>' % esc(it['roleOriginal'])) if it.get('roleOriginal') else ''
+            entries = it.get('entries')
+            if not entries:
+                entries = [it]
+            ent_html = ''.join(_fmt_credit_entry(e) for e in entries)
+            item_refs = refs.line(it.get('refs'), where) if (refs and it.get('refs')) else ''
+            src_note = esc(it.get('sourceNote') or '')
+            src_h = ('<div class="cr-src">%s%s</div>' % (src_note, (' ' + item_refs) if (src_note and item_refs) else item_refs)) if (src_note or item_refs) else ''
+            rows.append(
+                '<tr>'
+                '<th scope="row" class="cr-role"><span class="cr-role-ko">%s</span>%s</th>'
+                '<td class="cr-person">%s%s</td>'
+                '</tr>' % (role_ko, role_orig, ent_html, src_h)
+            )
+        g_note = ('<p class="tracklist-note cr-group-note">%s</p>' % esc(grp['note'])) if grp.get('note') else ''
+        groups_html.append(
+            '<div class="credit-group" id="%s-%s">'
+            '<h3 class="subhead credit-group-h"><span>%s</span><span class="credit-group-meta">%d항목%s</span></h3>'
+            '%s'
+            '<div class="table-wrap"><table class="data-table credit-table"><caption class="sr-only">%s</caption><tbody>%s</tbody></table></div>'
+            '</div>' % (
+                esc(sec_id, quote=True), esc(g_id, quote=True),
+                esc(g_title), len(items), (' ' + g_refs) if g_refs else '',
+                g_note, esc(g_title), ''.join(rows)
+            )
+        )
+    if not groups_html:
+        return '', None
+    lede = ('<p class="tracklist-note credits-lede">%s</p>' % esc(c['lede'])) if c.get('lede') else ''
+    note_refs = refs.line(c.get('refs'), title) if (refs and c.get('refs')) else ''
+    note = ('<p class="tracklist-note credits-note">%s%s</p>' % (esc(c['note']), (' ' + note_refs) if note_refs else '')) if c.get('note') else (
+        ('<p class="tracklist-note credits-note">%s</p>' % note_refs) if note_refs else ''
+    )
+    meta_txt = '%d개 분류 · %d항목' % (len(groups_html), total_items) if len(groups_html) > 1 else '%d항목' % total_items
+    html_ = ('<section class="section wrap credits-sec" id="%s" aria-labelledby="h-%s">'
+             '<div class="section-head"><h2 id="h-%s">%s</h2><span class="meta">%s</span></div>'
+             '%s<div class="credit-groups">%s</div>%s</section>') % (
+        esc(sec_id, quote=True), esc(sec_id, quote=True), esc(sec_id, quote=True),
+        esc(title), meta_txt, lede, ''.join(groups_html), note)
+    return html_, (sec_id, toc_label)

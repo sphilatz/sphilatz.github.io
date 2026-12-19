@@ -1,0 +1,47 @@
+{
+  "slug": "miss-you",
+  "refs": {
+    "mrc-bio": {
+      "title": "Mr.Children BIOGRAPHY",
+      "pub": "Mr.Children 공식 사이트",
+      "url": "https://www.mrchildren.jp/bio/",
+      "kind": "공식 자료(아티스트)",
+      "note": "「21st Album」 표기·발매일 확인 · 페이지 열람 · 2026.12.06"
+    },
+    "tf-disco": {
+      "title": "miss you 통상반 상품 정보",
+      "pub": "TOY'S FACTORY 공식 사이트",
+      "url": "https://www.toysfactory.co.jp/artist/mrchildren/disco/2608",
+      "kind": "공식 자료(레이블)",
+      "note": "통상반(삼면 슬리브 케이스 사양) TFCC-81051·13곡 순서 확인 · 페이지 열람 · 2026.12.06"
+    },
+    "tf-disco-2": {
+      "title": "miss you 완전생산한정반 상품 정보",
+      "pub": "TOY'S FACTORY 공식 사이트",
+      "url": "https://www.toysfactory.co.jp/artist/mrchildren/disco/2607",
+      "kind": "공식 자료(레이블)",
+      "note": "완전생산한정반(LIMITED BOX 사양) TFCC-81050·13곡 순서 확인 · 페이지 열람 · 2026.12.06"
+    },
+    "tf-missyou": {
+      "title": "Mr.Children「miss you」 특설 페이지",
+      "pub": "TOY'S FACTORY 공식 사이트",
+      "url": "https://www.toysfactory.co.jp/artist/mrchildren/20231004/",
+      "kind": "공식 자료(레이블)",
+      "note": "통산 번호(「21枚目のオリジナルアルバム」)·판 2종·품번·수록곡 확인 · 페이지 열람 · 2026.12.06"
+    },
+    "jawiki-missyou": {
+      "title": "miss you (Mr.Childrenのアルバム)",
+      "pub": "Wikipedia(일본어판) — 2차 자료",
+      "url": "https://ja.wikipedia.org/wiki/miss_you_(Mr.Childrenのアルバム)",
+      "kind": "백과사전(공동 편집)",
+      "note": "통산 21번째·판 2종 품번·13곡 순서 확인 · 페이지 열람 · 2026.12.06"
+    },
+    "tft-missyou": {
+      "title": "『miss you』 발매 발표 기사",
+      "pub": "THE FIRST TIMES",
+      "url": "https://www.thefirsttimes.jp/?p=306435",
+      "kind": "언론 기사",
+      "note": "「21枚目のオリジナルアルバム」 표기·판 2종 확인 · 검색 결과 발췌만 확인(원문 페이지 미열람) · 2026.12.06"
+    }
+  }
+}

@@ -1,0 +1,124 @@
+{
+ "id": "mrchildren-2001-2005-micro",
+ "sources": [
+  "mrc-off",
+  "jawiki"
+ ],
+ "info": [
+  [
+   "발매일",
+   "2012.05.10"
+  ],
+  [
+   "레이블",
+   "TOY'S FACTORY"
+  ],
+  [
+   "분류",
+   "Best Album"
+  ],
+  [
+   "품번",
+   "TFCC-86396"
+  ],
+  [
+   "수록곡",
+   "15곡"
+  ]
+ ],
+ "discs": [
+  {
+   "tracks": [
+    {
+     "no": 1,
+     "title": "優しい歌",
+     "duration": "3:36"
+    },
+    {
+     "no": 2,
+     "title": "youthful days",
+     "duration": "5:17"
+    },
+    {
+     "no": 3,
+     "title": "君が好き",
+     "duration": "4:30"
+    },
+    {
+     "no": 4,
+     "title": "蘇生",
+     "duration": "5:49"
+    },
+    {
+     "no": 5,
+     "title": "Drawing",
+     "duration": "5:43"
+    },
+    {
+     "no": 6,
+     "title": "いつでも微笑みを",
+     "duration": "3:33"
+    },
+    {
+     "no": 7,
+     "title": "Any",
+     "duration": "5:07"
+    },
+    {
+     "no": 8,
+     "title": "HERO",
+     "duration": "5:41"
+    },
+    {
+     "no": 9,
+     "title": "タガタメ",
+     "duration": "6:52"
+    },
+    {
+     "no": 10,
+     "title": "掌",
+     "duration": "5:04"
+    },
+    {
+     "no": 11,
+     "title": "くるみ",
+     "duration": "5:32"
+    },
+    {
+     "no": 12,
+     "title": "Sign",
+     "duration": "5:24"
+    },
+    {
+     "no": 13,
+     "title": "and I love you",
+     "duration": "5:05"
+    },
+    {
+     "no": 14,
+     "title": "未来",
+     "duration": "5:22"
+    },
+    {
+     "no": 15,
+     "title": "ランニングハイ",
+     "duration": "5:19"
+    }
+   ]
+  }
+ ],
+ "editions": [
+  {
+   "label": "초회한정반 (CD+DVD)",
+   "date": "2012-05-10",
+   "catalog": "TFCC-86396",
+   "note": "CD 15곡(Remastering 2012) + DVD(뮤직비디오 10편 · 52분) + 56P 북클릿 · 스티커"
+  },
+  {
+   "label": "통상반 (CD)",
+   "date": "2012-05-10",
+   "catalog": "TFCC-86398",
+   "note": "CD 15곡(Remastering 2012) + 56P 북클릿"
+  }
+ ]
+}

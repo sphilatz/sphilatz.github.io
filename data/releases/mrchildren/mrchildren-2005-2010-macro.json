@@ -1,0 +1,120 @@
+{
+ "id": "mrchildren-2005-2010-macro",
+ "sources": [
+  "mrc-off",
+  "jawiki"
+ ],
+ "info": [
+  [
+   "발매일",
+   "2012.05.10"
+  ],
+  [
+   "레이블",
+   "TOY'S FACTORY"
+  ],
+  [
+   "분류",
+   "Best Album"
+  ],
+  [
+   "품번",
+   "TFCC-86397"
+  ],
+  [
+   "수록곡",
+   "14곡"
+  ]
+ ],
+ "discs": [
+  {
+   "tracks": [
+    {
+     "no": 1,
+     "title": "Worlds end",
+     "duration": "5:32"
+    },
+    {
+     "no": 2,
+     "title": "僕らの音",
+     "duration": "5:02"
+    },
+    {
+     "no": 3,
+     "title": "箒星",
+     "duration": "5:11"
+    },
+    {
+     "no": 4,
+     "title": "しるし",
+     "duration": "7:10"
+    },
+    {
+     "no": 5,
+     "title": "フェイク",
+     "duration": "4:54"
+    },
+    {
+     "no": 6,
+     "title": "彩り",
+     "duration": "5:25"
+    },
+    {
+     "no": 7,
+     "title": "旅立ちの唄",
+     "duration": "5:36"
+    },
+    {
+     "no": 8,
+     "title": "GIFT",
+     "duration": "5:49"
+    },
+    {
+     "no": 9,
+     "title": "HANABI",
+     "duration": "5:42"
+    },
+    {
+     "no": 10,
+     "title": "花の匂い",
+     "duration": "5:12"
+    },
+    {
+     "no": 11,
+     "title": "エソラ",
+     "duration": "5:06"
+    },
+    {
+     "no": 12,
+     "title": "fanfare",
+     "duration": "6:17"
+    },
+    {
+     "no": 13,
+     "title": "擬態",
+     "duration": "5:50"
+    },
+    {
+     "no": 14,
+     "title": "３６５日",
+     "song": "365日",
+     "duration": "5:36"
+    }
+   ]
+  }
+ ],
+ "editions": [
+  {
+   "label": "초회한정반 (CD+DVD)",
+   "date": "2012-05-10",
+   "catalog": "TFCC-86397",
+   "note": "CD 14곡(Remastering 2012) + DVD(뮤직비디오 10편 · 59분) + 56P 북클릿 · 스티커"
+  },
+  {
+   "label": "통상반 (CD)",
+   "date": "2012-05-10",
+   "catalog": "TFCC-86399",
+   "note": "CD 14곡(Remastering 2012) + 56P 북클릿"
+  }
+ ]
+}

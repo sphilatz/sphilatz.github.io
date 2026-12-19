@@ -1,0 +1,51 @@
+{
+  "slug": "single-05",
+  "updated": "2026-12-10",
+  "intro": [
+    "『innocent world』는 1994년 6월 1일 발매된 Mr.Children의 통산 5번째 CD 싱글(8cm CD · TFDC-28025)이다. 표제곡 「innocent world」와 커플링곡 「my confidence song」, 그리고 표제곡의 인스트루멘털 버전까지 총 3곡이 수록되었으며, 이후 같은 해 9월 발매된 4th 정규 앨범 <a href=\"../../albums/atomic-heart/index.html\">『Atomic Heart』</a>의 4번 트랙으로 이어졌다."
+  ],
+  "introRefs": [
+    "page",
+    "jawiki"
+  ],
+  "story": {
+    "title": "아트워크와 영상 제작 일화",
+    "toc": "아트워크·MV 일화",
+    "lede": "다큐멘터리 영화 『【es】 Mr.Children in FILM』(1995) VHS 동봉 부클릿에 수록된 아트 디렉터 신도 미츠오(信藤三雄)의 회고를 바탕으로, 「innocent world」 재킷과 뮤직비디오 미팅에서 시작된 제작 일화를 정리한다.",
+    "chapters": [
+      {
+        "id": "story-artwork-mv",
+        "h": "싱글 표지 포즈에서 시작된 코바야시 타케시와 신도 미츠오의 첫 대화",
+        "body": [
+          "아트 디렉터 신도 미츠오는 1995년 다큐멘터리 영화 <a href=\"../../videos/es-in-film/index.html\">『【es】 Mr.Children in FILM』</a> VHS 동봉 부클릿에서 프로듀서 코바야시 타케시와 처음으로 본격적인 대화를 나눈 자리가 바로 「innocent world」 뮤직비디오 미팅이었다고 회상했다.",
+          "그 자리에서 코바야시는 싱글 표지 속 사쿠라이 카즈토시가 빗속에서 후드를 깊게 눌러쓰고 무언가를 외치는 포즈가 어떤 상황에서 나오는 동작인지, 혹은 복서가 취하는 방어 자세 같은 것인지 자문자답하듯 질문을 던졌다. 신도는 처음에는 그런 의미 부여가 대수롭지 않고 단지 멋있으면 충분하다고 생각했지만, 곧 마음속 깊은 곳에서는 \"사람들을 감동시키는 비주얼에는 그만한 정당한 논리가 있다\"는 점을 자신 역시 어렴풋이 깨닫고 있었다고 돌아봤다.",
+          "이 「innocent world」 미팅을 계기로 이어진 수많은 회의와 대화는 1994~1995년 투어 다큐멘터리 영화 『【es】 Mr.Children in FILM』의 아트 디렉션으로까지 확장되었다."
+        ],
+        "refs": [
+          "vhs-primary-es"
+        ]
+      }
+    ]
+  },
+  "songs": {
+    "track-01": {
+      "body": [
+        "싱글 발매 뒤 같은 해 9월 발표된 4th 정규 앨범 <a href=\"../../albums/atomic-heart/index.html#track-04\">『Atomic Heart』</a>에 수록되었으며, 1995년 다큐멘터리 영화 <a href=\"../../videos/es-in-film/index.html\">『【es】 Mr.Children in FILM』</a>에서도 『'95 Tour Atomic Heart』 실황으로 핵심 장면을 장식했다. 아트 디렉터 신도 미츠오는 해당 영화 VHS 부클릿에서 본 싱글 표지의 빗속 포즈를 두고 코바야시 타케시와 나눈 뮤직비디오 미팅 일화가 이후 영화 협업의 출발점이 되었다고 회고했다."
+      ],
+      "refs": [
+        "vhs-primary-es",
+        "page"
+      ]
+    }
+  },
+  "refs": {
+    "vhs-primary-es": {
+      "title": "『【es】 Mr.Children in FILM』 VHS 실물 동봉 부클릿 — Art Director 信藤三雄 기고문 (TFVQ-68019)",
+      "pub": "OORONG-SHA / TOY'S FACTORY",
+      "url": "https://www.mrchildren.jp/disco/video/vhs01.html",
+      "date": "1995-12-15",
+      "kind": "1차 자료(실물 패키지 부클릿)",
+      "note": "「innocent world」 싱글 표지 포즈 및 뮤직비디오 미팅 일화·코바야시 타케시와의 첫 대화 회고 실물 확인(공식 상품 페이지 병기) · 2026.12.10"
+    }
+  }
+}

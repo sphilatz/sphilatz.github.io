@@ -1,0 +1,109 @@
+{
+ "id": "mrchildren-1996-2000",
+ "sources": [
+  "mrc-off",
+  "jawiki"
+ ],
+ "info": [
+  [
+   "발매일",
+   "2001.07.11"
+  ],
+  [
+   "레이블",
+   "TOY'S FACTORY"
+  ],
+  [
+   "분류",
+   "Best Album"
+  ],
+  [
+   "품번",
+   "TFCC-88181"
+  ],
+  [
+   "수록곡",
+   "13곡"
+  ]
+ ],
+ "discs": [
+  {
+   "tracks": [
+    {
+     "no": 1,
+     "title": "名もなき詩",
+     "duration": "5:30"
+    },
+    {
+     "no": 2,
+     "title": "花 －Memento-Mori－",
+     "song": "花 -Mémento-Mori-"
+    },
+    {
+     "no": 3,
+     "title": "Mirror",
+     "duration": "3:01"
+    },
+    {
+     "no": 4,
+     "title": "Everything(It's you)",
+     "song": "Everything (It's you)",
+     "duration": "5:23"
+    },
+    {
+     "no": 5,
+     "title": "ALIVE",
+     "duration": "6:43"
+    },
+    {
+     "no": 6,
+     "title": "ニシエヒガシエ",
+     "duration": "5:00"
+    },
+    {
+     "no": 7,
+     "title": "光の射す方へ",
+     "duration": "6:53"
+    },
+    {
+     "no": 8,
+     "title": "終わりなき旅",
+     "duration": "7:08"
+    },
+    {
+     "no": 9,
+     "title": "ラララ",
+     "duration": "5:23"
+    },
+    {
+     "no": 10,
+     "title": "つよがり",
+     "duration": "5:10"
+    },
+    {
+     "no": 11,
+     "title": "口笛",
+     "duration": "5:50"
+    },
+    {
+     "no": 12,
+     "title": "NOT FOUND",
+     "duration": "4:56"
+    },
+    {
+     "no": 13,
+     "title": "Hallelujah",
+     "duration": "6:47"
+    }
+   ]
+  }
+ ],
+ "editions": [
+  {
+   "label": "CD (통상반)",
+   "date": "2001-07-11",
+   "catalog": "TFCC-88181",
+   "note": "CD 1장 · 13곡"
+  }
+ ]
+}

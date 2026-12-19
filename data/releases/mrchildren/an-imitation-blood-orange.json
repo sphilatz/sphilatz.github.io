@@ -1,0 +1,102 @@
+{
+ "id": "an-imitation-blood-orange",
+ "sources": [
+  "mrc-bio",
+  "mrc-album",
+  "jawiki-mrc",
+  "gen-blood",
+  "netoff-blood",
+  "enwiki-disco"
+ ],
+ "info": [
+  [
+   "발매일",
+   "2012.11.28"
+  ],
+  [
+   "레이블",
+   "TOY'S FACTORY"
+  ],
+  [
+   "통산 앨범 번호",
+   "17 — 공식 프로필 표기 「17th Album」"
+  ],
+  [
+   "형태",
+   "CD(초회한정반 CD+DVD · 통상반 CD)"
+  ],
+  [
+   "품번",
+   "TFCC-86420 / TFCC-86421"
+  ],
+  [
+   "수록곡",
+   "11곡"
+  ]
+ ],
+ "discs": [
+  {
+   "title": null,
+   "tracks": [
+    {
+     "no": 1,
+     "title": "hypnosis"
+    },
+    {
+     "no": 2,
+     "title": "Marshmallow day"
+    },
+    {
+     "no": 3,
+     "title": "End of the day"
+    },
+    {
+     "no": 4,
+     "title": "常套句"
+    },
+    {
+     "no": 5,
+     "title": "pieces"
+    },
+    {
+     "no": 6,
+     "title": "イミテーションの木"
+    },
+    {
+     "no": 7,
+     "title": "かぞえうた"
+    },
+    {
+     "no": 8,
+     "title": "インマイタウン"
+    },
+    {
+     "no": 9,
+     "title": "過去と未来と交信する男"
+    },
+    {
+     "no": 10,
+     "title": "Happy Song"
+    },
+    {
+     "no": 11,
+     "title": "祈り 〜涙の軌道"
+    }
+   ]
+  }
+ ],
+ "editions": [
+  {
+   "label": "초회한정반",
+   "date": "2012-11-28",
+   "catalog": "TFCC-86420",
+   "note": "CD+DVD — 뮤직비디오 4편"
+  },
+  {
+   "label": "통상반",
+   "date": "2012-11-28",
+   "catalog": "TFCC-86421",
+   "note": "CD"
+  }
+ ]
+}

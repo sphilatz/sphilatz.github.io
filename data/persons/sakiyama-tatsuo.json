@@ -1,0 +1,29 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "sakiyama-tatsuo",
+  "primaryName": {
+    "native": "﨑山龍男",
+    "lang": "ja",
+    "reading": "さきやま たつお",
+    "ko": "사키야마 타츠오",
+    "en": "Tatsuo Sakiyama"
+  },
+  "nameVariants": [
+    {
+      "name": "崎山龍男",
+      "kind": "alias",
+      "lang": "ja",
+      "reading": "さきやま たつお",
+      "note": "표준 한자 표기"
+    }
+  ],
+  "monogram": "﨑",
+  "primaryInstruments": [
+    "Drums"
+  ],
+  "creditAliases": [
+    "﨑山龍男",
+    "崎山龍男"
+  ],
+  "summary": "スピッツ의 드럼 담당."
+}

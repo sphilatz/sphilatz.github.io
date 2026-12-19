@@ -1,0 +1,40 @@
+{
+  "slug": "its-a-wonderful-world",
+  "refs": {
+    "mrc-bio": {
+      "title": "Mr.Children BIOGRAPHY",
+      "pub": "Mr.Children 공식 사이트",
+      "url": "https://www.mrchildren.jp/bio/",
+      "kind": "공식 자료(아티스트)",
+      "note": "「10th Album」 표기·발매일 확인 · 페이지 열람 · 2026.12.06"
+    },
+    "mrc-album": {
+      "title": "IT'S A WONDERFUL WORLD — DISCOGRAPHY",
+      "pub": "Mr.Children 공식 사이트",
+      "url": "https://www.mrchildren.jp/disco/album/album12.html",
+      "kind": "공식 자료(아티스트)",
+      "note": "발매일·품번·15곡 순서 확인(판 표기 없음) · 페이지 열람 · 2026.12.06"
+    },
+    "jawiki-mrc": {
+      "title": "Mr.Children",
+      "pub": "Wikipedia(일본어판) — 2차 자료",
+      "url": "https://ja.wikipedia.org/wiki/Mr.Children",
+      "kind": "백과사전(공동 편집)",
+      "note": "연표의 통산 앨범 번호(「Nthアルバム」) 표기 확인 · 페이지 열람 · 2026.12.06"
+    },
+    "gen-iww": {
+      "title": "It's a Wonderful World",
+      "pub": "generasia — 팬 데이터베이스(2차 자료)",
+      "url": "https://www.generasia.com/wiki/It%27s_a_Wonderful_World",
+      "kind": "팬 데이터베이스",
+      "note": "발매일·품번 TFCC-86106·15곡 순서 확인 · 검색 결과 발췌만 확인(원문 페이지 미열람) · 2026.12.06"
+    },
+    "enwiki-disco": {
+      "title": "Mr. Children discography",
+      "pub": "Wikipedia(영어판) — 2차 자료",
+      "url": "https://en.wikipedia.org/wiki/Mr._Children_discography",
+      "kind": "백과사전(공동 편집)",
+      "note": "정규 앨범·컴필레이션 표의 발매일·품번 확인(일본어판과 독립 근거인지는 확인하지 못함) · 페이지 열람 · 2026.12.06"
+    }
+  }
+}

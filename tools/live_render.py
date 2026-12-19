@@ -3,26 +3,74 @@
 
 data/live/<artist>.json 하나에서
   · 디스코그래피 작품 목록(Live & Video 카테고리) — build.py·test_site.py가 같은 함수(works)를 쓴다
-  · 영상 상세 페이지 spitz/videos/<slug>/index.html — 비정규 음반·싱글과 같은 마크업(release_render.page_shell)
+  · 영상 상세 페이지 <artist>/videos/<slug>/index.html (v8.0: 경로·이름은 tools/artist_profile.py의 현재 아티스트) — 비정규 음반·싱글과 같은 마크업(release_render.page_shell)
   · 곡 항목의 「라이브·영상 수록」 미니 카드(Ctx.live_block에서 호출)
 를 만든다. 공연(concert)·공연 녹음(performance)·영상 작품(video: 판·디스크·수록 항목)을 나눠 다루며,
 같은 공연 녹음이 여러 판·디스크에 실려도 한 기록만 가리킨다. 세트리스트 전체 형식(복사·TXT)은 페이지에 함께 넣는다.
 v6.0.2: LIVE CD는 실물 디스크 단위(videos[].cds — 디스크마다 01부터 시작하는 트랙 번호, 확정 못 한 번호는 괄호 곡순)로 그리고,
 영상 목록·LIVE CD 전체·CD별 목록을 따로 복사·TXT로 내보낸다. 곡 항목의 「라이브·영상 수록」은 공연 녹음 1건 = 카드 1장(영상·CD 위치를 함께).
 공개용: 연구 보류(holds)는 출력하지 않는다. 가사는 다루지 않는다. 표준 라이브러리만 사용."""
-import html, json, pathlib, re
+import html, json, pathlib, re, sys
 
 HERE = pathlib.Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(HERE / 'tools'))
+import artist_profile as AP
 esc = lambda s: html.escape(str(s), quote=False)
 attr = lambda s: html.escape(str(s), quote=True)
 TYPE_EN = {'live': 'Live Video', 'live-comp': 'Live Compilation', 'mv': 'Music Video Collection', 'film': 'Concert Film', 'fc': 'Fan Club Exclusive'}
 KIND_KO = {'mc': 'MC', 'offshot': '오프샷', 'spot': 'TV 광고', 'making': '메이킹', 'film': '본편', 'footage': '자료 영상', 'documentary': '다큐멘터리'}
+NON_VOCAL_SEG_RE = re.compile(
+    r'^(?:'
+    r'(?:s\.)?mc(?:\s*[-‐‑–—]?\s*\d+)?'
+    r'|talk(?:s(?:\s*&\s*interview)?)?'
+    r'|s\.?e\.?(?:\s*\d+)?'
+    r'|opening(?:\s*se|\s*movie|\s*vtr)?'
+    r'|ending(?:\s*se|\s*movie)?'
+    r'|end\s*roll|endroll|end\s*credits?'
+    r'|encore(?:\s*\d+)?'
+    r'|prologue(?:\s*["“「『].*["”」』])?'
+    r'|epilogue(?:\s*["“「『].*["”」』])?'
+    r'|monologue(?:\s*\d+)?'
+    r'|document(?:\s*\d+)?'
+    r'|vtr(?:\s*\d+)?'
+    r'|intermission|interlude'
+    r')$',
+    re.I,
+)
+_BRACKET_STRIP = ' \t\r\n<>＜＞〈〉()（）[]［］「」『』'
+
+
+def is_non_vocal_program(it):
+    """V04: MC·SE·OPENING·ENDING·END ROLL·ENCORE·Prologue·Epilogue·Monologue 등 비가창 공연 프로그램 구간 판정.
+    실제 곡(song 연결)·MV·미발표 가창곡·독립 음악 작품은 제외한다."""
+    if not it or it.get('song') or it.get('kind') == 'mv':
+        return False
+    if it.get('kind') == 'mc':
+        return True
+    raw = (it.get('title') or '').strip()
+    if not raw:
+        return False
+    parts = [p.strip(_BRACKET_STRIP) for p in re.split(r'\s*(?:/|／|〜|~)\s*', raw) if p.strip(_BRACKET_STRIP)]
+    return bool(parts) and all(bool(NON_VOCAL_SEG_RE.fullmatch(p)) for p in parts)
 DISC_KO = {'video': '영상', 'bonus-video': '보너스 영상', 'cd': 'CD', 'film': '본편', 'bonus-cd': '보너스 CD'}
 SCR_KO = {'theatrical': '극장 공개', 'youtube': '공식 YouTube 공개', 'online': '온라인 상영', 'broadcast': 'TV 방송'}
-EV_KO = {'official': '공식 자료', 'operator': '운영자 검증', 'external': '외부 자료', 'booklet': '공식 부클릿 확인(운영자)'}   # v6.0.1: 근거 속성(공식 발표 여부와 운영자 검증 여부는 따로)
-# v6.0.2: LIVE CD 속성별 근거(구성·번호·재생 시간) — data의 evidenceCodes와 같은 값
-EVK = {'physical': '정식 발매 실물 음반 확인', 'rip': '원본 CD 직접 추출 데이터', 'booklet': '공식 부클릿 확인', 'operator': '운영자 직접 검증', 'official': '공식 자료 확인',
+EV_KO = {'official': '공식 자료', 'operator': '실물 음반·공연 기록 확인', 'external': '외부 자료', 'booklet': '공식 부클릿 확인'}
+EVK = {'physical': '정식 발매 실물 음반 확인', 'rip': '실물 CD 트랙 확인', 'booklet': '공식 부클릿 확인', 'operator': '실물 음반 확인', 'official': '공식 자료 확인',
        'cross': '외부 자료 교차 확인', 'single': '단일 외부 자료 확인', 'none': '미확인'}
+SRC_KIND_KO = {
+    'primary': '공식 자료',
+    'secondary-media': '음악 매체',
+    'secondary (shop description)': '판매처 상품 설명',
+    'secondary (user-posted)': '이용자 투고 자료',
+    'secondary (library catalog)': '도서관 서지',
+    '운영자 직접 검증 1차 자료(정식 발매 실물 음반·공식 부클릿)': '1차 자료(정식 발매 실물 음반·공식 부클릿)',
+    '운영자 직접 검증(공식 발표 정보 아님)': '실물 음반·공연 기록 확인',
+    '운영자 제공 자료(공식 발표 정보 아님)': '라이브 수록 자료 정리',
+}
+
+
+def kind_label(k):
+    return SRC_KIND_KO.get(k, k)
 
 
 def mmss(sec):
@@ -37,8 +85,8 @@ def hms(sec):
 def cd_count(cd):
     """CD 머리 표기 — 예: 13 Tracks · 51:57"""
     return '%d Tracks%s' % (cd['trackCount'], (' · ' + cd['runtime']) if cd.get('runtime') else '')
-PKG_BASIS = {'official': '공식 페이지의 디스크 번호 표기', 'operator': '운영자 자료의 디스크 번호 표기', 'external': '언론·판매처의 디스크 번호 표기',
-             'logical': '구성(組み枚数·형태)으로 정한 논리 순서 — 실물에 인쇄된 DISC 번호는 확인하지 못함'}
+PKG_BASIS = {'official': '공식 페이지의 디스크 번호 표기', 'operator': '실물 패키지 기준 디스크 번호 표기', 'external': '언론·판매처의 디스크 번호 표기',
+             'logical': '구성(組み枚数·형태) 기준 순서(실물 인쇄 DISC 번호 미확인)'}
 
 
 def evk(codes):
@@ -58,8 +106,9 @@ def cd_where(v, cd, t):
 
 def perf_count(v, cid):
     """이 작품에서 그 공연의 고유 녹음 수 — 영상과 LIVE CD에 함께 실린 녹음은 한 번만"""
-    ps = {it.get('perf') or (d['id'], it['no']) for d in v['discs'] for it in all_items(d) if it.get('concert') == cid and it['kind'] == 'song'}
-    ps |= {t['perf'] for cd, t in cd_tracks(v) if t['kind'] == 'song' and t.get('concert') == cid}
+    ps = {it.get('perf') or (d['id'], it['no']) for d in v['discs'] for it in all_items(d)
+          if it.get('concert') == cid and it['kind'] == 'song' and not is_non_vocal_program(it)}
+    ps |= {t['perf'] for cd, t in cd_tracks(v) if t['kind'] == 'song' and not is_non_vocal_program(t) and t.get('concert') == cid}
     return len(ps)
 
 
@@ -156,7 +205,8 @@ def works(L):
     out = []
     sub = {s['id']: s for s in L['subtypes']}
     for v in L['videos']:
-        main = [it for d in v['discs'] if d['kind'] in ('video', 'film') for it in d.get('items', []) if it['kind'] in ('song', 'mv')]
+        main = [it for d in v['discs'] if d['kind'] in ('video', 'film') for it in d.get('items', [])
+                if it['kind'] in ('song', 'mv') and not is_non_vocal_program(it)]
         cats = [e['catalog'] for e in v['editions'] if e.get('catalog')]
         venues = list(dict.fromkeys(c['venue'] for c in concerts_of(L, v) if c.get('venue')))
         fm = formats(v)
@@ -166,7 +216,7 @@ def works(L):
                     'cover': v.get('cover'), 'coverLarge': v.get('coverLarge'), 'coverFit': 'contain',
                     'format': ' · '.join(x for x in fm if x != 'CD') or None, 'catalog': ' / '.join(cats) or None,
                     'tracks': [it['title'] for it in main], 'search': venues + [v.get('fullTitle', '')] + [c.get('tour') or c.get('event') or '' for c in concerts_of(L, v)],
-                    'theme': v['theme'], 'page': 'spitz/videos/%s/index.html' % v['slug'], 'pageStatus': 'v5', 'officialList': bool(v['officialNo'])})
+                    'theme': v['theme'], 'page': '%s/videos/%s/index.html' % (AP.cur().page_dir, v['slug']), 'pageStatus': 'v5', 'officialList': bool(v['officialNo'])})
     return out
 
 
@@ -205,7 +255,7 @@ def card_href(e):
 
 
 def live_block(cx, R, sg, L, idx):
-    """곡 항목용 미니 카드 묶음(접을 수 있음). 공연 녹음 1건 = 카드 1장, LIVE CD 위치는 카드 안 보조 링크. 없으면 빈 문자열."""
+    """곡 항목용 미니 카드 묶음(접기/펼치기 가능 · L02 초기 상태 펼침). 공연 녹음 1건 = 카드 1장, LIVE CD 위치는 카드 안 보조 링크. 없으면 빈 문자열."""
     rows = idx.get(sg['id']) if sg else None
     if not rows:
         return ''
@@ -223,7 +273,7 @@ def live_block(cx, R, sg, L, idx):
             where = '<span class="num">%s</span>%s' % (fd(c['date']), (' · <span lang="ja">%s</span>' % esc(c['venue'])) if c.get('venue') else '')
         else:
             where = '공연 정보 미표기'
-        base = '%sspitz/videos/%s/index.html#' % (R, v['slug'])
+        base = '%s%s/videos/%s/index.html#' % (R, AP.cur().page_dir, v['slug'])
         meta = [esc(TYPE_EN[v['subtype']]), where]
         if it:
             meta.append('%s %s' % (esc(d['label']), esc(it['label'])))
@@ -234,27 +284,24 @@ def live_block(cx, R, sg, L, idx):
             cd, t = e['cds'][0]
             meta.append(esc(cd_where(v, cd, t)))
             subs = ''
-        img = ('<img src="%sassets/covers/spitz/%s" alt="" width="64" height="64" loading="lazy" decoding="async">' % (R, attr(v['cover']))) if v.get('cover') \
+        img = ('<img src="%s" alt="" width="64" height="64" loading="lazy" decoding="async">' % attr(AP.cur().cover_url(R, v['cover']))) if v.get('cover') \
             else '<span class="rel-empty" aria-hidden="true"></span>'
         lis.append('<li class="rel-item"><a href="%s"><span class="rel-cover">%s</span><span class="rel-text"><small>%s</small><b lang="ja">%s</b></span></a>%s</li>' % (
             attr(base + card_href(e)), img, ' · '.join(meta), esc(v['title']), subs))
-    return ('<details class="versions rel-live"><summary>라이브·영상 수록 <span class="badge badge--line">%d</span></summary><ul class="rel-list">%s</ul></details>' % (len(lis), ''.join(lis)))
+    return ('<details class="versions rel-live" open><summary>라이브·영상 수록 <span class="badge badge--line">%d</span></summary><ul class="rel-list">%s</ul></details>' % (len(lis), ''.join(lis)))
 
 
 def official_mv(cx, sg):
-    """MV 모음 항목 → 기존 영상 검수 기록의 공식 MV(곡의 home 위치) — 새 기록을 만들지 않는다"""
-    import migrate_album as M
-    h = (sg or {}).get('home') or {}
-    place = h.get('release') or h.get('single')
-    if not place:
+    """MV 모음 항목 → 곡 ID 기반 공식 MV 조회(새 기록을 만들지 않는다)"""
+    if not sg:
         return None
-    vids = M.track_videos(cx.VIDS, cx.VTYPES, cx.ALLOWED, place, h.get('anchor'))
-    return next((v for v, a in vids if a['type'] == 'mv'), None)
+    h = sg.get('home') or {}
+    return cx.vc.official_mv_id(song_id=sg.get('id'), slug=h.get('release') or h.get('single'), anchor=h.get('anchor'))
 
 
 def _head(L, v):
     sub = {s['id']: s for s in L['subtypes']}
-    out = ['スピッツ — %s' % v.get('fullTitle', v['title']), '분류: %s (%s)' % (sub[v['subtype']]['labelKo'], TYPE_EN[v['subtype']])]
+    out = ['%s — %s' % (AP.cur().name, v.get('fullTitle', v['title'])), '분류: %s (%s)' % (sub[v['subtype']]['labelKo'], TYPE_EN[v['subtype']])]
     if v.get('date'):
         out.append('발매: %s · %s' % (fdw(v['date']), ' / '.join(e['catalog'] for e in v['editions'] if e.get('catalog'))))
     for s in v.get('screenings', []):
@@ -291,11 +338,11 @@ def cd_text(L, v, only=None, dur=False):
     cs = [c for c in v.get('cds', []) if only in (None, c['id'])]
     st = v.get('cdSet') or {}
     eds = ' / '.join(e['label'] for e in v['editions'] if e['id'] in st.get('editions', []))
-    out = ['スピッツ — %s' % v.get('fullTitle', v['title']),
+    out = ['%s — %s' % (AP.cur().name, v.get('fullTitle', v['title'])),
            '%s: %s · %d장%s' % ('LIVE CD' if st.get('count', 0) > 1 or cs and cs[0]['label'] != 'CD' else 'CD', eds or '전 판 공통', st.get('count', 0),
                                (' · 전체 %d트랙' % st['trackTotal']) if st.get('trackTotal') else (' · 전체 %s트랙' % st['trackTotalNote']) if st.get('trackTotalNote') else '')]
     if dur:
-        out.append('재생 시간: 원본 CD 직접 추출 파일의 트랙별 표시 시간(초 단위) · CD 합계 = 트랙 시간의 합')
+        out.append('재생 시간: 정식 발매 CD 기준 트랙별 표시 시간(초 단위) · CD 합계 = 트랙 시간의 합')
     out.append('')
     for cd in cs:
         out += cd_block(L, v, cd, dur) + ['']
@@ -345,6 +392,9 @@ def setlist_text(L, v, part='all'):
             if it['kind'] == 'mc':
                 out.append('%s' % it['title'])
                 continue
+            if is_non_vocal_program(it):
+                out.append('%s %s' % (no, it['title']))
+                continue
             line = '%s %s' % (no, it['title'])
             if it['kind'] == 'song' and c and c['id'] != 'c-unknown':
                 line += ' [Live at %s, %s]' % (c.get('venue') or '회장 미표기', fdw(c['date']) if c.get('date') else '날짜 미표기')
@@ -370,6 +420,129 @@ def rng_label(d, rng):
     a, b = (int(x) for x in rng.split('-'))
     lab = {it['no']: it['label'] for it in d.get('items', [])}
     return '%s–%s' % (lab.get(a, '%02d' % a), lab.get(b, '%02d' % b))
+
+
+def _fmt_audio_track(tr):
+    """음향 트랙 1건 포맷(음향 사양 · 채널 구성 · 샘플링/비트 깊이 — 근거 있는 항목만 출력)."""
+    if isinstance(tr, str):
+        return esc(tr)
+    parts = []
+    if tr.get('format'):
+        parts.append(esc(tr['format']))
+    if tr.get('channels'):
+        parts.append(esc(tr['channels']))
+    head = ' · '.join(parts)
+    samp = esc(tr['sampling']) if tr.get('sampling') else ''
+    if head and samp:
+        return '%s <small class="muted">(%s)</small>' % (head, samp)
+    return head or samp
+
+
+def media_specs_html(v, refs):
+    """V08: 매체별 영상·음향 사양 분리 표(디스크 구성 · 영상 사양 · 음향/채널/샘플링 · 러닝타임). 근거가 있는 작품만 출력."""
+    spec_eds = [e for e in v.get('editions', []) if e.get('specs')]
+    if not spec_eds:
+        return ''
+    rows = []
+    for e in spec_eds:
+        sp = e['specs']
+        disc_col = esc(sp.get('discLayout') or '—')
+        vid_col = esc(sp.get('video') or '—')
+        auds = sp.get('audio') or []
+        if auds:
+            aud_col = '<ul class="spec-audio-list">%s</ul>' % ''.join('<li>%s</li>' % _fmt_audio_track(a) for a in auds)
+        else:
+            aud_col = '<span class="muted">표기 없음</span>'
+        rt_col = esc(sp.get('runtime') or '—')
+        note_col = ('<br><small class="muted">%s</small>' % esc(sp['note'])) if sp.get('note') else ''
+        rows.append(
+            '<tr><th scope="row">%s</th><td data-l="디스크 구성">%s</td><td data-l="영상 사양">%s</td>'
+            '<td data-l="음향·채널·샘플링">%s%s</td><td data-l="러닝타임" class="num">%s</td></tr>'
+            % (esc(e['label']), disc_col, vid_col, aud_col, note_col, rt_col)
+        )
+    return (
+        '<h3 class="subhead" id="media-specs">매체별 영상·음향 사양</h3>'
+        '<div class="table-wrap"><table class="data-table stack spec-table"><thead><tr>'
+        '<th scope="col">매체·판</th><th scope="col">디스크 구성</th><th scope="col">영상 사양</th>'
+        '<th scope="col">음향·채널·샘플링</th><th scope="col">러닝타임</th></tr></thead>'
+        '<tbody>%s</tbody></table></div>' % ''.join(rows)
+    )
+
+
+def _hero_runtime_text(v):
+    """V08: 대표 정보 표용 러닝타임 문자열(중복 제거 · 음향 사양 혼입 차단)."""
+    ri = v.get('runtimeInfo')
+    if ri:
+        bits = []
+        if ri.get('total'):
+            bits.append(ri['total'])
+        parts = ri.get('parts') or []
+        if parts:
+            p_str = ' · '.join('%s %s' % (p['label'], p['value']) for p in parts if p.get('label') and p.get('value'))
+            if p_str:
+                if bits:
+                    bits[-1] = '%s (%s)' % (bits[-1], p_str)
+                else:
+                    bits.append(p_str)
+        if ri.get('note'):
+            bits.append(ri['note'])
+        return ' · '.join(bits)
+    rts = []
+    for x in [d['runtime'] for d in v['discs'] if d.get('runtime') and d['kind'] in ('video', 'film')] + [e['runtime'] for e in v['editions'] if e.get('runtime')]:
+        if x not in rts:
+            rts.append(x)
+    return ' · '.join(rts)
+
+
+def _hero_audio_text(v):
+    """V08: 대표 정보 표용 음향 사양 요약(근거가 있는 매체만 표시)."""
+    if v.get('audioSummary'):
+        return v['audioSummary']
+    bits = []
+    seen = set()
+    for e in v.get('editions', []):
+        auds = (e.get('specs') or {}).get('audio') or []
+        if not auds:
+            continue
+        desc = ' / '.join(
+            ' '.join(x for x in (a.get('format'), a.get('channels'), ('(%s)' % a['sampling']) if a.get('sampling') else '') if x)
+            if isinstance(a, dict) else str(a)
+            for a in auds
+        )
+        key = (e['label'], desc)
+        if desc and key not in seen:
+            seen.add(key)
+            bits.append('%s: %s' % (e['label'], desc))
+    return ' · '.join(bits)
+
+
+def work_intro_html(R, d, refs):
+    """V06: 복수 영상 작품 합본 내 개별 작품 소개·별도 아트워크 공통 카드(원본 비율 보존 · Adaptive Color 통합)."""
+    wi = d.get('workIntro')
+    art = d.get('artwork')
+    if not wi and not art:
+        return ''
+    art_html = ''
+    if art and art.get('src'):
+        w_attr = (' width="%d"' % art['width']) if art.get('width') else ''
+        h_attr = (' height="%d"' % art['height']) if art.get('height') else ''
+        cap = ('<figcaption>%s</figcaption>' % esc(art['caption'])) if art.get('caption') else ''
+        art_html = '<figure class="vwork-art"><img src="%s%s" alt="%s"%s%s loading="lazy" decoding="async">%s</figure>' % (
+            R, attr(art['src']), attr(art.get('alt') or d['label']), w_attr, h_attr, cap
+        )
+    body_parts = []
+    if wi:
+        if wi.get('kicker'):
+            body_parts.append('<p class="vwork-kicker">%s</p>' % esc(wi['kicker']))
+        if wi.get('summary'):
+            body_parts.append('<p class="vwork-summary">%s%s</p>' % (esc(wi['summary']), refs.line(wi.get('sources'), wi.get('refLabel') or d['label'])))
+        facts = wi.get('facts') or []
+        if facts:
+            f_html = ''.join('<div class="vwork-fact"><dt>%s</dt><dd>%s</dd></div>' % (esc(f['label']), esc(f['value'])) for f in facts if f.get('label') and f.get('value'))
+            if f_html:
+                body_parts.append('<dl class="vwork-facts">%s</dl>' % f_html)
+    cls = 'vwork-card vwork-card--art' if art_html else 'vwork-card'
+    return '<div class="%s">%s<div class="vwork-body">%s</div></div>' % (cls, art_html, ''.join(body_parts))
 
 
 def pkg_html(v, refs):
@@ -426,17 +599,18 @@ def cd_section(cx, L, v, refs, R):
                 if hr:
                     title = '<a href="%s" lang="ja">%s</a>' % (attr(hr), esc(t['title']))
             tags, sub_ = [], []
+            non_vocal = is_non_vocal_program(t)
             if t['kind'] == 'se':
-                tags.append('<span class="tag">입장 SE</span>')
-                sub_.append('연주곡이 아니므로 곡 수·공연 녹음에 넣지 않는다 · 이름은 일본어 위키 표기%s' % (
-                    (' · 소장 파일 태그 「<span lang="ja">%s</span>」' % esc(t['fileTitle'])) if t.get('fileTitle') else ''))
+                if not non_vocal:
+                    tags.append('<span class="tag">%s</span>' % esc(t.get('tagLabel') or '입장 SE'))
+                sub_.append(esc(t.get('note') or '연주곡이 아니므로 곡 수·공연 녹음에 넣지 않는다 · 표기는 일본어 위키 기준'))
             if t.get('bonus'):
                 tags.append('<span class="tag tag--bonus">Bonus Track</span>')
-            if t.get('encore'):
+            if t.get('encore') and not non_vocal:
                 tags.append('<span class="tag">%s</span>' % esc(t['encore']))
-            if t.get('version') and t['title'] not in t['version']:
+            if t.get('version') and t['title'] not in t['version'] and not non_vocal:
                 tags.append('<span class="tag">%s</span>' % esc(t['version']))
-            if t['kind'] == 'song' and not t.get('song'):
+            if t['kind'] == 'song' and not t.get('song') and not non_vocal:
                 tags.append('<span class="tag">음반 미수록 제목</span>')
             c = C.get(t.get('concert') or '')
             if t['kind'] == 'song' and c and c.get('kind') == 'rehearsal':
@@ -469,7 +643,8 @@ def cd_section(cx, L, v, refs, R):
                                                                   refs.line(cd.get('runtimeExternalSources') or [], 'LIVE CD'))
         meta.append('<b>재생 시간</b> <span class="num">%s</span> <small>트랙별 표시 시간 합계</small>%s' % (esc(cd['runtime'] or '미확인'), ext))
         xev = [e for e in (cd.get('externalEvidence') or {}).get('contents', []) if e not in ('none',)]
-        meta.append('<b>근거</b> 실물 음반(원본 CD 직접 추출)%s%s' % ((' · 외부 대조: %s' % evk(xev)) if xev else '', refs.line(cd['sources'], 'LIVE CD')))
+        ev_head = cd.get('evidenceLabel') or '정식 발매 실물 CD 확인'
+        meta.append('<b>근거</b> %s%s%s' % (esc(ev_head), (' · 외부 대조: %s' % evk(xev)) if xev else '', refs.line(cd['sources'], 'LIVE CD')))
         note = ('<p class="tracklist-note">%s</p>' % esc(cd['note'])) if cd.get('note') else ''
         if cd['numbering'] != 'confirmed':
             note += '<p class="cd-warn">트랙 번호 미확정: %s.</p>' % esc(cd.get('numberNote') or '')
@@ -481,10 +656,13 @@ def cd_section(cx, L, v, refs, R):
                       ' <small class="muted num">%s</small></h3><ul class="cd-meta">%s</ul>%s<ol class="vlist cdlist">%s</ol>%s</div>' % (
                           cd['id'], cd['id'], esc(cd['label']), esc(cnt), ''.join('<li>%s</li>' % m for m in meta), note, ''.join(lis), tools))
     lead = '<p class="tracklist-note">%s</p>' % esc(st['note'])
-    lead += ('<p class="cd-evidence"><b>근거</b> 정식 발매 실물 음반 확인 — 트랙 번호·순서·재생 시간은 운영자가 소장한 %s 동봉 CD를 직접 추출한 데이터, '
-             '공연일·공연장은 공식 부클릿 확인(운영자 직접 검증).%s%s</p>') % (
-        esc(ved['label'] if ved else '정식 발매판'), (' 다른 판(%s)에도 같은 CD가 들어 있다고 판 구성에 표기돼 있어 같은 목록을 쓴다.' % esc(' · '.join(e['label'] for e in eds if e is not ved))) if len(eds) > 1 else '',
-        refs.line(['operator_rip_v603'], 'LIVE CD'))
+    if st.get('evidenceText'):
+        lead += '<p class="cd-evidence"><b>근거</b> %s%s</p>' % (esc(st['evidenceText']), refs.line(st.get('evidenceSources') or st.get('sources') or [], 'LIVE CD'))
+    else:
+        lead += ('<p class="cd-evidence"><b>근거</b> 정식 발매 실물 음반 확인 — 트랙 번호·순서·재생 시간은 %s 동봉 CD 실물 기준, '
+                 '공연일·공연장은 공식 부클릿 확인.%s%s</p>') % (
+            esc(ved['label'] if ved else '정식 발매판'), (' 다른 판(%s)에도 같은 CD가 들어 있다고 판 구성에 표기돼 있어 같은 목록을 쓴다.' % esc(' · '.join(e['label'] for e in eds if e is not ved))) if len(eds) > 1 else '',
+            refs.line(['operator_rip_v603'], 'LIVE CD'))
     if any(cd.get('runtimeExternal') for cd in v['cds']):
         lead += '<p class="tracklist-note">재생 시간: 외부 표기와 몇 초 차이가 나는 것은 파일마다 초 단위로 표시된 시간을 더한 합계이기 때문일 수 있다(프레임 단위 TOC는 확인하지 않음) — 두 값을 함께 적는다.</p>'
     lead += ('<p class="tracklist-note">동봉 판: %s. 영상과 같은 녹음은 영상 항목과 같은 공연 녹음 기록을 가리키며 따로 세지 않는다.%s</p>' % (
@@ -497,7 +675,7 @@ def cd_section(cx, L, v, refs, R):
     for x in st.get('conflicts', []):
         lead += '<p class="cd-warn">자료 충돌: %s.</p>' % esc(x)
     for x in st.get('digital', []):
-        lead += '<p class="tracklist-note">배신: %s%s</p>' % (esc(x['note']), refs.line(x['sources'], 'LIVE CD'))
+        lead += '<p class="tracklist-note">음원 공개: %s%s</p>' % (esc(x['note']), refs.line(x['sources'], 'LIVE CD'))
     alias = '<span class="anchor-alias" id="disc-cd"></span>' if not any(cd['id'] == 'cd' for cd in v['cds']) else ''
     tablist = ('<div class="cd-tabs" role="tablist" aria-label="%s" hidden>%s</div>' % (esc('LIVE CD' if not single_lab else 'CD'), ''.join(tabs))) if len(v['cds']) > 1 else ''
     alltools = ''
@@ -514,6 +692,49 @@ def cd_section(cx, L, v, refs, R):
                       '%d장 · %d Tracks · %s' % (st['count'], st['trackTotal'], st['runtime']))
 
 
+def promo_videos_html(v):
+    """영상 작품 개요 공식 홍보 영상 카드 (AG-08 STEP 02 V02: 트레일러 → SPOT/홍보 → 발췌 라이브 우선순위)."""
+    promos = v.get('promoVideos') or []
+    if not promos:
+        return ''
+    cards = []
+    for p in promos:
+        vid = p.get('id')
+        if not vid:
+            continue
+        kind = p.get('kind') or 'promo'
+        label = p.get('label') or '공식 홍보 영상'
+        play = p.get('play') or (label + ' 재생')
+        title = p.get('title') or v['title']
+        ch = p.get('channelName') or ''
+        pub = p.get('publishedAt') or ''
+        rel = p.get('relation') or ''
+        meta = ['<span class="mv-kind">%s</span>' % esc(label), '<span lang="ja">%s</span>' % esc(title)]
+        if rel and rel != label:
+            meta.append('<span>%s</span>' % esc(rel))
+        if pub:
+            meta.append('<span class="num">공개 %s</span>' % esc(fd(pub)))
+        if ch:
+            meta.append('<span class="mv-src">출처: %s</span>' % esc(ch))
+        cards.append(
+            '<div class="mv-item" data-type="%s">'
+            '<div class="mv" data-yt="%s" data-type="%s" data-label="%s" data-play="%s" data-title="%s">'
+            '<a href="https://www.youtube.com/watch?v=%s" target="_blank" rel="noopener noreferrer">YouTube에서 %s 보기</a>'
+            '</div>'
+            '<p class="mv-info">%s</p>'
+            '</div>' % (
+                attr(kind), attr(vid), attr(kind), attr(label), attr(play), attr('%s — %s' % (title, label)),
+                attr(vid), esc(label), ''.join(meta)
+            )
+        )
+    if not cards:
+        return ''
+    multi_cls = ' overview-promo--multi' if len(cards) > 1 else ''
+    return '<div class="overview-promo%s" aria-label="공식 홍보 영상"><div class="mv-group" aria-label="공식 홍보 영상 %d편">%s</div></div>' % (
+        multi_cls, len(cards), ''.join(cards)
+    )
+
+
 def render(cx, L, v, out_root, research, order):
     import release_render as RR
     import content_render as CR
@@ -522,7 +743,7 @@ def render(cx, L, v, out_root, research, order):
     sub = {s['id']: s for s in L['subtypes']}
     src = {s['id']: s for s in L['sources']}
     refs = CR.Refs({k: {'title': s['title'], 'pub': s.get('pub'), 'url': s.get('url') or '', 'date': s.get('date'),
-                        'kind': s.get('kind'), 'note': '열람 %s · %s' % (s.get('viewed', '').replace('-', '.'), s.get('read', ''))} for k, s in src.items()}, 1)
+                        'kind': kind_label(s.get('kind')), 'note': ('열람 %s' % s['viewed'].replace('-', '.')) if s.get('viewed') else ''} for k, s in src.items()}, 1)
     cons = [c for c in concerts_of(L, v) if c['id'] != 'c-unknown']
     # 본편(영상·영화 디스크)의 공연 — 하나면 곡마다 반복하지 않고, 보너스·CD의 다른 공연 곡에만 공연 정보를 붙인다
     main_ids = list(dict.fromkeys(it['concert'] for d in v['discs'] if d['kind'] in ('video', 'film') for it in d.get('items', []) if it.get('concert') and it['concert'] != 'c-unknown'))
@@ -531,8 +752,18 @@ def render(cx, L, v, out_root, research, order):
     body, toc = [], []
     # 개요
     ov = ''.join('<p>%s%s</p>' % (esc(t), refs.line(k, '개요')) for t, k in v['overview'])
-    body.append(RR.section('overview', '개요', '<div class="prose">%s</div>' % ov))
+    body.append(RR.section('overview', '개요', '<div class="prose">%s</div>%s' % (ov, promo_videos_html(v))))
     toc.append(('overview', '개요'))
+    # 공통 메시지 카드 섹션 (부클릿 메시지·기고문 등)
+    msg_html, msg_toc = CR.messages_section(v, refs)
+    if msg_html:
+        body.append(msg_html)
+        toc.append(msg_toc)
+    # 공통 제작진·참여진 섹션 (AG-06 R1)
+    cr_html, cr_toc = CR.credits_section(v, refs)
+    if cr_html:
+        body.append(cr_html)
+        toc.append(cr_toc)
     # 판 구성
     if v['editions']:
         rows = ''.join('<tr><th scope="row">%s</th><td data-l="발매일" class="num">%s</td><td data-l="형태">%s</td><td data-l="품번" class="num">%s</td><td data-l="구성·비고">%s</td></tr>' % (
@@ -540,7 +771,7 @@ def render(cx, L, v, out_root, research, order):
             esc(' · '.join(x for x in (e.get('content'), e.get('note'), e.get('runtime'), ('공식 목록 ' + e['official']) if e.get('official') else None, '팬클럽 회원 한정' if e.get('fc') else None) if x)))
             for e in v['editions'])
         body.append(RR.section('editions', '판 구성', '<div class="table-wrap"><table class="data-table stack"><thead><tr><th scope="col">판</th><th scope="col">발매일</th><th scope="col">형태</th>'
-                                                     '<th scope="col">품번</th><th scope="col">구성·비고</th></tr></thead><tbody>%s</tbody></table></div>' % rows + pkg_html(v, refs), '%d종' % len(v['editions'])))
+                                                     '<th scope="col">품번</th><th scope="col">구성·비고</th></tr></thead><tbody>%s</tbody></table></div>' % rows + media_specs_html(v, refs) + pkg_html(v, refs), '%d종' % len(v['editions'])))
         toc.append(('editions', '판 구성'))
     # 수록 내용(영상 디스크) — LIVE CD는 아래 「LIVE CD」 절에서 실물 디스크 단위로
     cd_of = {}
@@ -550,9 +781,13 @@ def render(cx, L, v, out_root, research, order):
     parts = []
     for d in v['discs']:
         eds = [e['label'] for e in v['editions'] if e['id'] in d.get('editions', [])]
-        head = '<h3 class="subhead" id="disc-%s">%s <span class="badge badge--line">%s</span>%s%s</h3>' % (
-            d['id'], esc(d['label']), DISC_KO.get(d['kind'], d['kind']), (' <small class="muted">%s</small>' % esc(' · '.join(eds))) if eds else '',
+        badge_val = d['badge'] if 'badge' in d else DISC_KO.get(d['kind'], d['kind'])
+        badge_html = (' <span class="badge badge--line">%s</span>' % esc(badge_val)) if badge_val else ''
+        disc_aliases = ''.join('<span class="anchor-alias" id="disc-%s"></span>' % attr(x) for x in d.get('legacyIds', []))
+        head = '%s<h3 class="subhead" id="disc-%s">%s%s%s%s</h3>' % (
+            disc_aliases, d['id'], esc(d['label']), badge_html, (' <small class="muted">%s</small>' % esc(' · '.join(eds))) if eds else '',
             (' <small class="muted num">%s</small>' % esc(d['runtime'])) if d.get('runtime') else '')
+        wcard = work_intro_html(R, d, refs)
         note = ('<p class="tracklist-note">%s</p>' % esc(d['note'])) if d.get('note') else ''
         pl = placements(v, d['id'])
         if pl:
@@ -569,14 +804,18 @@ def render(cx, L, v, out_root, research, order):
                 if hr:
                     t = '<a href="%s" lang="ja">%s</a>' % (attr(hr), esc(it['title']))
             tags = []
-            if it.get('encore'):
-                tags.append('<span class="tag">%s</span>' % esc(it['label']))
-            if it['kind'] in KIND_KO:
-                tags.append('<span class="tag">%s</span>' % KIND_KO[it['kind']])
-            if it.get('version') and it['title'] not in it['version']:
-                tags.append('<span class="tag">%s</span>' % esc(it['version']))
-            if it['kind'] in ('song', 'mv') and not it.get('song'):
-                tags.append('<span class="tag">음반 미수록 제목</span>')
+            non_vocal = is_non_vocal_program(it)
+            if not non_vocal:
+                if it.get('encore'):
+                    tags.append('<span class="tag">%s</span>' % esc(it['label']))
+                if it['kind'] in KIND_KO:
+                    tags.append('<span class="tag">%s</span>' % KIND_KO[it['kind']])
+                if it.get('version') and it['title'] not in it['version']:
+                    tags.append('<span class="tag">%s</span>' % esc(it['version']))
+                if it['kind'] in ('song', 'mv') and not it.get('song'):
+                    tags.append('<span class="tag">음반 미수록 제목</span>')
+                elif it['kind'] == 'song' and sg and (sg.get('home') or {}).get('type') == 'video':
+                    tags.append('<span class="tag">영상 수록 오리지널</span>')
             sub_ = []
             c = C.get(it.get('concert') or '')
             if it.get('titleNote'):
@@ -584,22 +823,25 @@ def render(cx, L, v, out_root, research, order):
             if it['kind'] == 'song' and c and c.get('kind') == 'rehearsal':
                 sub_.append('<span lang="ja">%s</span> · %s · <span lang="ja">%s</span> · 녹음일 미확인 · 관객 공연 아님' % (esc(c.get('venue') or ''), esc(c.get('recordingType') or '리허설 음원'), esc(c.get('tour') or '')))
             elif it['kind'] == 'song' and c and c['id'] != 'c-unknown' and (multi or not single or c['id'] != single['id']):
-                sub_.append('<span lang="ja">%s</span> · <span class="num">%s</span>%s' % (esc(c.get('venue') or '회장 미표기'), fd(c['date']) if c.get('date') else '날짜 미표기',
-                                                                                    '' if 'official' in evidence(c) else ' · 운영자 검증' if 'operator' in evidence(c) else ''))
+                sub_.append('<span lang="ja">%s</span> · <span class="num">%s</span>' % (esc(c.get('venue') or '회장 미표기'), fd(c['date']) if c.get('date') else '날짜 미표기'))
             if it.get('note'):
                 sub_.append(esc(it['note']))
             cdp = cd_of.get(it.get('perf')) if it.get('perf') else None
             if cdp:
                 sub_.append('같은 녹음: %s' % ' · '.join('<a href="#%s">%s %s</a>' % (attr(t_['id']), esc(cd_['label']), esc(t_['label'] if t_.get('discTrack') else '곡순 %d' % t_['order'])) for cd_, t_ in cdp))
-            if it.get('officialVideo'):
-                sub_.append('<a href="https://www.youtube.com/watch?v=%s" target="_blank" rel="noopener noreferrer">▶ 공식 라이브 영상</a>' % attr(it['officialVideo']))
+            live_btn = ''
+            if it.get('officialVideo') and not non_vocal:
+                live_btn = '<a class="live-btn" href="https://www.youtube.com/watch?v=%s" target="_blank" rel="noopener noreferrer" aria-label="%s 공식 라이브 영상 보기 (YouTube)"><span class="live-btn-ico" aria-hidden="true">▶</span>Live</a>' % (
+                    attr(it['officialVideo']), attr(it['title']))
             if it['kind'] == 'mv' and sg:
                 mv = official_mv(cx, sg)
                 if mv:
                     sub_.append('<a href="https://www.youtube.com/watch?v=%s" target="_blank" rel="noopener noreferrer">▶ 공식 MV</a>' % attr(mv))
-            lis.append((it['no'], '<li id="%s"><span class="no num">%s</span><span class="t">%s%s%s</span></li>' % (
-                anchor(d, it), esc(it['label'] if not it.get('encore') else ('%02d' % it['no'])), t, ''.join(' ' + x for x in tags),
-                ('<small>%s</small>' % ' · '.join(sub_)) if sub_ else '')))
+            alias = ''.join('<span class="anchor-alias" id="%s"></span>' % attr(x) for x in it.get('legacy', []))
+            li_cls = ' class="has-live"' if live_btn else ''
+            lis.append((it['no'], '<li id="%s"%s>%s<span class="no num">%s</span><span class="t">%s%s%s</span>%s</li>' % (
+                anchor(d, it), li_cls, alias, esc(it['label'] if not it.get('encore') else ('%02d' % it['no'])), t, ''.join(' ' + x for x in tags),
+                ('<small>%s</small>' % ' · '.join(sub_)) if sub_ else '', live_btn)))
         if lis:
             # 영상 디스크가 판에 따라 여러 장으로 나뉘는 자리(예: DVD 2장) — 목록을 나눠 표시(번호는 그대로)
             cuts = sorted(d.get('splits', []), key=lambda x: x['before'])
@@ -614,14 +856,14 @@ def render(cx, L, v, out_root, research, order):
             lst += '<ol class="vlist">%s</ol>' % ''.join(cur)
         else:
             lst = '<p class="muted">수록 내용 표기를 확인하지 못했다.</p>'
-        parts.append('<div class="vdisc">%s%s%s</div>' % (head, note, lst))
+        parts.append('<div class="vdisc%s">%s%s%s%s</div>' % (' vdisc--work' if wcard else '', head, wcard, note, lst))
     if single:
         c = single
         lead = '<p class="tracklist-note">본편 모든 곡: <span lang="ja">%s</span> · <span class="num">%s</span> <small>(%s)</small> — 곡마다 반복하지 않는다(다른 공연 녹음에만 따로 적고, 복사·TXT에는 곡마다 들어간다).</p>' % (
             esc(c.get('venue') or '회장 미표기'), fd(c['date']) if c.get('date') else '날짜 미표기', ev_text(c))
     elif multi:
         lead = '<p class="tracklist-note">여러 공연을 엮은 작품 — 곡마다 녹음 공연일·회장을 적는다.%s</p>' % (
-            ' 곡별 공연 정보는 운영자 검증 자료(공식 페이지 미표기 — 공식 발표 정보와 구분).' if any(d.get('perTrackBasis') == 'user' for d in v['discs']) else '')
+            ' 곡별 공연 정보는 실물 음반 및 공연 기록을 바탕으로 정리했다.' if any(d.get('perTrackBasis') == 'user' for d in v['discs']) else '')
     else:
         lead = '<p class="tracklist-note">공식 페이지에 녹음 공연일·회장 표기가 없다.</p>' if v['subtype'] != 'mv' else ''
     vtxt = setlist_text(L, v, 'video')
@@ -663,16 +905,16 @@ def render(cx, L, v, out_root, research, order):
     emb = ''
     if offs:
         VT, AL = cx.VTYPES, cx.ALLOWED
-        aud = {a['id']: a for a in json.loads((HERE / 'data/videos/spitz.json').read_text(encoding='utf-8'))['videos']}
+        aud = {a['id']: a for a in json.loads(AP.cur().data('videos').read_text(encoding='utf-8'))['videos']}
         for d, it in offs:
             a = aud.get(it['officialVideo'], {})
             ch = AL.get(a.get('channelId'), {}).get('name', a.get('channelName', ''))
             emb += ('<div class="mv-item" data-type="live"><div class="mv" data-yt="%s" data-type="live" data-label="%s" data-play="%s" data-title="%s">'
                     '<a href="https://www.youtube.com/watch?v=%s" target="_blank" rel="noopener noreferrer">YouTube에서 공식 라이브 영상 보기</a></div>'
-                    '<p class="mv-info"><span class="mv-kind">%s</span><span lang="ja">%s</span><span>%s %s</span><span class="mv-src">출처: %s</span></p></div>') % (
+                    '<p class="mv-info"><span class="mv-kind">%s</span><span lang="ja">「%s」</span><span>%s %s</span><span class="mv-src">출처: %s</span></p></div>') % (
                 attr(it['officialVideo']), attr(VT['live']['label']), attr(VT['live']['play']), attr('%s — %s' % (it['title'], v['title'])), attr(it['officialVideo']),
                 VT['live']['label'], esc(it['title']), esc(d['label']), esc(it['label']), esc(ch))
-        emb = '<div class="mv-group" aria-label="공식 라이브 영상 %d편">%s</div><p class="tracklist-note">공식 채널 업로드 확인(oEmbed) · 재생은 확인하지 않음.</p>' % (len(offs), emb)
+        emb = '<div class="mv-group" aria-label="공식 라이브 영상 %d편">%s</div><p class="tracklist-note">공식 채널 게시 확인.</p>' % (len(offs), emb)
     for m in v.get('media', []):
         med.append('<li><b>%s</b> — %s%s</li>' % (esc(m['title']), esc(m['status']), refs.line(m.get('sources'), '공식 영상')))
     if med or emb:
@@ -707,7 +949,7 @@ def render(cx, L, v, out_root, research, order):
     if v.get('date') and v['editions'] and len({d for d, _ in eds_d}) > 1:
         info.append(('발매일', ' · '.join('<span class="num">%s</span> <small class="muted">%s</small>' % (fd(d), esc(l)) for d, l in eds_d)))
     elif v.get('date') and v['editions']:
-        info.append(('발매일', '<span class="num">%s</span>%s' % (fd(v['date']), ' <small class="muted">운영자 검증</small>' if v.get('dateBasis') == 'operator' else '')))
+        info.append(('발매일', '<span class="num">%s</span>' % fd(v['date'])))
     elif v['editions']:
         info.append(('발매일', esc(v.get('dateNote') or '표기 없음')))
     else:
@@ -717,8 +959,7 @@ def render(cx, L, v, out_root, research, order):
     if single:
         c = single
         lab_d, lab_v = ('녹화일', '녹화 장소') if c.get('kind') == 'session' else ('공연일', '공연장')
-        evs = '' if 'official' in evidence(c) else (' <small class="muted">%s</small>' % ev_text(c))
-        info.append((lab_d, ('<span class="num">%s</span>%s' % (fd(c['date']), evs)) if c.get('date') else '표기 없음'))
+        info.append((lab_d, ('<span class="num">%s</span>' % fd(c['date'])) if c.get('date') else '표기 없음'))
         info.append((lab_v, ('<span lang="ja">%s</span>%s' % (esc(c['venue']), (' <small class="muted" lang="ja">%s</small>' % esc(c['place'])) if c.get('place') else '')) if c.get('venue') else '표기 없음'))
         if c.get('event') or c.get('tour'):
             info.append(('공연명', '<span lang="ja">%s</span>' % esc(c.get('event') or c.get('tour'))))
@@ -740,30 +981,33 @@ def render(cx, L, v, out_root, research, order):
     cats = [e['catalog'] for e in v['editions'] if e.get('catalog')]
     if cats:
         info.append(('품번', '<span class="num">%s</span>' % esc(' / '.join(cats))))
-    rts = [d['runtime'] for d in v['discs'] if d.get('runtime') and d['kind'] in ('video', 'film')] + [e['runtime'] for e in v['editions'] if e.get('runtime')]
-    if rts:
-        info.append(('러닝타임', esc(' · '.join(rts))))
+    rt_text = _hero_runtime_text(v)
+    if rt_text:
+        info.append(('러닝타임', esc(rt_text)))
+    aud_text = _hero_audio_text(v)
+    if aud_text:
+        info.append(('음향 사양', esc(aud_text)))
     if v.get('availability'):
         info.append(('판매', esc(v['availability'])))
-    info.append(('재킷', '권리 미확인 · 아카이브 표시용 (원본 비율 그대로)'))
     i = order.index(v)
     pager = RR.pager_links(order[i - 1] if i else None, order[i + 1] if i + 1 < len(order) else None, lambda x: '../%s/index.html' % x['slug'],
                            lambda x: TYPE_EN[x['subtype']], ('첫 영상 작품', '최신 영상 작품'))
-    cover = (R + 'assets/covers/spitz/' + v['coverLarge']) if v.get('coverLarge') else None
+    cover = AP.cur().cover_url(R, v['coverLarge']) if v.get('coverLarge') else None
     eyebrow = TYPE_EN[v['subtype']]
     ko = '%s · %s' % (sub[v['subtype']]['labelKo'], sort_date(v)[:4] if v.get('date') else '발매일 미표기')
-    page = RR.page_shell(cx, R, v['slug'], eyebrow, v['title'], v['fullTitle'] if v['fullTitle'] != v['title'] else None, esc(ko), cover, v['title'] + ' 재킷', info, '',
+    clab = v.get('coverLabel') or '영상물 표지'
+    page = RR.page_shell(cx, R, v['slug'], eyebrow, v['title'], v['fullTitle'] if v['fullTitle'] != v['title'] else None, esc(ko), cover, v['title'] + ' ' + clab, info, '',
                          ''.join('<a href="#%s">%s</a>' % (a, esc(l)) for a, l in toc), ''.join(body), pager,
-                         '%s — 스핏츠 %s. 수록 내용, 공연일·공연장, 판 구성.' % (v['title'], sub[v['subtype']]['labelKo']))
+                         '%s — %s %s. 수록 내용, 공연일·공연장, 판 구성.' % (v['title'], AP.cur().label_ko(), sub[v['subtype']]['labelKo']), cover_label=clab)
     page = page.replace('<meta property="og:type" content="music.album">', '<meta property="og:type" content="video.other">')
-    out = pathlib.Path(out_root) / 'spitz/videos' / v['slug'] / 'index.html'
+    out = pathlib.Path(out_root) / AP.cur().page_dir / 'videos' / v['slug'] / 'index.html'
     out.parent.mkdir(parents=True, exist_ok=True)
-    out.write_text(page, encoding='utf-8')
+    out.write_text(page, encoding='utf-8', newline='\n')
     return {'slug': v['slug'], 'items': sum(len(all_items(d)) for d in v['discs']), 'concerts': len(cons), 'cds': len(v.get('cds', [])), 'cdTracks': len(cd_tracks(v))}
 
 
 def main(cx, out_root, research):
-    L = load()
+    L = load(cx.A.id)        # v8.0: 아티스트별 라이브 데이터(없으면 영상 페이지를 만들지 않는다)
     if not L:
         return []
     order = sorted(L['videos'], key=sort_date)

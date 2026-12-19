@@ -1,0 +1,666 @@
+{
+  "slug": "single-10",
+  "updated": "2026-12-17",
+  "about": "스핏츠 10th Single 『スパイダー』 심층 작품 해설·전곡 연구·음원 수록 계보·제작진·참고문헌.",
+  "intro": [
+    "『スパイダー』는 스핏츠가 1994년 10월 26일 발표한 10th 싱글로, 한 달 앞서 나온 정규 5집 <a href=\"../../albums/sora-no-tobikata/index.html\">『空の飛び方』</a>에서 표제곡과 커플링곡 「恋は夕暮れ」를 함께 뽑아 싱글로 펴낸 작품이다. 초판은 8cm CD(PODH-1227)로 나왔고, 2000년 6월 28일 『Spitz Single Archives』 제10탄(12cm 맥시 싱글, POCH-1982, 초회반 스핏츠 로고 플라스틱 케이스)으로 재발매된 뒤 두 판본 모두 폐반되었다.",
+    "애초부터 싱글 발매를 염두에 두고 만든 곡은 아니었으나, 5집 발매 직후 라디오를 중심으로 「スパイダー」에 큰 호응이 일자 서둘러 싱글 발매를 결정했다. 두 곡 모두 5집 원반과 완전히 같은 녹음·믹스 음원을 담고 있지만, 4인 밴드 기타 록의 질주감을 앞세운 표제곡 「スパイダー」와 사사지 마사노리(笹路正徳)의 피아노·6관 브라스 섹션이 더해진 11인 편성의 커플링곡 「恋は夕暮れ」가 한 장 안에서 뚜렷한 음향적 대비를 이룬다."
+  ],
+  "introRefs": [
+    "official_bio",
+    "tower_podh1227",
+    "umj_poch1982",
+    "neowing_poch1982",
+    "jawiki_spider"
+  ],
+  "story": {
+    "title": "작품 해설",
+    "toc": "작품 해설",
+    "lede": "5집 『空の飛び方』의 사사지 마사노리 복귀 체제와 미야지마 테츠히로 믹스 채택 결단, 라디오 반향으로 성사된 싱글 발매 경위, 이노우에 츠요시 감독 MV와 30년 장기 수용사를 정리한다.",
+    "chapters": [
+      {
+        "id": "story-production",
+        "h": "‘사사지 학교’의 결실과 미야지마 테츠히로 믹스 채택 결단",
+        "body": [
+          "『スパイダー』의 두 곡이 녹음된 1994년 여름은 스핏츠가 초기의 상업적 침체기에서 국민 밴드 전성기로 넘어가는 분수령이었다. 1993년 4집 『Crispy!』에서 외부 프로듀서 사사지 마사노리와 함께 팝 노선에 발을 내디디며 첫 차트 진입을 이뤘지만, 장식음이 다소 과했다는 반성도 밴드 안에 남았다. 8th 싱글 『空も飛べるはず』와 9th 싱글 『青い車』를 히지카타 타카유키와 작업한 뒤 5집 『空の飛び方』에서 사사지가 복귀하면서, 밴드 본연의 기타 사운드를 중심에 두고 관현악을 무리 없이 녹여 내는 균형이 자리 잡았다.",
+          "당시 멤버들과 사사지는 ‘사사지 학교’라 불릴 만큼 긴밀한 신뢰 관계를 쌓았다. 특히 5집 후반부 믹스 과정에서 미국인 엔지니어 폴의 믹스에 멤버들이 납득하지 못하자 사사지가 ‘밴드로서 직접 의사를 밝혀야 한다’고 조언했고, 멤버들은 이를 받아들여 폴의 믹스를 정중히 거절하고 녹음에 함께했던 미야지마 테츠히로(宮島哲博)의 믹스를 채택했다. 타무라 아키히로는 훗날 『旅の途中』에서(2차 해설 인용) 이 일을 밴드가 스스로 결단할 각오를 다진 첫 분기점으로 돌아보았다.",
+          "표제곡 「スパイダー」는 『RECYCLE Greatest Hits of SPITZ』의 곡별 크레딧에 따르면 1994년 6~7월 GREENBIRD SUGINAMI, STUDIO JIVE, HEARTBEAT STUDIO 세 곳에서 녹음되어 같은 해 7월 GREENBIRD SUGINAMI에서 믹스를 마쳤다. 5집 오리지널반 마스터링은 나카자토 마사오(中里正男, Onkio Haus)가 맡았다."
+        ],
+        "refs": [
+          "mikiki_sora",
+          "spitzuni_sora",
+          "jawiki_sora",
+          "discogs_podh1227",
+          "discogs_recycle",
+          "discogs_sora_lp"
+        ]
+      },
+      {
+        "id": "story-recut-artwork",
+        "h": "라디오 반향으로 성사된 싱글 발매와 4인·11인 편성의 대비",
+        "body": [
+          "「スパイダー」는 본래 싱글로 낼 계획이 없던 앨범 수록곡이었다. 그러나 1994년 9월 21일 정규 5집 『空の飛び方』가 발매된 뒤 라디오 방송을 중심으로 뜨거운 호응이 이어지자, 불과 한 달 만인 10월 26일 급히 10th 싱글로 발매되었다. 커플링에도 같은 앨범의 5번 트랙 「恋は夕暮れ」가 뽑혀 두 곡 모두 5집에서 가져온 구성이 되었다.",
+          "같은 앨범에서 나란히 뽑힌 두 곡이지만 사운드 편성은 극명하게 갈린다. 표제곡 「スパイダー」가 좌우 어쿠스틱 기타와 16분음표 뮤트 기타, 탄탄한 베이스와 드럼으로 밀어붙이는 4인 밴드 기타 록이라면, 커플링곡 「恋は夕暮れ」는 4인의 연주 위에 사사지 마사노리의 피아노·키보드와 트럼펫·플뤼겔호른·트롬본·튜바 등 관악 연주자 6명을 얹은 11인 확장 편성이다.",
+          "아트워크는 8th 싱글 『空も飛べるはず』 이후 일관된 키무라 유타카(木村豊 / Central67) 체제에 속한다. 다만 초판 8cm(PODH-1227)와 2000년 12cm 재발매반(POCH-1982) 각각의 개별 사진작가와 리뉴얼 디자인 세부 크레딧은 공개 자료에서 확인되지 않아 5집 앨범 크레딧을 임의로 옮겨 쓰지 않았다."
+        ],
+        "refs": [
+          "jawiki_spider",
+          "official_bio",
+          "drumsmag_1990s",
+          "jawiki_sora"
+        ]
+      },
+      {
+        "id": "story-mv-live",
+        "h": "이노우에 츠요시 감독 뮤직비디오와 라이브 대표곡으로의 정착",
+        "body": [
+          "표제곡 「スパイダー」의 공식 뮤직비디오는 이 시기 스핏츠 영상 대부분을 연출한 타케우치 테츠로가 아니라 <strong>이노우에 츠요시(井上強)</strong>가 감독을 맡은 이색작이다. 확성기를 든 쿠사노, 붉은 배경의 연주 장면, 빛나는 튜브에 감긴 인물, 회전하는 카메라 앵글, 악기를 든 채 하늘을 보고 누운 멤버 4명의 장면이 어우러진다. 옥상 촬영지는 오랫동안 아사히신문사 옥상 헬리포트로 알려졌으나, 2023년 항공사진과 현장 대조 조사를 거쳐 1992년 준공된 아사히신문 도쿄 본사 신관(도쿄도 주오구 쓰키지) 옥상의 긴급 구조용 ‘R’ 공간으로 밝혀졌다. 2007년 「ルキンフォー」 뮤직비디오에서도 누운 4명과 붉은 배경 연주 장면이 셀프 오마주로 재현되었다.",
+          "이 뮤직비디오는 1995년 VHS <a href=\"../../videos/soratovideo/index.html\">『ソラトビデオ』</a>의 1번 트랙으로 처음 상품화된 뒤 <a href=\"../../videos/soratovideo-custom/index.html\">『ソラトビデオ・カスタム』</a>과 <a href=\"../../videos/soratovideo-complete/index.html\">『ソラトビデオCOMPLETE 1991-2011』</a>을 거쳐 2024년 9월 18일 『空の飛び方 30th Anniversary Edition』 부속 Blu-ray에 첫 HD 리마스터판으로 수록되었다.",
+          "싱글 발매 직후 1994년 11~12월에는 전국 13곳을 도는 『スピッツ “空飛び” JAMBOREE TOUR '94』가 열렸고, 그중 1994년 11월 28일 시부야 공회당의 미발표 「恋は夕暮れ」 실황이 30년 만인 2024년 30주년 기념반 Blu-ray에서 처음 빛을 보았다. 「スパイダー」는 관객의 손동작과 타무라 아키히로의 역동적인 무대 매너로 라이브 본편 종반과 앙코르를 책임지는 단골곡으로 자리매김해, 2017년 결성 30주년 투어 <a href=\"../../videos/thirty30fifty50/index.html\">『THIRTY30FIFTY50』</a> 요코하마 아리나 공연에서도 앙코르 마지막 곡을 장식했다."
+        ],
+        "refs": [
+          "jawiki_soratovideo",
+          "jawiki_spider",
+          "spiroca_mv",
+          "lookinfor_pv",
+          "umj_20240707",
+          "official_bio",
+          "jawiki_thirty",
+          "tunegate_30th"
+        ]
+      },
+      {
+        "id": "story-reception",
+        "h": "초기 차트 성적 이면의 저변 확대와 30년 뒤의 재평가",
+        "body": [
+          "오리콘 주간 싱글 차트에서 『スパイダー』는 최고 34위, 등장 4회에 머물렀다(2차 데이터베이스 집계 누계 약 3만 2,970장). 정규 앨범 발매 한 달 뒤의 싱글이라는 조건 탓에 단독 판매량은 전작 『青い車』(최고 27위)보다 다소 낮았지만, 5집 『空の飛び方』가 스핏츠 첫 차트 진입 이후 1995~1996년 역주행으로 플래티넘 인증까지 치솟는 밑거름이 되었다.",
+          "특히 닛폰방송의 인기 심야 라디오 『伊集院光のOh!デカナイト』(1994~1995년) 오프닝 테마로 매일 밤 흐르면서, 밴드 이름을 의식하기 전부터 멜로디를 흥얼거리는 청취자층이 두텁게 형성되었다. 이후 영화 『海でのはなし。』(2006), 심야 드라마 『伊藤くん A to E』 제3·4화 엔딩 테마(2017)를 거치며 꾸준히 재조명되었고, YouTube 공식 뮤직비디오는 2026년 12월 기준 1,100만 회를 넘겼다.",
+          "커플링곡 「恋は夕暮れ」 역시 2024년 가을 『空の飛び方』 30주년 기념 팬 투표 『秋に聴きたいスピッツ』의 5집 부문에서 1위에 올라 기간 한정 디지털 컴필레이션 첫 트랙을 장식하며 숨은 명곡으로서의 저력을 입증했다. 실물 판본은 1994년 8cm 초판(PODH-1227)과 2000년 12cm 재발매반(POCH-1982) 두 종이다. 두 판본 모두 현재 폐반되어, 지금은 정규 앨범과 베스트 음반의 디지털 음원으로 감상할 수 있다."
+        ],
+        "refs": [
+          "jawiki_spider",
+          "nendai_sales",
+          "jawiki_sora",
+          "rockinon_sora",
+          "spice_ito",
+          "natalie_autumn2024",
+          "tower_podh1227",
+          "umj_poch1982",
+          "neowing_poch1982",
+          "official_playlist35"
+        ]
+      }
+    ]
+  },
+  "creditsSection": {
+    "id": "credits",
+    "title": "제작진 및 참여진",
+    "toc": "제작진",
+    "lede": "10th 싱글 초판(PODH-1227) 및 『RECYCLE』 트랙별 크레딧에서 확인된 제작진과 연주자 정보다. 관악 6명과 건반 크레딧은 커플링곡 「恋は夕暮れ」 고유 편성이다.",
+    "groups": [
+      {
+        "category": "core-staff",
+        "items": [
+          {
+            "role": "프로듀서 · 편곡",
+            "roleOriginal": "Produced & Arranged by",
+            "entries": [
+              {
+                "name": "사사지 마사노리",
+                "original": "笹路正徳",
+                "works": "전곡 (트랙 01~02)"
+              },
+              {
+                "name": "스핏츠",
+                "original": "スピッツ",
+                "works": "전곡 (트랙 01~02)"
+              }
+            ],
+            "refs": [
+              "jawiki_spider",
+              "discogs_podh1227"
+            ]
+          },
+          {
+            "role": "작사 · 작곡",
+            "entries": [
+              {
+                "name": "쿠사노 마사무네",
+                "original": "草野正宗",
+                "works": "전곡 (트랙 01~02)"
+              }
+            ],
+            "refs": [
+              "discogs_podh1227"
+            ]
+          },
+          {
+            "role": "디렉터 · 이그제큐티브 프로듀서",
+            "entries": [
+              {
+                "name": "타케우치 오사무",
+                "original": "竹内修",
+                "affiliation": "Polydor",
+                "note": "Director"
+              },
+              {
+                "name": "타카하시 노부히코",
+                "original": "高橋信彦",
+                "affiliation": "Road & Sky",
+                "note": "Executive Producer"
+              }
+            ],
+            "refs": [
+              "jawiki_spider",
+              "discogs_podh1227"
+            ]
+          }
+        ]
+      },
+      {
+        "category": "musicians",
+        "items": [
+          {
+            "role": "스핏츠",
+            "entries": [
+              {
+                "name": "쿠사노 마사무네",
+                "original": "草野マサムネ",
+                "instrument": "Vocals, Guitars (초판 발췌 일부 Vocals 단독 표기)"
+              },
+              {
+                "name": "미와 테츠야",
+                "original": "三輪テツヤ",
+                "instrument": "Guitars"
+              },
+              {
+                "name": "타무라 아키히로",
+                "original": "田村明浩",
+                "instrument": "Bass Guitar"
+              },
+              {
+                "name": "사키야마 타츠오",
+                "original": "﨑山龍男",
+                "instrument": "Drums"
+              }
+            ],
+            "refs": [
+              "jawiki_spider",
+              "discogs_podh1227"
+            ]
+          }
+        ]
+      },
+      {
+        "category": "support-musicians",
+        "items": [
+          {
+            "role": "건반 · 피아노",
+            "entries": [
+              {
+                "name": "사사지 마사노리",
+                "original": "笹路正徳",
+                "instrument": "Keyboards, Acoustic Piano",
+                "works": "「恋は夕暮れ」 (트랙 02)"
+              }
+            ],
+            "refs": [
+              "jawiki_spider"
+            ]
+          },
+          {
+            "role": "브라스 섹션 (6관 편성)",
+            "entries": [
+              {
+                "name": "카즈하라 신",
+                "original": "数原晋",
+                "instrument": "Trumpet, Flugel Horn",
+                "works": "「恋は夕暮れ」"
+              },
+              {
+                "name": "하야시 켄이치로",
+                "original": "林研一郎",
+                "instrument": "Trumpet, Flugel Horn",
+                "works": "「恋は夕暮れ」"
+              },
+              {
+                "name": "키요오카 타로",
+                "original": "清岡太郎",
+                "instrument": "Trombone",
+                "works": "「恋は夕暮れ」"
+              },
+              {
+                "name": "마츠모토 오사무",
+                "original": "松本治",
+                "instrument": "Trombone",
+                "works": "「恋は夕暮れ」"
+              },
+              {
+                "name": "나카가와 에이지로",
+                "original": "中川英二郎",
+                "instrument": "Trombone",
+                "works": "「恋は夕暮れ」"
+              },
+              {
+                "name": "와타나베 이사오",
+                "original": "渡辺功",
+                "instrument": "Tuba",
+                "works": "「恋は夕暮れ」"
+              }
+            ],
+            "refs": [
+              "jawiki_spider"
+            ]
+          }
+        ]
+      },
+      {
+        "category": "recording-sound",
+        "items": [
+          {
+            "role": "녹음 · 믹싱 엔지니어",
+            "roleOriginal": "Recorded & Mixed by",
+            "entries": [
+              {
+                "name": "미야지마 테츠히로",
+                "original": "宮島哲博"
+              }
+            ],
+            "refs": [
+              "discogs_podh1227",
+              "discogs_recycle"
+            ]
+          },
+          {
+            "role": "녹음 · 믹스 스튜디오",
+            "entries": [
+              {
+                "name": "GREENBIRD SUGINAMI",
+                "note": "「スパイダー」 1994년 6~7월 녹음 및 7월 믹스"
+              },
+              {
+                "name": "STUDIO JIVE / HEARTBEAT STUDIO",
+                "note": "「スパイダー」 1994년 6~7월 녹음"
+              }
+            ],
+            "refs": [
+              "discogs_recycle"
+            ]
+          }
+        ]
+      },
+      {
+        "category": "cinematography-post",
+        "items": [
+          {
+            "role": "뮤직비디오 감독",
+            "entries": [
+              {
+                "name": "이노우에 츠요시",
+                "original": "井上強",
+                "works": "「スパイダー」 공식 뮤직비디오"
+              }
+            ],
+            "refs": [
+              "jawiki_soratovideo"
+            ]
+          }
+        ]
+      },
+      {
+        "category": "production-distribution",
+        "items": [
+          {
+            "role": "레이블 · 발매사",
+            "entries": [
+              {
+                "name": "폴리도르",
+                "original": "Polydor",
+                "note": "1994년 8cm 초판 (PODH-1227 · JAN 4988005147752)"
+              },
+              {
+                "name": "폴리도르 / 유니버설 뮤직 재팬",
+                "original": "Polydor / UNIVERSAL MUSIC JAPAN",
+                "note": "2000년 12cm 재발매반 (POCH-1982 · JAN 4988005248213)"
+              }
+            ],
+            "refs": [
+              "tower_podh1227",
+              "umj_poch1982",
+              "neowing_poch1982"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "songs": {
+    "track-01": {
+      "body": [
+        "정규 5집 <a href=\"../../albums/sora-no-tobikata/index.html#track-02\">『空の飛び方』</a> 녹음 후반에 앨범 곡 수가 부족해지자 쿠사노 마사무네가 급히 들고 온 두 곡 가운데 하나로, 2번 트랙에 배치된 뒤 라디오 반향에 힘입어 10th 싱글 표제곡으로 발탁되었다(재생시간 3분 44초~3분 47초, E장조, 4/4박자, BPM 126, JASRAC 027-4794-4). 당시 ‘중간쯤의 곡’이라 불리던 「たまご」와 ‘빠른 곡’이라 불리던 「スパイダー」는 체감 속도와 달리 실제 BPM은 「たまご」 쪽이 빠르다는 의외의 면모가 있다. 쿠사노 역시 2022년 7월 라디오에서 1번 트랙 자리를 놓고 두 곡 사이에서 고심했던 일화를 밝혔다.",
+        "제목의 ‘스파이더’는 소년 시절 호랑거미를 잡아 집 나무에 거미줄을 치게 하던 기억에서 떠올린 이미지라고 2025년 12월 라디오 『ロック大陸漫遊記』에서 언급되었다. 실제 템포보다 훨씬 빠른 질주감을 만들어 내는 비결에 대해 평론가 후시미 슌(Mikiki, 2024)은 좌우 어쿠스틱 기타와 16분음표 뮤트 기타, 스네어 드럼에 맞서 베이스만 8분음표로 새기며 빚어내는 미세한 ‘어긋남’이 쾌감과 추진력을 낳는다고 분석했다. 1절 후렴은 한 바퀴로 끊고 2절 두 바퀴를 거쳐 종반에 후렴을 거듭 쌓아 올리는 구성도 공연장의 폭발력을 키운다.",
+        "가사는 상쾌한 멜로디와 대조되는 서늘하고 도발적인 비유로 다양한 해석을 불러왔다. 2019년 TV 아사히 『関ジャム 完全燃SHOW』에서는 작곡가 스기야마 카츠히코와 카와타니 에논이 약탈애·유괴를 연상시키는 중층적 서사로 주목했고, 후시미 슌은 앞뒤 인과를 해체하는 ‘말의 배신과 단절’의 시학으로 읽었다. 소설가 요네자와 호노부와 쿠지라이 아메도 아사히신문 『好書好日』에서 애청곡으로 꼽았다. 닛폰방송 『伊集院光のOh!デカナイト』 오프닝 테마(1994~1995), 영화 『海でのはなし。』(2006), 드라마 『伊藤くん A to E』(2017) 엔딩 테마로 쓰였고, GO!GO!7188(『虎の穴2』)과 noelle 등의 공식 커버도 나왔다.",
+        "음원 버전 측면에서 5집 『空の飛び方』, 10th 싱글(8cm·12cm), <a href=\"../../albums/recycle-greatest-hits/index.html\">『RECYCLE』</a>, <a href=\"../../albums/cyclehit-1991-1997/index.html#track-10\">『CYCLE HIT 1991-1997』</a>에 실린 스튜디오 음원은 모두 <strong>동일 녹음·동일 믹스</strong>다. 차이가 나는 것은 1994년 나카자토 마사오 원반, 2002년·2017년 스티븐 마커슨 리마스터, 2024년 30주년 기념반 에밀리 라자 리마스터 같은 마스터링 세대뿐이다."
+      ],
+      "table": {
+        "caption": "「スパイダー」 주요 마스터링 및 음반 수록 계보 (스튜디오 음원 동일)",
+        "head": [
+          "세대 · 판본",
+          "발매일",
+          "대표 수록 음반",
+          "특징"
+        ],
+        "rows": [
+          [
+            "1994년 오리지널 마스터",
+            "1994.09.21 / 10.26",
+            "5집 『空の飛び方』(POCH-1392) · 10th 싱글(PODH-1227)",
+            "동일 녹음·동일 믹스 원반 (5집 마스터링: 나카자토 마사오)"
+          ],
+          [
+            "2002·2017년 마커슨 리마스터",
+            "2002.10.16 / 2017.07.05",
+            "5집 리마스터(UPCH-1186) · 『CYCLE HIT 1991-1997』(UPCH-2129)",
+            "스티븐 마커슨 리마스터 (2017년 LP 커팅: 고테츠 토오루)"
+          ],
+          [
+            "2024년 30주년 리마스터",
+            "2024.09.18",
+            "『空の飛び方 30th Anniversary Edition』(UPCH-7679)",
+            "에밀리 라자 신규 리마스터 + 부속 Blu-ray 첫 HD 리마스터 MV 수록"
+          ]
+        ]
+      },
+      "refs": [
+        "jawiki_spider",
+        "chordwiki_spider",
+        "fragola_202207",
+        "mikiki_sora",
+        "drumsmag_1990s",
+        "atwiki_spider",
+        "asahi_yonezawa",
+        "asahi_kujirai",
+        "spice_ito",
+        "jawiki_umi",
+        "rockinon_gogo7188",
+        "samo_diff",
+        "umj_20170414",
+        "umj_20240707"
+      ]
+    },
+    "track-02": {
+      "body": [
+        "정규 5집 <a href=\"../../albums/sora-no-tobikata/index.html#track-05\">『空の飛び方』</a> 5번 트랙에서 표제곡과 나란히 선별되어 10th 싱글 커플링으로 담긴 곡이다(재생시간 4분 58초~5분 01초). 정규 앨범에 이미 실린 커플링곡이므로 스페셜 앨범 『花鳥風月』이나 싱글집 『CYCLE HIT』에는 수록되지 않았으며, 5집과 10th 싱글 사이에 편곡·믹스 차이는 없는 동일 원반이다.",
+        "4인 밴드 연주 위에 사사지 마사노리의 어쿠스틱 피아노·키보드와 트럼펫·플뤼겔호른 2명(카즈하라 신·하야시 켄이치로), 트롬본 3명(키요오카 타로·마츠모토 오사무·나카가와 에이지로), 튜바 1명(와타나베 이사오)까지 총 11명이 참여한 호화로운 브라스 편곡이 핵심이다. 음악 평론가 후시미 슌은 1994년 소울·R&B 유행 속에서 록 밴드의 골격을 지키며 호른 섹션을 자연스럽게 녹여 낸 대표작으로 꼽았다. 뚜렷한 독립 후렴을 두지 않고 A·B멜로디의 반복에서 후반 C멜로디로 나아간 뒤 조용히 마무리되는 구성 속에서 날카로운 브라스 프레이즈와 부드럽게 떠도는 보컬이 강약을 빚어낸다.",
+        "가사는 첫머리부터 ‘사랑은 〜’이라는 문형을 거듭하며 해 질 녘의 아름다움과 다가오는 어둠 속에 짝사랑의 기쁨과 위태로움을 포개어 놓는다. 1990년대 후반 홋카이도 TV 방송(HTB) 클로징 BGM으로 쓰인 기록이 전해지며, 공연에서 자주 연주되는 곡은 아니지만 <a href=\"../../videos/jamboree-1/index.html\">『JAMBOREE 1』</a>(1996, 1번 트랙)과 <a href=\"../../videos/jamboree-3/index.html\">『JAMBOREE 3 “小さな生き物”』</a>(2015, 밴드 편성 재편곡)에 담겼고, 2024년 『空の飛び方 30th Anniversary Edition』 Blu-ray에서는 1994년 11월 28일 시부야 공회당 미발표 실황이 처음 공개되었다. 같은 해 가을 팬 투표 『秋に聴きたいスピッツ』에서도 5집 부문 1위를 차지하며 30년 만에 다시 스포트라이트를 받았다."
+      ],
+      "refs": [
+        "jawiki_spider",
+        "jawiki_sora",
+        "samo_diff",
+        "mikiki_sora",
+        "drumsmag_1990s",
+        "utanet_koiwa",
+        "official_video02",
+        "umj_upbh1387",
+        "umj_20240707",
+        "natalie_autumn2024",
+        "tfm_20201018"
+      ]
+    }
+  },
+  "refs": {
+    "official_bio": {
+      "title": "BIOGRAPHY | SPITZ OFFICIAL WEB SITE",
+      "pub": "SPITZ OFFICIAL WEB SITE",
+      "url": "https://spitz-web.com/profile/biography/",
+      "kind": "공식 자료",
+      "note": "10th 싱글 순번·1994년 가을 투어 연혁 확인"
+    },
+    "official_playlist35": {
+      "title": "CYCLE HIT PLAYLIST 2025→1991 Spitz Debut 35th Limited-time",
+      "pub": "SPITZ OFFICIAL WEB SITE",
+      "url": "https://spitz-web.com/discography/album-20/",
+      "kind": "공식 자료",
+      "note": "2026년 35주년 한정 플레이리스트 42번 트랙 수록 확인"
+    },
+    "official_video02": {
+      "title": "JAMBOREE 1 | SPITZ OFFICIAL WEB SITE",
+      "pub": "SPITZ OFFICIAL WEB SITE",
+      "url": "https://spitz-web.com/discography/video-02/",
+      "kind": "공식 자료",
+      "note": "『JAMBOREE 1』 「恋は夕暮れ」(M-1) · 「スパイダー」(M-5) 수록 확인"
+    },
+    "umj_poch1982": {
+      "title": "スパイダー[CD MAXI] - スピッツ - UNIVERSAL MUSIC JAPAN",
+      "pub": "UNIVERSAL MUSIC JAPAN",
+      "url": "https://www.universal-music.co.jp/spitz/products/poch-1982/",
+      "kind": "공식 자료(음반사)",
+      "note": "2000년 12cm 재발매반 품번(POCH-1982)·발매일(2000.06.28)·수록곡 확인"
+    },
+    "umj_20170414": {
+      "title": "祝！結成30周年記念！！ 全シングル曲に新曲3曲を加えた…",
+      "pub": "UNIVERSAL MUSIC JAPAN",
+      "url": "https://www.universal-music.co.jp/spitz/news/2017-04-14/",
+      "kind": "공식 자료(음반사)",
+      "note": "2017년 『CYCLE HIT』 마커슨 리마스터·30주년 LP 사양 확인"
+    },
+    "umj_20240707": {
+      "title": "アルバム『空の飛び方』30周年記念盤 発売決定！ - スピッツ",
+      "pub": "UNIVERSAL MUSIC JAPAN",
+      "url": "https://www.universal-music.co.jp/spitz/news/2024-07-07/",
+      "kind": "공식 자료(음반사)",
+      "note": "2024년 30주년 기념반 에밀리 라자 리마스터·HD MV·1994 시부야 실황 수록 확인"
+    },
+    "umj_upbh1387": {
+      "title": "JAMBOREE 3 “小さな生き物”[DVD] - スピッツ - UNIVERSAL MUSIC",
+      "pub": "UNIVERSAL MUSIC JAPAN",
+      "url": "https://www.universal-music.co.jp/spitz/products/upbh-1387/",
+      "kind": "공식 자료(음반사)",
+      "note": "2014년 오미야 소닉시티 홀 「恋は夕暮れ」 수록 확인"
+    },
+    "tower_podh1227": {
+      "title": "スパイダー/スピッツ",
+      "pub": "TOWER RECORDS ONLINE",
+      "url": "https://tower.jp/item/561568",
+      "kind": "유통 데이터베이스",
+      "note": "1994년 8cm 초판 품번(PODH-1227)·JAN(4988005147752)·합계 시간(8:46) 확인"
+    },
+    "neowing_poch1982": {
+      "title": "スパイダー スピッツ CDアルバム - Neowing",
+      "pub": "Neowing",
+      "url": "https://www.neowing.co.jp/product/POCH-1982",
+      "kind": "유통 데이터베이스",
+      "note": "2000년 12cm 재발매반 JAN(4988005248213)·초회 스핏츠 로고 케이스·폐반 확인"
+    },
+    "discogs_podh1227": {
+      "title": "Spitz – Spider – CD (Mini, Single), 1994 [r12248302] | Discogs",
+      "pub": "Discogs",
+      "url": "https://www.discogs.com/release/12248302-Spitz-Spider",
+      "kind": "음반 데이터베이스",
+      "note": "초판 8cm 제작진·녹음/믹싱 미야지마 테츠히로 크레딧 확인"
+    },
+    "discogs_recycle": {
+      "title": "Recycle - Greatest Hits Of Spitz - Discogs",
+      "pub": "Discogs",
+      "url": "https://www.discogs.com/release/23555123-Spitz-Recycle-Greatest-Hits-Of-Spitz",
+      "kind": "음반 데이터베이스",
+      "note": "「スパイダー」 1994.06~07 3개 스튜디오 녹음·7월 믹스 크레딧 확인"
+    },
+    "discogs_sora_lp": {
+      "title": "Spitz = スピッツ – 空の飛び方 = Solano Tobikata - Discogs",
+      "pub": "Discogs",
+      "url": "https://www.discogs.com/release/7719501-Spitz-%E3%82%B9%E3%83%94%E3%83%83%E3%83%84-%E7%A9%BA%E3%81%AE%E9%A3%9B%E3%81%B3%E6%96%B9-Solano-Tobikata",
+      "kind": "음반 데이터베이스",
+      "note": "모앨범 마스터링 나카자토 마사오(Onkio Haus) 확인"
+    },
+    "mikiki_sora": {
+      "title": "スピッツ『空の飛び方』論 “スパイダー”における裏切りと断絶 - Mikiki",
+      "pub": "Mikiki",
+      "url": "https://mikiki.tokyo.jp/articles/-/39488",
+      "kind": "음악 평론",
+      "note": "후시미 슌의 「スパイダー」 리듬 어긋남·가사 시학 및 「恋は夕暮れ」 브라스 분석"
+    },
+    "drumsmag_1990s": {
+      "title": "スピッツ、デビュー35周年記念｜﨑山龍男のドラミングから辿る90",
+      "pub": "リズム＆ドラム・マガジン",
+      "url": "https://drumsmagazine.jp/special/spitz-tatsuo-sakiyama-discography-1990s/",
+      "kind": "전문 매체 인터뷰",
+      "note": "사키야마 타츠오 「スパイダー」·「恋は夕暮れ」 드러밍 대비 분석"
+    },
+    "natalie_autumn2024": {
+      "title": "気になる1位は？「秋に聴きたいスピッツ」配信開始 - ナタリー",
+      "pub": "音楽ナタリー",
+      "url": "https://natalie.mu/music/news/591915",
+      "kind": "음악 매체",
+      "note": "2024년 가을 팬 투표 『空の飛び方』 부문 「恋は夕暮れ」 1위 확인"
+    },
+    "spice_ito": {
+      "title": "木村文乃主演ドラマ『伊藤くん A to E』に起用 佐々木希ら恋に悩む4",
+      "pub": "SPICE",
+      "url": "https://spice.eplus.jp/articles/136304",
+      "kind": "음악·방송 매체",
+      "note": "2017년 드라마 『伊藤くん A to E』 제3·4화 엔딩 테마 기용 확인"
+    },
+    "rockinon_sora": {
+      "title": "スピッツ全アルバムレビュー 5th『空の飛び方』【『醒めない",
+      "pub": "rockin'on.com",
+      "url": "https://rockinon.com/blog/ro69plus/145804",
+      "kind": "음악 평론",
+      "note": "1994년 발매 당시 유선 방송 반향 회고"
+    },
+    "rockinon_gogo7188": {
+      "title": "GO!GO!7188 ２マンTour“徹子のHair”ファイナル @ 日比谷野外大",
+      "pub": "rockin'on.com",
+      "url": "https://rockinon.com/live/detail/3839",
+      "kind": "음악 매체",
+      "note": "GO!GO!7188 「スパイダー」 커버 활동 확인"
+    },
+    "asahi_yonezawa": {
+      "title": "no music,but life 米澤穂信さんが少年期に出会った「音楽」とは",
+      "pub": "好書好日(朝日新聞社)",
+      "url": "https://book.asahi.com/article/11932590",
+      "kind": "문예 매체 인터뷰",
+      "note": "소설가 요네자와 호노부의 「スパイダー」 수용 일화"
+    },
+    "asahi_kujirai": {
+      "title": "鯨井あめさんに表現者として研ぎ澄まされたシンプルさを伝えた",
+      "pub": "好書好日(朝日新聞社)",
+      "url": "https://book.asahi.com/article/14712774",
+      "kind": "문예 매체 인터뷰",
+      "note": "소설가 쿠지라이 아메의 애청 회고"
+    },
+    "tunegate_30th": {
+      "title": "スピッツ、結成30周年記念ツアーファイナルのライヴレポート",
+      "pub": "tunegate.me",
+      "url": "https://www.tunegate.me/P20171002009",
+      "kind": "공연 리포트",
+      "note": "2017년 30주년 투어 앙코르 마지막 곡 연주 확인"
+    },
+    "tfm_20201018": {
+      "title": "2020年10月18日オンエアリスト | SPITZ 草野マサムネのロック大陸",
+      "pub": "TOKYO FM",
+      "url": "https://www.tfm.co.jp/manyuki/report/46482",
+      "kind": "방송국 아카이브",
+      "note": "2020년 10월 18일 방송 「恋は夕暮れ」 1번 곡 선곡 확인"
+    },
+    "chordwiki_spider": {
+      "title": "スパイダー （歌：スピッツ 作詞・作曲：草野正宗） - ChordWiki",
+      "pub": "ChordWiki",
+      "url": "https://ja.chordwiki.org/wiki/%E3%82%B9%E3%83%91%E3%82%A4%E3%83%80%E3%83%BC",
+      "kind": "음악 데이터베이스",
+      "note": "JASRAC 027-4794-4 · E장조 · BPM 126 참고"
+    },
+    "utanet_koiwa": {
+      "title": "スピッツ 恋は夕暮れ 歌詞 - 歌ネット",
+      "pub": "歌ネット",
+      "url": "https://www.uta-net.com/song/36220/",
+      "kind": "음악 데이터베이스",
+      "note": "「恋は夕暮れ」 가사 구조 및 GOLD LYRIC 참고"
+    },
+    "jawiki_spider": {
+      "title": "スパイダー (曲) - Wikipedia",
+      "pub": "Wikipedia(ja)",
+      "url": "https://ja.wikipedia.org/wiki/%E3%82%B9%E3%83%91%E3%82%A4%E3%83%80%E3%83%BC_(%E6%9B%B2)",
+      "kind": "백과 2차 자료",
+      "note": "10th 싱글 전반·차트 34위·6관 브라스 크레딧·타이업 보조"
+    },
+    "jawiki_sora": {
+      "title": "空の飛び方 - Wikipedia",
+      "pub": "Wikipedia(ja)",
+      "url": "https://ja.wikipedia.org/wiki/%E7%A9%BA%E3%81%AE%E9%A3%9B%E3%81%B3%E6%96%B9",
+      "kind": "백과 2차 자료",
+      "note": "5집 수록·장기 롱셀러·HTB 클로징 BGM 보조"
+    },
+    "jawiki_soratovideo": {
+      "title": "ソラトビデオ - Wikipedia",
+      "pub": "Wikipedia(ja)",
+      "url": "https://ja.wikipedia.org/wiki/%E3%82%BD%E3%83%A9%E3%83%88%E3%83%93%E3%83%87%E3%82%AA",
+      "kind": "백과 2차 자료",
+      "note": "이노우에 츠요시 MV 감독 및 1995년 VHS 수록 확인"
+    },
+    "jawiki_umi": {
+      "title": "海でのはなし。 - Wikipedia",
+      "pub": "Wikipedia(ja)",
+      "url": "https://ja.wikipedia.org/wiki/%E6%B5%B7%E3%81%A7%E3%81%AE%E3%81%AF%E3%81%AA%E3%81%97%E3%80%82",
+      "kind": "백과 2차 자료",
+      "note": "2006년 영화 『海でのはなし。』 사용 확인"
+    },
+    "jawiki_thirty": {
+      "title": "SPITZ 30th ANNIVERSARY TOUR \"THIRTY30FIFTY50\" - Wikipedia",
+      "pub": "Wikipedia(ja)",
+      "url": "https://ja.wikipedia.org/wiki/SPITZ_30th_ANNIVERSARY_TOUR_%22THIRTY30FIFTY50%22",
+      "kind": "백과 2차 자료",
+      "note": "30주년 투어 실황 및 2016 『醒めない』 수록 참고"
+    },
+    "samo_diff": {
+      "title": "シングル/アルバム バージョン相違点一覧表",
+      "pub": "개인 사이트(samo)",
+      "url": "https://samo.my.coocan.jp/spitz/melody/difference.html",
+      "kind": "팬 음원 검증 자료",
+      "note": "두 곡 모두 싱글=5집 동일 스튜디오 음원 확인"
+    },
+    "nendai_sales": {
+      "title": "スピッツ CDシングル売上枚数一覧 - 年代流行",
+      "pub": "nendai-ryuukou.com",
+      "url": "https://nendai-ryuukou.com/artist/020.html",
+      "kind": "차트 2차 집계",
+      "note": "2차 집계 누계 약 32,970장 참고"
+    },
+    "spitzuni_sora": {
+      "title": "アルバム講義：5th Album『空の飛び方』 - スピッツ大学",
+      "pub": "スピッツ大学",
+      "url": "https://itukamitaniji.hatenablog.com/entry/2018/06/02/181406",
+      "kind": "팬 연구 2차 자료",
+      "note": "『旅の途中』 인용(미야지마 믹스 채택 일화) 참고"
+    },
+    "fragola_202207": {
+      "title": "【書き起こし】草野マサムネ本人が語るスピッツのアルバム制作",
+      "pub": "fragolatorta.com",
+      "url": "https://fragolatorta.com/%E6%9B%B8%E3%81%8D%E8%B5%B7%E3%81%93%E3%81%97%E8%8D%89%E9%87%8E%E3%83%9E%E3%82%B5%E3%83%A0%E3%83%8D%E6%9C%AC%E4%BA%BA%E3%81%8C%E8%AA%9E%E3%82%8B%E3%82%B9%E3%83%94%E3%83%83%E3%83%84%E3%81%AE%E3%82%A2",
+      "kind": "라디오 방송 청취 기록",
+      "note": "2022.07.24 「たまご」·「スパイダー」 가제 및 BPM 역전 회고 녹취"
+    },
+    "atwiki_spider": {
+      "title": "スパイダー(スピッツ) - 鬼レンチャンWiki - atwiki（アットウィキ）",
+      "pub": "atwiki",
+      "url": "https://w.atwiki.jp/kk0201kk0714/pages/3426.html",
+      "kind": "음역 분석 2차 자료",
+      "note": "육성 최고음·후렴 반복 구조 참고"
+    },
+    "spiroca_mv": {
+      "title": "スピッツMV撮影地一覧 - スピロケ。 - はてなブログ",
+      "pub": "spi-loca.hateblo.jp",
+      "url": "https://spi-loca.hateblo.jp/entry/2021/01/27/132613",
+      "kind": "팬 로케지 검증 자료",
+      "note": "아사히신문 도쿄 본사 신관 옥상 ‘R’ 구획 현장 검증"
+    },
+    "lookinfor_pv": {
+      "title": "スピッツ「ルキンフォー」のPV元ネタまとめ！ | 折鶴のチラ裏 - FC2",
+      "pub": "error404spica.blog130.fc2.com",
+      "url": "http://error404spica.blog130.fc2.com/blog-entry-26.html",
+      "kind": "팬 영상 분석 자료",
+      "note": "「ルキンフォー」 MV 속 「スパイダー」 셀프 오마주 확인"
+    }
+  }
+}

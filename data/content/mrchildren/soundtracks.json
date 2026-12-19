@@ -1,0 +1,54 @@
+{
+  "slug": "soundtracks",
+  "refs": {
+    "mrc-bio": {
+      "title": "Mr.Children BIOGRAPHY",
+      "pub": "Mr.Children 공식 사이트",
+      "url": "https://www.mrchildren.jp/bio/",
+      "kind": "공식 자료(아티스트)",
+      "note": "「20th Album」 표기·발매일 확인 · 페이지 열람 · 2026.12.06"
+    },
+    "tf-disco": {
+      "title": "SOUNDTRACKS(통상반) 상품 정보",
+      "pub": "TOY'S FACTORY 공식 사이트",
+      "url": "https://www.toysfactory.co.jp/artist/mrchildren/disco/2195",
+      "kind": "공식 자료(레이블)",
+      "note": "통상반 TFCC-86735·발매일·10곡 순서 확인(글자) · 페이지 열람 · 2026.12.06"
+    },
+    "tf-disco-2": {
+      "title": "SOUNDTRACKS(초회한정반 A) 상품 정보",
+      "pub": "TOY'S FACTORY 공식 사이트",
+      "url": "https://www.toysfactory.co.jp/artist/mrchildren/disco/2191",
+      "kind": "공식 자료(레이블)",
+      "note": "초회한정반 A(LIMITED BOX 사양) TFCC-86733·발매일·10곡 순서 확인(글자) — 영상 매체 종류는 추출 결과에서 가려지지 않음 · 페이지 열람 · 2026.12.06"
+    },
+    "tf-soundtracks": {
+      "title": "Mr.Children「SOUNDTRACKS」 특설 페이지",
+      "pub": "TOY'S FACTORY 공식 사이트",
+      "url": "https://www.toysfactory.co.jp/artist/mrchildren/20201202/",
+      "kind": "공식 자료(레이블)",
+      "note": "통산 번호(「20枚目のオリジナル・アルバム」) 확인 · 페이지 열람 · 2026.12.06"
+    },
+    "jawiki-soundtracks": {
+      "title": "SOUNDTRACKS",
+      "pub": "Wikipedia(일본어판) — 2차 자료",
+      "url": "https://ja.wikipedia.org/wiki/SOUNDTRACKS",
+      "kind": "백과사전(공동 편집)",
+      "note": "「20枚目のオリジナルアルバム」·판 4종 품번·10곡 순서 확인 · 페이지 열람 · 2026.12.06"
+    },
+    "netoff-soundtracks": {
+      "title": "SOUNDTRACKS 初回限定盤A 상품 정보",
+      "pub": "ネットオフ",
+      "url": "https://www.netoff.co.jp/detail/0013181799/",
+      "kind": "판매처(중고)",
+      "note": "초회한정반 A 규격번호 TFCC-86733·2장·1~7번 곡순 확인 · 검색 결과 발췌만 확인(원문 페이지 미열람) · 2026.12.06"
+    },
+    "enwiki-disco": {
+      "title": "Mr. Children discography",
+      "pub": "Wikipedia(영어판) — 2차 자료",
+      "url": "https://en.wikipedia.org/wiki/Mr._Children_discography",
+      "kind": "백과사전(공동 편집)",
+      "note": "정규 앨범·컴필레이션 표의 발매일·품번 확인(일본어판과 독립 근거인지는 확인하지 못함) · 페이지 열람 · 2026.12.06"
+    }
+  }
+}

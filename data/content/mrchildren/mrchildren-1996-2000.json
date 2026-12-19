@@ -1,0 +1,27 @@
+{
+  "id": "mrchildren-1996-2000",
+  "intro": [
+    "『Mr.Children 1992-1995』와 동시에 발매된 연대별 베스트 앨범 제2탄입니다.",
+    "1996년 「名もなき詩」부터 2000년 『Q』 수록곡 「Hallelujah」까지 밴드의 음악적 전환기를 아우르는 13곡을 담았습니다."
+  ],
+  "introRefs": [
+    "mrc-off",
+    "jawiki"
+  ],
+  "refs": {
+    "mrc-off": {
+      "title": "Mr.Children 공식 디스코그래피 — 『Mr.Children 1996-2000』",
+      "pub": "Mr.Children Official Website",
+      "url": "https://www.mrchildren.jp/disco/album/album11.html",
+      "kind": "공식 자료",
+      "note": "발매일·품번·판 사양·수록곡 확인 · 페이지 열람 2026.12.10"
+    },
+    "jawiki": {
+      "title": "「Mr.Children 1996-2000」 — Wikipedia (일본어)",
+      "pub": "Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/Mr.Children_1996-2000",
+      "kind": "공개 웹 자료",
+      "note": "수록곡 재생 시간·크레딧·판본 보조 확인 · 페이지 열람 2026.12.10"
+    }
+  }
+}

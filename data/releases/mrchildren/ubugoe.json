@@ -1,0 +1,117 @@
+{
+ "id": "ubugoe",
+ "sources": [
+  "tf-disco",
+  "tf-disco-2",
+  "tf-ubugoe",
+  "ndl-ubugoe",
+  "tft-ubugoe"
+ ],
+ "info": [
+  [
+   "발매일",
+   "2026.03.25"
+  ],
+  [
+   "레이블",
+   "TOY'S FACTORY"
+  ],
+  [
+   "통산 앨범 번호",
+   "22"
+  ],
+  [
+   "형태",
+   "CD(초회생산한정반 · 통상반)"
+  ],
+  [
+   "품번",
+   "TFCC-81200 / TFCC-81201"
+  ],
+  [
+   "수록곡",
+   "13곡"
+  ],
+  [
+   "재생 시간",
+   "60:52 (통상반 — 국립국회도서관 서지)"
+  ],
+  [
+   "크레딧(공식 표기)",
+   "All Tracks Written by Kazutoshi Sakurai · Produced by Mr.Children"
+  ]
+ ],
+ "discs": [
+  {
+   "title": null,
+   "tracks": [
+    {
+     "no": 1,
+     "title": "キングスネークの憂鬱"
+    },
+    {
+     "no": 2,
+     "title": "Again"
+    },
+    {
+     "no": 3,
+     "title": "Saturday"
+    },
+    {
+     "no": 4,
+     "title": "ウスバカゲロウ"
+    },
+    {
+     "no": 5,
+     "title": "Glastonbury"
+    },
+    {
+     "no": 6,
+     "title": "禁断の実"
+    },
+    {
+     "no": 7,
+     "title": "平熱"
+    },
+    {
+     "no": 8,
+     "title": "空也上人"
+    },
+    {
+     "no": 9,
+     "title": "Stupid hero"
+    },
+    {
+     "no": 10,
+     "title": "Nowhere Man 〜喝采が聞こえる"
+    },
+    {
+     "no": 11,
+     "title": "産声"
+    },
+    {
+     "no": 12,
+     "title": "Umbrella"
+    },
+    {
+     "no": 13,
+     "title": "家族"
+    }
+   ]
+  }
+ ],
+ "editions": [
+  {
+   "label": "초회생산한정반",
+   "date": "2026-03-25",
+   "catalog": "TFCC-81200",
+   "note": "스페셜 패키지 · 40쪽 사진·가사 부클릿 · CD 1장"
+  },
+  {
+   "label": "통상반",
+   "date": "2026-03-25",
+   "catalog": "TFCC-81201",
+   "note": "사진·가사 포스터 · CD 1장"
+  }
+ ]
+}

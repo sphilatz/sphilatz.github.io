@@ -77,29 +77,45 @@
     "id": "kachofugetsu"
    },
    "title": "花鳥風月",
-   "original": "v56/albums/花鳥風月.webp",
-   "archive": "SPITZ_COVER_ASSETS_v5.6.zip",
-   "ext": "webp",
-   "format": "WEBP",
+   "original": "ag04_square/spitz/kachofugetsu.jpg",
+   "archive": "Special, ep, Cycle 등등｜SQUARE.zip",
+   "ext": "jpg",
+   "format": "JPEG",
    "size": [
     600,
-    539
+    600
    ],
-   "bytes": 33360,
-   "sha256": "8d42b7b6b1780c8a9dd1c8ee565d57bffe5201c0dcb4842ef61234c8031fccda",
+   "bytes": 105957,
+   "sha256": "a22506567b956c4318b0bf0c6bfc7f3a185acb0e0b804f9dbc67a808d65ffa60",
    "oldResolution": "232×208",
    "rights": "미확인 (아카이브 표시용 · 권리자에게 있음)",
    "editionNote": null,
-   "verify": "이미지 대조(v5.5 저해상도와 평균제곱오차)",
+   "verify": "AG-04 운영자 제공 정사각형 재킷 반영(600×600, SHA-256 일치, 기존 검증 색상 토큰 보존)",
    "display": {
-    "hd": "hd/kachofugetsu.webp",
+    "hd": "hd/kachofugetsu.jpg",
     "list": "list/kachofugetsu.webp",
     "listSize": [
      480,
-     431
+     480
     ],
-    "listFrom": "8d42b7b6b1780c8a9dd1c8ee565d57bffe5201c0dcb4842ef61234c8031fccda"
-   }
+    "listFrom": "a22506567b956c4318b0bf0c6bfc7f3a185acb0e0b804f9dbc67a808d65ffa60"
+   },
+   "replaced": [
+    {
+     "replacedOn": "2026-12-10",
+     "step": "AG-04",
+     "reason": "운영자 제공 정사각형 재킷 통일 교체",
+     "prevOriginal": "v56/albums/花鳥風月.webp",
+     "prevBackup": "spitz_pre_ag04/kachofugetsu_pre_ag04.webp",
+     "prevExt": "webp",
+     "prevSize": [
+      600,
+      539
+     ],
+     "prevSha256": "8d42b7b6b1780c8a9dd1c8ee565d57bffe5201c0dcb4842ef61234c8031fccda"
+    }
+   ],
+   "quality": "high"
   },
   {
    "key": "iroirogoromo",
@@ -108,29 +124,45 @@
     "id": "iroirogoromo"
    },
    "title": "色色衣",
-   "original": "v56/albums/色色衣.webp",
-   "archive": "SPITZ_COVER_ASSETS_v5.6.zip",
-   "ext": "webp",
-   "format": "WEBP",
+   "original": "ag04_square/spitz/iroirogoromo.jpg",
+   "archive": "Special, ep, Cycle 등등｜SQUARE.zip",
+   "ext": "jpg",
+   "format": "JPEG",
    "size": [
     600,
-    550
+    600
    ],
-   "bytes": 39116,
-   "sha256": "61ea21cf91f73d859e0adb7311258ecbe205e591f1bd57aa749deb2de47c9e30",
+   "bytes": 106505,
+   "sha256": "1d27e8b93b6ca22ac5343bb7319075c91eb0b1f556d75e530a92d3b0fc5f436a",
    "oldResolution": "229×210",
    "rights": "미확인 (아카이브 표시용 · 권리자에게 있음)",
    "editionNote": null,
-   "verify": "이미지 대조(v5.5 저해상도와 평균제곱오차)",
+   "verify": "AG-04 운영자 제공 정사각형 재킷 반영(600×600, SHA-256 일치, 기존 검증 색상 토큰 보존)",
    "display": {
-    "hd": "hd/iroirogoromo.webp",
+    "hd": "hd/iroirogoromo.jpg",
     "list": "list/iroirogoromo.webp",
     "listSize": [
      480,
-     440
+     480
     ],
-    "listFrom": "61ea21cf91f73d859e0adb7311258ecbe205e591f1bd57aa749deb2de47c9e30"
-   }
+    "listFrom": "1d27e8b93b6ca22ac5343bb7319075c91eb0b1f556d75e530a92d3b0fc5f436a"
+   },
+   "replaced": [
+    {
+     "replacedOn": "2026-12-10",
+     "step": "AG-04",
+     "reason": "운영자 제공 정사각형 재킷 통일 교체",
+     "prevOriginal": "v56/albums/色色衣.webp",
+     "prevBackup": "spitz_pre_ag04/iroirogoromo_pre_ag04.webp",
+     "prevExt": "webp",
+     "prevSize": [
+      600,
+      550
+     ],
+     "prevSha256": "61ea21cf91f73d859e0adb7311258ecbe205e591f1bd57aa749deb2de47c9e30"
+    }
+   ],
+   "quality": "high"
   },
   {
    "key": "orutana",
@@ -400,29 +432,45 @@
     "id": "99ep"
    },
    "title": "99ep",
-   "original": "v56/albums/99ep.webp",
-   "archive": "SPITZ_COVER_ASSETS_v5.6.zip",
-   "ext": "webp",
-   "format": "WEBP",
+   "original": "ag04_square/spitz/99ep.jpg",
+   "archive": "Special, ep, Cycle 등등｜SQUARE.zip",
+   "ext": "jpg",
+   "format": "JPEG",
    "size": [
     600,
-    538
+    600
    ],
-   "bytes": 36368,
-   "sha256": "7663a920f58f405cc1edb521367844515416c357d6ff1b1ddfe99062e2fc6f27",
+   "bytes": 114261,
+   "sha256": "8bdf8eae58bb7bd1ec1262d208a87943581def12248307a4fa0276d0acab7902",
    "oldResolution": "229×206",
    "rights": "미확인 (아카이브 표시용 · 권리자에게 있음)",
    "editionNote": null,
-   "verify": "이미지 대조(v5.5 저해상도와 평균제곱오차)",
+   "verify": "AG-04 운영자 제공 정사각형 재킷 반영(600×600, SHA-256 일치, 기존 검증 색상 토큰 보존)",
    "display": {
-    "hd": "hd/99ep.webp",
+    "hd": "hd/99ep.jpg",
     "list": "list/99ep.webp",
     "listSize": [
      480,
-     430
+     480
     ],
-    "listFrom": "7663a920f58f405cc1edb521367844515416c357d6ff1b1ddfe99062e2fc6f27"
-   }
+    "listFrom": "8bdf8eae58bb7bd1ec1262d208a87943581def12248307a4fa0276d0acab7902"
+   },
+   "replaced": [
+    {
+     "replacedOn": "2026-12-10",
+     "step": "AG-04",
+     "reason": "운영자 제공 정사각형 재킷 통일 교체",
+     "prevOriginal": "v56/albums/99ep.webp",
+     "prevBackup": "spitz_pre_ag04/99ep_pre_ag04.webp",
+     "prevExt": "webp",
+     "prevSize": [
+      600,
+      538
+     ],
+     "prevSha256": "7663a920f58f405cc1edb521367844515416c357d6ff1b1ddfe99062e2fc6f27"
+    }
+   ],
+   "quality": "high"
   },
   {
    "key": "single-01",
@@ -1051,29 +1099,45 @@
     "id": "single-21"
    },
    "title": "ホタル",
-   "original": "v56/singles/21. ホタル.webp",
-   "archive": "SPITZ_COVER_ASSETS_v5.6.zip",
-   "ext": "webp",
-   "format": "WEBP",
+   "original": "ag04_square/spitz/single-21.jpg",
+   "archive": "Single II [SQUARE] (灯を護る는 화질 개선).zip",
+   "ext": "jpg",
+   "format": "JPEG",
    "size": [
     685,
     685
    ],
-   "bytes": 28316,
-   "sha256": "92f3b506d7e8125f2ba332c7eb1847c0801fb8c6421c3e9d6eaac62d9f2bbc4e",
+   "bytes": 127993,
+   "sha256": "f42d51ee6de3b8afc3d42c35b044a361deebfaa526c0edf5838e9dc9f0174376",
    "oldResolution": null,
    "rights": "미확인 (아카이브 표시용 · 권리자에게 있음)",
    "editionNote": null,
-   "verify": "파일명 관리번호 = 공식 싱글 번호(공식 목록 대조)",
+   "verify": "AG-04 운영자 제공 정사각형 재킷 반영(685×685, SHA-256 일치, 기존 검증 색상 토큰 보존)",
    "display": {
-    "hd": "hd/single-21.webp",
+    "hd": "hd/single-21.jpg",
     "list": "list/single-21.webp",
     "listSize": [
      480,
      480
     ],
-    "listFrom": "92f3b506d7e8125f2ba332c7eb1847c0801fb8c6421c3e9d6eaac62d9f2bbc4e"
-   }
+    "listFrom": "f42d51ee6de3b8afc3d42c35b044a361deebfaa526c0edf5838e9dc9f0174376"
+   },
+   "replaced": [
+    {
+     "replacedOn": "2026-12-10",
+     "step": "AG-04",
+     "reason": "운영자 제공 정사각형 재킷 통일 교체",
+     "prevOriginal": "v56/singles/21. ホタル.webp",
+     "prevBackup": "spitz_pre_ag04/single-21_pre_ag04.webp",
+     "prevExt": "webp",
+     "prevSize": [
+      685,
+      685
+     ],
+     "prevSha256": "92f3b506d7e8125f2ba332c7eb1847c0801fb8c6421c3e9d6eaac62d9f2bbc4e"
+    }
+   ],
+   "quality": "high"
   },
   {
    "key": "single-22",
@@ -1082,29 +1146,45 @@
     "id": "single-22"
    },
    "title": "メモリーズ - 放浪カモメはどこまでも",
-   "original": "v56/singles/22. メモリーズ - 放浪カモメはどこまでも.webp",
-   "archive": "SPITZ_COVER_ASSETS_v5.6.zip",
-   "ext": "webp",
-   "format": "WEBP",
+   "original": "ag04_square/spitz/single-22.jpg",
+   "archive": "Single II [SQUARE] (灯を護る는 화질 개선).zip",
+   "ext": "jpg",
+   "format": "JPEG",
    "size": [
     600,
-    521
+    600
    ],
-   "bytes": 64662,
-   "sha256": "24b50d7b675f2ae1dadc3034b3feb3ad55e9f6a50bc742d51233559419efafec",
+   "bytes": 151645,
+   "sha256": "3ed2f137c4eb70a3c0c65264547f02466b3d8cb6a3703267479242a3826a8e4a",
    "oldResolution": null,
    "rights": "미확인 (아카이브 표시용 · 권리자에게 있음)",
    "editionNote": null,
-   "verify": "파일명 관리번호 = 공식 싱글 번호(공식 목록 대조)",
+   "verify": "AG-04 운영자 제공 정사각형 재킷 반영(600×600, SHA-256 일치, 기존 검증 색상 토큰 보존)",
    "display": {
-    "hd": "hd/single-22.webp",
+    "hd": "hd/single-22.jpg",
     "list": "list/single-22.webp",
     "listSize": [
      480,
-     417
+     480
     ],
-    "listFrom": "24b50d7b675f2ae1dadc3034b3feb3ad55e9f6a50bc742d51233559419efafec"
-   }
+    "listFrom": "3ed2f137c4eb70a3c0c65264547f02466b3d8cb6a3703267479242a3826a8e4a"
+   },
+   "replaced": [
+    {
+     "replacedOn": "2026-12-10",
+     "step": "AG-04",
+     "reason": "운영자 제공 정사각형 재킷 통일 교체",
+     "prevOriginal": "v56/singles/22. メモリーズ - 放浪カモメはどこまでも.webp",
+     "prevBackup": "spitz_pre_ag04/single-22_pre_ag04.webp",
+     "prevExt": "webp",
+     "prevSize": [
+      600,
+      521
+     ],
+     "prevSha256": "24b50d7b675f2ae1dadc3034b3feb3ad55e9f6a50bc742d51233559419efafec"
+    }
+   ],
+   "quality": "high"
   },
   {
    "key": "single-23",
@@ -1113,29 +1193,45 @@
     "id": "single-23"
    },
    "title": "遥か",
-   "original": "v56/singles/23. 遥か.webp",
-   "archive": "SPITZ_COVER_ASSETS_v5.6.zip",
-   "ext": "webp",
-   "format": "WEBP",
+   "original": "ag04_square/spitz/single-23.jpg",
+   "archive": "Single II [SQUARE] (灯を護る는 화질 개선).zip",
+   "ext": "jpg",
+   "format": "JPEG",
    "size": [
     680,
     680
    ],
-   "bytes": 58248,
-   "sha256": "fabc82b3a9241c2c2d51238af92a9b24130b10d3c3b91b100c69a65804554d0a",
+   "bytes": 218469,
+   "sha256": "1b1ed93c35cf4433a6e8a985be23a0babdafab20b1cdc39026d81366a9e4f7cf",
    "oldResolution": null,
    "rights": "미확인 (아카이브 표시용 · 권리자에게 있음)",
    "editionNote": null,
-   "verify": "파일명 관리번호 = 공식 싱글 번호(공식 목록 대조)",
+   "verify": "AG-04 운영자 제공 정사각형 재킷 반영(680×680, SHA-256 일치, 기존 검증 색상 토큰 보존)",
    "display": {
-    "hd": "hd/single-23.webp",
+    "hd": "hd/single-23.jpg",
     "list": "list/single-23.webp",
     "listSize": [
      480,
      480
     ],
-    "listFrom": "fabc82b3a9241c2c2d51238af92a9b24130b10d3c3b91b100c69a65804554d0a"
-   }
+    "listFrom": "1b1ed93c35cf4433a6e8a985be23a0babdafab20b1cdc39026d81366a9e4f7cf"
+   },
+   "replaced": [
+    {
+     "replacedOn": "2026-12-10",
+     "step": "AG-04",
+     "reason": "운영자 제공 정사각형 재킷 통일 교체",
+     "prevOriginal": "v56/singles/23. 遥か.webp",
+     "prevBackup": "spitz_pre_ag04/single-23_pre_ag04.webp",
+     "prevExt": "webp",
+     "prevSize": [
+      680,
+      680
+     ],
+     "prevSha256": "fabc82b3a9241c2c2d51238af92a9b24130b10d3c3b91b100c69a65804554d0a"
+    }
+   ],
+   "quality": "high"
   },
   {
    "key": "single-24",
@@ -1144,29 +1240,45 @@
     "id": "single-24"
    },
    "title": "夢追い虫",
-   "original": "v56/singles/24. 夢追い虫.webp",
-   "archive": "SPITZ_COVER_ASSETS_v5.6.zip",
-   "ext": "webp",
-   "format": "WEBP",
+   "original": "ag04_square/spitz/single-24.jpg",
+   "archive": "Single II [SQUARE] (灯を護る는 화질 개선).zip",
+   "ext": "jpg",
+   "format": "JPEG",
    "size": [
     600,
-    526
+    600
    ],
-   "bytes": 50668,
-   "sha256": "6fd475f73bb8e48692019ccdd0de5b4f0ff4106a8c7517ee4993c12abdd26e9c",
+   "bytes": 125253,
+   "sha256": "f007d121a7c12c920ebe5e3678a9b76e7208e12c9cd4236d9c2e5a9d0ee098c9",
    "oldResolution": null,
    "rights": "미확인 (아카이브 표시용 · 권리자에게 있음)",
    "editionNote": null,
-   "verify": "파일명 관리번호 = 공식 싱글 번호(공식 목록 대조)",
+   "verify": "AG-04 운영자 제공 정사각형 재킷 반영(600×600, SHA-256 일치, 기존 검증 색상 토큰 보존)",
    "display": {
-    "hd": "hd/single-24.webp",
+    "hd": "hd/single-24.jpg",
     "list": "list/single-24.webp",
     "listSize": [
      480,
-     421
+     480
     ],
-    "listFrom": "6fd475f73bb8e48692019ccdd0de5b4f0ff4106a8c7517ee4993c12abdd26e9c"
-   }
+    "listFrom": "f007d121a7c12c920ebe5e3678a9b76e7208e12c9cd4236d9c2e5a9d0ee098c9"
+   },
+   "replaced": [
+    {
+     "replacedOn": "2026-12-10",
+     "step": "AG-04",
+     "reason": "운영자 제공 정사각형 재킷 통일 교체",
+     "prevOriginal": "v56/singles/24. 夢追い虫.webp",
+     "prevBackup": "spitz_pre_ag04/single-24_pre_ag04.webp",
+     "prevExt": "webp",
+     "prevSize": [
+      600,
+      526
+     ],
+     "prevSha256": "6fd475f73bb8e48692019ccdd0de5b4f0ff4106a8c7517ee4993c12abdd26e9c"
+    }
+   ],
+   "quality": "high"
   },
   {
    "key": "single-25",
@@ -1175,29 +1287,45 @@
     "id": "single-25"
    },
    "title": "さわって・変わって",
-   "original": "v56/singles/25. さわって・変わって.webp",
-   "archive": "SPITZ_COVER_ASSETS_v5.6.zip",
-   "ext": "webp",
-   "format": "WEBP",
+   "original": "ag04_square/spitz/single-25.jpg",
+   "archive": "Single II [SQUARE] (灯を護る는 화질 개선).zip",
+   "ext": "jpg",
+   "format": "JPEG",
    "size": [
     600,
-    599
+    600
    ],
-   "bytes": 45196,
-   "sha256": "8e06f1533266e57efc9de59f959e1ea275157ee9e61f464dc5e54df19e1187fe",
+   "bytes": 114695,
+   "sha256": "59cb4449e82b82d567d56445986fa9932a80a8502f0b93e29550e9ba3bb0b039",
    "oldResolution": null,
    "rights": "미확인 (아카이브 표시용 · 권리자에게 있음)",
    "editionNote": null,
-   "verify": "파일명 관리번호 = 공식 싱글 번호(공식 목록 대조)",
+   "verify": "AG-04 운영자 제공 정사각형 재킷 반영(600×600, SHA-256 일치, 기존 검증 색상 토큰 보존)",
    "display": {
-    "hd": "hd/single-25.webp",
+    "hd": "hd/single-25.jpg",
     "list": "list/single-25.webp",
     "listSize": [
      480,
-     479
+     480
     ],
-    "listFrom": "8e06f1533266e57efc9de59f959e1ea275157ee9e61f464dc5e54df19e1187fe"
-   }
+    "listFrom": "59cb4449e82b82d567d56445986fa9932a80a8502f0b93e29550e9ba3bb0b039"
+   },
+   "replaced": [
+    {
+     "replacedOn": "2026-12-10",
+     "step": "AG-04",
+     "reason": "운영자 제공 정사각형 재킷 통일 교체",
+     "prevOriginal": "v56/singles/25. さわって・変わって.webp",
+     "prevBackup": "spitz_pre_ag04/single-25_pre_ag04.webp",
+     "prevExt": "webp",
+     "prevSize": [
+      600,
+      599
+     ],
+     "prevSha256": "8e06f1533266e57efc9de59f959e1ea275157ee9e61f464dc5e54df19e1187fe"
+    }
+   ],
+   "quality": "high"
   },
   {
    "key": "single-26",
@@ -1206,29 +1334,45 @@
     "id": "single-26"
    },
    "title": "ハネモノ",
-   "original": "v56/singles/26. ハネモノ.webp",
-   "archive": "SPITZ_COVER_ASSETS_v5.6.zip",
-   "ext": "webp",
-   "format": "WEBP",
+   "original": "ag04_square/spitz/single-26.jpg",
+   "archive": "Single II [SQUARE] (灯を護る는 화질 개선).zip",
+   "ext": "jpg",
+   "format": "JPEG",
    "size": [
     600,
-    525
+    600
    ],
-   "bytes": 35598,
-   "sha256": "259d30b11c73716e8ac60c38fa696be08ea92a623ec9824691e0655ca7c66027",
+   "bytes": 104074,
+   "sha256": "83c998f95331838fce07f62c8104a122ba6f1edbe24515ff5921c822f457bc0b",
    "oldResolution": null,
    "rights": "미확인 (아카이브 표시용 · 권리자에게 있음)",
    "editionNote": null,
-   "verify": "파일명 관리번호 = 공식 싱글 번호(공식 목록 대조)",
+   "verify": "AG-04 운영자 제공 정사각형 재킷 반영(600×600, SHA-256 일치, 기존 검증 색상 토큰 보존)",
    "display": {
-    "hd": "hd/single-26.webp",
+    "hd": "hd/single-26.jpg",
     "list": "list/single-26.webp",
     "listSize": [
      480,
-     420
+     480
     ],
-    "listFrom": "259d30b11c73716e8ac60c38fa696be08ea92a623ec9824691e0655ca7c66027"
-   }
+    "listFrom": "83c998f95331838fce07f62c8104a122ba6f1edbe24515ff5921c822f457bc0b"
+   },
+   "replaced": [
+    {
+     "replacedOn": "2026-12-10",
+     "step": "AG-04",
+     "reason": "운영자 제공 정사각형 재킷 통일 교체",
+     "prevOriginal": "v56/singles/26. ハネモノ.webp",
+     "prevBackup": "spitz_pre_ag04/single-26_pre_ag04.webp",
+     "prevExt": "webp",
+     "prevSize": [
+      600,
+      525
+     ],
+     "prevSha256": "259d30b11c73716e8ac60c38fa696be08ea92a623ec9824691e0655ca7c66027"
+    }
+   ],
+   "quality": "high"
   },
   {
    "key": "single-27",
@@ -1237,29 +1381,45 @@
     "id": "single-27"
    },
    "title": "水色の街",
-   "original": "v56/singles/27. 水色の街.webp",
-   "archive": "SPITZ_COVER_ASSETS_v5.6.zip",
-   "ext": "webp",
-   "format": "WEBP",
+   "original": "ag04_square/spitz/single-27.jpg",
+   "archive": "Single II [SQUARE] (灯を護る는 화질 개선).zip",
+   "ext": "jpg",
+   "format": "JPEG",
    "size": [
     600,
-    527
+    600
    ],
-   "bytes": 25336,
-   "sha256": "cb835ac4a0a7b8a1ac62262ffc85b6f10ef0ae9415c246c8c491cf825c06152a",
+   "bytes": 80804,
+   "sha256": "4f61e34d016b320b170b63e4632c2390fe0802e4946bf33bc062f38a0b3f1945",
    "oldResolution": null,
    "rights": "미확인 (아카이브 표시용 · 권리자에게 있음)",
    "editionNote": null,
-   "verify": "파일명 관리번호 = 공식 싱글 번호(공식 목록 대조)",
+   "verify": "AG-04 운영자 제공 정사각형 재킷 반영(600×600, SHA-256 일치, 기존 검증 색상 토큰 보존)",
    "display": {
-    "hd": "hd/single-27.webp",
+    "hd": "hd/single-27.jpg",
     "list": "list/single-27.webp",
     "listSize": [
      480,
-     422
+     480
     ],
-    "listFrom": "cb835ac4a0a7b8a1ac62262ffc85b6f10ef0ae9415c246c8c491cf825c06152a"
-   }
+    "listFrom": "4f61e34d016b320b170b63e4632c2390fe0802e4946bf33bc062f38a0b3f1945"
+   },
+   "replaced": [
+    {
+     "replacedOn": "2026-12-10",
+     "step": "AG-04",
+     "reason": "운영자 제공 정사각형 재킷 통일 교체",
+     "prevOriginal": "v56/singles/27. 水色の街.webp",
+     "prevBackup": "spitz_pre_ag04/single-27_pre_ag04.webp",
+     "prevExt": "webp",
+     "prevSize": [
+      600,
+      527
+     ],
+     "prevSha256": "cb835ac4a0a7b8a1ac62262ffc85b6f10ef0ae9415c246c8c491cf825c06152a"
+    }
+   ],
+   "quality": "high"
   },
   {
    "key": "single-28",
@@ -1268,29 +1428,45 @@
     "id": "single-28"
    },
    "title": "スターゲイザー",
-   "original": "v56/singles/28. スターゲイザー.webp",
-   "archive": "SPITZ_COVER_ASSETS_v5.6.zip",
-   "ext": "webp",
-   "format": "WEBP",
+   "original": "ag04_square/spitz/single-28.jpg",
+   "archive": "Single II [SQUARE] (灯を護る는 화질 개선).zip",
+   "ext": "jpg",
+   "format": "JPEG",
    "size": [
     600,
-    529
+    600
    ],
-   "bytes": 13430,
-   "sha256": "57a3fc5b41d34aac902db9fc152c2920ea5d766744c9d1ac1b25044b85a16b0d",
+   "bytes": 72523,
+   "sha256": "41952b4e912457c22ed19ead5b5213fb2dcc0acb67d2fe9e69e3017edde3ed4d",
    "oldResolution": null,
    "rights": "미확인 (아카이브 표시용 · 권리자에게 있음)",
    "editionNote": null,
-   "verify": "파일명 관리번호 = 공식 싱글 번호(공식 목록 대조)",
+   "verify": "AG-04 운영자 제공 정사각형 재킷 반영(600×600, SHA-256 일치, 기존 검증 색상 토큰 보존)",
    "display": {
-    "hd": "hd/single-28.webp",
+    "hd": "hd/single-28.jpg",
     "list": "list/single-28.webp",
     "listSize": [
      480,
-     423
+     480
     ],
-    "listFrom": "57a3fc5b41d34aac902db9fc152c2920ea5d766744c9d1ac1b25044b85a16b0d"
-   }
+    "listFrom": "41952b4e912457c22ed19ead5b5213fb2dcc0acb67d2fe9e69e3017edde3ed4d"
+   },
+   "replaced": [
+    {
+     "replacedOn": "2026-12-10",
+     "step": "AG-04",
+     "reason": "운영자 제공 정사각형 재킷 통일 교체",
+     "prevOriginal": "v56/singles/28. スターゲイザー.webp",
+     "prevBackup": "spitz_pre_ag04/single-28_pre_ag04.webp",
+     "prevExt": "webp",
+     "prevSize": [
+      600,
+      529
+     ],
+     "prevSha256": "57a3fc5b41d34aac902db9fc152c2920ea5d766744c9d1ac1b25044b85a16b0d"
+    }
+   ],
+   "quality": "high"
   },
   {
    "key": "single-29",
@@ -1299,29 +1475,45 @@
     "id": "single-29"
    },
    "title": "正夢",
-   "original": "v56/singles/29. 正夢.webp",
-   "archive": "SPITZ_COVER_ASSETS_v5.6.zip",
-   "ext": "webp",
-   "format": "WEBP",
+   "original": "ag04_square/spitz/single-29.jpg",
+   "archive": "Single II [SQUARE] (灯を護る는 화질 개선).zip",
+   "ext": "jpg",
+   "format": "JPEG",
    "size": [
     600,
-    537
+    600
    ],
-   "bytes": 62626,
-   "sha256": "f04880af23c8f3498e27f49bbecf018da88bdcc37288428c2c050b47dd2e719f",
+   "bytes": 153405,
+   "sha256": "e4d9b157e5b062ad2509367295211270bf4a76202ce49a7261d3ef5b4bbcd4df",
    "oldResolution": null,
    "rights": "미확인 (아카이브 표시용 · 권리자에게 있음)",
    "editionNote": null,
-   "verify": "파일명 관리번호 = 공식 싱글 번호(공식 목록 대조)",
+   "verify": "AG-04 운영자 제공 정사각형 재킷 반영(600×600, SHA-256 일치, 기존 검증 색상 토큰 보존)",
    "display": {
-    "hd": "hd/single-29.webp",
+    "hd": "hd/single-29.jpg",
     "list": "list/single-29.webp",
     "listSize": [
      480,
-     430
+     480
     ],
-    "listFrom": "f04880af23c8f3498e27f49bbecf018da88bdcc37288428c2c050b47dd2e719f"
-   }
+    "listFrom": "e4d9b157e5b062ad2509367295211270bf4a76202ce49a7261d3ef5b4bbcd4df"
+   },
+   "replaced": [
+    {
+     "replacedOn": "2026-12-10",
+     "step": "AG-04",
+     "reason": "운영자 제공 정사각형 재킷 통일 교체",
+     "prevOriginal": "v56/singles/29. 正夢.webp",
+     "prevBackup": "spitz_pre_ag04/single-29_pre_ag04.webp",
+     "prevExt": "webp",
+     "prevSize": [
+      600,
+      537
+     ],
+     "prevSha256": "f04880af23c8f3498e27f49bbecf018da88bdcc37288428c2c050b47dd2e719f"
+    }
+   ],
+   "quality": "high"
   },
   {
    "key": "single-30",
@@ -1330,29 +1522,45 @@
     "id": "single-30"
    },
    "title": "春の歌／テクテク",
-   "original": "v56/singles/30. 春の歌／テクテク.webp",
-   "archive": "SPITZ_COVER_ASSETS_v5.6.zip",
-   "ext": "webp",
-   "format": "WEBP",
+   "original": "ag04_square/spitz/single-30.jpg",
+   "archive": "Single II [SQUARE] (灯を護る는 화질 개선).zip",
+   "ext": "jpg",
+   "format": "JPEG",
    "size": [
     600,
-    534
+    600
    ],
-   "bytes": 75102,
-   "sha256": "1cd644eaa33bd8b1ba9c70c3a1bf840d84aefe4db536aed05ab1ad25b1992640",
+   "bytes": 147813,
+   "sha256": "590d133b58c475b89bf76b5e8dc2218be86aa9b820f891238b70ec1f860cdb06",
    "oldResolution": null,
    "rights": "미확인 (아카이브 표시용 · 권리자에게 있음)",
    "editionNote": null,
-   "verify": "파일명 관리번호 = 공식 싱글 번호(공식 목록 대조)",
+   "verify": "AG-04 운영자 제공 정사각형 재킷 반영(600×600, SHA-256 일치, 기존 검증 색상 토큰 보존)",
    "display": {
-    "hd": "hd/single-30.webp",
+    "hd": "hd/single-30.jpg",
     "list": "list/single-30.webp",
     "listSize": [
      480,
-     427
+     480
     ],
-    "listFrom": "1cd644eaa33bd8b1ba9c70c3a1bf840d84aefe4db536aed05ab1ad25b1992640"
-   }
+    "listFrom": "590d133b58c475b89bf76b5e8dc2218be86aa9b820f891238b70ec1f860cdb06"
+   },
+   "replaced": [
+    {
+     "replacedOn": "2026-12-10",
+     "step": "AG-04",
+     "reason": "운영자 제공 정사각형 재킷 통일 교체",
+     "prevOriginal": "v56/singles/30. 春の歌／テクテク.webp",
+     "prevBackup": "spitz_pre_ag04/single-30_pre_ag04.webp",
+     "prevExt": "webp",
+     "prevSize": [
+      600,
+      534
+     ],
+     "prevSha256": "1cd644eaa33bd8b1ba9c70c3a1bf840d84aefe4db536aed05ab1ad25b1992640"
+    }
+   ],
+   "quality": "high"
   },
   {
    "key": "single-31",
@@ -1361,29 +1569,45 @@
     "id": "single-31"
    },
    "title": "魔法のコトバ",
-   "original": "v56/singles/31. 魔法のコトバ.webp",
-   "archive": "SPITZ_COVER_ASSETS_v5.6.zip",
-   "ext": "webp",
-   "format": "WEBP",
+   "original": "ag04_square/spitz/single-31.jpg",
+   "archive": "Single II [SQUARE] (灯を護る는 화질 개선).zip",
+   "ext": "jpg",
+   "format": "JPEG",
    "size": [
     600,
-    536
+    600
    ],
-   "bytes": 49828,
-   "sha256": "5d25524d7e61b9ce738b78b56fb1a7ccd0aa54b35618c966018a8c430a74d99a",
+   "bytes": 130151,
+   "sha256": "45d533251f243c2898d133c114df6c433cbe8dffcde8b343dac282da8339b9a6",
    "oldResolution": null,
    "rights": "미확인 (아카이브 표시용 · 권리자에게 있음)",
    "editionNote": null,
-   "verify": "파일명 관리번호 = 공식 싱글 번호(공식 목록 대조)",
+   "verify": "AG-04 운영자 제공 정사각형 재킷 반영(600×600, SHA-256 일치, 기존 검증 색상 토큰 보존)",
    "display": {
-    "hd": "hd/single-31.webp",
+    "hd": "hd/single-31.jpg",
     "list": "list/single-31.webp",
     "listSize": [
      480,
-     429
+     480
     ],
-    "listFrom": "5d25524d7e61b9ce738b78b56fb1a7ccd0aa54b35618c966018a8c430a74d99a"
-   }
+    "listFrom": "45d533251f243c2898d133c114df6c433cbe8dffcde8b343dac282da8339b9a6"
+   },
+   "replaced": [
+    {
+     "replacedOn": "2026-12-10",
+     "step": "AG-04",
+     "reason": "운영자 제공 정사각형 재킷 통일 교체",
+     "prevOriginal": "v56/singles/31. 魔法のコトバ.webp",
+     "prevBackup": "spitz_pre_ag04/single-31_pre_ag04.webp",
+     "prevExt": "webp",
+     "prevSize": [
+      600,
+      536
+     ],
+     "prevSha256": "5d25524d7e61b9ce738b78b56fb1a7ccd0aa54b35618c966018a8c430a74d99a"
+    }
+   ],
+   "quality": "high"
   },
   {
    "key": "single-32",
@@ -1392,29 +1616,45 @@
     "id": "single-32"
    },
    "title": "ルキンフォー",
-   "original": "v56/singles/32. ルキンフォー.webp",
-   "archive": "SPITZ_COVER_ASSETS_v5.6.zip",
-   "ext": "webp",
-   "format": "WEBP",
+   "original": "ag04_square/spitz/single-32.jpg",
+   "archive": "Single II [SQUARE] (灯を護る는 화질 개선).zip",
+   "ext": "jpg",
+   "format": "JPEG",
    "size": [
-    600,
+    595,
     595
    ],
-   "bytes": 52986,
-   "sha256": "c03914a42f31d2778c6887771183d25d55a596e18b215a474537aeb7c7b5914d",
+   "bytes": 146012,
+   "sha256": "2b5952f25514bc9e9160f327b53893a07f2844a19012b0ce053fccf0481ad65b",
    "oldResolution": null,
    "rights": "미확인 (아카이브 표시용 · 권리자에게 있음)",
    "editionNote": null,
-   "verify": "파일명 관리번호 = 공식 싱글 번호(공식 목록 대조)",
+   "verify": "AG-04 운영자 제공 정사각형 재킷 반영(595×595, SHA-256 일치, 기존 검증 색상 토큰 보존)",
    "display": {
-    "hd": "hd/single-32.webp",
+    "hd": "hd/single-32.jpg",
     "list": "list/single-32.webp",
     "listSize": [
      480,
-     476
+     480
     ],
-    "listFrom": "c03914a42f31d2778c6887771183d25d55a596e18b215a474537aeb7c7b5914d"
-   }
+    "listFrom": "2b5952f25514bc9e9160f327b53893a07f2844a19012b0ce053fccf0481ad65b"
+   },
+   "replaced": [
+    {
+     "replacedOn": "2026-12-10",
+     "step": "AG-04",
+     "reason": "운영자 제공 정사각형 재킷 통일 교체",
+     "prevOriginal": "v56/singles/32. ルキンフォー.webp",
+     "prevBackup": "spitz_pre_ag04/single-32_pre_ag04.webp",
+     "prevExt": "webp",
+     "prevSize": [
+      600,
+      595
+     ],
+     "prevSha256": "c03914a42f31d2778c6887771183d25d55a596e18b215a474537aeb7c7b5914d"
+    }
+   ],
+   "quality": "high"
   },
   {
    "key": "single-33",
@@ -1423,29 +1663,45 @@
     "id": "single-33"
    },
    "title": "群青",
-   "original": "v56/singles/33. 群青.webp",
-   "archive": "SPITZ_COVER_ASSETS_v5.6.zip",
-   "ext": "webp",
-   "format": "WEBP",
+   "original": "ag04_square/spitz/single-33.jpg",
+   "archive": "Single II [SQUARE] (灯を護る는 화질 개선).zip",
+   "ext": "jpg",
+   "format": "JPEG",
    "size": [
     600,
-    527
+    600
    ],
-   "bytes": 49446,
-   "sha256": "338224e8a555aa5b376633e85d4e03cb55bf57b1212793119c7ffa3afb16562d",
+   "bytes": 130294,
+   "sha256": "172181d599916a4f2f6f28fce995f7af37cf9cfd89d08867377a7de89d84971c",
    "oldResolution": null,
    "rights": "미확인 (아카이브 표시용 · 권리자에게 있음)",
    "editionNote": null,
-   "verify": "파일명 관리번호 = 공식 싱글 번호(공식 목록 대조)",
+   "verify": "AG-04 운영자 제공 정사각형 재킷 반영(600×600, SHA-256 일치, 기존 검증 색상 토큰 보존)",
    "display": {
-    "hd": "hd/single-33.webp",
+    "hd": "hd/single-33.jpg",
     "list": "list/single-33.webp",
     "listSize": [
      480,
-     422
+     480
     ],
-    "listFrom": "338224e8a555aa5b376633e85d4e03cb55bf57b1212793119c7ffa3afb16562d"
-   }
+    "listFrom": "172181d599916a4f2f6f28fce995f7af37cf9cfd89d08867377a7de89d84971c"
+   },
+   "replaced": [
+    {
+     "replacedOn": "2026-12-10",
+     "step": "AG-04",
+     "reason": "운영자 제공 정사각형 재킷 통일 교체",
+     "prevOriginal": "v56/singles/33. 群青.webp",
+     "prevBackup": "spitz_pre_ag04/single-33_pre_ag04.webp",
+     "prevExt": "webp",
+     "prevSize": [
+      600,
+      527
+     ],
+     "prevSha256": "338224e8a555aa5b376633e85d4e03cb55bf57b1212793119c7ffa3afb16562d"
+    }
+   ],
+   "quality": "high"
   },
   {
    "key": "single-34",
@@ -1454,29 +1710,45 @@
     "id": "single-34"
    },
    "title": "若葉",
-   "original": "v56/singles/34. 若葉.webp",
-   "archive": "SPITZ_COVER_ASSETS_v5.6.zip",
-   "ext": "webp",
-   "format": "WEBP",
+   "original": "ag04_square/spitz/single-34.jpg",
+   "archive": "Single II [SQUARE] (灯を護る는 화질 개선).zip",
+   "ext": "jpg",
+   "format": "JPEG",
    "size": [
     600,
-    527
+    600
    ],
-   "bytes": 84170,
-   "sha256": "33b7cfc869caad34aeeb39642117318725b7f15b4eea7d85c47db3bbd45c4cd7",
+   "bytes": 173693,
+   "sha256": "510a38b37f18be7d6a4a6cf0c382ea3b4a26a4db26e53ef7013b8c97f02a4467",
    "oldResolution": null,
    "rights": "미확인 (아카이브 표시용 · 권리자에게 있음)",
    "editionNote": null,
-   "verify": "파일명 관리번호 = 공식 싱글 번호(공식 목록 대조)",
+   "verify": "AG-04 운영자 제공 정사각형 재킷 반영(600×600, SHA-256 일치, 기존 검증 색상 토큰 보존)",
    "display": {
-    "hd": "hd/single-34.webp",
+    "hd": "hd/single-34.jpg",
     "list": "list/single-34.webp",
     "listSize": [
      480,
-     422
+     480
     ],
-    "listFrom": "33b7cfc869caad34aeeb39642117318725b7f15b4eea7d85c47db3bbd45c4cd7"
-   }
+    "listFrom": "510a38b37f18be7d6a4a6cf0c382ea3b4a26a4db26e53ef7013b8c97f02a4467"
+   },
+   "replaced": [
+    {
+     "replacedOn": "2026-12-10",
+     "step": "AG-04",
+     "reason": "운영자 제공 정사각형 재킷 통일 교체",
+     "prevOriginal": "v56/singles/34. 若葉.webp",
+     "prevBackup": "spitz_pre_ag04/single-34_pre_ag04.webp",
+     "prevExt": "webp",
+     "prevSize": [
+      600,
+      527
+     ],
+     "prevSha256": "33b7cfc869caad34aeeb39642117318725b7f15b4eea7d85c47db3bbd45c4cd7"
+    }
+   ],
+   "quality": "high"
   },
   {
    "key": "single-35",
@@ -1485,29 +1757,45 @@
     "id": "single-35"
    },
    "title": "君は太陽",
-   "original": "v56/singles/35. 君は太陽.webp",
-   "archive": "SPITZ_COVER_ASSETS_v5.6.zip",
-   "ext": "webp",
-   "format": "WEBP",
+   "original": "ag04_square/spitz/single-35.jpg",
+   "archive": "Single II [SQUARE] (灯を護る는 화질 개선).zip",
+   "ext": "jpg",
+   "format": "JPEG",
    "size": [
     600,
-    541
+    600
    ],
-   "bytes": 32498,
-   "sha256": "eb313d943be2463967bc824da122c643d633f57898c0c17cd1dff7794f5265a5",
+   "bytes": 94575,
+   "sha256": "3f2efcfcee96b1ac92eca60e7205cecff3ec929c5e194b8208bf208cf60b4c8f",
    "oldResolution": null,
    "rights": "미확인 (아카이브 표시용 · 권리자에게 있음)",
    "editionNote": null,
-   "verify": "파일명 관리번호 = 공식 싱글 번호(공식 목록 대조)",
+   "verify": "AG-04 운영자 제공 정사각형 재킷 반영(600×600, SHA-256 일치, 기존 검증 색상 토큰 보존)",
    "display": {
-    "hd": "hd/single-35.webp",
+    "hd": "hd/single-35.jpg",
     "list": "list/single-35.webp",
     "listSize": [
      480,
-     433
+     480
     ],
-    "listFrom": "eb313d943be2463967bc824da122c643d633f57898c0c17cd1dff7794f5265a5"
-   }
+    "listFrom": "3f2efcfcee96b1ac92eca60e7205cecff3ec929c5e194b8208bf208cf60b4c8f"
+   },
+   "replaced": [
+    {
+     "replacedOn": "2026-12-10",
+     "step": "AG-04",
+     "reason": "운영자 제공 정사각형 재킷 통일 교체",
+     "prevOriginal": "v56/singles/35. 君は太陽.webp",
+     "prevBackup": "spitz_pre_ag04/single-35_pre_ag04.webp",
+     "prevExt": "webp",
+     "prevSize": [
+      600,
+      541
+     ],
+     "prevSha256": "eb313d943be2463967bc824da122c643d633f57898c0c17cd1dff7794f5265a5"
+    }
+   ],
+   "quality": "high"
   },
   {
    "key": "single-36",
@@ -1516,29 +1804,45 @@
     "id": "single-36"
    },
    "title": "つぐみ",
-   "original": "v56/singles/36. つぐみ.webp",
-   "archive": "SPITZ_COVER_ASSETS_v5.6.zip",
-   "ext": "webp",
-   "format": "WEBP",
+   "original": "ag04_square/spitz/single-36.jpg",
+   "archive": "Single II [SQUARE] (灯を護る는 화질 개선).zip",
+   "ext": "jpg",
+   "format": "JPEG",
    "size": [
-    600,
+    593,
     593
    ],
-   "bytes": 16750,
-   "sha256": "77c569e75c1654356de6982ba303200621064fb11be2a8566488ab41cb1c86a2",
+   "bytes": 62855,
+   "sha256": "71dd448ea4e0340789698d591f2d14826ae822d87ac7f0bbc6c9ef437d8bcaf2",
    "oldResolution": null,
    "rights": "미확인 (아카이브 표시용 · 권리자에게 있음)",
    "editionNote": null,
-   "verify": "파일명 관리번호 = 공식 싱글 번호(공식 목록 대조)",
+   "verify": "AG-04 운영자 제공 정사각형 재킷 반영(593×593, SHA-256 일치, 기존 검증 색상 토큰 보존)",
    "display": {
-    "hd": "hd/single-36.webp",
+    "hd": "hd/single-36.jpg",
     "list": "list/single-36.webp",
     "listSize": [
      480,
-     474
+     480
     ],
-    "listFrom": "77c569e75c1654356de6982ba303200621064fb11be2a8566488ab41cb1c86a2"
-   }
+    "listFrom": "71dd448ea4e0340789698d591f2d14826ae822d87ac7f0bbc6c9ef437d8bcaf2"
+   },
+   "replaced": [
+    {
+     "replacedOn": "2026-12-10",
+     "step": "AG-04",
+     "reason": "운영자 제공 정사각형 재킷 통일 교체",
+     "prevOriginal": "v56/singles/36. つぐみ.webp",
+     "prevBackup": "spitz_pre_ag04/single-36_pre_ag04.webp",
+     "prevExt": "webp",
+     "prevSize": [
+      600,
+      593
+     ],
+     "prevSha256": "77c569e75c1654356de6982ba303200621064fb11be2a8566488ab41cb1c86a2"
+    }
+   ],
+   "quality": "high"
   },
   {
    "key": "single-37",
@@ -1547,29 +1851,45 @@
     "id": "single-37"
    },
    "title": "シロクマ - ビギナー",
-   "original": "v56/singles/37. シロクマ - ビギナー.webp",
-   "archive": "SPITZ_COVER_ASSETS_v5.6.zip",
-   "ext": "webp",
-   "format": "WEBP",
+   "original": "ag04_square/spitz/single-37.jpg",
+   "archive": "Single II [SQUARE] (灯を護る는 화질 개선).zip",
+   "ext": "jpg",
+   "format": "JPEG",
    "size": [
-    600,
+    585,
     585
    ],
-   "bytes": 51996,
-   "sha256": "99c49792ab6b3d2ffd92ffe5b5c113ecbd0733ace0a25037af50bec8f0b4bd02",
+   "bytes": 136992,
+   "sha256": "4d7590aa6307929bda7848a172c69827fbef223758fad4321e9064586ee969a0",
    "oldResolution": null,
    "rights": "미확인 (아카이브 표시용 · 권리자에게 있음)",
    "editionNote": null,
-   "verify": "파일명 관리번호 = 공식 싱글 번호(공식 목록 대조)",
+   "verify": "AG-04 운영자 제공 정사각형 재킷 반영(585×585, SHA-256 일치, 기존 검증 색상 토큰 보존)",
    "display": {
-    "hd": "hd/single-37.webp",
+    "hd": "hd/single-37.jpg",
     "list": "list/single-37.webp",
     "listSize": [
      480,
-     468
+     480
     ],
-    "listFrom": "99c49792ab6b3d2ffd92ffe5b5c113ecbd0733ace0a25037af50bec8f0b4bd02"
-   }
+    "listFrom": "4d7590aa6307929bda7848a172c69827fbef223758fad4321e9064586ee969a0"
+   },
+   "replaced": [
+    {
+     "replacedOn": "2026-12-10",
+     "step": "AG-04",
+     "reason": "운영자 제공 정사각형 재킷 통일 교체",
+     "prevOriginal": "v56/singles/37. シロクマ - ビギナー.webp",
+     "prevBackup": "spitz_pre_ag04/single-37_pre_ag04.webp",
+     "prevExt": "webp",
+     "prevSize": [
+      600,
+      585
+     ],
+     "prevSha256": "99c49792ab6b3d2ffd92ffe5b5c113ecbd0733ace0a25037af50bec8f0b4bd02"
+    }
+   ],
+   "quality": "high"
   },
   {
    "key": "single-38",
@@ -1578,29 +1898,45 @@
     "id": "single-38"
    },
    "title": "さらさら - 僕はきっと旅に出る",
-   "original": "v56/singles/38. さらさら - 僕はきっと旅に出る.webp",
-   "archive": "SPITZ_COVER_ASSETS_v5.6.zip",
-   "ext": "webp",
-   "format": "WEBP",
+   "original": "ag04_square/spitz/single-38.jpg",
+   "archive": "Single II [SQUARE] (灯を護る는 화질 개선).zip",
+   "ext": "jpg",
+   "format": "JPEG",
    "size": [
-    600,
+    595,
     595
    ],
-   "bytes": 68504,
-   "sha256": "2bb387589bd0a6fb1513c26e2531ac6bbd186746c3825c07efc3b34aa83aaf84",
+   "bytes": 163037,
+   "sha256": "34be27070fa5759b883225417138e89ad495c8e28ea990037c52c06b815c2848",
    "oldResolution": null,
    "rights": "미확인 (아카이브 표시용 · 권리자에게 있음)",
    "editionNote": null,
-   "verify": "파일명 관리번호 = 공식 싱글 번호(공식 목록 대조)",
+   "verify": "AG-04 운영자 제공 정사각형 재킷 반영(595×595, SHA-256 일치, 기존 검증 색상 토큰 보존)",
    "display": {
-    "hd": "hd/single-38.webp",
+    "hd": "hd/single-38.jpg",
     "list": "list/single-38.webp",
     "listSize": [
      480,
-     476
+     480
     ],
-    "listFrom": "2bb387589bd0a6fb1513c26e2531ac6bbd186746c3825c07efc3b34aa83aaf84"
-   }
+    "listFrom": "34be27070fa5759b883225417138e89ad495c8e28ea990037c52c06b815c2848"
+   },
+   "replaced": [
+    {
+     "replacedOn": "2026-12-10",
+     "step": "AG-04",
+     "reason": "운영자 제공 정사각형 재킷 통일 교체",
+     "prevOriginal": "v56/singles/38. さらさら - 僕はきっと旅に出る.webp",
+     "prevBackup": "spitz_pre_ag04/single-38_pre_ag04.webp",
+     "prevExt": "webp",
+     "prevSize": [
+      600,
+      595
+     ],
+     "prevSha256": "2bb387589bd0a6fb1513c26e2531ac6bbd186746c3825c07efc3b34aa83aaf84"
+    }
+   ],
+   "quality": "high"
   },
   {
    "key": "single-39",
@@ -1671,29 +2007,45 @@
     "id": "single-41"
    },
    "title": "みなと",
-   "original": "v56/singles/41. みなと.webp",
-   "archive": "SPITZ_COVER_ASSETS_v5.6.zip",
-   "ext": "webp",
-   "format": "WEBP",
+   "original": "ag04_square/spitz/single-41.jpg",
+   "archive": "Single II [SQUARE] (灯を護る는 화질 개선).zip",
+   "ext": "jpg",
+   "format": "JPEG",
    "size": [
-    600,
+    595,
     595
    ],
-   "bytes": 63588,
-   "sha256": "e6399d00920722e0ea00600832f052321bd4db35a87590255e162f215d201e16",
+   "bytes": 156985,
+   "sha256": "90ae7c48942d71137100bb704a1e050118cf89561c33591c485e60ab201d473d",
    "oldResolution": null,
    "rights": "미확인 (아카이브 표시용 · 권리자에게 있음)",
    "editionNote": null,
-   "verify": "파일명 관리번호 = 공식 싱글 번호(공식 목록 대조)",
+   "verify": "AG-04 운영자 제공 정사각형 재킷 반영(595×595, SHA-256 일치, 기존 검증 색상 토큰 보존)",
    "display": {
-    "hd": "hd/single-41.webp",
+    "hd": "hd/single-41.jpg",
     "list": "list/single-41.webp",
     "listSize": [
      480,
-     476
+     480
     ],
-    "listFrom": "e6399d00920722e0ea00600832f052321bd4db35a87590255e162f215d201e16"
-   }
+    "listFrom": "90ae7c48942d71137100bb704a1e050118cf89561c33591c485e60ab201d473d"
+   },
+   "replaced": [
+    {
+     "replacedOn": "2026-12-10",
+     "step": "AG-04",
+     "reason": "운영자 제공 정사각형 재킷 통일 교체",
+     "prevOriginal": "v56/singles/41. みなと.webp",
+     "prevBackup": "spitz_pre_ag04/single-41_pre_ag04.webp",
+     "prevExt": "webp",
+     "prevSize": [
+      600,
+      595
+     ],
+     "prevSha256": "e6399d00920722e0ea00600832f052321bd4db35a87590255e162f215d201e16"
+    }
+   ],
+   "quality": "high"
   },
   {
    "key": "single-42",
@@ -1702,29 +2054,45 @@
     "id": "single-42"
    },
    "title": "優しいあの子",
-   "original": "v56/singles/42. 優しいあの子.webp",
-   "archive": "SPITZ_COVER_ASSETS_v5.6.zip",
-   "ext": "webp",
-   "format": "WEBP",
+   "original": "ag04_square/spitz/single-42.jpg",
+   "archive": "Single II [SQUARE] (灯を護る는 화질 개선).zip",
+   "ext": "jpg",
+   "format": "JPEG",
    "size": [
     600,
-    592
+    600
    ],
-   "bytes": 19084,
-   "sha256": "02b8a1f1c3e519f1f10ded41bf8e50b2d4141f6f48cc2b8bb249451e2a5e3332",
+   "bytes": 75733,
+   "sha256": "baed6a34eaa51134ea65d8952169eec50d61c24600c50b83cc39ba4fbc02421e",
    "oldResolution": null,
    "rights": "미확인 (아카이브 표시용 · 권리자에게 있음)",
    "editionNote": null,
-   "verify": "파일명 관리번호 = 공식 싱글 번호(공식 목록 대조)",
+   "verify": "AG-04 운영자 제공 정사각형 재킷 반영(600×600, SHA-256 일치, 기존 검증 색상 토큰 보존)",
    "display": {
-    "hd": "hd/single-42.webp",
+    "hd": "hd/single-42.jpg",
     "list": "list/single-42.webp",
     "listSize": [
      480,
-     474
+     480
     ],
-    "listFrom": "02b8a1f1c3e519f1f10ded41bf8e50b2d4141f6f48cc2b8bb249451e2a5e3332"
-   }
+    "listFrom": "baed6a34eaa51134ea65d8952169eec50d61c24600c50b83cc39ba4fbc02421e"
+   },
+   "replaced": [
+    {
+     "replacedOn": "2026-12-10",
+     "step": "AG-04",
+     "reason": "운영자 제공 정사각형 재킷 통일 교체",
+     "prevOriginal": "v56/singles/42. 優しいあの子.webp",
+     "prevBackup": "spitz_pre_ag04/single-42_pre_ag04.webp",
+     "prevExt": "webp",
+     "prevSize": [
+      600,
+      592
+     ],
+     "prevSha256": "02b8a1f1c3e519f1f10ded41bf8e50b2d4141f6f48cc2b8bb249451e2a5e3332"
+    }
+   ],
+   "quality": "high"
   },
   {
    "key": "single-43",
@@ -1826,29 +2194,45 @@
     "id": "single-46"
    },
    "title": "美しい鰭",
-   "original": "v56/singles/46. 美しい鰭.webp",
-   "archive": "SPITZ_COVER_ASSETS_v5.6.zip",
-   "ext": "webp",
-   "format": "WEBP",
+   "original": "ag04_square/spitz/single-46.jpg",
+   "archive": "Single II [SQUARE] (灯を護る는 화질 개선).zip",
+   "ext": "jpg",
+   "format": "JPEG",
    "size": [
-    800,
+    790,
     790
    ],
-   "bytes": 171988,
-   "sha256": "91be7c85be2295f3876d94231292a3fb5cc1a10863bb3c4a3d471e0308080d9f",
+   "bytes": 370399,
+   "sha256": "d2ead264a33da85134945d03962beec57f436d72db13e93b80274db8ef384f89",
    "oldResolution": null,
    "rights": "미확인 (아카이브 표시용 · 권리자에게 있음)",
    "editionNote": null,
-   "verify": "파일명 관리번호 = 공식 싱글 번호(공식 목록 대조)",
+   "verify": "AG-04 운영자 제공 정사각형 재킷 반영(790×790, SHA-256 일치, 기존 검증 색상 토큰 보존)",
    "display": {
-    "hd": "hd/single-46.webp",
+    "hd": "hd/single-46.jpg",
     "list": "list/single-46.webp",
     "listSize": [
      480,
-     474
+     480
     ],
-    "listFrom": "91be7c85be2295f3876d94231292a3fb5cc1a10863bb3c4a3d471e0308080d9f"
-   }
+    "listFrom": "d2ead264a33da85134945d03962beec57f436d72db13e93b80274db8ef384f89"
+   },
+   "replaced": [
+    {
+     "replacedOn": "2026-12-10",
+     "step": "AG-04",
+     "reason": "운영자 제공 정사각형 재킷 통일 교체",
+     "prevOriginal": "v56/singles/46. 美しい鰭.webp",
+     "prevBackup": "spitz_pre_ag04/single-46_pre_ag04.webp",
+     "prevExt": "webp",
+     "prevSize": [
+      800,
+      790
+     ],
+     "prevSha256": "91be7c85be2295f3876d94231292a3fb5cc1a10863bb3c4a3d471e0308080d9f"
+    }
+   ],
+   "quality": "high"
   },
   {
    "key": "single-47",
@@ -1857,29 +2241,45 @@
     "id": "single-47"
    },
    "title": "灯を護る",
-   "original": "v56/singles/47. 灯を護る.webp",
-   "archive": "SPITZ_COVER_ASSETS_v5.6.zip",
-   "ext": "webp",
-   "format": "WEBP",
+   "original": "ag04_square/spitz/single-47.jpg",
+   "archive": "Single II [SQUARE] (灯を護る는 화질 개선).zip",
+   "ext": "jpg",
+   "format": "JPEG",
    "size": [
-    800,
-    800
+    1080,
+    1080
    ],
-   "bytes": 68550,
-   "sha256": "0a3010b0a272e1fb388f8a2f956914827cff3065897122a685c702293003ede5",
+   "bytes": 196332,
+   "sha256": "587759669170e7243ad85b934b4084c24d9707cffd095f5878f5cf05febe84f3",
    "oldResolution": null,
    "rights": "미확인 (아카이브 표시용 · 권리자에게 있음)",
    "editionNote": null,
-   "verify": "파일명 관리번호 = 공식 싱글 번호(공식 목록 대조)",
+   "verify": "AG-04 운영자 제공 정사각형 재킷 반영(1080×1080, SHA-256 일치, 기존 검증 색상 토큰 보존)",
    "display": {
-    "hd": "hd/single-47.webp",
+    "hd": "hd/single-47.jpg",
     "list": "list/single-47.webp",
     "listSize": [
      480,
      480
     ],
-    "listFrom": "0a3010b0a272e1fb388f8a2f956914827cff3065897122a685c702293003ede5"
-   }
+    "listFrom": "587759669170e7243ad85b934b4084c24d9707cffd095f5878f5cf05febe84f3"
+   },
+   "replaced": [
+    {
+     "replacedOn": "2026-12-10",
+     "step": "AG-04",
+     "reason": "고화질 정사각형 재킷 교체 (800x800 → 1080x1080)",
+     "prevOriginal": "v56/singles/47. 灯を護る.webp",
+     "prevBackup": "spitz_pre_ag04/single-47_pre_ag04.webp",
+     "prevExt": "webp",
+     "prevSize": [
+      800,
+      800
+     ],
+     "prevSha256": "0a3010b0a272e1fb388f8a2f956914827cff3065897122a685c702293003ede5"
+    }
+   ],
+   "quality": "high"
   },
   {
    "key": "single-48",
@@ -1919,29 +2319,45 @@
     "id": "cyclehit-box-1991-2017"
    },
    "title": "CYCLE HIT 1991-2017 Spitz Complete Single Collection -30th Anniversary BOX-",
-   "original": "v56/albums/CYCLE HIT 1991-2017 Spitz Complete Single Collection.jpg",
-   "archive": "추가 첨부 1장 (사용자 메시지, 2026-12-05)",
+   "original": "ag04_square/spitz/cyclehit-box-1991-2017.jpg",
+   "archive": "Special, ep, Cycle 등등｜SQUARE.zip",
    "ext": "jpg",
    "format": "JPEG",
    "size": [
-    800,
+    895,
     895
    ],
-   "bytes": 325273,
-   "sha256": "64da03867091ecec128b8461c5736e2801f3ad4f910b4528e2b7530a5f095235",
+   "bytes": 445948,
+   "sha256": "1d874aee347c4e45eaee9b6d843d1275baa6f1e271d8720e38611be26127dda7",
    "oldResolution": "232×259",
    "rights": "미확인 (아카이브 표시용 · 권리자에게 있음)",
    "editionNote": "사용자가 .webp로 안내했으나 받은 파일은 JPEG 800×895 — 원본 바이트 그대로 사용(재압축 없음)",
-   "verify": "이미지 대조(v5.5 저해상도 BOX 재킷과 일치)",
+   "verify": "AG-04 운영자 제공 정사각형 재킷 반영(895×895, SHA-256 일치, 기존 검증 색상 토큰 보존)",
    "display": {
     "hd": "hd/cyclehit-box-1991-2017.jpg",
     "list": "list/cyclehit-box-1991-2017.webp",
     "listSize": [
-     429,
+     480,
      480
     ],
-    "listFrom": "64da03867091ecec128b8461c5736e2801f3ad4f910b4528e2b7530a5f095235"
-   }
+    "listFrom": "1d874aee347c4e45eaee9b6d843d1275baa6f1e271d8720e38611be26127dda7"
+   },
+   "replaced": [
+    {
+     "replacedOn": "2026-12-10",
+     "step": "AG-04",
+     "reason": "운영자 제공 정사각형 재킷 통일 교체",
+     "prevOriginal": "v56/albums/CYCLE HIT 1991-2017 Spitz Complete Single Collection.jpg",
+     "prevBackup": "spitz_pre_ag04/cyclehit-box-1991-2017_pre_ag04.jpg",
+     "prevExt": "jpg",
+     "prevSize": [
+      800,
+      895
+     ],
+     "prevSha256": "64da03867091ecec128b8461c5736e2801f3ad4f910b4528e2b7530a5f095235"
+    }
+   ],
+   "quality": "high"
   },
   {
    "key": "video-soratovideo",
@@ -1950,29 +2366,45 @@
     "id": "soratovideo"
    },
    "title": "ソラトビデオ",
-   "original": "v60/videos/1995年04月26日｜1st VIDEO CLIPS - ソラトビデオ.webp",
-   "archive": "SPITZ_STEP07_INPUTS_v6.0.zip (originals/covers)",
-   "ext": "webp",
-   "format": "WEBP",
+   "original": "ag04_square/spitz/video-soratovideo.jpg",
+   "archive": "スピッツ Video｜SQUARE.zip",
+   "ext": "jpg",
+   "format": "JPEG",
    "size": [
-    597,
+    1072,
     1072
    ],
-   "bytes": 108850,
-   "sha256": "8abab8dd3eea4d26f586cacdecb3aa553a3213201b466934f8ae13aafe748c2f",
+   "bytes": 278352,
+   "sha256": "ca6da391d983ce0ab981d9a205bb23c3e5b730cfe7e7f5f1d4d0ffaac524898c",
    "oldResolution": null,
    "rights": "미확인 (아카이브 표시용 · 권리자에게 있음)",
    "editionNote": "어느 판(초회·통상·BD·DVD)의 재킷인지는 파일명 외에 확인하지 못함",
-   "verify": "입력 목록(cover_manifest)의 SHA-256과 대조 · 원본 비율 그대로(크롭·확대 없음)",
+   "verify": "AG-04 운영자 제공 정사각형 재킷 반영(1072×1072, SHA-256 일치, 기존 검증 색상 토큰 보존)",
    "display": {
-    "hd": "hd/video-soratovideo.webp",
+    "hd": "hd/video-soratovideo.jpg",
     "list": "list/video-soratovideo.webp",
     "listSize": [
-     267,
+     480,
      480
     ],
-    "listFrom": "8abab8dd3eea4d26f586cacdecb3aa553a3213201b466934f8ae13aafe748c2f"
-   }
+    "listFrom": "ca6da391d983ce0ab981d9a205bb23c3e5b730cfe7e7f5f1d4d0ffaac524898c"
+   },
+   "replaced": [
+    {
+     "replacedOn": "2026-12-10",
+     "step": "AG-04",
+     "reason": "운영자 제공 정사각형 재킷 통일 교체",
+     "prevOriginal": "v60/videos/1995年04月26日｜1st VIDEO CLIPS - ソラトビデオ.webp",
+     "prevBackup": "spitz_pre_ag04/video-soratovideo_pre_ag04.webp",
+     "prevExt": "webp",
+     "prevSize": [
+      597,
+      1072
+     ],
+     "prevSha256": "8abab8dd3eea4d26f586cacdecb3aa553a3213201b466934f8ae13aafe748c2f"
+    }
+   ],
+   "quality": "high"
   },
   {
    "key": "video-jamboree-1",
@@ -1981,29 +2413,45 @@
     "id": "jamboree-1"
    },
    "title": "JAMBOREE 1",
-   "original": "v60/videos/1996年10月10日｜1st LIVE VIDEO - JAMBOREE 1.webp",
-   "archive": "SPITZ_STEP07_INPUTS_v6.0.zip (originals/covers)",
-   "ext": "webp",
-   "format": "WEBP",
+   "original": "ag04_square/spitz/video-jamboree-1.jpg",
+   "archive": "スピッツ Video｜SQUARE.zip",
+   "ext": "jpg",
+   "format": "JPEG",
    "size": [
-    599,
+    1072,
     1072
    ],
-   "bytes": 77494,
-   "sha256": "8f16c232971a631410993faee9c92cbe556303b2f92aa30bb2797883d8a04f15",
+   "bytes": 229594,
+   "sha256": "1c1dce88eed7fcba4ace17e61fc442386269d2d8edfd4a29ea4676571efd61e9",
    "oldResolution": null,
    "rights": "미확인 (아카이브 표시용 · 권리자에게 있음)",
    "editionNote": "어느 판(초회·통상·BD·DVD)의 재킷인지는 파일명 외에 확인하지 못함",
-   "verify": "입력 목록(cover_manifest)의 SHA-256과 대조 · 원본 비율 그대로(크롭·확대 없음)",
+   "verify": "AG-04 운영자 제공 정사각형 재킷 반영(1072×1072, SHA-256 일치, 기존 검증 색상 토큰 보존)",
    "display": {
-    "hd": "hd/video-jamboree-1.webp",
+    "hd": "hd/video-jamboree-1.jpg",
     "list": "list/video-jamboree-1.webp",
     "listSize": [
-     268,
+     480,
      480
     ],
-    "listFrom": "8f16c232971a631410993faee9c92cbe556303b2f92aa30bb2797883d8a04f15"
-   }
+    "listFrom": "1c1dce88eed7fcba4ace17e61fc442386269d2d8edfd4a29ea4676571efd61e9"
+   },
+   "replaced": [
+    {
+     "replacedOn": "2026-12-10",
+     "step": "AG-04",
+     "reason": "운영자 제공 정사각형 재킷 통일 교체",
+     "prevOriginal": "v60/videos/1996年10月10日｜1st LIVE VIDEO - JAMBOREE 1.webp",
+     "prevBackup": "spitz_pre_ag04/video-jamboree-1_pre_ag04.webp",
+     "prevExt": "webp",
+     "prevSize": [
+      599,
+      1072
+     ],
+     "prevSha256": "8f16c232971a631410993faee9c92cbe556303b2f92aa30bb2797883d8a04f15"
+    }
+   ],
+   "quality": "high"
   },
   {
    "key": "video-soratovideo-2",
@@ -2012,29 +2460,45 @@
     "id": "soratovideo-2"
    },
    "title": "ソラトビデオ2",
-   "original": "v60/videos/1997年07月07日｜2nd VIDEO CLIPS - ソラトビデオ2.webp",
-   "archive": "SPITZ_STEP07_INPUTS_v6.0.zip (originals/covers)",
-   "ext": "webp",
-   "format": "WEBP",
+   "original": "ag04_square/spitz/video-soratovideo-2.jpg",
+   "archive": "スピッツ Video｜SQUARE.zip",
+   "ext": "jpg",
+   "format": "JPEG",
    "size": [
-    598,
+    1072,
     1072
    ],
-   "bytes": 113506,
-   "sha256": "b752922b717a3ad68f3cef8a7c8b8fcfe28b686fc282ef35db72ffa1506af334",
+   "bytes": 275167,
+   "sha256": "d410662df5101881283790b5f36d2769a15877bc40d8aaf60c373189afe82040",
    "oldResolution": null,
    "rights": "미확인 (아카이브 표시용 · 권리자에게 있음)",
    "editionNote": "어느 판(초회·통상·BD·DVD)의 재킷인지는 파일명 외에 확인하지 못함",
-   "verify": "입력 목록(cover_manifest)의 SHA-256과 대조 · 원본 비율 그대로(크롭·확대 없음)",
+   "verify": "AG-04 운영자 제공 정사각형 재킷 반영(1072×1072, SHA-256 일치, 기존 검증 색상 토큰 보존)",
    "display": {
-    "hd": "hd/video-soratovideo-2.webp",
+    "hd": "hd/video-soratovideo-2.jpg",
     "list": "list/video-soratovideo-2.webp",
     "listSize": [
-     268,
+     480,
      480
     ],
-    "listFrom": "b752922b717a3ad68f3cef8a7c8b8fcfe28b686fc282ef35db72ffa1506af334"
-   }
+    "listFrom": "d410662df5101881283790b5f36d2769a15877bc40d8aaf60c373189afe82040"
+   },
+   "replaced": [
+    {
+     "replacedOn": "2026-12-10",
+     "step": "AG-04",
+     "reason": "운영자 제공 정사각형 재킷 통일 교체",
+     "prevOriginal": "v60/videos/1997年07月07日｜2nd VIDEO CLIPS - ソラトビデオ2.webp",
+     "prevBackup": "spitz_pre_ag04/video-soratovideo-2_pre_ag04.webp",
+     "prevExt": "webp",
+     "prevSize": [
+      598,
+      1072
+     ],
+     "prevSha256": "b752922b717a3ad68f3cef8a7c8b8fcfe28b686fc282ef35db72ffa1506af334"
+    }
+   ],
+   "quality": "high"
   },
   {
    "key": "video-jamboree-2",
@@ -2043,29 +2507,45 @@
     "id": "jamboree-2"
    },
    "title": "JAMBOREE 2",
-   "original": "v60/videos/1999年04月07日｜2nd LIVE VIDEO - JAMBOREE 2.webp",
-   "archive": "SPITZ_STEP07_INPUTS_v6.0.zip (originals/covers)",
-   "ext": "webp",
-   "format": "WEBP",
+   "original": "ag04_square/spitz/video-jamboree-2.jpg",
+   "archive": "スピッツ Video｜SQUARE.zip",
+   "ext": "jpg",
+   "format": "JPEG",
    "size": [
-    597,
+    1072,
     1072
    ],
-   "bytes": 31432,
-   "sha256": "1944d2451b9135a91afe5d90881bff147a952bce3c91425fae30652c368f885b",
+   "bytes": 149801,
+   "sha256": "423b22765ad1059ff5d22e6659f2661f2ffac454637edce68bf2cd5b8d7cf6eb",
    "oldResolution": null,
    "rights": "미확인 (아카이브 표시용 · 권리자에게 있음)",
    "editionNote": "어느 판(초회·통상·BD·DVD)의 재킷인지는 파일명 외에 확인하지 못함",
-   "verify": "입력 목록(cover_manifest)의 SHA-256과 대조 · 원본 비율 그대로(크롭·확대 없음)",
+   "verify": "AG-04 운영자 제공 정사각형 재킷 반영(1072×1072, SHA-256 일치, 기존 검증 색상 토큰 보존)",
    "display": {
-    "hd": "hd/video-jamboree-2.webp",
+    "hd": "hd/video-jamboree-2.jpg",
     "list": "list/video-jamboree-2.webp",
     "listSize": [
-     267,
+     480,
      480
     ],
-    "listFrom": "1944d2451b9135a91afe5d90881bff147a952bce3c91425fae30652c368f885b"
-   }
+    "listFrom": "423b22765ad1059ff5d22e6659f2661f2ffac454637edce68bf2cd5b8d7cf6eb"
+   },
+   "replaced": [
+    {
+     "replacedOn": "2026-12-10",
+     "step": "AG-04",
+     "reason": "운영자 제공 정사각형 재킷 통일 교체",
+     "prevOriginal": "v60/videos/1999年04月07日｜2nd LIVE VIDEO - JAMBOREE 2.webp",
+     "prevBackup": "spitz_pre_ag04/video-jamboree-2_pre_ag04.webp",
+     "prevExt": "webp",
+     "prevSize": [
+      597,
+      1072
+     ],
+     "prevSha256": "1944d2451b9135a91afe5d90881bff147a952bce3c91425fae30652c368f885b"
+    }
+   ],
+   "quality": "high"
   },
   {
    "key": "video-soratovideo-3",
@@ -2074,29 +2554,45 @@
     "id": "soratovideo-3"
    },
    "title": "ソラトビデオ3",
-   "original": "v60/videos/2000年09月06日｜3rd VIDEO CLIPS - ソラトビデオ3.webp",
-   "archive": "SPITZ_STEP07_INPUTS_v6.0.zip (originals/covers)",
-   "ext": "webp",
-   "format": "WEBP",
+   "original": "ag04_square/spitz/video-soratovideo-3.jpg",
+   "archive": "スピッツ Video｜SQUARE.zip",
+   "ext": "jpg",
+   "format": "JPEG",
    "size": [
     1072,
-    757
+    1072
    ],
-   "bytes": 107000,
-   "sha256": "668abae880d5182b303c65493b1763cc14f003fd4c17ea4db1cf3d620dd6cb35",
+   "bytes": 287204,
+   "sha256": "e65decb44efb818466be978ba93f5d2cc4513813ed6008fc68d000ba3e513408",
    "oldResolution": null,
    "rights": "미확인 (아카이브 표시용 · 권리자에게 있음)",
    "editionNote": "가로형 이미지(1072×757) — VIDEO/DVD 중 어느 판인지 미확인",
-   "verify": "입력 목록(cover_manifest)의 SHA-256과 대조 · 원본 비율 그대로(크롭·확대 없음)",
+   "verify": "AG-04 운영자 제공 정사각형 재킷 반영(1072×1072, SHA-256 일치, 기존 검증 색상 토큰 보존)",
    "display": {
-    "hd": "hd/video-soratovideo-3.webp",
+    "hd": "hd/video-soratovideo-3.jpg",
     "list": "list/video-soratovideo-3.webp",
     "listSize": [
      480,
-     339
+     480
     ],
-    "listFrom": "668abae880d5182b303c65493b1763cc14f003fd4c17ea4db1cf3d620dd6cb35"
-   }
+    "listFrom": "e65decb44efb818466be978ba93f5d2cc4513813ed6008fc68d000ba3e513408"
+   },
+   "replaced": [
+    {
+     "replacedOn": "2026-12-10",
+     "step": "AG-04",
+     "reason": "운영자 제공 정사각형 재킷 통일 교체",
+     "prevOriginal": "v60/videos/2000年09月06日｜3rd VIDEO CLIPS - ソラトビデオ3.webp",
+     "prevBackup": "spitz_pre_ag04/video-soratovideo-3_pre_ag04.webp",
+     "prevExt": "webp",
+     "prevSize": [
+      1072,
+      757
+     ],
+     "prevSha256": "668abae880d5182b303c65493b1763cc14f003fd4c17ea4db1cf3d620dd6cb35"
+    }
+   ],
+   "quality": "high"
   },
   {
    "key": "video-soratovideo-custom",
@@ -2198,29 +2694,45 @@
     "id": "soratovideo-4"
    },
    "title": "ソラトビデオ4",
-   "original": "v60/videos/2005年08月03日｜4th VIDEO CLIPS - ソラトビデオ4.webp",
-   "archive": "SPITZ_STEP07_INPUTS_v6.0.zip (originals/covers)",
-   "ext": "webp",
-   "format": "WEBP",
+   "original": "ag04_square/spitz/video-soratovideo-4.jpg",
+   "archive": "スピッツ Video｜SQUARE.zip",
+   "ext": "jpg",
+   "format": "JPEG",
    "size": [
-    567,
+    800,
     800
    ],
-   "bytes": 66260,
-   "sha256": "1ce163a64952b33a9ca7a2c63ee9768af32183ca07dd3b7c97856920170b1374",
+   "bytes": 173983,
+   "sha256": "3fab0d6813e98226e14e2efaa6c47bd856bad70a9f63023772da2021e8a4b9a6",
    "oldResolution": null,
    "rights": "미확인 (아카이브 표시용 · 권리자에게 있음)",
    "editionNote": "어느 판(초회·통상·BD·DVD)의 재킷인지는 파일명 외에 확인하지 못함",
-   "verify": "입력 목록(cover_manifest)의 SHA-256과 대조 · 원본 비율 그대로(크롭·확대 없음)",
+   "verify": "AG-04 운영자 제공 정사각형 재킷 반영(800×800, SHA-256 일치, 기존 검증 색상 토큰 보존)",
    "display": {
-    "hd": "hd/video-soratovideo-4.webp",
+    "hd": "hd/video-soratovideo-4.jpg",
     "list": "list/video-soratovideo-4.webp",
     "listSize": [
-     340,
+     480,
      480
     ],
-    "listFrom": "1ce163a64952b33a9ca7a2c63ee9768af32183ca07dd3b7c97856920170b1374"
-   }
+    "listFrom": "3fab0d6813e98226e14e2efaa6c47bd856bad70a9f63023772da2021e8a4b9a6"
+   },
+   "replaced": [
+    {
+     "replacedOn": "2026-12-10",
+     "step": "AG-04",
+     "reason": "운영자 제공 정사각형 재킷 통일 교체",
+     "prevOriginal": "v60/videos/2005年08月03日｜4th VIDEO CLIPS - ソラトビデオ4.webp",
+     "prevBackup": "spitz_pre_ag04/video-soratovideo-4_pre_ag04.webp",
+     "prevExt": "webp",
+     "prevSize": [
+      567,
+      800
+     ],
+     "prevSha256": "1ce163a64952b33a9ca7a2c63ee9768af32183ca07dd3b7c97856920170b1374"
+    }
+   ],
+   "quality": "high"
   },
   {
    "key": "video-jamboree-2009",
@@ -2229,29 +2741,45 @@
     "id": "jamboree-2009"
    },
    "title": "JAMBOREE TOUR 2009",
-   "original": "v60/videos/JAMBOREE TOUR 2009 〜さざなみOTRカスタム at さいたまスーパーアリーナ〜.webp",
-   "archive": "SPITZ_STEP07_INPUTS_v6.0.zip (originals/covers)",
-   "ext": "webp",
-   "format": "WEBP",
+   "original": "ag04_square/spitz/video-jamboree-2009.jpg",
+   "archive": "スピッツ DVD and Blu-ray III｜Square.zip",
+   "ext": "jpg",
+   "format": "JPEG",
    "size": [
-    565,
+    800,
     800
    ],
-   "bytes": 59850,
-   "sha256": "5071e1a6e0ed49ec4a28d72dc6d6246bddc4cde9b605aad54f7c5c2969699c2b",
+   "bytes": 167980,
+   "sha256": "7fb1408a687f8ce69bb8b51ac7877e1695e47f85fd1966b8d1b302eefdfa0fa2",
    "oldResolution": null,
    "rights": "미확인 (아카이브 표시용 · 권리자에게 있음)",
    "editionNote": "어느 판(초회·통상·BD·DVD)의 재킷인지는 파일명 외에 확인하지 못함",
-   "verify": "입력 목록(cover_manifest)의 SHA-256과 대조 · 원본 비율 그대로(크롭·확대 없음)",
+   "verify": "AG-04 운영자 제공 정사각형 재킷 반영(800×800, SHA-256 일치, 기존 검증 색상 토큰 보존)",
    "display": {
-    "hd": "hd/video-jamboree-2009.webp",
+    "hd": "hd/video-jamboree-2009.jpg",
     "list": "list/video-jamboree-2009.webp",
     "listSize": [
-     339,
+     480,
      480
     ],
-    "listFrom": "5071e1a6e0ed49ec4a28d72dc6d6246bddc4cde9b605aad54f7c5c2969699c2b"
-   }
+    "listFrom": "7fb1408a687f8ce69bb8b51ac7877e1695e47f85fd1966b8d1b302eefdfa0fa2"
+   },
+   "replaced": [
+    {
+     "replacedOn": "2026-12-10",
+     "step": "AG-04",
+     "reason": "운영자 제공 정사각형 재킷 통일 교체",
+     "prevOriginal": "v60/videos/JAMBOREE TOUR 2009 〜さざなみOTRカスタム at さいたまスーパーアリーナ〜.webp",
+     "prevBackup": "spitz_pre_ag04/video-jamboree-2009_pre_ag04.webp",
+     "prevExt": "webp",
+     "prevSize": [
+      565,
+      800
+     ],
+     "prevSha256": "5071e1a6e0ed49ec4a28d72dc6d6246bddc4cde9b605aad54f7c5c2969699c2b"
+    }
+   ],
+   "quality": "high"
   },
   {
    "key": "video-togemaru-20102011",
@@ -2260,29 +2788,45 @@
     "id": "togemaru-20102011"
    },
    "title": "SPITZ とげまる 20102011",
-   "original": "v60/videos/SPITZ TOGEMARU20102011｜UPXH-9001.webp",
-   "archive": "SPITZ_STEP07_INPUTS_v6.0.zip (originals/covers)",
-   "ext": "webp",
-   "format": "WEBP",
+   "original": "ag04_square/spitz/video-togemaru-20102011.jpg",
+   "archive": "スピッツ DVD and Blu-ray III｜Square.zip",
+   "ext": "jpg",
+   "format": "JPEG",
    "size": [
-    977,
+    1230,
     1230
    ],
-   "bytes": 57566,
-   "sha256": "70f15a15b4db2dea17eb5ef4546a12a9cc97556292e43b97aa44801e37dd74f1",
+   "bytes": 193762,
+   "sha256": "1b94cf5353632ac1143c406644f045c8716aec78f15e036e097b74de9724ae46",
    "oldResolution": null,
    "rights": "미확인 (아카이브 표시용 · 권리자에게 있음)",
    "editionNote": "파일명 표기 UPXH-9001(初回限定盤 Blu-ray)의 재킷",
-   "verify": "입력 목록(cover_manifest)의 SHA-256과 대조 · 원본 비율 그대로(크롭·확대 없음)",
+   "verify": "AG-04 운영자 제공 정사각형 재킷 반영(1230×1230, SHA-256 일치, 기존 검증 색상 토큰 보존)",
    "display": {
-    "hd": "hd/video-togemaru-20102011.webp",
+    "hd": "hd/video-togemaru-20102011.jpg",
     "list": "list/video-togemaru-20102011.webp",
     "listSize": [
-     381,
+     480,
      480
     ],
-    "listFrom": "70f15a15b4db2dea17eb5ef4546a12a9cc97556292e43b97aa44801e37dd74f1"
-   }
+    "listFrom": "1b94cf5353632ac1143c406644f045c8716aec78f15e036e097b74de9724ae46"
+   },
+   "replaced": [
+    {
+     "replacedOn": "2026-12-10",
+     "step": "AG-04",
+     "reason": "운영자 제공 정사각형 재킷 통일 교체",
+     "prevOriginal": "v60/videos/SPITZ TOGEMARU20102011｜UPXH-9001.webp",
+     "prevBackup": "spitz_pre_ag04/video-togemaru-20102011_pre_ag04.webp",
+     "prevExt": "webp",
+     "prevSize": [
+      977,
+      1230
+     ],
+     "prevSha256": "70f15a15b4db2dea17eb5ef4546a12a9cc97556292e43b97aa44801e37dd74f1"
+    }
+   ],
+   "quality": "high"
   },
   {
    "key": "video-yokohama-sunset-2013",
@@ -2322,29 +2866,45 @@
     "id": "festivarena-2014"
    },
    "title": "THE GREAT JAMBOREE 2014 “FESTIVARENA” 日本武道館",
-   "original": "v60/videos/THE GREAT JAMBOREE 2014 FESTIVARENA 日本武道館.webp",
-   "archive": "SPITZ_STEP07_INPUTS_v6.0.zip (originals/covers)",
-   "ext": "webp",
-   "format": "WEBP",
+   "original": "ag04_square/spitz/video-festivarena-2014.jpg",
+   "archive": "スピッツ DVD and Blu-ray III｜Square.zip",
+   "ext": "jpg",
+   "format": "JPEG",
    "size": [
-    689,
+    800,
     800
    ],
-   "bytes": 99384,
-   "sha256": "435a75c5be58b2e66255e9513756ad983058be8eb5c791d7fa94fb138819da36",
+   "bytes": 264083,
+   "sha256": "db39a90536bc363b277c8007d048c6356d711fc393381cfaf88b6e420fe49ff2",
    "oldResolution": null,
    "rights": "미확인 (아카이브 표시용 · 권리자에게 있음)",
    "editionNote": "어느 판(초회·통상·BD·DVD)의 재킷인지는 파일명 외에 확인하지 못함",
-   "verify": "입력 목록(cover_manifest)의 SHA-256과 대조 · 원본 비율 그대로(크롭·확대 없음)",
+   "verify": "AG-04 운영자 제공 정사각형 재킷 반영(800×800, SHA-256 일치, 기존 검증 색상 토큰 보존)",
    "display": {
-    "hd": "hd/video-festivarena-2014.webp",
+    "hd": "hd/video-festivarena-2014.jpg",
     "list": "list/video-festivarena-2014.webp",
     "listSize": [
-     413,
+     480,
      480
     ],
-    "listFrom": "435a75c5be58b2e66255e9513756ad983058be8eb5c791d7fa94fb138819da36"
-   }
+    "listFrom": "db39a90536bc363b277c8007d048c6356d711fc393381cfaf88b6e420fe49ff2"
+   },
+   "replaced": [
+    {
+     "replacedOn": "2026-12-10",
+     "step": "AG-04",
+     "reason": "운영자 제공 정사각형 재킷 통일 교체",
+     "prevOriginal": "v60/videos/THE GREAT JAMBOREE 2014 FESTIVARENA 日本武道館.webp",
+     "prevBackup": "spitz_pre_ag04/video-festivarena-2014_pre_ag04.webp",
+     "prevExt": "webp",
+     "prevSize": [
+      689,
+      800
+     ],
+     "prevSha256": "435a75c5be58b2e66255e9513756ad983058be8eb5c791d7fa94fb138819da36"
+    }
+   ],
+   "quality": "high"
   },
   {
    "key": "video-samenai-2016",
@@ -2353,29 +2913,45 @@
     "id": "samenai-2016"
    },
    "title": "SPITZ JAMBOREE TOUR 2016 “醒めない”",
-   "original": "v60/videos/SPITZ JAMBOREE TOUR 2016 “醒 め な い”｜UPXH-9020.webp",
-   "archive": "SPITZ_STEP07_INPUTS_v6.0.zip (originals/covers)",
-   "ext": "webp",
-   "format": "WEBP",
+   "original": "ag04_square/spitz/video-samenai-2016.jpg",
+   "archive": "スピッツ DVD and Blu-ray III｜Square.zip",
+   "ext": "jpg",
+   "format": "JPEG",
    "size": [
-    800,
+    1097,
     1097
    ],
-   "bytes": 46164,
-   "sha256": "8922d0c772e5911bb66321216a50cfc1668488c6ca29ba98f3f12ee75398c8ee",
+   "bytes": 199125,
+   "sha256": "5b9bbc0d21b52412ccac32aef27eb2063472102527a6d38e87a72f2ff86884b1",
    "oldResolution": null,
    "rights": "미확인 (아카이브 표시용 · 권리자에게 있음)",
    "editionNote": "파일명 표기 UPXH-9020(初回限定盤 Blu-ray)의 재킷",
-   "verify": "입력 목록(cover_manifest)의 SHA-256과 대조 · 원본 비율 그대로(크롭·확대 없음)",
+   "verify": "AG-04 운영자 제공 정사각형 재킷 반영(1097×1097, SHA-256 일치, 기존 검증 색상 토큰 보존)",
    "display": {
-    "hd": "hd/video-samenai-2016.webp",
+    "hd": "hd/video-samenai-2016.jpg",
     "list": "list/video-samenai-2016.webp",
     "listSize": [
-     350,
+     480,
      480
     ],
-    "listFrom": "8922d0c772e5911bb66321216a50cfc1668488c6ca29ba98f3f12ee75398c8ee"
-   }
+    "listFrom": "5b9bbc0d21b52412ccac32aef27eb2063472102527a6d38e87a72f2ff86884b1"
+   },
+   "replaced": [
+    {
+     "replacedOn": "2026-12-10",
+     "step": "AG-04",
+     "reason": "운영자 제공 정사각형 재킷 통일 교체",
+     "prevOriginal": "v60/videos/SPITZ JAMBOREE TOUR 2016 “醒 め な い”｜UPXH-9020.webp",
+     "prevBackup": "spitz_pre_ag04/video-samenai-2016_pre_ag04.webp",
+     "prevExt": "webp",
+     "prevSize": [
+      800,
+      1097
+     ],
+     "prevSha256": "8922d0c772e5911bb66321216a50cfc1668488c6ca29ba98f3f12ee75398c8ee"
+    }
+   ],
+   "quality": "high"
   },
   {
    "key": "video-thirty30fifty50",
@@ -2384,29 +2960,45 @@
     "id": "thirty30fifty50"
    },
    "title": "SPITZ 30th ANNIVERSARY TOUR “THIRTY30FIFTY50”",
-   "original": "v60/videos/2017.12.27｜SPITZ 30th ANNIVERSARY TOUR ”THIRTY30FIFTY50”｜800×1134(1).webp",
-   "archive": "SPITZ_STEP07_INPUTS_v6.0.zip (originals/covers)",
-   "ext": "webp",
-   "format": "WEBP",
+   "original": "ag04_square/spitz/video-thirty30fifty50.jpg",
+   "archive": "スピッツ DVD and Blu-ray III｜Square.zip",
+   "ext": "jpg",
+   "format": "JPEG",
    "size": [
-    800,
+    1134,
     1134
    ],
-   "bytes": 130846,
-   "sha256": "445ab21842c4858fab05c7a1703cc8cc550f57a32ea743d6e2d7276f803bcd3e",
+   "bytes": 351563,
+   "sha256": "67d51b621ea09377abee59771905e40c7724becad2e3aca23eb4bca5189d843d",
    "oldResolution": null,
    "rights": "미확인 (아카이브 표시용 · 권리자에게 있음)",
    "editionNote": "어느 판(초회·통상·BD·DVD)의 재킷인지는 파일명 외에 확인하지 못함",
-   "verify": "입력 목록(cover_manifest)의 SHA-256과 대조 · 원본 비율 그대로(크롭·확대 없음)",
+   "verify": "AG-04 운영자 제공 정사각형 재킷 반영(1134×1134, SHA-256 일치, 기존 검증 색상 토큰 보존)",
    "display": {
-    "hd": "hd/video-thirty30fifty50.webp",
+    "hd": "hd/video-thirty30fifty50.jpg",
     "list": "list/video-thirty30fifty50.webp",
     "listSize": [
-     339,
+     480,
      480
     ],
-    "listFrom": "445ab21842c4858fab05c7a1703cc8cc550f57a32ea743d6e2d7276f803bcd3e"
-   }
+    "listFrom": "67d51b621ea09377abee59771905e40c7724becad2e3aca23eb4bca5189d843d"
+   },
+   "replaced": [
+    {
+     "replacedOn": "2026-12-10",
+     "step": "AG-04",
+     "reason": "운영자 제공 정사각형 재킷 통일 교체",
+     "prevOriginal": "v60/videos/2017.12.27｜SPITZ 30th ANNIVERSARY TOUR ”THIRTY30FIFTY50”｜800×1134(1).webp",
+     "prevBackup": "spitz_pre_ag04/video-thirty30fifty50_pre_ag04.webp",
+     "prevExt": "webp",
+     "prevSize": [
+      800,
+      1134
+     ],
+     "prevSha256": "445ab21842c4858fab05c7a1703cc8cc550f57a32ea743d6e2d7276f803bcd3e"
+    }
+   ],
+   "quality": "high"
   },
   {
    "key": "video-nekochigura-2020",
@@ -2415,29 +3007,45 @@
     "id": "nekochigura-2020"
    },
    "title": "スピッツ コンサート 2020 “猫ちぐらの夕べ”",
-   "original": "v60/videos/spz_neko_BD_cover_normal.webp",
-   "archive": "SPITZ_STEP07_INPUTS_v6.0.zip (originals/covers)",
-   "ext": "webp",
-   "format": "WEBP",
+   "original": "ag04_square/spitz/video-nekochigura-2020.jpg",
+   "archive": "スピッツ DVD and Blu-ray III｜Square.zip",
+   "ext": "jpg",
+   "format": "JPEG",
    "size": [
-    1035,
+    1200,
     1200
    ],
-   "bytes": 74936,
-   "sha256": "81a4b0354b45992ed1f38a85ab3c18aec41892a4e1650609ad2f7c87acd87803",
+   "bytes": 237886,
+   "sha256": "84037feeab735822ed4f3e9736c92c938cc317bb79108cf23cc4c6880ddfc0b5",
    "oldResolution": null,
    "rights": "미확인 (아카이브 표시용 · 권리자에게 있음)",
    "editionNote": "파일명 표기 BD cover normal — 通常盤 Blu-ray 재킷으로 보임(확인 전)",
-   "verify": "입력 목록(cover_manifest)의 SHA-256과 대조 · 원본 비율 그대로(크롭·확대 없음)",
+   "verify": "AG-04 운영자 제공 정사각형 재킷 반영(1200×1200, SHA-256 일치, 기존 검증 색상 토큰 보존)",
    "display": {
-    "hd": "hd/video-nekochigura-2020.webp",
+    "hd": "hd/video-nekochigura-2020.jpg",
     "list": "list/video-nekochigura-2020.webp",
     "listSize": [
-     414,
+     480,
      480
     ],
-    "listFrom": "81a4b0354b45992ed1f38a85ab3c18aec41892a4e1650609ad2f7c87acd87803"
-   }
+    "listFrom": "84037feeab735822ed4f3e9736c92c938cc317bb79108cf23cc4c6880ddfc0b5"
+   },
+   "replaced": [
+    {
+     "replacedOn": "2026-12-10",
+     "step": "AG-04",
+     "reason": "운영자 제공 정사각형 재킷 통일 교체",
+     "prevOriginal": "v60/videos/spz_neko_BD_cover_normal.webp",
+     "prevBackup": "spitz_pre_ag04/video-nekochigura-2020_pre_ag04.webp",
+     "prevExt": "webp",
+     "prevSize": [
+      1035,
+      1200
+     ],
+     "prevSha256": "81a4b0354b45992ed1f38a85ab3c18aec41892a4e1650609ad2f7c87acd87803"
+    }
+   ],
+   "quality": "high"
   },
   {
    "key": "video-new-mikke-2021",
@@ -2446,29 +3054,45 @@
     "id": "new-mikke-2021"
    },
    "title": "SPITZ JAMBOREE TOUR 2021 “NEW MIKKE”",
-   "original": "v60/videos/spz_newmikke_BD_cover_nomarl.webp",
-   "archive": "SPITZ_STEP07_INPUTS_v6.0.zip (originals/covers)",
-   "ext": "webp",
-   "format": "WEBP",
+   "original": "ag04_square/spitz/video-new-mikke-2021.jpg",
+   "archive": "スピッツ DVD and Blu-ray III｜Square.zip",
+   "ext": "jpg",
+   "format": "JPEG",
    "size": [
-    1035,
+    1200,
     1200
    ],
-   "bytes": 120450,
-   "sha256": "adc57e21ef119ac4ca92556399fe93bc6a7916a525bff2cefbeff4a009a6f13d",
+   "bytes": 420009,
+   "sha256": "b8a3eee2caea058c4015437900b7e1f3e77c9643e68727d059c037bf0f20a8c2",
    "oldResolution": null,
    "rights": "미확인 (아카이브 표시용 · 권리자에게 있음)",
    "editionNote": "파일명 표기 BD cover normal — 通常盤 Blu-ray 재킷으로 보임(확인 전)",
-   "verify": "입력 목록(cover_manifest)의 SHA-256과 대조 · 원본 비율 그대로(크롭·확대 없음)",
+   "verify": "AG-04 운영자 제공 정사각형 재킷 반영(1200×1200, SHA-256 일치, 기존 검증 색상 토큰 보존)",
    "display": {
-    "hd": "hd/video-new-mikke-2021.webp",
+    "hd": "hd/video-new-mikke-2021.jpg",
     "list": "list/video-new-mikke-2021.webp",
     "listSize": [
-     414,
+     480,
      480
     ],
-    "listFrom": "adc57e21ef119ac4ca92556399fe93bc6a7916a525bff2cefbeff4a009a6f13d"
-   }
+    "listFrom": "b8a3eee2caea058c4015437900b7e1f3e77c9643e68727d059c037bf0f20a8c2"
+   },
+   "replaced": [
+    {
+     "replacedOn": "2026-12-10",
+     "step": "AG-04",
+     "reason": "운영자 제공 정사각형 재킷 통일 교체",
+     "prevOriginal": "v60/videos/spz_newmikke_BD_cover_nomarl.webp",
+     "prevBackup": "spitz_pre_ag04/video-new-mikke-2021_pre_ag04.webp",
+     "prevExt": "webp",
+     "prevSize": [
+      1035,
+      1200
+     ],
+     "prevSha256": "adc57e21ef119ac4ca92556399fe93bc6a7916a525bff2cefbeff4a009a6f13d"
+    }
+   ],
+   "quality": "high"
   },
   {
    "key": "video-go-go-scandinavia-8",
@@ -2477,29 +3101,45 @@
     "id": "go-go-scandinavia-8"
    },
    "title": "Spitzbergen 30th Anniversary Tour “GO!GO!スカンジナビア vol.8”",
-   "original": "v60/videos/Spitzbergen 30th Anniversary Tour “GO!GO!スカンジナビア vol.8”｜956ｘ1200.webp",
-   "archive": "SPITZ_STEP07_INPUTS_v6.0.zip (originals/covers)",
-   "ext": "webp",
-   "format": "WEBP",
+   "original": "ag04_square/spitz/video-go-go-scandinavia-8.jpg",
+   "archive": "スピッツ DVD and Blu-ray III｜Square.zip",
+   "ext": "jpg",
+   "format": "JPEG",
    "size": [
-    956,
+    1200,
     1200
    ],
-   "bytes": 146750,
-   "sha256": "980cdfa7b983877414c9545e1eb2f002adb1b9911ed5a9837d44f3b98db3d8c7",
+   "bytes": 291810,
+   "sha256": "02360179dedb5509004f1920b552d1132144479a00619b595e87fb17724da6b0",
    "oldResolution": null,
    "rights": "미확인 (아카이브 표시용 · 권리자에게 있음)",
    "editionNote": "어느 판(초회·통상·BD·DVD)의 재킷인지는 파일명 외에 확인하지 못함",
-   "verify": "입력 목록(cover_manifest)의 SHA-256과 대조 · 원본 비율 그대로(크롭·확대 없음)",
+   "verify": "AG-04 운영자 제공 정사각형 재킷 반영(1200×1200, SHA-256 일치, 기존 검증 색상 토큰 보존)",
    "display": {
-    "hd": "hd/video-go-go-scandinavia-8.webp",
+    "hd": "hd/video-go-go-scandinavia-8.jpg",
     "list": "list/video-go-go-scandinavia-8.webp",
     "listSize": [
-     382,
+     480,
      480
     ],
-    "listFrom": "980cdfa7b983877414c9545e1eb2f002adb1b9911ed5a9837d44f3b98db3d8c7"
-   }
+    "listFrom": "02360179dedb5509004f1920b552d1132144479a00619b595e87fb17724da6b0"
+   },
+   "replaced": [
+    {
+     "replacedOn": "2026-12-10",
+     "step": "AG-04",
+     "reason": "운영자 제공 정사각형 재킷 통일 교체",
+     "prevOriginal": "v60/videos/Spitzbergen 30th Anniversary Tour “GO!GO!スカンジナビア vol.8”｜956ｘ1200.webp",
+     "prevBackup": "spitz_pre_ag04/video-go-go-scandinavia-8_pre_ag04.webp",
+     "prevExt": "webp",
+     "prevSize": [
+      956,
+      1200
+     ],
+     "prevSha256": "980cdfa7b983877414c9545e1eb2f002adb1b9911ed5a9837d44f3b98db3d8c7"
+    }
+   ],
+   "quality": "high"
   },
   {
    "key": "video-yasashii-spitz-obihiro",
@@ -2508,29 +3148,45 @@
     "id": "yasashii-spitz-obihiro"
    },
    "title": "劇場版 優しいスピッツ a secret session in Obihiro",
-   "original": "v60/videos/劇場版 優しいスピッツ a secret session in Obihiro｜1020✕1400.webp",
-   "archive": "SPITZ_STEP07_INPUTS_v6.0.zip (originals/covers)",
-   "ext": "webp",
-   "format": "WEBP",
+   "original": "ag04_square/spitz/video-yasashii-spitz-obihiro.jpg",
+   "archive": "スピッツ DVD and Blu-ray III｜Square.zip",
+   "ext": "jpg",
+   "format": "JPEG",
    "size": [
-    1020,
+    1400,
     1400
    ],
-   "bytes": 261030,
-   "sha256": "79264b977a6d18fda8388b43e826b73a46e7c56fd2e590aaa31eef01cbeb9705",
+   "bytes": 610357,
+   "sha256": "faf8e762fffe98b9ebd446bff484f4d5c9ccc83e1ea76c7ccb8e10cc04dd5a9f",
    "oldResolution": null,
    "rights": "미확인 (아카이브 표시용 · 권리자에게 있음)",
    "editionNote": "어느 판(초회·통상·BD·DVD)의 재킷인지는 파일명 외에 확인하지 못함",
-   "verify": "입력 목록(cover_manifest)의 SHA-256과 대조 · 원본 비율 그대로(크롭·확대 없음)",
+   "verify": "AG-04 운영자 제공 정사각형 재킷 반영(1400×1400, SHA-256 일치, 기존 검증 색상 토큰 보존)",
    "display": {
-    "hd": "hd/video-yasashii-spitz-obihiro.webp",
+    "hd": "hd/video-yasashii-spitz-obihiro.jpg",
     "list": "list/video-yasashii-spitz-obihiro.webp",
     "listSize": [
-     350,
+     480,
      480
     ],
-    "listFrom": "79264b977a6d18fda8388b43e826b73a46e7c56fd2e590aaa31eef01cbeb9705"
-   }
+    "listFrom": "faf8e762fffe98b9ebd446bff484f4d5c9ccc83e1ea76c7ccb8e10cc04dd5a9f"
+   },
+   "replaced": [
+    {
+     "replacedOn": "2026-12-10",
+     "step": "AG-04",
+     "reason": "운영자 제공 정사각형 재킷 통일 교체",
+     "prevOriginal": "v60/videos/劇場版 優しいスピッツ a secret session in Obihiro｜1020✕1400.webp",
+     "prevBackup": "spitz_pre_ag04/video-yasashii-spitz-obihiro_pre_ag04.webp",
+     "prevExt": "webp",
+     "prevSize": [
+      1020,
+      1400
+     ],
+     "prevSha256": "79264b977a6d18fda8388b43e826b73a46e7c56fd2e590aaa31eef01cbeb9705"
+    }
+   ],
+   "quality": "high"
   },
   {
    "key": "video-soratovideo-complete",
@@ -2539,29 +3195,45 @@
     "id": "soratovideo-complete"
    },
    "title": "ソラトビデオCOMPLETE 1991-2011",
-   "original": "v60/videos/2011年04月06日｜ソラトビデオCOMPLETE 1991-2011.webp",
-   "archive": "SPITZ_STEP07_INPUTS_v6.0.zip (originals/covers)",
-   "ext": "webp",
-   "format": "WEBP",
+   "original": "ag04_square/spitz/video-soratovideo-complete.jpg",
+   "archive": "スピッツ Video｜SQUARE.zip",
+   "ext": "jpg",
+   "format": "JPEG",
    "size": [
-    563,
+    800,
     800
    ],
-   "bytes": 9434,
-   "sha256": "8bd43c05c71345f9a28ed18b5014b744f616b59e195eb426a547267e3e40535e",
+   "bytes": 60140,
+   "sha256": "be70b07845d3e3fee27b532fb5751b466dff9ef2698f62cfe9ac54c6de71b23a",
    "oldResolution": null,
    "rights": "미확인 (아카이브 표시용 · 권리자에게 있음)",
    "editionNote": "어느 판(초회·통상·BD·DVD)의 재킷인지는 파일명 외에 확인하지 못함",
-   "verify": "입력 목록(cover_manifest)의 SHA-256과 대조 · 원본 비율 그대로(크롭·확대 없음)",
+   "verify": "AG-04 운영자 제공 정사각형 재킷 반영(800×800, SHA-256 일치, 기존 검증 색상 토큰 보존)",
    "display": {
-    "hd": "hd/video-soratovideo-complete.webp",
+    "hd": "hd/video-soratovideo-complete.jpg",
     "list": "list/video-soratovideo-complete.webp",
     "listSize": [
-     338,
+     480,
      480
     ],
-    "listFrom": "8bd43c05c71345f9a28ed18b5014b744f616b59e195eb426a547267e3e40535e"
-   }
+    "listFrom": "be70b07845d3e3fee27b532fb5751b466dff9ef2698f62cfe9ac54c6de71b23a"
+   },
+   "replaced": [
+    {
+     "replacedOn": "2026-12-10",
+     "step": "AG-04",
+     "reason": "운영자 제공 정사각형 재킷 통일 교체",
+     "prevOriginal": "v60/videos/2011年04月06日｜ソラトビデオCOMPLETE 1991-2011.webp",
+     "prevBackup": "spitz_pre_ag04/video-soratovideo-complete_pre_ag04.webp",
+     "prevExt": "webp",
+     "prevSize": [
+      563,
+      800
+     ],
+     "prevSha256": "8bd43c05c71345f9a28ed18b5014b744f616b59e195eb426a547267e3e40535e"
+    }
+   ],
+   "quality": "high"
   },
   {
    "key": "video-jamboree-3",

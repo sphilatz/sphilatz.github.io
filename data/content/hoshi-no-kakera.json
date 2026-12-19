@@ -1,0 +1,706 @@
+{
+  "slug": "hoshi-no-kakera",
+  "updated": "2026-12-17",
+  "intro": [
+    "1991년 3월 메이저 데뷔 이후 불과 1년 반 만에 발표한 세 번째 정규 앨범이자, 스핏츠와 타카하시 노부히코의 공동 셀프 프로듀스 체제를 매듭짓는 초기 3부작의 종착점이다. 1992년 4월 오케스트라 편곡 미니 앨범 『オーロラになれなかった人のために』 발매 이후 5개월 만에 발표되었으며, 5월 25일부터 6월 27일까지 도쿄 프리덤 스튜디오(Freedom Studio)에서 마키노 에이지가 녹음·믹싱을 맡고 온쿄 하우스(나카자토 마사오)에서 마스터링을 마쳤다.",
+    "발매 당시에는 오리콘 100위권에 들지 못했으나, 결성 30주년 기념 중량반 LP(UPJH-9027, 2017년 7월 5일 발매)가 2017년 7월 17일 자 오리콘 주간 앨범 차트 98위에 진입했다. 전곡 모두 공식 뮤직비디오가 제작되지 않았다."
+  ],
+  "introRefs": [
+    "official_album",
+    "official_bio",
+    "discogs_cd92",
+    "oricon_30th_2017",
+    "official_soratovideo_comp"
+  ],
+  "story": {
+    "title": "제작 이야기",
+    "lede": "공식 디스코그래피·음반사 자료, 음반 크레딧, 전문 매체 인터뷰 및 평론을 토대로 초기 3부작의 완성, 그런지·얼터너티브 사운드 전개, 아트워크와 차기작 전환을 정리했다.",
+    "chapters": [
+      {
+        "id": "story-trilogy-end",
+        "h": "초기 3부작의 매듭과 사사지 마사노리 영입의 분기점",
+        "body": [
+          "『惑星のかけら』는 데뷔 이래 인디즈 시절부터 쌓아 둔 곡들과 밴드 자체의 실험을 모두 쏟아부은 작품이었다. 직전 미니 앨범 『オーロラになれなかった人のために』의 철저한 오케스트라 편성에 대한 반동으로 라우드한 일렉트릭 기타 록으로 선회하면서도, 미니 앨범에서 익힌 공간감과 에코의 감각을 밴드 사운드에 녹여 냈다. 「シュラフ」에서는 하세가와 토모키와의 공동 편곡도 이어 갔다.",
+          "당시 밴드는 음반사의 압박 없이 자유로운 분위기 속에서 작업했지만, 3집까지 상업적 성과가 따르지 않아 스태프와 주변에 미안함을 느끼던 시기였다. 이 '초기 스핏츠의 일단락'과 위기감은 이듬해 1993년 시부야 ON AIR 먼슬리 라이브 『スピッツの春夏夜会』(총 6회)를 통한 새로운 실험과, 4집 『Crispy!』에서 첫 외부 프로듀서 사사지 마사노리(笹路正徳)를 맞이하는 노선 전환으로 직결되었다.",
+          "사사지 마사노리는 후년 인터뷰(Smart FLASH)에서 초기 3작품을 듣고 곡 자체의 강점은 이미 흔들림이 없었지만 언더그라운드 색채가 겉으로 드러나 있었다고 진단하며, 멤버들에게 '언더그라운드를 겉으로 드러내지 말라'고 조언해 이후 팝 노선 개혁을 이끌었다고 회고했다."
+        ],
+        "refs": [
+          "jawiki",
+          "official_bio",
+          "smartflash_sasaji",
+          "drumsmag_1990s"
+        ],
+        "quote": {
+          "text": "초기 작품의 장점은 처음부터 흔들 수 없는 것이었지만, 당시에는 조금 언더그라운드 기질이 겉으로 드러나 있었다. 그래서 처음 건넨 조언이 ‘언더그라운드를 겉으로 드러내지 마라’였다.",
+          "who": "사사지 마사노리 (후속 프로듀서 · Smart FLASH 2026년 11월 인터뷰 회고 요약)"
+        }
+      },
+      {
+        "id": "story-sound",
+        "h": "그런지·얼터너티브 기타와 다채로운 편성",
+        "body": [
+          "2집까지의 영국 기타 팝·네오 어쿠스틱 색채에서 나아가 1990년대 초 그런지와 아메리칸 얼터너티브 록의 무거운 기타 리프를 전면에 세웠다. 중후한 록 노선을 택한 배경에는 라이브 현장에서 남성 관객을 늘리고 싶었다는 의도도 작용했다고 전해진다. 『リズム＆ドラム・マガジン』은 사키야마 타츠오가 초기 2작품의 충동에서 벗어나 중량감과 섬세한 앙상블 강약을 함께 갖춘 드러밍으로 도약했다고 평가한다.",
+          "헤비한 기타 록(「惑星のかけら」「オーバードライブ」「シュラフ」)을 축으로 삼되, 밴조가 이끄는 컨트리풍(「僕の天使マリ」), 삼바 리듬 전환(「オーバードライブ」), 핸드클랩 록(「白い炎」), 벤처스풍 서프 기타(「波のり」), 전자 시퀀스의 드림 팝(「日なたの窓に憧れて」), 아날로그 신시사이저와 해먼드 오르간이 어우러진 첫 연주곡(「リコシェ号」)까지 폭넓은 장르를 한 장에 담았다.",
+          "엔지니어로는 1990년 인디즈 미니 앨범 『ヒバリのこころ』를 맡았던 마키노 에이지가 복귀해 녹음·믹싱과 「日なたの窓に憧れて」의 프로그래밍을 담당했고, P-MODEL의 코토부키 히카루(ことぶき光)와 보컬리스트 테라모토 리에코(寺本りえ子) 등이 게스트로 참여했다."
+        ],
+        "refs": [
+          "jawiki",
+          "jawiki_hoshi_sg",
+          "drumsmag_1990s",
+          "hmv_upch1184",
+          "discogs_cd92"
+        ]
+      },
+      {
+        "id": "story-artwork-title",
+        "h": "읽기 'ほしのかけら'와 인물 앨범 아트의 출발",
+        "body": [
+          "앨범 제목은 한 달 앞선 4th 싱글에서 따왔으며 공식 읽기는 'ほしのかけら(호시노 카케라)'다. 선행 싱글과 같은 이름을 정규 앨범 표제로 삼은 드문 사례에 해당한다.",
+          "아트 디렉션은 1집부터 4집까지 이어진 카지타니 요시로와 스핏츠가 공동으로 맡았고, 디자인은 아라카와 미치코(Arakawa Michiko)와 카지타니 요시로, 사진은 이데 타카히사(井出貴久), 헤어·메이크업은 요다 유타카가 담당했다.",
+          "활을 겨눈 소년 모델 요시다 켄고(吉田健吾)는 1992년 CD에서는 Special Thanks 란에, 1997년 LP에서는 Cover Model로 명시되었다. 멤버 이외의 인물과 오브제를 앞면에 세우는 스핏츠 앨범 아트의 전통이 이 작품에서 본격화되었으며, 외부 남성 모델 단독 표지로는 2013년 14집 『小さな生き物』까지 21년간 유일한 사례로 꼽힌다. 한편 선행 8cm 싱글 표지에는 요네자와 완구 패키지가 사용되었다."
+        ],
+        "refs": [
+          "official_album",
+          "discogs_cd92",
+          "jawiki",
+          "jawiki_hoshi_sg",
+          "onlyindreams_2013"
+        ]
+      },
+      {
+        "id": "story-editions-video",
+        "h": "1997년 LP 재편집과 후속 라이브 영상 아카이브",
+        "body": [
+          "1997년 5월 5일 발매된 초회 아날로그 LP(POJH-1007, 『Spitz Analog Disc Collection Vol.5』)는 시리즈 유일의 블랙 바이닐로 제작되었고 만화가 네모토 타카시(根本敬)의 오리지널 만화와 스티커를 동봉했다. 마지막 연주곡 「リコシェ号」를 Side ONE 첫 곡으로 옮겨 「日なたの窓に憧れて」「惑星のかけら」까지 3곡을 곡 사이 공백 없이 연결하고 「ローランダー、空へ」로 막을 닫는 대담한 구성을 택했다. 이 과정에서 「僕の天使マリ」의 도입 라디오 효과음과 「波のり」의 첫머리 카운트가 삭제되었다.",
+          "발매 당시 1992년 여름에는 『“夏のお星サマ” ツアー』(5회)로 신곡을 먼저 선보였고, 가을에는 전국 7개 도시 『スピッツコンサートツアー ’92 “惑星のかけら”』를 열었으며, 「日なたの窓に憧れて」로 심야 프로그램 『NEXT』에 출연해 밴드 최초의 TV 스튜디오 출연을 기록했다. 2008년 SHM-CD(UPCH-1674)는 유니버설 뮤직 공식 웹 목록에서만 11번 트랙 「リコシェ号」 기재가 누락되어 있으나 실물 음반에는 11곡이 모두 수록되어 있다."
+        ],
+        "refs": [
+          "jawiki",
+          "jawiki_hinata",
+          "tower_shmcd",
+          "official_bio",
+          "official_tour1992"
+        ]
+      }
+    ],
+    "voices": [
+      {
+        "who": "草野マサムネ",
+        "ko": "쿠사노 마사무네",
+        "part": "Vo·G",
+        "av": "草",
+        "t": "『オーロラになれなかった人のために』의 오케스트라 노선에 대한 반동으로, 3집은 다시 얼터너티브풍의 라우드 록으로 열어 일그러진 기타가 많이 담긴 앨범이 되었다.",
+        "refs": [
+          "tfm_manyuki_p22",
+          "kakera_202606"
+        ]
+      }
+    ]
+  },
+  "creditsSection": {
+    "id": "credits-staff",
+    "title": "제작 스태프 및 아트워크 크레딧",
+    "toc": "제작 스태프",
+    "lede": "기존 참여 음악가 표에 더해 1992년 초판 CD(POCH-1148) 및 재발매반에서 확인된 제작 스태프, 엔지니어, 아트워크 크레딧을 정리했다.",
+    "groups": [
+      {
+        "category": "core-staff",
+        "items": [
+          {
+            "role": "프로듀서",
+            "roleOriginal": "Produced by",
+            "entries": [
+              {
+                "name": "스핏츠",
+                "original": "スピッツ"
+              },
+              {
+                "name": "타카하시 노부히코",
+                "original": "高橋信彦",
+                "affiliation": "Road & Sky"
+              }
+            ],
+            "refs": [
+              "jawiki",
+              "discogs_cd92"
+            ]
+          },
+          {
+            "role": "디렉터",
+            "roleOriginal": "Director",
+            "entries": [
+              {
+                "name": "타케우치 오사무",
+                "original": "竹内修",
+                "affiliation": "Polydor"
+              }
+            ],
+            "refs": [
+              "discogs_cd92"
+            ]
+          },
+          {
+            "role": "공동 편곡",
+            "roleOriginal": "Co-Arranged by",
+            "entries": [
+              {
+                "name": "하세가와 토모키",
+                "original": "長谷川智樹",
+                "works": "트랙 06 「シュラフ」"
+              }
+            ],
+            "refs": [
+              "jawiki"
+            ]
+          }
+        ]
+      },
+      {
+        "category": "recording-sound",
+        "items": [
+          {
+            "role": "레코딩 · 믹싱 · 프로그래밍",
+            "roleOriginal": "Recorded, Mixed & Programmed by",
+            "entries": [
+              {
+                "name": "마키노 에이지",
+                "original": "牧野英司",
+                "note": "전곡 녹음·믹싱, 트랙 09 「日なたの窓に憧れて」 프로그래밍"
+              }
+            ],
+            "refs": [
+              "jawiki",
+              "discogs_cd92",
+              "jawiki_cyclehit"
+            ]
+          },
+          {
+            "role": "녹음 · 믹스 스튜디오",
+            "entries": [
+              {
+                "name": "Freedom Studio",
+                "note": "도쿄"
+              }
+            ],
+            "refs": [
+              "discogs_cd92"
+            ]
+          },
+          {
+            "role": "마스터링",
+            "entries": [
+              {
+                "name": "나카자토 마사오",
+                "original": "中里正男",
+                "affiliation": "Onkio Haus",
+                "note": "1992년 초판 CD(POCH-1148)"
+              },
+              {
+                "name": "스티븐 마커슨",
+                "original": "Stephen Marcussen",
+                "note": "2002년 리마스터 CD(UPCH-1184)"
+              },
+              {
+                "name": "고테츠 토오루",
+                "original": "小鐵徹",
+                "note": "2017년 30주년 중량반 LP(UPJH-9027) 신규 커팅"
+              }
+            ],
+            "refs": [
+              "discogs_cd92",
+              "jawiki",
+              "umj_upjh9027"
+            ]
+          }
+        ]
+      },
+      {
+        "category": "artwork-design",
+        "items": [
+          {
+            "role": "아트 디렉션 · 디자인",
+            "roleOriginal": "Art Direction & Design",
+            "entries": [
+              {
+                "name": "카지타니 요시로",
+                "original": "梶谷芳郎",
+                "note": "스핏츠 공동 아트 디렉션"
+              },
+              {
+                "name": "아라카와 미치코",
+                "original": "Arakawa Michiko",
+                "originalLang": "en",
+                "note": "영문 크레딧 표기(한자 미확인)"
+              }
+            ],
+            "refs": [
+              "discogs_cd92"
+            ]
+          },
+          {
+            "role": "사진 · 헤어 메이크업",
+            "entries": [
+              {
+                "name": "이데 타카히사",
+                "original": "井出貴久",
+                "note": "사진"
+              },
+              {
+                "name": "요다 유타카",
+                "original": "依田豊",
+                "affiliation": "Vazara",
+                "note": "헤어·메이크업"
+              }
+            ],
+            "refs": [
+              "discogs_cd92"
+            ]
+          },
+          {
+            "role": "표지 모델",
+            "roleOriginal": "Cover Model",
+            "entries": [
+              {
+                "name": "요시다 켄고",
+                "original": "吉田健吾",
+                "note": "1992 CD Special Thanks / 1997 LP Cover Model"
+              }
+            ],
+            "refs": [
+              "jawiki"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "songs": {
+    "track-01": {
+      "body": [
+        "1992년 8월 26일 선행 4th 싱글(8cm: PODH-1088 / 2000년 맥시 재발매: POCH-1976)로 발표된 표제곡으로, 1992년 5월 프리덤 스튜디오에서 4인 편성으로 녹음되었다. 싱글과 앨범 간의 음원 차이는 확인되지 않았으며 『CYCLE HIT 1991-1997』과 2026년 35주년 플레이리스트 『CYCLE HIT PLAYLIST 2025→1991』에도 수록되었다.",
+        "쿠사노는 후년 라디오에서 직전 오케스트라 미니 앨범에 대한 반동이자 당시 그런지 조류의 영향이 반영된 무겁고 라우드한 오프닝 곡으로 회고했다. 가사에 대해서는 SF 소설을 연상시킨다는 평론과 함께, 쿠사노 자신은 본격 SF라기보다 일본적인 감각으로 떠올린 이미지를 작은 이야기로 엮었다고 설명했다.",
+        "원곡 키는 F지만 라이브에서는 장2도 높은 G키로 연주하는 방식이 자리 잡았다. 1992년 여름 투어부터 꾸준히 연주되어 『ジャンボリー・デラックス』(『JAMBOREE 1』 수록분)와 『THIRTY30FIFTY50』(2017)에 공식 실황이 담겼으며, 1997년 LP에서는 Side ONE 3번에 놓여 앞 곡과 곡 사이 공백 없이 이어진다.",
+        "선행 싱글 표기(「惑星(ほし)のかけら」)와 요네자와 완구 표지 비화, 순수 4인 크레딧 및 1992년 투어 상세는 <a href=\"../../singles/single-04/index.html#track-01\">4th 싱글 「惑星のかけら」 문서</a>에서 확인할 수 있다."
+      ],
+      "refs": [
+        "official_single04",
+        "jawiki_hoshi_sg",
+        "jawiki",
+        "official_cyclehit1",
+        "official_cyclehit_pl",
+        "livefans_hoshi"
+      ]
+    },
+    "track-02": {
+      "body": [
+        "중후한 표제곡 직후 약동감 있는 비트로 분위기를 가속하는 4인 편성 록 트랙이다. 그때까지 일본어 가사를 고수해 온 쿠사노가 알파벳 영어 표현을 처음 도입한 곡으로, 본인은 이를 '후미에(踏み絵)를 밟는 듯한 마음'에 비유했다. 쿠사노는 2021년 8월 『ロック大陸漫遊記』에서 브리지 뮤트를 활용한 리프 주법의 출발점으로 이 곡 무렵을 꼽기도 했다.",
+        "1996년 11월 21일 헨미 에미리(辺見えみり)가 2집 『流れ星』에서 커버했다. 라이브에서도 꾸준히 사랑받아 『JAMBOREE TOUR 2009 〜さざなみOTRカスタム at さいたまスーパーアリーナ〜』(2009년 1월 18일 공연)와 『THE GREAT JAMBOREE 2014 “FESTIVARENA” 日本武道館』(2014년 7월 10일 공연)에 공식 실황이 수록되었다. 1997년 LP에서는 Side TWO 첫 곡에 배치되었다."
+      ],
+      "refs": [
+        "jawiki",
+        "drumsmag_1990s",
+        "tfm_manyuki_p22",
+        "ameblo_bridge_mute"
+      ]
+    },
+    "track-03": {
+      "body": [
+        "미와 테츠야의 밴조와 테라모토 리에코의 백코러스를 앞세워 컨트리·블루그래스 질감을 낸 경쾌한 트랙이다. 발매 전 라이브에서는 「天使マリ」라는 제목으로 먼저 연주되었으며, 쿠사노가 JITTERIN'JINN의 영향을 언급했다는 동시대 공연 증언이 전해진다.",
+        "판본별 편집 차이가 뚜렷하다. 1992년 초판 CD(POCH-1148)에서는 도입부 라디오 효과음과 본편 밴드 연주의 음량 차가 큰 편이며, 1997년 아날로그 LP(POJH-1007)에서는 Side ONE 4번에 배치되면서 첫머리 라디오 효과음 자체가 삭제되었다. 라이브 인기곡으로 『放浪隼純情双六 Live 2000-2003』과 『THE GREAT JAMBOREE 2014 “FESTIVARENA” 日本武道館』에 실황이 수록되었고 2023년 투어 앙코르에서도 연주되었다."
+      ],
+      "refs": [
+        "jawiki",
+        "drumsmag_1990s",
+        "umj_upbh1356",
+        "billboard_2023live",
+        "note_hoshi_review"
+      ]
+    },
+    "track-04": {
+      "body": [
+        "강한 디스토션이 걸린 하드 록·메탈풍 리프로 질주하다 종반에 카우벨·삼바 휘슬(쿠사노)·여성 코러스(테라모토 리에코)가 어우러진 삼바 파트로 급전환하는 이색적인 곡이다.",
+        "쿠사노는 2022년 11월 13일 『ロック大陸漫遊記』에서 블랙 사바스(Black Sabbath)의 「Supernaut」 중간에 라틴·삼바풍 리듬이 끼어드는 전개에서 영향을 받았다고 밝혔다. 멤버들은 멋있게 끝내려다 코러스를 넣었더니 의외로 귀여운 인상이 되었다고 회고했다. 1997년 LP에서는 Side TWO 3번에 수록되었다."
+      ],
+      "refs": [
+        "jawiki",
+        "fragolatorta_20221113",
+        "livefans_overdrive"
+      ]
+    },
+    "track-05": {
+      "body": [
+        "아마추어 시절 초기 곡 「泥だらけ」를 아르페지오 편곡으로 바꾼 「泥だらけ'90」에서 비롯되었으나, 앨범 수록 과정에서 원형이 거의 남지 않을 만큼 대폭 쇄신되었다고 전해진다. 거친 기타 록이 즐비한 3집에서 청량한 멜로디와 타무라 아키히로의 선율적인 베이스라인이 두드러지는 기타 팝 트랙이다.",
+        "라이브에서는 2005년 투어 『あまったれ2005』(앨범 곡 순서대로 「シュラフ」와 연속 연주)와 2013년 야외 단독 공연 『横浜サンセット2013』(극장판 영화 수록) 등 주요 무대에 올랐으며, 1997년 LP에서는 Side TWO 2번에 배치되었다."
+      ],
+      "refs": [
+        "jawiki",
+        "samo_amattare2005"
+      ]
+    },
+    "track-06": {
+      "body": [
+        "직전 미니 앨범 『オーロラになれなかった人のために』를 프로듀스한 하세가와 토모키가 공동 편곡과 어쿠스틱 피아노로 참여하고, 후루무라 토시히코(古村敏比古)가 플루트를 연주한 5분 43초 대작이다.",
+        "쿠사노는 2019년 7월 『ロック大陸漫遊記』(제스로 툴 특집)에서 이 곡을 선곡하며, 녹음 당시 후루무라에게 프로그레시브 록 밴드 제스로 툴(Jethro Tull) 같은 느낌의 플루트를 주문했던 기억을 밝혔다. 1997년 LP(Side ONE 5번)와 2017년 LP(SIDE A 6번) 모두에서 A면 마지막 트랙을 맡았다."
+      ],
+      "refs": [
+        "jawiki",
+        "tfm_20190714",
+        "note_manyuki201907",
+        "umj_upjh9027"
+      ]
+    },
+    "track-07": {
+      "body": [
+        "같은 폴리도르 소속이자 타케우치 오사무 디렉터가 함께 담당하던 인연으로 P-MODEL의 코토부키 히카루가 아날로그 신시사이저로 참여해 사이키델릭한 색채를 더했다. 전편을 이끄는 핸드클랩과 챈트풍 후렴이 특징이며, CD 가사 부클릿의 탱크로리 일러스트 안에 'GAS' 문자를 배치한 시각적 연출도 잘 알려져 있다.",
+        "관객의 박수와 호응하는 라이브 넘버로 2005년 『あまったれ2005』 투어에서 부활했으며, 2005년 11월 27일 ZEPP TOKYO 공연 영상이 『SPITZ とげまる 20102011』 초회한정반 보너스 디스크에 공식 수록되었다. 발매 30주년인 2022년 『有明サンセット2022』 등에서도 앙코르로 연주되었다. 1997년 LP에서는 Side TWO 5번, 2017년 LP에서는 SIDE B 첫 곡에 배치되었다."
+      ],
+      "refs": [
+        "jawiki",
+        "discogs_cd92",
+        "livefans_shiroihonoo",
+        "official_togemaru_vid",
+        "umj_upjh9027"
+      ]
+    },
+    "track-08": {
+      "body": [
+        "선곡 단계에서 4th 싱글 커플링 「マーメイド」와 마지막까지 경합한 끝에 앨범 수록이 결정되었다. 벤처스(The Ventures)풍 글리산도 기타 주법을 엮어 경쾌한 서프 록 질주감을 냈다.",
+        "1997년 아날로그 LP(POJH-1007)에서는 Side TWO 4번에 수록되면서 곡 첫머리의 카운트가 삭제되었다. 오랫동안 라이브 희귀곡으로 남아 있었으나 2017년 결성 30주년 투어에서 발탁되어, 8월 24일 요코하마 아레나 공연을 담은 『THIRTY30FIFTY50』을 통해 처음으로 공식 라이브 영상에 수록되었다."
+      ],
+      "refs": [
+        "jawiki",
+        "official_thirty",
+        "umj_upbh1448"
+      ]
+    },
+    "track-09": {
+      "body": [
+        "수록 시간 6분 10~11초로 3집 최장 트랙이다. 앨범 제작 기간 중 스튜디오에서 탄생한 곡으로, 곡 전체에 흐르는 전자 시퀀스 아이디어는 쿠사노가 제안하고 엔지니어 마키노 에이지가 프로그래밍을 맡았다. 햇볕이 잘 들지 않는 집에 살던 당시 쿠사노의 심경이 담겼다고 전해지며, Apple Music 해설과 후년 아이묭의 방송 언급(2021년 4월 9일 『ミュージックステーション』) 등 세대를 넘어 언어 감각이 높이 평가받았다.",
+        "앨범 발매 두 달 뒤인 1992년 11월 26일 5th 싱글(8cm: PODH-1099 / 2000년 맥시 재발매: POCH-1977)로 선별 발매되었고, 이 곡으로 심야 방송 『NEXT』에 출연해 스핏츠 첫 TV 스튜디오 출연을 기록했다. 앨범 버전과 싱글 버전(『CYCLE HIT 1991-1997』 수록)은 결말이 달라, 싱글 버전에서는 종반 시퀀스 구간에서 페이드아웃 처리된다. 라이브에서는 반음 올려 부르는 경우가 많으며, 『ジャンボリー・デラックス』(1993년 11월 27일 도쿄 코세이넨킨카이칸)와 『SPITZ とげまる 20102011』(2010년 6월 23일 가나가와현민홀)에 공식 실황이 수록되었다.",
+        "싱글 페이드아웃 버전과 앨범 버전의 상세 비교표, 첫 TV 스튜디오 출연 경위와 후배 아티스트들의 재평가는 <a href=\"../../singles/single-05/index.html#track-01\">5th 싱글 「日なたの窓に憧れて」 문서</a>에서 집중적으로 다룬다."
+      ],
+      "refs": [
+        "official_single05",
+        "jawiki",
+        "jawiki_hinata",
+        "jawiki_cyclehit",
+        "apple_music",
+        "official_togemaru_vid"
+      ]
+    },
+    "track-10": {
+      "body": [
+        "제목 '로우랜더(Lowlander)'는 영어로 저지대에 사는 사람을 뜻하며, 저지대에 묶인 존재가 더 넓은 하늘과 다른 별로 비상하는 이미지를 장대한 록 사운드에 담았다. 미와 테츠야의 기타 솔로가 두드러지는 대단원을 장식하는 마지막 보컬 트랙으로, 곡 고유의 제작 일화에 관한 본인의 1차 발언은 확인되지 않았다.",
+        "CD와 2017년 LP에서는 10번 트랙이지만, 1997년 아날로그 LP(POJH-1007)에서는 Side TWO 마지막(6번)으로 옮겨져 앨범 전체의 엔딩을 장식했다."
+      ],
+      "refs": [
+        "jawiki",
+        "umj_upjh9027"
+      ]
+    },
+    "track-11": {
+      "body": [
+        "미와 테츠야가 단독 작곡한 스핏츠 디스코그래피 최초의 연주곡으로, 훗날 「宇宙虫」「scat」로 이어지는 연주곡 계보의 출발점이다. 원래 보컬곡으로 구상되었으나 연주곡이어도 좋겠다는 쿠사노의 제안으로 방향이 정해졌다. 가사 카드에는 가사가 없으나 실제 음원에는 후렴 구호와 테라모토 리에코의 코러스가 들어가고, 코토부키 히카루(아날로그 신시사이저)와 하세가와 토모키(해먼드 오르간)가 함께 참여했다.",
+        "1997년 아날로그 LP(POJH-1007)에서는 마지막 11번에서 Side ONE 첫 곡으로 이동해 「日なたの窓に憧れて」「惑星のかけら」와 곡 사이 공백 없이 이어지는 오프닝 팡파르 역할을 맡았다. 1995년 첫 비디오 클립집 『ソラトビデオ』의 엔드 크레딧 BGM으로 사용되었고, 2014년 일본무도관 공연 『FESTIVARENA』에서는 「宇宙虫」「scat」와 묶은 오프닝 SE 메들리로 흘렀다."
+      ],
+      "refs": [
+        "jawiki",
+        "jawiki_soratovideo",
+        "livefans_ricochet",
+        "tower_shmcd"
+      ]
+    }
+  },
+  "sections": [
+    {
+      "id": "related-singles-cw",
+      "after": "songs",
+      "title": "관련 싱글 커플링곡 (앨범 미수록)",
+      "label": "관련 커플링곡",
+      "body": [
+        "3집 『惑星のかけら』의 선행·후속 싱글 두 장에 수록된 커플링곡 「マーメイド」와 「コスモス」는 모두 정규 앨범에는 실리지 않고 1999년 스페셜 앨범 『花鳥風月』(및 2021년 『花鳥風月＋』)을 통해 처음 앨범에 수록되었다."
+      ],
+      "subs": [
+        {
+          "id": "rel-mermaid",
+          "h": "「マーメイド」 (4th 싱글 『惑星のかけら』 커플링)",
+          "body": [
+            "1992년 8월 26일 4th 싱글 B면으로 발표된 3분 42초 트랙이다. 「波のり」와 앨범 수록을 두고 마지막까지 경합했으나, 무거운 표제곡과의 균형 및 싱글만의 특별함을 고려해 커플링으로 남겼다. 쿠사노는 2026년 라디오 방송에서 도입부 프레이즈가 미국 밴드 스틱스(Styx)의 「Mr. Roboto」 오마주임을 밝혔으며, 지금 기준이라면 정규 앨범에 넣었을 잘 만든 팝곡으로 재평가했다.",
+            "곡의 제작 비화와 2026년 라디오 재평가 전문 해설은 <a href=\"../../singles/single-04/index.html#track-02\">4th 싱글 커플링 「マーメイド」 해설</a> 및 <a href=\"../kachofugetsu/index.html#track-08\">『花鳥風月』</a>에서 이어 읽을 수 있다."
+          ],
+          "refs": [
+            "official_single04",
+            "jawiki_hoshi_sg",
+            "kakera_202606"
+          ]
+        },
+        {
+          "id": "rel-cosmos",
+          "h": "「コスモス」 (5th 싱글 『日なたの窓に憧れて』 커플링)",
+          "body": [
+            "1992년 11월 26일 5th 싱글 B면으로 발표된 4분 21초 트랙이다. 쿠사노가 TV에서 우연히 본 프랑스 배우 장폴 벨몽도 출연 영화에서 영감을 받아 작곡해 가제가 「ベルモンド」였다. 녹음 당시 쿠사노의 손글씨 'モチーフ(모티프)'를 엔지니어 마키노 에이지가 'モチ一つ(떡 하나)'로 잘못 읽은 일화로 웃음이 터져 그날 보컬 녹음을 중단했으며, 2024년 5월 라디오에서도 여전히 노래를 부르면 그 기억이 떠올라 웃게 되어 라이브로 연주하지 못한다고 밝힌 바 있다.",
+            "녹음 에피소드와 판본 세부 기록은 <a href=\"../../singles/single-05/index.html#track-02\">5th 싱글 커플링 「コスモス」 해설</a> 및 <a href=\"../kachofugetsu/index.html#track-09\">『花鳥風月』</a>에서 확인할 수 있다."
+          ],
+          "refs": [
+            "official_single05",
+            "jawiki_hinata"
+          ]
+        }
+      ]
+    }
+  ],
+  "refs": {
+    "official_album": {
+      "legacy": 1,
+      "short": "스핏츠 공식 3집"
+    },
+    "official_bio": {
+      "legacy": 2,
+      "short": "스핏츠 공식 연혁"
+    },
+    "official_tour1992": {
+      "legacy": 3,
+      "short": "공식 1992 투어 기록"
+    },
+    "official_single04": {
+      "legacy": 4,
+      "short": "공식 싱글 惑星のかけら"
+    },
+    "official_single05": {
+      "legacy": 5,
+      "short": "공식 싱글 日なたの窓に憧れて"
+    },
+    "umj_upjh9027": {
+      "legacy": 9,
+      "short": "유니버설 뮤직 2017 LP"
+    },
+    "umj_upbh1448": {
+      "legacy": 10,
+      "short": "유니버설 뮤직 2017 실황 DVD"
+    },
+    "jawiki": {
+      "legacy": 12,
+      "short": "일본어 위키백과(惑星のかけら)"
+    },
+    "apple_music": {
+      "title": "惑星のかけら - スピッツのアルバム",
+      "short": "Apple Music(惑星のかけら)",
+      "pub": "Apple Music",
+      "kind": "공식 음원 배급",
+      "url": "https://music.apple.com/jp/album/hoshinokakera/1442812434"
+    },
+    "discogs_cd92": {
+      "title": "スピッツ – 惑星のかけら – CD (Album), 1992 [r12260554]",
+      "short": "Discogs 1992 CD",
+      "pub": "Discogs",
+      "kind": "음반 데이터베이스",
+      "url": "https://www.discogs.com/ja/release/12260554-%E3%82%B9%E3%83%94%E3%83%83%E3%83%84-%E6%83%91%E6%98%9F%E3%81%AE%E3%81%8B%E3%81%91%E3%82%89"
+    },
+    "hmv_upch1184": {
+      "title": "惑星のかけら : スピッツ (UPCH-1184)",
+      "short": "HMV / CDJournal DB",
+      "pub": "HMV&BOOKS",
+      "kind": "음반·비평 데이터베이스",
+      "url": "https://www.hmv.co.jp/artist_%E3%82%B9%E3%83%94%E3%83%83%E3%83%84_000000000012708/item_%E6%83%91%E6%98%9F%E3%81%AE%E3%81%8B%E3%81%91%E3%82%89_678531"
+    },
+    "tower_shmcd": {
+      "title": "惑星(ほし)のかけら / スピッツ (SHM-CD)",
+      "short": "타워레코드 SHM-CD",
+      "pub": "TOWER RECORDS",
+      "kind": "음반 판매 DB",
+      "url": "https://tower.jp/item/2497860"
+    },
+    "oricon_30th_2017": {
+      "title": "【オリコン】スピッツ、30周年シングル全集1位 男性最多19作同時TOP100",
+      "short": "오리콘 30주년 LP 차트 보도",
+      "pub": "ORICON NEWS",
+      "date": "2017.07",
+      "kind": "차트·음악 매체 보도",
+      "url": "https://www.oricon.co.jp/news/2093902/full/"
+    },
+    "drumsmag_1990s": {
+      "title": "スピッツ、デビュー35周年記念｜﨑山龍男のドラミングから辿る90年代ディスコグラフィ",
+      "short": "드럼 매거진 1990년대 특집",
+      "pub": "リズム＆ドラム・マガジン",
+      "kind": "음악 전문지 특집",
+      "url": "https://drumsmagazine.jp/special/spitz-tatsuo-sakiyama-discography-1990s/"
+    },
+    "smartflash_sasaji": {
+      "title": "スピッツへの最初のアドバイスは「アングラを表に出すな」…ササジマサノリ回想",
+      "short": "Smart FLASH 사사지 인터뷰",
+      "pub": "Smart FLASH",
+      "date": "2026.11.22",
+      "kind": "인터뷰 기사",
+      "url": "https://smart-flash.jp/entertainment/entertainment-news/439844/"
+    },
+    "billboard_2023live": {
+      "title": "＜ライブレポート＞スピッツの音楽は色褪せない――新旧ナンバー披露",
+      "short": "Billboard JAPAN 공연 리포트",
+      "pub": "Billboard JAPAN",
+      "kind": "음악 전문 매체 리포트",
+      "url": "https://billboard-japan.com/d%20news/detail/133692/2"
+    },
+    "onlyindreams_2013": {
+      "title": "小さな生き物 (青野圭祐) | RECOMMENDS",
+      "short": "only in dreams 칼럼",
+      "pub": "only in dreams",
+      "date": "2013.09",
+      "kind": "음악 칼럼",
+      "url": "http://www.onlyindreams.com/magazine/recommends/2013/09/post-58.php"
+    },
+    "official_soratovideo_comp": {
+      "title": "ソラトビデオCOMPLETE 1991-2011 | SPITZ OFFICIAL WEB SITE",
+      "short": "스핏츠 공식(ソラトビデオCOMPLETE)",
+      "pub": "スピッツ公式サイト",
+      "kind": "공식 디스코그래피",
+      "url": "https://spitz-web.com/discography/video-11/"
+    },
+    "official_cyclehit1": {
+      "title": "CYCLE HIT 1991-1997 Spitz Complete Single Collection",
+      "short": "스핏츠 공식(CYCLE HIT 1991-1997)",
+      "pub": "スピッツ公式サイト",
+      "kind": "공식 디스코그래피",
+      "url": "https://spitz-web.com/discography/album-cyclehit-1991-1997/"
+    },
+    "official_cyclehit_pl": {
+      "title": "CYCLE HIT PLAYLIST 2025→1991 Spitz Debut 35th Limited-time Edition",
+      "short": "스핏츠 공식(35주년 플레이리스트)",
+      "pub": "スピッツ公式サイト",
+      "kind": "공식 디스코그래피",
+      "url": "https://spitz-web.com/discography/album-20/"
+    },
+    "official_thirty": {
+      "title": "SPITZ 30th ANNIVERSARY TOUR “THIRTY30FIFTY50”",
+      "short": "스핏츠 공식(THIRTY30FIFTY50)",
+      "pub": "スピッツ公式サイト",
+      "kind": "공식 디스코그래피",
+      "url": "https://spitz-web.com/discography/video-17/"
+    },
+    "official_togemaru_vid": {
+      "title": "LIVE Blu-ray & DVD - SPITZ とげまる 20102011",
+      "short": "스핏츠 공식(とげまる 20102011)",
+      "pub": "スピッツ公式サイト",
+      "kind": "공식 디스코그래피",
+      "url": "https://spitz-web.com/discography/video-12/"
+    },
+    "umj_upbh1356": {
+      "title": "放浪隼純情双六 Live 2000-2003 [DVD] (UPBH-1356)",
+      "short": "유니버설 뮤직 UPBH-1356",
+      "pub": "UNIVERSAL MUSIC JAPAN",
+      "kind": "공식 상품 페이지",
+      "url": "https://www.universal-music.co.jp/spitz/products/upbh-1356/"
+    },
+    "tfm_20190714": {
+      "title": "SPITZ 草野マサムネのロック大陸漫遊記 (제스로 툴 특집 온에어 리스트)",
+      "short": "TOKYO FM(2019.07.14)",
+      "pub": "TOKYO FM",
+      "kind": "방송국 공식 기록",
+      "url": "https://www.tfm.co.jp/manyuki/p125"
+    },
+    "tfm_manyuki_p22": {
+      "title": "SPITZ 草野マサムネのロック大陸漫遊記 온에어 리스트",
+      "short": "TOKYO FM 온에어 리스트",
+      "pub": "TOKYO FM",
+      "kind": "방송국 공식 기록",
+      "url": "https://www.tfm.co.jp/manyuki/p22"
+    },
+    "jawiki_hoshi_sg": {
+      "title": "惑星のかけら (曲) - Wikipedia",
+      "short": "일본어 위키백과(惑星のかけら 곡)",
+      "pub": "Wikipedia",
+      "kind": "백과 2차 자료",
+      "url": "https://ja.wikipedia.org/wiki/%E6%83%91%E6%98%9F%E3%81%AE%E3%81%8B%E3%81%91%E3%82%89_(%E6%9B%B2)"
+    },
+    "jawiki_hinata": {
+      "title": "日なたの窓に憧れて - Wikipedia",
+      "short": "일본어 위키백과(日なたの窓に憧れて)",
+      "pub": "Wikipedia",
+      "kind": "백과 2차 자료",
+      "url": "https://ja.wikipedia.org/wiki/%E6%97%A5%E3%81%AA%E3%81%9F%E3%81%AE%E7%AA%93%E3%81%AB%E6%86%A7%E3%82%8C%E3%81%A6"
+    },
+    "jawiki_cyclehit": {
+      "title": "CYCLE HIT - Wikipedia",
+      "short": "일본어 위키백과(CYCLE HIT)",
+      "pub": "Wikipedia",
+      "kind": "백과 2차 자료",
+      "url": "https://ja.wikipedia.org/wiki/CYCLE_HIT"
+    },
+    "jawiki_soratovideo": {
+      "title": "ソラトビデオ - Wikipedia",
+      "short": "일본어 위키백과(ソラトビデオ)",
+      "pub": "Wikipedia",
+      "kind": "백과 2차 자료",
+      "url": "https://ja.wikipedia.org/wiki/%E3%82%BD%E3%83%A9%E3%83%88%E3%83%93%E3%83%87%E3%82%AA"
+    },
+    "livefans_hoshi": {
+      "title": "惑星のかけら/スピッツ(SPITZ)の演奏されたライブ・コンサート",
+      "short": "LiveFans(惑星のかけら)",
+      "pub": "LiveFans",
+      "kind": "공연 데이터베이스",
+      "url": "https://www.livefans.jp/songs/12910?option=0&sort=e2"
+    },
+    "livefans_overdrive": {
+      "title": "オーバードライブ/スピッツ(SPITZ)の演奏されたライブ・コンサート",
+      "short": "LiveFans(オーバードライブ)",
+      "pub": "LiveFans",
+      "kind": "공연 데이터베이스",
+      "url": "https://www.livefans.jp/songs/16766"
+    },
+    "livefans_shiroihonoo": {
+      "title": "白い炎/スピッツ(SPITZ)の演奏されたライブ・コンサート",
+      "short": "LiveFans(白い炎)",
+      "pub": "LiveFans",
+      "kind": "공연 데이터베이스",
+      "url": "https://www.livefans.jp/songs/3005"
+    },
+    "livefans_ricochet": {
+      "title": "リコシェ号/スピッツ(SPITZ)の演奏されたライブ・コンサート",
+      "short": "LiveFans(リコシェ号)",
+      "pub": "LiveFans",
+      "kind": "공연 데이터베이스",
+      "url": "https://www.livefans.jp/songs/16768"
+    },
+    "ameblo_bridge_mute": {
+      "title": "ロック大陸漫遊記@8/8 (ブリッジミュートのズンズンロックで漫遊記)",
+      "short": "라디오 청취 기록(2021.08.08)",
+      "pub": "ameblo.jp",
+      "kind": "팬 청취 기록",
+      "url": "https://ameblo.jp/honoho-1221/entry-12691246001.html"
+    },
+    "fragolatorta_20221113": {
+      "title": "【スピッツ】『草野マサムネのロック大陸』傍聴録 (2022.11.13)",
+      "short": "라디오 청취 기록(2022.11.13)",
+      "pub": "fragolatorta.com",
+      "kind": "팬 청취 기록",
+      "url": "https://fragolatorta.com/%E3%82%B9%E3%83%94%E3%83%83%E3%83%84%E8%8D%89%E9%87%8E%E3%83%9E%E3%82%B5%E3%83%A0%E3%83%8D%E3%81%AE%E3%83%AD%E3%83%83%E3%82%AF%E5%A4%A7%E9%99%B8%E5%82%8D%E8%81%B4%E9%8C%B2%E6%9B%B8%E3%81%8D%E6%AE%8B"
+    },
+    "note_manyuki201907": {
+      "title": "【まとめ】ロック大陸漫遊記（2019年07月14日）",
+      "short": "라디오 방송 요약(2019.07.14)",
+      "pub": "note.com",
+      "kind": "팬 청취 기록",
+      "url": "https://note.com/kimura511_output/n/ndcff2b06aeda"
+    },
+    "note_hoshi_review": {
+      "title": "スピッツ流小型宇宙ワールド スピッツ/惑星のかけら レビュー",
+      "short": "note.com 앨범 리뷰",
+      "pub": "note.com",
+      "kind": "팬 평론",
+      "url": "https://note.com/samenai_15/n/nb216681f7e8b"
+    },
+    "samo_amattare2005": {
+      "title": "SPITZ JAMBOREE TOUR \"あまったれ2005\" セットリスト 前半",
+      "short": "팬 세트리스트 아카이브",
+      "pub": "samo.my.coocan.jp",
+      "kind": "팬 공연 기록",
+      "url": "https://samo.my.coocan.jp/spitz/amattare2005/setlist.html"
+    },
+    "kakera_202606": {
+      "title": "「海、好きやなあ」〜スピッツの海ソングで漫遊記",
+      "short": "라디오 청취 기록(2026.06)",
+      "pub": "hatenablog.com",
+      "kind": "팬 청취 기록",
+      "url": "https://kakera-dx.hatenablog.com/entry/2026/06/07/162700"
+    }
+  }
+}

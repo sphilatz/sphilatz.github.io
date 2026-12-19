@@ -1,0 +1,104 @@
+{
+ "id": "its-a-wonderful-world",
+ "sources": [
+  "mrc-bio",
+  "mrc-album",
+  "jawiki-mrc",
+  "gen-iww",
+  "enwiki-disco"
+ ],
+ "info": [
+  [
+   "발매일",
+   "2002.05.10"
+  ],
+  [
+   "레이블",
+   "TOY'S FACTORY"
+  ],
+  [
+   "통산 앨범 번호",
+   "10 — 공식 프로필 표기 「10th Album」"
+  ],
+  [
+   "형태",
+   "CD"
+  ],
+  [
+   "품번",
+   "TFCC-86106"
+  ],
+  [
+   "수록곡",
+   "15곡"
+  ]
+ ],
+ "discs": [
+  {
+   "title": null,
+   "tracks": [
+    {
+     "no": 1,
+     "title": "overture"
+    },
+    {
+     "no": 2,
+     "title": "蘇生"
+    },
+    {
+     "no": 3,
+     "title": "Dear wonderful world"
+    },
+    {
+     "no": 4,
+     "title": "one two three"
+    },
+    {
+     "no": 5,
+     "title": "渇いたkiss"
+    },
+    {
+     "no": 6,
+     "title": "youthful days"
+    },
+    {
+     "no": 7,
+     "title": "ファスナー"
+    },
+    {
+     "no": 8,
+     "title": "Bird Cage"
+    },
+    {
+     "no": 9,
+     "title": "LOVE はじめました"
+    },
+    {
+     "no": 10,
+     "title": "UFO"
+    },
+    {
+     "no": 11,
+     "title": "Drawing"
+    },
+    {
+     "no": 12,
+     "title": "君が好き"
+    },
+    {
+     "no": 13,
+     "title": "いつでも微笑みを"
+    },
+    {
+     "no": 14,
+     "title": "優しい歌"
+    },
+    {
+     "no": 15,
+     "title": "It's a wonderful world"
+    }
+   ]
+  }
+ ],
+ "editions": []
+}

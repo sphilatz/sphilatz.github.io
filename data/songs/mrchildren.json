@@ -1,0 +1,9364 @@
+{
+ "about": "공통 곡 데이터(v5.6) — tools/songs_build.py 생성. 직접 고치지 말고 data/songs/mrchildren-overrides.json과 원본 데이터를 고친다.",
+ "counts": {
+  "songs": 280,
+  "appearances": 460,
+  "singleTracks": 118
+ },
+ "songs": [
+  {
+   "id": "discovery",
+   "title": "DISCOVERY",
+   "appearances": [
+    {
+     "release": "1-42",
+     "category": "live",
+     "anchor": "d1-track-01",
+     "no": 1,
+     "disc": 1,
+     "title": "DISCOVERY",
+     "version": null,
+     "date": "1999-09-08"
+    },
+    {
+     "release": "discovery",
+     "category": "studio",
+     "anchor": "track-01",
+     "no": 1,
+     "disc": null,
+     "title": "DISCOVERY",
+     "version": null,
+     "date": "1999-02-03"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "discovery",
+    "anchor": "track-01"
+   }
+  },
+  {
+   "id": "アンダーシャツ",
+   "title": "アンダーシャツ",
+   "appearances": [
+    {
+     "release": "1-42",
+     "category": "live",
+     "anchor": "d1-track-02",
+     "no": 2,
+     "disc": 1,
+     "title": "アンダーシャツ",
+     "version": null,
+     "date": "1999-09-08"
+    },
+    {
+     "release": "discovery",
+     "category": "studio",
+     "anchor": "track-04",
+     "no": 4,
+     "disc": null,
+     "title": "アンダーシャツ",
+     "version": null,
+     "date": "1999-02-03"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "discovery",
+    "anchor": "track-04"
+   }
+  },
+  {
+   "id": "名もなき詩",
+   "title": "名もなき詩",
+   "appearances": [
+    {
+     "release": "1-42",
+     "category": "live",
+     "anchor": "d1-track-03",
+     "no": 3,
+     "disc": 1,
+     "title": "名もなき詩",
+     "version": null,
+     "date": "1999-09-08"
+    },
+    {
+     "release": "mrchildren-1996-2000",
+     "category": "compilation",
+     "anchor": "track-01",
+     "no": 1,
+     "disc": null,
+     "title": "名もなき詩",
+     "version": null,
+     "date": "2001-07-11"
+    },
+    {
+     "release": "mrchildren-2011-2015",
+     "category": "compilation",
+     "anchor": "d2-track-07",
+     "no": 7,
+     "disc": 2,
+     "title": "名もなき詩",
+     "version": null,
+     "date": "2022-05-11"
+    },
+    {
+     "release": "shinkai",
+     "category": "studio",
+     "anchor": "track-07",
+     "no": 7,
+     "disc": null,
+     "title": "名もなき詩",
+     "version": null,
+     "date": "1996-06-24"
+    },
+    {
+     "release": "thanksgiving-25-1992-2002",
+     "category": "compilation",
+     "anchor": "track-10",
+     "no": 10,
+     "disc": null,
+     "title": "名もなき詩",
+     "version": null,
+     "date": "2017-05-10"
+    }
+   ],
+   "singles": [
+    {
+     "single": "single-10",
+     "no": 10,
+     "title": "名もなき詩",
+     "date": "1996-02-05",
+     "track": 1,
+     "role": "title",
+     "version": null,
+     "cover": "list/single-10.webp",
+     "digitalOnly": false
+    },
+    {
+     "single": "single-10",
+     "no": 10,
+     "title": "名もなき詩",
+     "date": "1996-02-05",
+     "track": 3,
+     "role": "coupling",
+     "version": "Instrumental version",
+     "cover": "list/single-10.webp",
+     "digitalOnly": false
+    }
+   ],
+   "home": {
+    "type": "release",
+    "release": "shinkai",
+    "anchor": "track-07"
+   }
+  },
+  {
+   "id": "prism",
+   "title": "Prism",
+   "appearances": [
+    {
+     "release": "1-42",
+     "category": "live",
+     "anchor": "d1-track-04",
+     "no": 4,
+     "disc": 1,
+     "title": "Prism",
+     "version": null,
+     "date": "1999-09-08"
+    },
+    {
+     "release": "discovery",
+     "category": "studio",
+     "anchor": "track-03",
+     "no": 3,
+     "disc": null,
+     "title": "Prism",
+     "version": null,
+     "date": "1999-02-03"
+    }
+   ],
+   "singles": [
+    {
+     "single": "single-15",
+     "no": 15,
+     "title": "終わりなき旅",
+     "date": "1998-10-21",
+     "track": 2,
+     "role": "coupling",
+     "version": null,
+     "cover": "list/single-15.webp",
+     "digitalOnly": false
+    }
+   ],
+   "home": {
+    "type": "release",
+    "release": "discovery",
+    "anchor": "track-03"
+   }
+  },
+  {
+   "id": "everything(itsyou)",
+   "title": "Everything (It's you)",
+   "appearances": [
+    {
+     "release": "1-42",
+     "category": "live",
+     "anchor": "d1-track-05",
+     "no": 5,
+     "disc": 1,
+     "title": "Everything (It's you)",
+     "version": null,
+     "date": "1999-09-08"
+    },
+    {
+     "release": "bolero",
+     "category": "studio",
+     "anchor": "track-02",
+     "no": 2,
+     "disc": null,
+     "title": "Everything (It's you)",
+     "version": null,
+     "date": "1997-03-05"
+    },
+    {
+     "release": "mrchildren-1996-2000",
+     "category": "compilation",
+     "anchor": "track-04",
+     "no": 4,
+     "disc": null,
+     "title": "Everything(It's you)",
+     "version": null,
+     "date": "2001-07-11"
+    },
+    {
+     "release": "thanksgiving-25-1992-2002",
+     "category": "compilation",
+     "anchor": "track-13",
+     "no": 13,
+     "disc": null,
+     "title": "Everything（It's you）",
+     "version": null,
+     "date": "2017-05-10"
+    }
+   ],
+   "singles": [
+    {
+     "single": "single-13",
+     "no": 13,
+     "title": "Everything（It's you）",
+     "date": "1997-02-05",
+     "track": 1,
+     "role": "title",
+     "version": null,
+     "cover": "list/single-13.webp",
+     "digitalOnly": false
+    }
+   ],
+   "home": {
+    "type": "release",
+    "release": "bolero",
+    "anchor": "track-02"
+   }
+  },
+  {
+   "id": "illbe",
+   "title": "I'll be",
+   "appearances": [
+    {
+     "release": "1-42",
+     "category": "live",
+     "anchor": "d1-track-06",
+     "no": 6,
+     "disc": 1,
+     "title": "I'll be",
+     "version": null,
+     "date": "1999-09-08"
+    },
+    {
+     "release": "discovery",
+     "category": "studio",
+     "anchor": "track-07",
+     "no": 7,
+     "disc": null,
+     "title": "I'll be",
+     "version": null,
+     "date": "1999-02-03"
+    },
+    {
+     "release": "thanksgiving-25-1992-2002",
+     "category": "compilation",
+     "anchor": "track-17",
+     "no": 17,
+     "disc": null,
+     "title": "I'LL BE",
+     "version": null,
+     "date": "2017-05-10"
+    }
+   ],
+   "singles": [
+    {
+     "single": "single-17",
+     "no": 17,
+     "title": "I'LL BE",
+     "date": "1999-05-12",
+     "track": 1,
+     "role": "title",
+     "version": null,
+     "cover": "list/single-17.webp",
+     "digitalOnly": false
+    }
+   ],
+   "home": {
+    "type": "release",
+    "release": "discovery",
+    "anchor": "track-07"
+   }
+  },
+  {
+   "id": "花mémentomori",
+   "title": "花 －Memento-Mori－",
+   "appearances": [
+    {
+     "release": "1-42",
+     "category": "live",
+     "anchor": "d1-track-07",
+     "no": 7,
+     "disc": 1,
+     "title": "花 －Memento-Mori－",
+     "version": null,
+     "date": "1999-09-08"
+    },
+    {
+     "release": "mrchildren-1996-2000",
+     "category": "compilation",
+     "anchor": "track-02",
+     "no": 2,
+     "disc": null,
+     "title": "花 －Memento-Mori－",
+     "version": null,
+     "date": "2001-07-11"
+    },
+    {
+     "release": "shinkai",
+     "category": "studio",
+     "anchor": "track-13",
+     "no": 13,
+     "disc": null,
+     "title": "花 －Memento-Mori－",
+     "version": null,
+     "date": "1996-06-24"
+    },
+    {
+     "release": "thanksgiving-25-1992-2002",
+     "category": "compilation",
+     "anchor": "track-11",
+     "no": 11,
+     "disc": null,
+     "title": "花 －Memento-Mori－",
+     "version": null,
+     "date": "2017-05-10"
+    }
+   ],
+   "singles": [
+    {
+     "single": "single-11",
+     "no": 11,
+     "title": "花 －Memento-Mori－",
+     "date": "1996-04-10",
+     "track": 1,
+     "role": "title",
+     "version": null,
+     "cover": "list/single-11.webp",
+     "digitalOnly": false
+    }
+   ],
+   "home": {
+    "type": "release",
+    "release": "shinkai",
+    "anchor": "track-13"
+   }
+  },
+  {
+   "id": "simple",
+   "title": "Simple",
+   "appearances": [
+    {
+     "release": "1-42",
+     "category": "live",
+     "anchor": "d1-track-08",
+     "no": 8,
+     "disc": 1,
+     "title": "Simple",
+     "version": null,
+     "date": "1999-09-08"
+    },
+    {
+     "release": "discovery",
+     "category": "studio",
+     "anchor": "track-06",
+     "no": 6,
+     "disc": null,
+     "title": "Simple",
+     "version": null,
+     "date": "1999-02-03"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "discovery",
+    "anchor": "track-06"
+   }
+  },
+  {
+   "id": "ラヴコネクション",
+   "title": "ラヴ コネクション",
+   "appearances": [
+    {
+     "release": "1-42",
+     "category": "live",
+     "anchor": "d2-track-01",
+     "no": 1,
+     "disc": 2,
+     "title": "ラヴ コネクション",
+     "version": null,
+     "date": "1999-09-08"
+    },
+    {
+     "release": "atomic-heart",
+     "category": "studio",
+     "anchor": "track-03",
+     "no": 3,
+     "disc": null,
+     "title": "ラヴ コネクション",
+     "version": null,
+     "date": "1994-09-01"
+    },
+    {
+     "release": "land-in-asia",
+     "category": "other",
+     "anchor": "track-04",
+     "no": 4,
+     "disc": null,
+     "title": "ラヴ コネクション",
+     "version": null,
+     "date": "1996-01-02"
+    }
+   ],
+   "singles": [
+    {
+     "single": "single-06",
+     "no": 6,
+     "title": "Tomorrow never knows",
+     "date": "1994-11-10",
+     "track": 2,
+     "role": "coupling",
+     "version": null,
+     "cover": "list/single-06.webp",
+     "digitalOnly": false
+    }
+   ],
+   "home": {
+    "type": "release",
+    "release": "atomic-heart",
+    "anchor": "track-03"
+   }
+  },
+  {
+   "id": "dancedancedance",
+   "title": "Dance Dance Dance",
+   "appearances": [
+    {
+     "release": "1-42",
+     "category": "live",
+     "anchor": "d2-track-02",
+     "no": 2,
+     "disc": 2,
+     "title": "Dance Dance Dance",
+     "version": null,
+     "date": "1999-09-08"
+    },
+    {
+     "release": "atomic-heart",
+     "category": "studio",
+     "anchor": "track-02",
+     "no": 2,
+     "disc": null,
+     "title": "Dance Dance Dance",
+     "version": null,
+     "date": "1994-09-01"
+    },
+    {
+     "release": "land-in-asia",
+     "category": "other",
+     "anchor": "track-03",
+     "no": 3,
+     "disc": null,
+     "title": "Dance Dance Dance",
+     "version": null,
+     "date": "1996-01-02"
+    },
+    {
+     "release": "mrchildren-1992-1995",
+     "category": "compilation",
+     "anchor": "track-09",
+     "no": 9,
+     "disc": null,
+     "title": "Dance Dance Dance",
+     "version": null,
+     "date": "2001-07-11"
+    },
+    {
+     "release": "mrchildren-2011-2015",
+     "category": "compilation",
+     "anchor": "d2-track-02",
+     "no": 2,
+     "disc": 2,
+     "title": "Dance Dance Dance",
+     "version": null,
+     "date": "2022-05-11"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "atomic-heart",
+    "anchor": "track-02"
+   }
+  },
+  {
+   "id": "ニシエヒガシエ",
+   "title": "ニシエヒガシエ",
+   "appearances": [
+    {
+     "release": "1-42",
+     "category": "live",
+     "anchor": "d2-track-03",
+     "no": 3,
+     "disc": 2,
+     "title": "ニシエヒガシエ",
+     "version": null,
+     "date": "1999-09-08"
+    },
+    {
+     "release": "discovery",
+     "category": "studio",
+     "anchor": "track-05",
+     "no": 5,
+     "disc": null,
+     "title": "ニシエヒガシエ",
+     "version": null,
+     "date": "1999-02-03"
+    },
+    {
+     "release": "mrchildren-1996-2000",
+     "category": "compilation",
+     "anchor": "track-06",
+     "no": 6,
+     "disc": null,
+     "title": "ニシエヒガシエ",
+     "version": null,
+     "date": "2001-07-11"
+    },
+    {
+     "release": "mrchildren-2011-2015",
+     "category": "compilation",
+     "anchor": "d2-track-08",
+     "no": 8,
+     "disc": 2,
+     "title": "ニシエヒガシエ",
+     "version": null,
+     "date": "2022-05-11"
+    },
+    {
+     "release": "thanksgiving-25-1992-2002",
+     "category": "compilation",
+     "anchor": "track-14",
+     "no": 14,
+     "disc": null,
+     "title": "ニシエヒガシエ",
+     "version": null,
+     "date": "2017-05-10"
+    }
+   ],
+   "singles": [
+    {
+     "single": "single-14",
+     "no": 14,
+     "title": "ニシエヒガシエ",
+     "date": "1998-02-11",
+     "track": 1,
+     "role": "title",
+     "version": null,
+     "cover": "list/single-14.webp",
+     "digitalOnly": false
+    },
+    {
+     "single": "single-14",
+     "no": 14,
+     "title": "ニシエヒガシエ",
+     "date": "1998-02-11",
+     "track": 2,
+     "role": "coupling",
+     "version": "EAST Remix",
+     "cover": "list/single-14.webp",
+     "digitalOnly": false
+    },
+    {
+     "single": "single-14",
+     "no": 14,
+     "title": "ニシエヒガシエ",
+     "date": "1998-02-11",
+     "track": 3,
+     "role": "coupling",
+     "version": "WEST Remix",
+     "cover": "list/single-14.webp",
+     "digitalOnly": false
+    }
+   ],
+   "home": {
+    "type": "release",
+    "release": "discovery",
+    "anchor": "track-05"
+   }
+  },
+  {
+   "id": "ラララ",
+   "title": "ラララ",
+   "appearances": [
+    {
+     "release": "1-42",
+     "category": "live",
+     "anchor": "d2-track-04",
+     "no": 4,
+     "disc": 2,
+     "title": "ラララ",
+     "version": null,
+     "date": "1999-09-08"
+    },
+    {
+     "release": "discovery",
+     "category": "studio",
+     "anchor": "track-09",
+     "no": 9,
+     "disc": null,
+     "title": "ラララ",
+     "version": null,
+     "date": "1999-02-03"
+    },
+    {
+     "release": "mrchildren-1996-2000",
+     "category": "compilation",
+     "anchor": "track-09",
+     "no": 9,
+     "disc": null,
+     "title": "ラララ",
+     "version": null,
+     "date": "2001-07-11"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "discovery",
+    "anchor": "track-09"
+   }
+  },
+  {
+   "id": "tomorrowneverknows",
+   "title": "Tomorrow never knows",
+   "appearances": [
+    {
+     "release": "1-42",
+     "category": "live",
+     "anchor": "d2-track-05",
+     "no": 5,
+     "disc": 2,
+     "title": "Tomorrow never knows",
+     "version": null,
+     "date": "1999-09-08"
+    },
+    {
+     "release": "bolero",
+     "category": "studio",
+     "anchor": "track-12",
+     "no": 12,
+     "disc": null,
+     "title": "Tomorrow never knows (remix)",
+     "version": "remix",
+     "date": "1997-03-05"
+    },
+    {
+     "release": "land-in-asia",
+     "category": "other",
+     "anchor": "track-02",
+     "no": 2,
+     "disc": null,
+     "title": "Tomorrow never knows",
+     "version": null,
+     "date": "1996-01-02"
+    },
+    {
+     "release": "mrchildren-1992-1995",
+     "category": "compilation",
+     "anchor": "track-12",
+     "no": 12,
+     "disc": null,
+     "title": "Tomorrow never knows",
+     "version": null,
+     "date": "2001-07-11"
+    },
+    {
+     "release": "mrchildren-2011-2015",
+     "category": "compilation",
+     "anchor": "d2-track-05",
+     "no": 5,
+     "disc": 2,
+     "title": "Tomorrow never knows",
+     "version": null,
+     "date": "2022-05-11"
+    },
+    {
+     "release": "thanksgiving-25-1992-2002",
+     "category": "compilation",
+     "anchor": "track-06",
+     "no": 6,
+     "disc": null,
+     "title": "Tomorrow never knows",
+     "version": null,
+     "date": "2017-05-10"
+    }
+   ],
+   "singles": [
+    {
+     "single": "single-06",
+     "no": 6,
+     "title": "Tomorrow never knows",
+     "date": "1994-11-10",
+     "track": 1,
+     "role": "title",
+     "version": null,
+     "cover": "list/single-06.webp",
+     "digitalOnly": false
+    },
+    {
+     "single": "single-06",
+     "no": 6,
+     "title": "Tomorrow never knows",
+     "date": "1994-11-10",
+     "track": 3,
+     "role": "coupling",
+     "version": "Instrumental Version",
+     "cover": "list/single-06.webp",
+     "digitalOnly": false
+    }
+   ],
+   "home": {
+    "type": "release",
+    "release": "bolero",
+    "anchor": "track-12"
+   }
+  },
+  {
+   "id": "終わりなき旅",
+   "title": "終わりなき旅",
+   "appearances": [
+    {
+     "release": "1-42",
+     "category": "live",
+     "anchor": "d2-track-06",
+     "no": 6,
+     "disc": 2,
+     "title": "終わりなき旅",
+     "version": null,
+     "date": "1999-09-08"
+    },
+    {
+     "release": "discovery",
+     "category": "studio",
+     "anchor": "track-10",
+     "no": 10,
+     "disc": null,
+     "title": "終わりなき旅",
+     "version": null,
+     "date": "1999-02-03"
+    },
+    {
+     "release": "mrchildren-1996-2000",
+     "category": "compilation",
+     "anchor": "track-08",
+     "no": 8,
+     "disc": null,
+     "title": "終わりなき旅",
+     "version": null,
+     "date": "2001-07-11"
+    },
+    {
+     "release": "mrchildren-2011-2015",
+     "category": "compilation",
+     "anchor": "d2-track-13",
+     "no": 13,
+     "disc": 2,
+     "title": "終わりなき旅",
+     "version": null,
+     "date": "2022-05-11"
+    },
+    {
+     "release": "thanksgiving-25-1992-2002",
+     "category": "compilation",
+     "anchor": "track-15",
+     "no": 15,
+     "disc": null,
+     "title": "終わりなき旅",
+     "version": null,
+     "date": "2017-05-10"
+    }
+   ],
+   "singles": [
+    {
+     "single": "single-15",
+     "no": 15,
+     "title": "終わりなき旅",
+     "date": "1998-10-21",
+     "track": 1,
+     "role": "title",
+     "version": null,
+     "cover": "list/single-15.webp",
+     "digitalOnly": false
+    },
+    {
+     "single": "single-37",
+     "no": 37,
+     "title": "himawari",
+     "date": "2017-07-26",
+     "track": 5,
+     "role": "coupling",
+     "version": "2017.4.23 YOKOHAMA",
+     "cover": "list/single-37.webp",
+     "digitalOnly": false
+    }
+   ],
+   "home": {
+    "type": "release",
+    "release": "discovery",
+    "anchor": "track-10"
+   }
+  },
+  {
+   "id": "光の射す方へ",
+   "title": "光の射す方へ",
+   "appearances": [
+    {
+     "release": "1-42",
+     "category": "live",
+     "anchor": "d2-track-07",
+     "no": 7,
+     "disc": 2,
+     "title": "光の射す方へ",
+     "version": null,
+     "date": "1999-09-08"
+    },
+    {
+     "release": "discovery",
+     "category": "studio",
+     "anchor": "track-02",
+     "no": 2,
+     "disc": null,
+     "title": "光の射す方へ",
+     "version": null,
+     "date": "1999-02-03"
+    },
+    {
+     "release": "mrchildren-1996-2000",
+     "category": "compilation",
+     "anchor": "track-07",
+     "no": 7,
+     "disc": null,
+     "title": "光の射す方へ",
+     "version": null,
+     "date": "2001-07-11"
+    },
+    {
+     "release": "mrchildren-2011-2015",
+     "category": "compilation",
+     "anchor": "d2-track-09",
+     "no": 9,
+     "disc": 2,
+     "title": "光の射す方へ",
+     "version": null,
+     "date": "2022-05-11"
+    },
+    {
+     "release": "thanksgiving-25-1992-2002",
+     "category": "compilation",
+     "anchor": "track-16",
+     "no": 16,
+     "disc": null,
+     "title": "光の射す方へ",
+     "version": null,
+     "date": "2017-05-10"
+    }
+   ],
+   "singles": [
+    {
+     "single": "single-16",
+     "no": 16,
+     "title": "光の射す方へ",
+     "date": "1999-01-13",
+     "track": 1,
+     "role": "title",
+     "version": null,
+     "cover": "list/single-16.webp",
+     "digitalOnly": false
+    }
+   ],
+   "home": {
+    "type": "release",
+    "release": "discovery",
+    "anchor": "track-02"
+   }
+  },
+  {
+   "id": "innocentworld",
+   "title": "innocent world",
+   "appearances": [
+    {
+     "release": "1-42",
+     "category": "live",
+     "anchor": "d2-track-08",
+     "no": 8,
+     "disc": 2,
+     "title": "innocent world",
+     "version": null,
+     "date": "1999-09-08"
+    },
+    {
+     "release": "atomic-heart",
+     "category": "studio",
+     "anchor": "track-04",
+     "no": 4,
+     "disc": null,
+     "title": "innocent world",
+     "version": null,
+     "date": "1994-09-01"
+    },
+    {
+     "release": "land-in-asia",
+     "category": "other",
+     "anchor": "track-12",
+     "no": 12,
+     "disc": null,
+     "title": "innocent world",
+     "version": null,
+     "date": "1996-01-02"
+    },
+    {
+     "release": "mrchildren-1992-1995",
+     "category": "compilation",
+     "anchor": "track-08",
+     "no": 8,
+     "disc": null,
+     "title": "innocent world",
+     "version": null,
+     "date": "2001-07-11"
+    },
+    {
+     "release": "mrchildren-2011-2015",
+     "category": "compilation",
+     "anchor": "d2-track-01",
+     "no": 1,
+     "disc": 2,
+     "title": "innocent world",
+     "version": null,
+     "date": "2022-05-11"
+    },
+    {
+     "release": "thanksgiving-25-1992-2002",
+     "category": "compilation",
+     "anchor": "track-05",
+     "no": 5,
+     "disc": null,
+     "title": "innocent world",
+     "version": null,
+     "date": "2017-05-10"
+    }
+   ],
+   "singles": [
+    {
+     "single": "single-05",
+     "no": 5,
+     "title": "innocent world",
+     "date": "1994-06-01",
+     "track": 1,
+     "role": "title",
+     "version": null,
+     "cover": "list/single-05.webp",
+     "digitalOnly": false
+    },
+    {
+     "single": "single-05",
+     "no": 5,
+     "title": "innocent world",
+     "date": "1994-06-01",
+     "track": 3,
+     "role": "coupling",
+     "version": "Instrumental Version",
+     "cover": "list/single-05.webp",
+     "digitalOnly": false
+    }
+   ],
+   "home": {
+    "type": "release",
+    "release": "atomic-heart",
+    "anchor": "track-04"
+   }
+  },
+  {
+   "id": "image",
+   "title": "Image",
+   "appearances": [
+    {
+     "release": "1-42",
+     "category": "live",
+     "anchor": "d2-track-09",
+     "no": 9,
+     "disc": 2,
+     "title": "Image",
+     "version": null,
+     "date": "1999-09-08"
+    },
+    {
+     "release": "discovery",
+     "category": "studio",
+     "anchor": "track-11",
+     "no": 11,
+     "disc": null,
+     "title": "Image",
+     "version": null,
+     "date": "1999-02-03"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "discovery",
+    "anchor": "track-11"
+   }
+  },
+  {
+   "id": "抱きしめたい",
+   "title": "抱きしめたい",
+   "appearances": [
+    {
+     "release": "1-42",
+     "category": "live",
+     "anchor": "d2-track-10",
+     "no": 10,
+     "disc": 2,
+     "title": "抱きしめたい",
+     "version": null,
+     "date": "1999-09-08"
+    },
+    {
+     "release": "kind-of-love",
+     "category": "studio",
+     "anchor": "track-04",
+     "no": 4,
+     "disc": null,
+     "title": "抱きしめたい",
+     "version": null,
+     "date": "1992-12-01"
+    },
+    {
+     "release": "land-in-asia",
+     "category": "other",
+     "anchor": "track-05",
+     "no": 5,
+     "disc": null,
+     "title": "抱きしめたい",
+     "version": null,
+     "date": "1996-01-02"
+    },
+    {
+     "release": "mrchildren-1992-1995",
+     "category": "compilation",
+     "anchor": "track-03",
+     "no": 3,
+     "disc": null,
+     "title": "抱きしめたい",
+     "version": null,
+     "date": "2001-07-11"
+    },
+    {
+     "release": "mrchildren-2011-2015",
+     "category": "compilation",
+     "anchor": "d2-track-03",
+     "no": 3,
+     "disc": 2,
+     "title": "抱きしめたい",
+     "version": null,
+     "date": "2022-05-11"
+    },
+    {
+     "release": "thanksgiving-25-1992-2002",
+     "category": "compilation",
+     "anchor": "track-02",
+     "no": 2,
+     "disc": null,
+     "title": "抱きしめたい",
+     "version": null,
+     "date": "2017-05-10"
+    }
+   ],
+   "singles": [
+    {
+     "single": "single-02",
+     "no": 2,
+     "title": "抱きしめたい",
+     "date": "1992-12-01",
+     "track": 1,
+     "role": "title",
+     "version": null,
+     "cover": "list/single-02.webp",
+     "digitalOnly": false
+    },
+    {
+     "single": "single-02",
+     "no": 2,
+     "title": "抱きしめたい",
+     "date": "1992-12-01",
+     "track": 3,
+     "role": "coupling",
+     "version": "Instrumental Version",
+     "cover": "list/single-02.webp",
+     "digitalOnly": false
+    }
+   ],
+   "home": {
+    "type": "release",
+    "release": "kind-of-love",
+    "anchor": "track-04"
+   }
+  },
+  {
+   "id": "hypnosis",
+   "title": "hypnosis",
+   "appearances": [
+    {
+     "release": "an-imitation-blood-orange",
+     "category": "studio",
+     "anchor": "track-01",
+     "no": 1,
+     "disc": null,
+     "title": "hypnosis",
+     "version": null,
+     "date": "2012-11-28"
+    },
+    {
+     "release": "mrchildren-2011-2015",
+     "category": "compilation",
+     "anchor": "d1-track-01",
+     "no": 1,
+     "disc": 1,
+     "title": "hypnosis",
+     "version": null,
+     "date": "2022-05-11"
+    }
+   ],
+   "singles": [
+    {
+     "single": "digital-04",
+     "no": 104,
+     "title": "hypnosis",
+     "date": "2012-07-11",
+     "track": 1,
+     "role": "title",
+     "version": null,
+     "cover": null,
+     "digitalOnly": true
+    }
+   ],
+   "home": {
+    "type": "release",
+    "release": "an-imitation-blood-orange",
+    "anchor": "track-01"
+   }
+  },
+  {
+   "id": "marshmallowday",
+   "title": "Marshmallow day",
+   "appearances": [
+    {
+     "release": "an-imitation-blood-orange",
+     "category": "studio",
+     "anchor": "track-02",
+     "no": 2,
+     "disc": null,
+     "title": "Marshmallow day",
+     "version": null,
+     "date": "2012-11-28"
+    },
+    {
+     "release": "mrchildren-2011-2015",
+     "category": "compilation",
+     "anchor": "d1-track-03",
+     "no": 3,
+     "disc": 1,
+     "title": "Marshmallow day",
+     "version": null,
+     "date": "2022-05-11"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "an-imitation-blood-orange",
+    "anchor": "track-02"
+   }
+  },
+  {
+   "id": "endoftheday",
+   "title": "End of the day",
+   "appearances": [
+    {
+     "release": "an-imitation-blood-orange",
+     "category": "studio",
+     "anchor": "track-03",
+     "no": 3,
+     "disc": null,
+     "title": "End of the day",
+     "version": null,
+     "date": "2012-11-28"
+    },
+    {
+     "release": "mrchildren-2011-2015",
+     "category": "compilation",
+     "anchor": "d1-track-05",
+     "no": 5,
+     "disc": 1,
+     "title": "End of the day",
+     "version": null,
+     "date": "2022-05-11"
+    },
+    {
+     "release": "thanksgiving-25-2003-2015",
+     "category": "compilation",
+     "anchor": "track-20",
+     "no": 20,
+     "disc": null,
+     "title": "End of the day",
+     "version": null,
+     "date": "2017-05-10"
+    }
+   ],
+   "singles": [
+    {
+     "single": "single-34",
+     "no": 34,
+     "title": "祈り 〜涙の軌道 / End of the day / pieces",
+     "date": "2012-04-18",
+     "track": 2,
+     "role": "double-a",
+     "version": null,
+     "cover": "list/single-34.webp",
+     "digitalOnly": false
+    }
+   ],
+   "home": {
+    "type": "release",
+    "release": "an-imitation-blood-orange",
+    "anchor": "track-03"
+   }
+  },
+  {
+   "id": "常套句",
+   "title": "常套句",
+   "appearances": [
+    {
+     "release": "an-imitation-blood-orange",
+     "category": "studio",
+     "anchor": "track-04",
+     "no": 4,
+     "disc": null,
+     "title": "常套句",
+     "version": null,
+     "date": "2012-11-28"
+    },
+    {
+     "release": "mrchildren-2011-2015",
+     "category": "compilation",
+     "anchor": "d1-track-07",
+     "no": 7,
+     "disc": 1,
+     "title": "常套句",
+     "version": null,
+     "date": "2022-05-11"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "an-imitation-blood-orange",
+    "anchor": "track-04"
+   }
+  },
+  {
+   "id": "pieces",
+   "title": "pieces",
+   "appearances": [
+    {
+     "release": "an-imitation-blood-orange",
+     "category": "studio",
+     "anchor": "track-05",
+     "no": 5,
+     "disc": null,
+     "title": "pieces",
+     "version": null,
+     "date": "2012-11-28"
+    },
+    {
+     "release": "mrchildren-2011-2015",
+     "category": "compilation",
+     "anchor": "d1-track-06",
+     "no": 6,
+     "disc": 1,
+     "title": "pieces",
+     "version": null,
+     "date": "2022-05-11"
+    },
+    {
+     "release": "thanksgiving-25-2003-2015",
+     "category": "compilation",
+     "anchor": "track-21",
+     "no": 21,
+     "disc": null,
+     "title": "pieces",
+     "version": null,
+     "date": "2017-05-10"
+    }
+   ],
+   "singles": [
+    {
+     "single": "single-34",
+     "no": 34,
+     "title": "祈り 〜涙の軌道 / End of the day / pieces",
+     "date": "2012-04-18",
+     "track": 3,
+     "role": "double-a",
+     "version": null,
+     "cover": "list/single-34.webp",
+     "digitalOnly": false
+    }
+   ],
+   "home": {
+    "type": "release",
+    "release": "an-imitation-blood-orange",
+    "anchor": "track-05"
+   }
+  },
+  {
+   "id": "イミテーションの木",
+   "title": "イミテーションの木",
+   "appearances": [
+    {
+     "release": "an-imitation-blood-orange",
+     "category": "studio",
+     "anchor": "track-06",
+     "no": 6,
+     "disc": null,
+     "title": "イミテーションの木",
+     "version": null,
+     "date": "2012-11-28"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "an-imitation-blood-orange",
+    "anchor": "track-06"
+   }
+  },
+  {
+   "id": "かぞえうた",
+   "title": "かぞえうた",
+   "appearances": [
+    {
+     "release": "an-imitation-blood-orange",
+     "category": "studio",
+     "anchor": "track-07",
+     "no": 7,
+     "disc": null,
+     "title": "かぞえうた",
+     "version": null,
+     "date": "2012-11-28"
+    }
+   ],
+   "singles": [
+    {
+     "single": "digital-03",
+     "no": 103,
+     "title": "かぞえうた",
+     "date": "2011-04-04",
+     "track": 1,
+     "role": "title",
+     "version": null,
+     "cover": "list/digital-03.webp",
+     "digitalOnly": true
+    }
+   ],
+   "home": {
+    "type": "release",
+    "release": "an-imitation-blood-orange",
+    "anchor": "track-07"
+   }
+  },
+  {
+   "id": "インマイタウン",
+   "title": "インマイタウン",
+   "appearances": [
+    {
+     "release": "an-imitation-blood-orange",
+     "category": "studio",
+     "anchor": "track-08",
+     "no": 8,
+     "disc": null,
+     "title": "インマイタウン",
+     "version": null,
+     "date": "2012-11-28"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "an-imitation-blood-orange",
+    "anchor": "track-08"
+   }
+  },
+  {
+   "id": "過去と未来と交信する男",
+   "title": "過去と未来と交信する男",
+   "appearances": [
+    {
+     "release": "an-imitation-blood-orange",
+     "category": "studio",
+     "anchor": "track-09",
+     "no": 9,
+     "disc": null,
+     "title": "過去と未来と交信する男",
+     "version": null,
+     "date": "2012-11-28"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "an-imitation-blood-orange",
+    "anchor": "track-09"
+   }
+  },
+  {
+   "id": "happysong",
+   "title": "Happy Song",
+   "appearances": [
+    {
+     "release": "an-imitation-blood-orange",
+     "category": "studio",
+     "anchor": "track-10",
+     "no": 10,
+     "disc": null,
+     "title": "Happy Song",
+     "version": null,
+     "date": "2012-11-28"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "an-imitation-blood-orange",
+    "anchor": "track-10"
+   }
+  },
+  {
+   "id": "祈り涙の軌道",
+   "title": "祈り 〜涙の軌道",
+   "appearances": [
+    {
+     "release": "an-imitation-blood-orange",
+     "category": "studio",
+     "anchor": "track-11",
+     "no": 11,
+     "disc": null,
+     "title": "祈り 〜涙の軌道",
+     "version": null,
+     "date": "2012-11-28"
+    },
+    {
+     "release": "mrchildren-2011-2015",
+     "category": "compilation",
+     "anchor": "d1-track-04",
+     "no": 4,
+     "disc": 1,
+     "title": "祈り 〜涙の軌道",
+     "version": null,
+     "date": "2022-05-11"
+    },
+    {
+     "release": "thanksgiving-25-2003-2015",
+     "category": "compilation",
+     "anchor": "track-19",
+     "no": 19,
+     "disc": null,
+     "title": "祈り 〜涙の軌道",
+     "version": null,
+     "date": "2017-05-10"
+    }
+   ],
+   "singles": [
+    {
+     "single": "single-34",
+     "no": 34,
+     "title": "祈り 〜涙の軌道 / End of the day / pieces",
+     "date": "2012-04-18",
+     "track": 1,
+     "role": "double-a",
+     "version": null,
+     "cover": "list/single-34.webp",
+     "digitalOnly": false
+    }
+   ],
+   "home": {
+    "type": "release",
+    "release": "an-imitation-blood-orange",
+    "anchor": "track-11"
+   }
+  },
+  {
+   "id": "printing",
+   "title": "Printing",
+   "appearances": [
+    {
+     "release": "atomic-heart",
+     "category": "studio",
+     "anchor": "track-01",
+     "no": 1,
+     "disc": null,
+     "title": "Printing",
+     "version": null,
+     "date": "1994-09-01"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "atomic-heart",
+    "anchor": "track-01"
+   }
+  },
+  {
+   "id": "クラスメイト",
+   "title": "クラスメイト",
+   "appearances": [
+    {
+     "release": "atomic-heart",
+     "category": "studio",
+     "anchor": "track-05",
+     "no": 5,
+     "disc": null,
+     "title": "クラスメイト",
+     "version": null,
+     "date": "1994-09-01"
+    },
+    {
+     "release": "land-in-asia",
+     "category": "other",
+     "anchor": "track-10",
+     "no": 10,
+     "disc": null,
+     "title": "クラスメイト",
+     "version": null,
+     "date": "1996-01-02"
+    }
+   ],
+   "singles": [
+    {
+     "single": "single-07",
+     "no": 7,
+     "title": "everybody goes －秩序のない現代にドロップキック－",
+     "date": "1994-12-12",
+     "track": 2,
+     "role": "coupling",
+     "version": null,
+     "cover": "list/single-07.webp",
+     "digitalOnly": false
+    }
+   ],
+   "home": {
+    "type": "release",
+    "release": "atomic-heart",
+    "anchor": "track-05"
+   }
+  },
+  {
+   "id": "crossroad",
+   "title": "CROSS ROAD",
+   "appearances": [
+    {
+     "release": "atomic-heart",
+     "category": "studio",
+     "anchor": "track-06",
+     "no": 6,
+     "disc": null,
+     "title": "CROSS ROAD",
+     "version": null,
+     "date": "1994-09-01"
+    },
+    {
+     "release": "land-in-asia",
+     "category": "other",
+     "anchor": "track-11",
+     "no": 11,
+     "disc": null,
+     "title": "CROSS ROAD",
+     "version": null,
+     "date": "1996-01-02"
+    },
+    {
+     "release": "mrchildren-1992-1995",
+     "category": "compilation",
+     "anchor": "track-07",
+     "no": 7,
+     "disc": null,
+     "title": "CROSS ROAD",
+     "version": null,
+     "date": "2001-07-11"
+    },
+    {
+     "release": "mrchildren-2011-2015",
+     "category": "compilation",
+     "anchor": "d2-track-04",
+     "no": 4,
+     "disc": 2,
+     "title": "CROSS ROAD",
+     "version": null,
+     "date": "2022-05-11"
+    },
+    {
+     "release": "thanksgiving-25-1992-2002",
+     "category": "compilation",
+     "anchor": "track-04",
+     "no": 4,
+     "disc": null,
+     "title": "CROSS ROAD",
+     "version": null,
+     "date": "2017-05-10"
+    }
+   ],
+   "singles": [
+    {
+     "single": "single-04",
+     "no": 4,
+     "title": "CROSS ROAD",
+     "date": "1993-11-10",
+     "track": 1,
+     "role": "title",
+     "version": null,
+     "cover": "list/single-04.webp",
+     "digitalOnly": false
+    },
+    {
+     "single": "single-04",
+     "no": 4,
+     "title": "CROSS ROAD",
+     "date": "1993-11-10",
+     "track": 3,
+     "role": "coupling",
+     "version": "Instrumental Version",
+     "cover": "list/single-04.webp",
+     "digitalOnly": false
+    }
+   ],
+   "home": {
+    "type": "release",
+    "release": "atomic-heart",
+    "anchor": "track-06"
+   }
+  },
+  {
+   "id": "ジェラシー",
+   "title": "ジェラシー",
+   "appearances": [
+    {
+     "release": "atomic-heart",
+     "category": "studio",
+     "anchor": "track-07",
+     "no": 7,
+     "disc": null,
+     "title": "ジェラシー",
+     "version": null,
+     "date": "1994-09-01"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "atomic-heart",
+    "anchor": "track-07"
+   }
+  },
+  {
+   "id": "asia(エイジア)",
+   "title": "Asia (エイジア)",
+   "appearances": [
+    {
+     "release": "atomic-heart",
+     "category": "studio",
+     "anchor": "track-08",
+     "no": 8,
+     "disc": null,
+     "title": "Asia (エイジア)",
+     "version": null,
+     "date": "1994-09-01"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "atomic-heart",
+    "anchor": "track-08"
+   }
+  },
+  {
+   "id": "rain",
+   "title": "Rain",
+   "appearances": [
+    {
+     "release": "atomic-heart",
+     "category": "studio",
+     "anchor": "track-09",
+     "no": 9,
+     "disc": null,
+     "title": "Rain",
+     "version": null,
+     "date": "1994-09-01"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "atomic-heart",
+    "anchor": "track-09"
+   }
+  },
+  {
+   "id": "雨のち晴れ",
+   "title": "雨のち晴れ",
+   "appearances": [
+    {
+     "release": "atomic-heart",
+     "category": "studio",
+     "anchor": "track-10",
+     "no": 10,
+     "disc": null,
+     "title": "雨のち晴れ",
+     "version": null,
+     "date": "1994-09-01"
+    },
+    {
+     "release": "b-side",
+     "category": "compilation",
+     "anchor": "d1-track-03",
+     "no": 3,
+     "disc": 1,
+     "title": "雨のち晴れ Remix Version",
+     "version": "Remix Version",
+     "date": "2007-05-10"
+    },
+    {
+     "release": "land-in-asia",
+     "category": "other",
+     "anchor": "track-06",
+     "no": 6,
+     "disc": null,
+     "title": "雨のち晴れ",
+     "version": null,
+     "date": "1996-01-02"
+    },
+    {
+     "release": "mrchildren-1992-1995",
+     "category": "compilation",
+     "anchor": "track-10",
+     "no": 10,
+     "disc": null,
+     "title": "雨のち晴れ",
+     "version": null,
+     "date": "2001-07-11"
+    }
+   ],
+   "singles": [
+    {
+     "single": "single-08",
+     "no": 8,
+     "title": "【es】 〜Theme of es〜",
+     "date": "1995-05-10",
+     "track": 2,
+     "role": "coupling",
+     "version": "Remix Version",
+     "cover": "list/single-08.webp",
+     "digitalOnly": false
+    }
+   ],
+   "home": {
+    "type": "release",
+    "release": "atomic-heart",
+    "anchor": "track-10"
+   }
+  },
+  {
+   "id": "roundabout孤独の肖像",
+   "title": "Round About 〜孤独の肖像〜",
+   "appearances": [
+    {
+     "release": "atomic-heart",
+     "category": "studio",
+     "anchor": "track-11",
+     "no": 11,
+     "disc": null,
+     "title": "Round About 〜孤独の肖像〜",
+     "version": null,
+     "date": "1994-09-01"
+    },
+    {
+     "release": "land-in-asia",
+     "category": "other",
+     "anchor": "track-09",
+     "no": 9,
+     "disc": null,
+     "title": "Round About 〜孤独の肖像〜",
+     "version": null,
+     "date": "1996-01-02"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "atomic-heart",
+    "anchor": "track-11"
+   }
+  },
+  {
+   "id": "over",
+   "title": "Over",
+   "appearances": [
+    {
+     "release": "atomic-heart",
+     "category": "studio",
+     "anchor": "track-12",
+     "no": 12,
+     "disc": null,
+     "title": "Over",
+     "version": null,
+     "date": "1994-09-01"
+    },
+    {
+     "release": "mrchildren-1992-1995",
+     "category": "compilation",
+     "anchor": "track-11",
+     "no": 11,
+     "disc": null,
+     "title": "Over",
+     "version": null,
+     "date": "2001-07-11"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "atomic-heart",
+    "anchor": "track-12"
+   }
+  },
+  {
+   "id": "君の事以外は何も考えられない",
+   "title": "君の事以外は何も考えられない",
+   "appearances": [
+    {
+     "release": "b-side",
+     "category": "compilation",
+     "anchor": "d1-track-01",
+     "no": 1,
+     "disc": 1,
+     "title": "君の事以外は何も考えられない",
+     "version": null,
+     "date": "2007-05-10"
+    }
+   ],
+   "singles": [
+    {
+     "single": "single-02",
+     "no": 2,
+     "title": "抱きしめたい",
+     "date": "1992-12-01",
+     "track": 2,
+     "role": "coupling",
+     "version": null,
+     "cover": "list/single-02.webp",
+     "digitalOnly": false
+    }
+   ],
+   "home": {
+    "type": "release",
+    "release": "b-side",
+    "anchor": "d1-track-01"
+   }
+  },
+  {
+   "id": "myconfidencesong",
+   "title": "my confidence song",
+   "appearances": [
+    {
+     "release": "b-side",
+     "category": "compilation",
+     "anchor": "d1-track-02",
+     "no": 2,
+     "disc": 1,
+     "title": "my confidence song",
+     "version": null,
+     "date": "2007-05-10"
+    }
+   ],
+   "singles": [
+    {
+     "single": "single-05",
+     "no": 5,
+     "title": "innocent world",
+     "date": "1994-06-01",
+     "track": 2,
+     "role": "coupling",
+     "version": null,
+     "cover": "list/single-05.webp",
+     "digitalOnly": false
+    }
+   ],
+   "home": {
+    "type": "release",
+    "release": "b-side",
+    "anchor": "d1-track-02"
+   }
+  },
+  {
+   "id": "フラジャイル",
+   "title": "フラジャイル",
+   "appearances": [
+    {
+     "release": "b-side",
+     "category": "compilation",
+     "anchor": "d1-track-04",
+     "no": 4,
+     "disc": 1,
+     "title": "フラジャイル",
+     "version": null,
+     "date": "2007-05-10"
+    }
+   ],
+   "singles": [
+    {
+     "single": "single-09",
+     "no": 9,
+     "title": "シーソーゲーム 〜勇敢な恋の歌〜",
+     "date": "1995-08-10",
+     "track": 2,
+     "role": "coupling",
+     "version": null,
+     "cover": "list/single-09.webp",
+     "digitalOnly": false
+    }
+   ],
+   "home": {
+    "type": "release",
+    "release": "b-side",
+    "anchor": "d1-track-04"
+   }
+  },
+  {
+   "id": "また会えるかな",
+   "title": "また会えるかな",
+   "appearances": [
+    {
+     "release": "b-side",
+     "category": "compilation",
+     "anchor": "d1-track-05",
+     "no": 5,
+     "disc": 1,
+     "title": "また会えるかな",
+     "version": null,
+     "date": "2007-05-10"
+    }
+   ],
+   "singles": [
+    {
+     "single": "single-10",
+     "no": 10,
+     "title": "名もなき詩",
+     "date": "1996-02-05",
+     "track": 2,
+     "role": "coupling",
+     "version": null,
+     "cover": "list/single-10.webp",
+     "digitalOnly": false
+    }
+   ],
+   "home": {
+    "type": "release",
+    "release": "b-side",
+    "anchor": "d1-track-05"
+   }
+  },
+  {
+   "id": "loveisblindness",
+   "title": "Love is Blindness",
+   "appearances": [
+    {
+     "release": "b-side",
+     "category": "compilation",
+     "anchor": "d1-track-06",
+     "no": 6,
+     "disc": 1,
+     "title": "Love is Blindness",
+     "version": null,
+     "date": "2007-05-10"
+    }
+   ],
+   "singles": [
+    {
+     "single": "single-12",
+     "no": 12,
+     "title": "マシンガンをぶっ放せ －Mr.Children Bootleg－",
+     "date": "1996-08-08",
+     "track": 2,
+     "role": "coupling",
+     "version": null,
+     "cover": "list/single-12.webp",
+     "digitalOnly": false
+    }
+   ],
+   "home": {
+    "type": "release",
+    "release": "b-side",
+    "anchor": "d1-track-06"
+   }
+  },
+  {
+   "id": "旅人",
+   "title": "旅人",
+   "appearances": [
+    {
+     "release": "b-side",
+     "category": "compilation",
+     "anchor": "d1-track-07",
+     "no": 7,
+     "disc": 1,
+     "title": "旅人",
+     "version": null,
+     "date": "2007-05-10"
+    }
+   ],
+   "singles": [
+    {
+     "single": "single-12",
+     "no": 12,
+     "title": "マシンガンをぶっ放せ －Mr.Children Bootleg－",
+     "date": "1996-08-08",
+     "track": 3,
+     "role": "coupling",
+     "version": null,
+     "cover": "list/single-12.webp",
+     "digitalOnly": false
+    }
+   ],
+   "home": {
+    "type": "release",
+    "release": "b-side",
+    "anchor": "d1-track-07"
+   }
+  },
+  {
+   "id": "デルモ",
+   "title": "デルモ",
+   "appearances": [
+    {
+     "release": "b-side",
+     "category": "compilation",
+     "anchor": "d1-track-08",
+     "no": 8,
+     "disc": 1,
+     "title": "デルモ",
+     "version": null,
+     "date": "2007-05-10"
+    }
+   ],
+   "singles": [
+    {
+     "single": "single-13",
+     "no": 13,
+     "title": "Everything（It's you）",
+     "date": "1997-02-05",
+     "track": 2,
+     "role": "coupling",
+     "version": null,
+     "cover": "list/single-13.webp",
+     "digitalOnly": false
+    }
+   ],
+   "home": {
+    "type": "release",
+    "release": "b-side",
+    "anchor": "d1-track-08"
+   }
+  },
+  {
+   "id": "独り言",
+   "title": "独り言",
+   "appearances": [
+    {
+     "release": "b-side",
+     "category": "compilation",
+     "anchor": "d1-track-09",
+     "no": 9,
+     "disc": 1,
+     "title": "独り言",
+     "version": null,
+     "date": "2007-05-10"
+    }
+   ],
+   "singles": [
+    {
+     "single": "single-16",
+     "no": 16,
+     "title": "光の射す方へ",
+     "date": "1999-01-13",
+     "track": 2,
+     "role": "coupling",
+     "version": null,
+     "cover": "list/single-16.webp",
+     "digitalOnly": false
+    }
+   ],
+   "home": {
+    "type": "release",
+    "release": "b-side",
+    "anchor": "d1-track-09"
+   }
+  },
+  {
+   "id": "heavenlykiss",
+   "title": "Heavenly kiss",
+   "appearances": [
+    {
+     "release": "b-side",
+     "category": "compilation",
+     "anchor": "d1-track-10",
+     "no": 10,
+     "disc": 1,
+     "title": "Heavenly kiss",
+     "version": null,
+     "date": "2007-05-10"
+    }
+   ],
+   "singles": [
+    {
+     "single": "single-18",
+     "no": 18,
+     "title": "口笛",
+     "date": "2000-01-13",
+     "track": 2,
+     "role": "coupling",
+     "version": null,
+     "cover": "list/single-18.webp",
+     "digitalOnly": false
+    }
+   ],
+   "home": {
+    "type": "release",
+    "release": "b-side",
+    "anchor": "d1-track-10"
+   }
+  },
+  {
+   "id": "1999年、夏、沖縄",
+   "title": "1999年、夏、沖縄",
+   "appearances": [
+    {
+     "release": "b-side",
+     "category": "compilation",
+     "anchor": "d2-track-01",
+     "no": 1,
+     "disc": 2,
+     "title": "1999年、夏、沖縄",
+     "version": null,
+     "date": "2007-05-10"
+    }
+   ],
+   "singles": [
+    {
+     "single": "single-19",
+     "no": 19,
+     "title": "NOT FOUND",
+     "date": "2000-08-09",
+     "track": 2,
+     "role": "coupling",
+     "version": null,
+     "cover": "list/single-19.webp",
+     "digitalOnly": false
+    }
+   ],
+   "home": {
+    "type": "release",
+    "release": "b-side",
+    "anchor": "d2-track-01"
+   }
+  },
+  {
+   "id": "花",
+   "title": "花",
+   "appearances": [
+    {
+     "release": "b-side",
+     "category": "compilation",
+     "anchor": "d2-track-02",
+     "no": 2,
+     "disc": 2,
+     "title": "花",
+     "version": null,
+     "date": "2007-05-10"
+    }
+   ],
+   "singles": [
+    {
+     "single": "single-20",
+     "no": 20,
+     "title": "優しい歌",
+     "date": "2001-08-22",
+     "track": 2,
+     "role": "coupling",
+     "version": null,
+     "cover": "list/single-20.webp",
+     "digitalOnly": false
+    }
+   ],
+   "home": {
+    "type": "release",
+    "release": "b-side",
+    "anchor": "d2-track-02"
+   }
+  },
+  {
+   "id": "さよなら2001年",
+   "title": "さよなら2001年",
+   "appearances": [
+    {
+     "release": "b-side",
+     "category": "compilation",
+     "anchor": "d2-track-03",
+     "no": 3,
+     "disc": 2,
+     "title": "さよなら2001年",
+     "version": null,
+     "date": "2007-05-10"
+    }
+   ],
+   "singles": [
+    {
+     "single": "single-22",
+     "no": 22,
+     "title": "君が好き",
+     "date": "2002-01-01",
+     "track": 2,
+     "role": "coupling",
+     "version": null,
+     "cover": "list/single-22.webp",
+     "digitalOnly": false
+    }
+   ],
+   "home": {
+    "type": "release",
+    "release": "b-side",
+    "anchor": "d2-track-03"
+   }
+  },
+  {
+   "id": "imsorry",
+   "title": "I'm sorry",
+   "appearances": [
+    {
+     "release": "b-side",
+     "category": "compilation",
+     "anchor": "d2-track-04",
+     "no": 4,
+     "disc": 2,
+     "title": "I'm sorry",
+     "version": null,
+     "date": "2007-05-10"
+    }
+   ],
+   "singles": [
+    {
+     "single": "single-23",
+     "no": 23,
+     "title": "Any",
+     "date": "2002-07-10",
+     "track": 2,
+     "role": "coupling",
+     "version": null,
+     "cover": "list/single-23.webp",
+     "digitalOnly": false
+    }
+   ],
+   "home": {
+    "type": "release",
+    "release": "b-side",
+    "anchor": "d2-track-04"
+   }
+  },
+  {
+   "id": "妄想満月",
+   "title": "妄想満月",
+   "appearances": [
+    {
+     "release": "b-side",
+     "category": "compilation",
+     "anchor": "d2-track-05",
+     "no": 5,
+     "disc": 2,
+     "title": "妄想満月",
+     "version": null,
+     "date": "2007-05-10"
+    }
+   ],
+   "singles": [
+    {
+     "single": "single-26",
+     "no": 26,
+     "title": "Sign",
+     "date": "2004-05-26",
+     "track": 2,
+     "role": "coupling",
+     "version": null,
+     "cover": "list/single-26.webp",
+     "digitalOnly": false
+    }
+   ],
+   "home": {
+    "type": "release",
+    "release": "b-side",
+    "anchor": "d2-track-05"
+   }
+  },
+  {
+   "id": "こんな風にひどく蒸し暑い日",
+   "title": "こんな風にひどく蒸し暑い日",
+   "appearances": [
+    {
+     "release": "b-side",
+     "category": "compilation",
+     "anchor": "d2-track-06",
+     "no": 6,
+     "disc": 2,
+     "title": "こんな風にひどく蒸し暑い日",
+     "version": null,
+     "date": "2007-05-10"
+    }
+   ],
+   "singles": [
+    {
+     "single": "single-26",
+     "no": 26,
+     "title": "Sign",
+     "date": "2004-05-26",
+     "track": 3,
+     "role": "coupling",
+     "version": null,
+     "cover": "list/single-26.webp",
+     "digitalOnly": false
+    }
+   ],
+   "home": {
+    "type": "release",
+    "release": "b-side",
+    "anchor": "d2-track-06"
+   }
+  },
+  {
+   "id": "ほころび",
+   "title": "ほころび",
+   "appearances": [
+    {
+     "release": "b-side",
+     "category": "compilation",
+     "anchor": "d2-track-07",
+     "no": 7,
+     "disc": 2,
+     "title": "ほころび",
+     "version": null,
+     "date": "2007-05-10"
+    }
+   ],
+   "singles": [
+    {
+     "single": "single-28",
+     "no": 28,
+     "title": "箒星",
+     "date": "2006-07-05",
+     "track": 2,
+     "role": "coupling",
+     "version": null,
+     "cover": "list/single-28.webp",
+     "digitalOnly": false
+    }
+   ],
+   "home": {
+    "type": "release",
+    "release": "b-side",
+    "anchor": "d2-track-07"
+   }
+  },
+  {
+   "id": "mysweetheart",
+   "title": "my sweet heart",
+   "appearances": [
+    {
+     "release": "b-side",
+     "category": "compilation",
+     "anchor": "d2-track-08",
+     "no": 8,
+     "disc": 2,
+     "title": "my sweet heart",
+     "version": null,
+     "date": "2007-05-10"
+    }
+   ],
+   "singles": [
+    {
+     "single": "single-28",
+     "no": 28,
+     "title": "箒星",
+     "date": "2006-07-05",
+     "track": 3,
+     "role": "coupling",
+     "version": null,
+     "cover": "list/single-28.webp",
+     "digitalOnly": false
+    }
+   ],
+   "home": {
+    "type": "release",
+    "release": "b-side",
+    "anchor": "d2-track-08"
+   }
+  },
+  {
+   "id": "ひびき",
+   "title": "ひびき",
+   "appearances": [
+    {
+     "release": "b-side",
+     "category": "compilation",
+     "anchor": "d2-track-09",
+     "no": 9,
+     "disc": 2,
+     "title": "ひびき",
+     "version": null,
+     "date": "2007-05-10"
+    }
+   ],
+   "singles": [
+    {
+     "single": "single-29",
+     "no": 29,
+     "title": "しるし",
+     "date": "2006-11-15",
+     "track": 2,
+     "role": "coupling",
+     "version": null,
+     "cover": "list/single-29.webp",
+     "digitalOnly": false
+    }
+   ],
+   "home": {
+    "type": "release",
+    "release": "b-side",
+    "anchor": "d2-track-09"
+   }
+  },
+  {
+   "id": "くるみ",
+   "title": "くるみ",
+   "appearances": [
+    {
+     "release": "b-side",
+     "category": "compilation",
+     "anchor": "d2-track-10",
+     "no": 10,
+     "disc": 2,
+     "title": "くるみ -for the Film- 幸福な食卓",
+     "version": "-for the Film- 幸福な食卓",
+     "date": "2007-05-10"
+    },
+    {
+     "release": "mrchildren-2001-2005-micro",
+     "category": "compilation",
+     "anchor": "track-11",
+     "no": 11,
+     "disc": null,
+     "title": "くるみ",
+     "version": null,
+     "date": "2012-05-10"
+    },
+    {
+     "release": "mrchildren-2015-2021-and-now",
+     "category": "compilation",
+     "anchor": "d2-track-03",
+     "no": 3,
+     "disc": 2,
+     "title": "くるみ",
+     "version": null,
+     "date": "2022-05-11"
+    },
+    {
+     "release": "shifuku-no-oto",
+     "category": "studio",
+     "anchor": "track-04",
+     "no": 4,
+     "disc": null,
+     "title": "くるみ",
+     "version": null,
+     "date": "2004-04-07"
+    },
+    {
+     "release": "thanksgiving-25-2003-2015",
+     "category": "compilation",
+     "anchor": "track-02",
+     "no": 2,
+     "disc": null,
+     "title": "くるみ",
+     "version": null,
+     "date": "2017-05-10"
+    }
+   ],
+   "singles": [
+    {
+     "single": "single-25",
+     "no": 25,
+     "title": "掌/くるみ",
+     "date": "2003-11-19",
+     "track": 2,
+     "role": "double-a",
+     "version": null,
+     "cover": "list/single-25.webp",
+     "digitalOnly": false
+    },
+    {
+     "single": "single-29",
+     "no": 29,
+     "title": "しるし",
+     "date": "2006-11-15",
+     "track": 3,
+     "role": "coupling",
+     "version": "-for the Film- 幸福な食卓",
+     "cover": "list/single-29.webp",
+     "digitalOnly": false
+    },
+    {
+     "single": "single-36",
+     "no": 36,
+     "title": "ヒカリノアトリエ",
+     "date": "2017-01-11",
+     "track": 3,
+     "role": "coupling",
+     "version": "Studio Live",
+     "cover": "list/single-36.webp",
+     "digitalOnly": false
+    }
+   ],
+   "home": {
+    "type": "release",
+    "release": "shifuku-no-oto",
+    "anchor": "track-04"
+   }
+  },
+  {
+   "id": "prologue",
+   "title": "prologue",
+   "appearances": [
+    {
+     "release": "bolero",
+     "category": "studio",
+     "anchor": "track-01",
+     "no": 1,
+     "disc": null,
+     "title": "prologue",
+     "version": null,
+     "date": "1997-03-05"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "bolero",
+    "anchor": "track-01"
+   }
+  },
+  {
+   "id": "タイムマシーンに乗って",
+   "title": "タイムマシーンに乗って",
+   "appearances": [
+    {
+     "release": "bolero",
+     "category": "studio",
+     "anchor": "track-03",
+     "no": 3,
+     "disc": null,
+     "title": "タイムマシーンに乗って",
+     "version": null,
+     "date": "1997-03-05"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "bolero",
+    "anchor": "track-03"
+   }
+  },
+  {
+   "id": "brandnewmylover",
+   "title": "Brandnew my lover",
+   "appearances": [
+    {
+     "release": "bolero",
+     "category": "studio",
+     "anchor": "track-04",
+     "no": 4,
+     "disc": null,
+     "title": "Brandnew my lover",
+     "version": null,
+     "date": "1997-03-05"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "bolero",
+    "anchor": "track-04"
+   }
+  },
+  {
+   "id": "【es】themeofes",
+   "title": "【es】 〜Theme of es〜",
+   "appearances": [
+    {
+     "release": "bolero",
+     "category": "studio",
+     "anchor": "track-05",
+     "no": 5,
+     "disc": null,
+     "title": "【es】 〜Theme of es〜",
+     "version": null,
+     "date": "1997-03-05"
+    },
+    {
+     "release": "land-in-asia",
+     "category": "other",
+     "anchor": "track-08",
+     "no": 8,
+     "disc": null,
+     "title": "【es】 〜Theme of es〜",
+     "version": null,
+     "date": "1996-01-02"
+    },
+    {
+     "release": "mrchildren-1992-1995",
+     "category": "compilation",
+     "anchor": "track-14",
+     "no": 14,
+     "disc": null,
+     "title": "【es】 〜Theme of es〜",
+     "version": null,
+     "date": "2001-07-11"
+    },
+    {
+     "release": "thanksgiving-25-1992-2002",
+     "category": "compilation",
+     "anchor": "track-08",
+     "no": 8,
+     "disc": null,
+     "title": "【es】 〜Theme of es〜",
+     "version": null,
+     "date": "2017-05-10"
+    }
+   ],
+   "singles": [
+    {
+     "single": "single-08",
+     "no": 8,
+     "title": "【es】 〜Theme of es〜",
+     "date": "1995-05-10",
+     "track": 1,
+     "role": "title",
+     "version": null,
+     "cover": "list/single-08.webp",
+     "digitalOnly": false
+    }
+   ],
+   "home": {
+    "type": "release",
+    "release": "bolero",
+    "anchor": "track-05"
+   }
+  },
+  {
+   "id": "シーソーゲーム勇敢な恋の歌",
+   "title": "シーソーゲーム 〜勇敢な恋の歌〜",
+   "appearances": [
+    {
+     "release": "bolero",
+     "category": "studio",
+     "anchor": "track-06",
+     "no": 6,
+     "disc": null,
+     "title": "シーソーゲーム 〜勇敢な恋の歌〜",
+     "version": null,
+     "date": "1997-03-05"
+    },
+    {
+     "release": "land-in-asia",
+     "category": "other",
+     "anchor": "track-01",
+     "no": 1,
+     "disc": null,
+     "title": "シーソーゲーム 〜勇敢な恋の歌〜",
+     "version": null,
+     "date": "1996-01-02"
+    },
+    {
+     "release": "mrchildren-1992-1995",
+     "category": "compilation",
+     "anchor": "track-15",
+     "no": 15,
+     "disc": null,
+     "title": "シーソーゲーム 〜勇敢な恋の歌〜",
+     "version": null,
+     "date": "2001-07-11"
+    },
+    {
+     "release": "mrchildren-2011-2015",
+     "category": "compilation",
+     "anchor": "d2-track-06",
+     "no": 6,
+     "disc": 2,
+     "title": "シーソーゲーム 〜勇敢な恋の歌〜",
+     "version": null,
+     "date": "2022-05-11"
+    },
+    {
+     "release": "thanksgiving-25-1992-2002",
+     "category": "compilation",
+     "anchor": "track-09",
+     "no": 9,
+     "disc": null,
+     "title": "シーソーゲーム 〜勇敢な恋の歌〜",
+     "version": null,
+     "date": "2017-05-10"
+    }
+   ],
+   "singles": [
+    {
+     "single": "single-09",
+     "no": 9,
+     "title": "シーソーゲーム 〜勇敢な恋の歌〜",
+     "date": "1995-08-10",
+     "track": 1,
+     "role": "title",
+     "version": null,
+     "cover": "list/single-09.webp",
+     "digitalOnly": false
+    },
+    {
+     "single": "single-09",
+     "no": 9,
+     "title": "シーソーゲーム 〜勇敢な恋の歌〜",
+     "date": "1995-08-10",
+     "track": 3,
+     "role": "coupling",
+     "version": "Instrumental version",
+     "cover": "list/single-09.webp",
+     "digitalOnly": false
+    }
+   ],
+   "home": {
+    "type": "release",
+    "release": "bolero",
+    "anchor": "track-06"
+   }
+  },
+  {
+   "id": "傘の下の君に告ぐ",
+   "title": "傘の下の君に告ぐ",
+   "appearances": [
+    {
+     "release": "bolero",
+     "category": "studio",
+     "anchor": "track-07",
+     "no": 7,
+     "disc": null,
+     "title": "傘の下の君に告ぐ",
+     "version": null,
+     "date": "1997-03-05"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "bolero",
+    "anchor": "track-07"
+   }
+  },
+  {
+   "id": "alive",
+   "title": "ALIVE",
+   "appearances": [
+    {
+     "release": "bolero",
+     "category": "studio",
+     "anchor": "track-08",
+     "no": 8,
+     "disc": null,
+     "title": "ALIVE",
+     "version": null,
+     "date": "1997-03-05"
+    },
+    {
+     "release": "mrchildren-1996-2000",
+     "category": "compilation",
+     "anchor": "track-05",
+     "no": 5,
+     "disc": null,
+     "title": "ALIVE",
+     "version": null,
+     "date": "2001-07-11"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "bolero",
+    "anchor": "track-08"
+   }
+  },
+  {
+   "id": "幸せのカテゴリー",
+   "title": "幸せのカテゴリー",
+   "appearances": [
+    {
+     "release": "bolero",
+     "category": "studio",
+     "anchor": "track-09",
+     "no": 9,
+     "disc": null,
+     "title": "幸せのカテゴリー",
+     "version": null,
+     "date": "1997-03-05"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "bolero",
+    "anchor": "track-09"
+   }
+  },
+  {
+   "id": "everybodygoes秩序のない現代にドロップキック",
+   "title": "everybody goes －秩序のない現代にドロップキック－",
+   "appearances": [
+    {
+     "release": "bolero",
+     "category": "studio",
+     "anchor": "track-10",
+     "no": 10,
+     "disc": null,
+     "title": "everybody goes －秩序のない現代にドロップキック－",
+     "version": null,
+     "date": "1997-03-05"
+    },
+    {
+     "release": "land-in-asia",
+     "category": "other",
+     "anchor": "track-07",
+     "no": 7,
+     "disc": null,
+     "title": "everybody goes －秩序のない現代にドロップキック－",
+     "version": null,
+     "date": "1996-01-02"
+    },
+    {
+     "release": "mrchildren-1992-1995",
+     "category": "compilation",
+     "anchor": "track-13",
+     "no": 13,
+     "disc": null,
+     "title": "everybody goes －秩序のない現代にドロップキック－",
+     "version": null,
+     "date": "2001-07-11"
+    },
+    {
+     "release": "thanksgiving-25-1992-2002",
+     "category": "compilation",
+     "anchor": "track-07",
+     "no": 7,
+     "disc": null,
+     "title": "everybody goes －秩序のない現代にドロップキック－",
+     "version": null,
+     "date": "2017-05-10"
+    }
+   ],
+   "singles": [
+    {
+     "single": "single-07",
+     "no": 7,
+     "title": "everybody goes －秩序のない現代にドロップキック－",
+     "date": "1994-12-12",
+     "track": 1,
+     "role": "title",
+     "version": null,
+     "cover": "list/single-07.webp",
+     "digitalOnly": false
+    },
+    {
+     "single": "single-07",
+     "no": 7,
+     "title": "everybody goes －秩序のない現代にドロップキック－",
+     "date": "1994-12-12",
+     "track": 3,
+     "role": "coupling",
+     "version": "Instrumental Version",
+     "cover": "list/single-07.webp",
+     "digitalOnly": false
+    }
+   ],
+   "home": {
+    "type": "release",
+    "release": "bolero",
+    "anchor": "track-10"
+   }
+  },
+  {
+   "id": "ボレロ",
+   "title": "ボレロ",
+   "appearances": [
+    {
+     "release": "bolero",
+     "category": "studio",
+     "anchor": "track-11",
+     "no": 11,
+     "disc": null,
+     "title": "ボレロ",
+     "version": null,
+     "date": "1997-03-05"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "bolero",
+    "anchor": "track-11"
+   }
+  },
+  {
+   "id": "#2601",
+   "title": "#2601",
+   "appearances": [
+    {
+     "release": "discovery",
+     "category": "studio",
+     "anchor": "track-08",
+     "no": 8,
+     "disc": null,
+     "title": "#2601",
+     "version": null,
+     "date": "1999-02-03"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "discovery",
+    "anchor": "track-08"
+   }
+  },
+  {
+   "id": "ロードアイミスユー",
+   "title": "ロード・アイ・ミス・ユー",
+   "appearances": [
+    {
+     "release": "everything",
+     "category": "studio",
+     "anchor": "track-01",
+     "no": 1,
+     "disc": null,
+     "title": "ロード・アイ・ミス・ユー",
+     "version": null,
+     "date": "1992-05-10"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "everything",
+    "anchor": "track-01"
+   }
+  },
+  {
+   "id": "mrshiningmoon",
+   "title": "Mr.Shining Moon",
+   "appearances": [
+    {
+     "release": "everything",
+     "category": "studio",
+     "anchor": "track-02",
+     "no": 2,
+     "disc": null,
+     "title": "Mr.Shining Moon",
+     "version": null,
+     "date": "1992-05-10"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "everything",
+    "anchor": "track-02"
+   }
+  },
+  {
+   "id": "君がいた夏",
+   "title": "君がいた夏",
+   "appearances": [
+    {
+     "release": "everything",
+     "category": "studio",
+     "anchor": "track-03",
+     "no": 3,
+     "disc": null,
+     "title": "君がいた夏",
+     "version": null,
+     "date": "1992-05-10"
+    },
+    {
+     "release": "mrchildren-1992-1995",
+     "category": "compilation",
+     "anchor": "track-01",
+     "no": 1,
+     "disc": null,
+     "title": "君がいた夏",
+     "version": null,
+     "date": "2001-07-11"
+    },
+    {
+     "release": "thanksgiving-25-1992-2002",
+     "category": "compilation",
+     "anchor": "track-01",
+     "no": 1,
+     "disc": null,
+     "title": "君がいた夏",
+     "version": null,
+     "date": "2017-05-10"
+    }
+   ],
+   "singles": [
+    {
+     "single": "single-01",
+     "no": 1,
+     "title": "君がいた夏",
+     "date": "1992-08-21",
+     "track": 1,
+     "role": "title",
+     "version": null,
+     "cover": "list/single-01.webp",
+     "digitalOnly": false
+    },
+    {
+     "single": "single-01",
+     "no": 1,
+     "title": "君がいた夏",
+     "date": "1992-08-21",
+     "track": 3,
+     "role": "coupling",
+     "version": "Instrumental Version",
+     "cover": "list/single-01.webp",
+     "digitalOnly": false
+    }
+   ],
+   "home": {
+    "type": "release",
+    "release": "everything",
+    "anchor": "track-03"
+   }
+  },
+  {
+   "id": "風thewindknowshowifeel",
+   "title": "風 〜The wind knows how I feel〜",
+   "appearances": [
+    {
+     "release": "everything",
+     "category": "studio",
+     "anchor": "track-04",
+     "no": 4,
+     "disc": null,
+     "title": "風 〜The wind knows how I feel〜",
+     "version": null,
+     "date": "1992-05-10"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "everything",
+    "anchor": "track-04"
+   }
+  },
+  {
+   "id": "ためいきの日曜日",
+   "title": "ためいきの日曜日",
+   "appearances": [
+    {
+     "release": "everything",
+     "category": "studio",
+     "anchor": "track-05",
+     "no": 5,
+     "disc": null,
+     "title": "ためいきの日曜日",
+     "version": null,
+     "date": "1992-05-10"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "everything",
+    "anchor": "track-05"
+   }
+  },
+  {
+   "id": "友達のままで",
+   "title": "友達のままで",
+   "appearances": [
+    {
+     "release": "everything",
+     "category": "studio",
+     "anchor": "track-06",
+     "no": 6,
+     "disc": null,
+     "title": "友達のままで",
+     "version": null,
+     "date": "1992-05-10"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "everything",
+    "anchor": "track-06"
+   }
+  },
+  {
+   "id": "childrensworld",
+   "title": "CHILDREN'S WORLD",
+   "appearances": [
+    {
+     "release": "everything",
+     "category": "studio",
+     "anchor": "track-07",
+     "no": 7,
+     "disc": null,
+     "title": "CHILDREN'S WORLD",
+     "version": null,
+     "date": "1992-05-10"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "everything",
+    "anchor": "track-07"
+   }
+  },
+  {
+   "id": "叫び祈り",
+   "title": "叫び 祈り",
+   "appearances": [
+    {
+     "release": "home",
+     "category": "studio",
+     "anchor": "track-01",
+     "no": 1,
+     "disc": null,
+     "title": "叫び 祈り",
+     "version": null,
+     "date": "2007-03-14"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "home",
+    "anchor": "track-01"
+   }
+  },
+  {
+   "id": "wakemeup",
+   "title": "Wake me up!",
+   "appearances": [
+    {
+     "release": "home",
+     "category": "studio",
+     "anchor": "track-02",
+     "no": 2,
+     "disc": null,
+     "title": "Wake me up!",
+     "version": null,
+     "date": "2007-03-14"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "home",
+    "anchor": "track-02"
+   }
+  },
+  {
+   "id": "彩り",
+   "title": "彩り",
+   "appearances": [
+    {
+     "release": "home",
+     "category": "studio",
+     "anchor": "track-03",
+     "no": 3,
+     "disc": null,
+     "title": "彩り",
+     "version": null,
+     "date": "2007-03-14"
+    },
+    {
+     "release": "mrchildren-2005-2010-macro",
+     "category": "compilation",
+     "anchor": "track-06",
+     "no": 6,
+     "disc": null,
+     "title": "彩り",
+     "version": null,
+     "date": "2012-05-10"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "home",
+    "anchor": "track-03"
+   }
+  },
+  {
+   "id": "箒星",
+   "title": "箒星",
+   "appearances": [
+    {
+     "release": "home",
+     "category": "studio",
+     "anchor": "track-04",
+     "no": 4,
+     "disc": null,
+     "title": "箒星",
+     "version": null,
+     "date": "2007-03-14"
+    },
+    {
+     "release": "mrchildren-2005-2010-macro",
+     "category": "compilation",
+     "anchor": "track-03",
+     "no": 3,
+     "disc": null,
+     "title": "箒星",
+     "version": null,
+     "date": "2012-05-10"
+    },
+    {
+     "release": "thanksgiving-25-2003-2015",
+     "category": "compilation",
+     "anchor": "track-08",
+     "no": 8,
+     "disc": null,
+     "title": "箒星",
+     "version": null,
+     "date": "2017-05-10"
+    }
+   ],
+   "singles": [
+    {
+     "single": "single-28",
+     "no": 28,
+     "title": "箒星",
+     "date": "2006-07-05",
+     "track": 1,
+     "role": "title",
+     "version": null,
+     "cover": "list/single-28.webp",
+     "digitalOnly": false
+    }
+   ],
+   "home": {
+    "type": "release",
+    "release": "home",
+    "anchor": "track-04"
+   }
+  },
+  {
+   "id": "anotherstory",
+   "title": "Another Story",
+   "appearances": [
+    {
+     "release": "home",
+     "category": "studio",
+     "anchor": "track-05",
+     "no": 5,
+     "disc": null,
+     "title": "Another Story",
+     "version": null,
+     "date": "2007-03-14"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "home",
+    "anchor": "track-05"
+   }
+  },
+  {
+   "id": "pianoman",
+   "title": "PIANO MAN",
+   "appearances": [
+    {
+     "release": "home",
+     "category": "studio",
+     "anchor": "track-06",
+     "no": 6,
+     "disc": null,
+     "title": "PIANO MAN",
+     "version": null,
+     "date": "2007-03-14"
+    }
+   ],
+   "singles": [
+    {
+     "single": "single-37",
+     "no": 37,
+     "title": "himawari",
+     "date": "2017-07-26",
+     "track": 3,
+     "role": "coupling",
+     "version": "Hall Tour 2017ヒカリノアトリエ",
+     "cover": "list/single-37.webp",
+     "digitalOnly": false
+    }
+   ],
+   "home": {
+    "type": "release",
+    "release": "home",
+    "anchor": "track-06"
+   }
+  },
+  {
+   "id": "もっと",
+   "title": "もっと",
+   "appearances": [
+    {
+     "release": "home",
+     "category": "studio",
+     "anchor": "track-07",
+     "no": 7,
+     "disc": null,
+     "title": "もっと",
+     "version": null,
+     "date": "2007-03-14"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "home",
+    "anchor": "track-07"
+   }
+  },
+  {
+   "id": "やわらかい風",
+   "title": "やわらかい風",
+   "appearances": [
+    {
+     "release": "home",
+     "category": "studio",
+     "anchor": "track-08",
+     "no": 8,
+     "disc": null,
+     "title": "やわらかい風",
+     "version": null,
+     "date": "2007-03-14"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "home",
+    "anchor": "track-08"
+   }
+  },
+  {
+   "id": "フェイク",
+   "title": "フェイク",
+   "appearances": [
+    {
+     "release": "home",
+     "category": "studio",
+     "anchor": "track-09",
+     "no": 9,
+     "disc": null,
+     "title": "フェイク",
+     "version": null,
+     "date": "2007-03-14"
+    },
+    {
+     "release": "mrchildren-2005-2010-macro",
+     "category": "compilation",
+     "anchor": "track-05",
+     "no": 5,
+     "disc": null,
+     "title": "フェイク",
+     "version": null,
+     "date": "2012-05-10"
+    },
+    {
+     "release": "mrchildren-2015-2021-and-now",
+     "category": "compilation",
+     "anchor": "d2-track-07",
+     "no": 7,
+     "disc": 2,
+     "title": "フェイク",
+     "version": null,
+     "date": "2022-05-11"
+    },
+    {
+     "release": "thanksgiving-25-2003-2015",
+     "category": "compilation",
+     "anchor": "track-10",
+     "no": 10,
+     "disc": null,
+     "title": "フェイク",
+     "version": null,
+     "date": "2017-05-10"
+    }
+   ],
+   "singles": [
+    {
+     "single": "single-30",
+     "no": 30,
+     "title": "フェイク",
+     "date": "2007-01-24",
+     "track": 1,
+     "role": "title",
+     "version": null,
+     "cover": "list/single-30.webp",
+     "digitalOnly": false
+    }
+   ],
+   "home": {
+    "type": "release",
+    "release": "home",
+    "anchor": "track-09"
+   }
+  },
+  {
+   "id": "ポケットカスタネット",
+   "title": "ポケット カスタネット",
+   "appearances": [
+    {
+     "release": "home",
+     "category": "studio",
+     "anchor": "track-10",
+     "no": 10,
+     "disc": null,
+     "title": "ポケット カスタネット",
+     "version": null,
+     "date": "2007-03-14"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "home",
+    "anchor": "track-10"
+   }
+  },
+  {
+   "id": "sunrise",
+   "title": "SUNRISE",
+   "appearances": [
+    {
+     "release": "home",
+     "category": "studio",
+     "anchor": "track-11",
+     "no": 11,
+     "disc": null,
+     "title": "SUNRISE",
+     "version": null,
+     "date": "2007-03-14"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "home",
+    "anchor": "track-11"
+   }
+  },
+  {
+   "id": "しるし",
+   "title": "しるし",
+   "appearances": [
+    {
+     "release": "home",
+     "category": "studio",
+     "anchor": "track-12",
+     "no": 12,
+     "disc": null,
+     "title": "しるし",
+     "version": null,
+     "date": "2007-03-14"
+    },
+    {
+     "release": "mrchildren-2005-2010-macro",
+     "category": "compilation",
+     "anchor": "track-04",
+     "no": 4,
+     "disc": null,
+     "title": "しるし",
+     "version": null,
+     "date": "2012-05-10"
+    },
+    {
+     "release": "mrchildren-2015-2021-and-now",
+     "category": "compilation",
+     "anchor": "d2-track-06",
+     "no": 6,
+     "disc": 2,
+     "title": "しるし",
+     "version": null,
+     "date": "2022-05-11"
+    },
+    {
+     "release": "thanksgiving-25-2003-2015",
+     "category": "compilation",
+     "anchor": "track-09",
+     "no": 9,
+     "disc": null,
+     "title": "しるし",
+     "version": null,
+     "date": "2017-05-10"
+    }
+   ],
+   "singles": [
+    {
+     "single": "single-29",
+     "no": 29,
+     "title": "しるし",
+     "date": "2006-11-15",
+     "track": 1,
+     "role": "title",
+     "version": null,
+     "cover": "list/single-29.webp",
+     "digitalOnly": false
+    }
+   ],
+   "home": {
+    "type": "release",
+    "release": "home",
+    "anchor": "track-12"
+   }
+  },
+  {
+   "id": "通り雨",
+   "title": "通り雨",
+   "appearances": [
+    {
+     "release": "home",
+     "category": "studio",
+     "anchor": "track-13",
+     "no": 13,
+     "disc": null,
+     "title": "通り雨",
+     "version": null,
+     "date": "2007-03-14"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "home",
+    "anchor": "track-13"
+   }
+  },
+  {
+   "id": "あんまり覚えてないや",
+   "title": "あんまり覚えてないや",
+   "appearances": [
+    {
+     "release": "home",
+     "category": "studio",
+     "anchor": "track-14",
+     "no": 14,
+     "disc": null,
+     "title": "あんまり覚えてないや",
+     "version": null,
+     "date": "2007-03-14"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "home",
+    "anchor": "track-14"
+   }
+  },
+  {
+   "id": "worldsend",
+   "title": "Worlds end",
+   "appearances": [
+    {
+     "release": "i-love-u",
+     "category": "studio",
+     "anchor": "track-01",
+     "no": 1,
+     "disc": null,
+     "title": "Worlds end",
+     "version": null,
+     "date": "2005-09-21"
+    },
+    {
+     "release": "mrchildren-2005-2010-macro",
+     "category": "compilation",
+     "anchor": "track-01",
+     "no": 1,
+     "disc": null,
+     "title": "Worlds end",
+     "version": null,
+     "date": "2012-05-10"
+    },
+    {
+     "release": "mrchildren-2015-2021-and-now",
+     "category": "compilation",
+     "anchor": "d2-track-05",
+     "no": 5,
+     "disc": 2,
+     "title": "Worlds end",
+     "version": null,
+     "date": "2022-05-11"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "i-love-u",
+    "anchor": "track-01"
+   }
+  },
+  {
+   "id": "monster",
+   "title": "Monster",
+   "appearances": [
+    {
+     "release": "i-love-u",
+     "category": "studio",
+     "anchor": "track-02",
+     "no": 2,
+     "disc": null,
+     "title": "Monster",
+     "version": null,
+     "date": "2005-09-21"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "i-love-u",
+    "anchor": "track-02"
+   }
+  },
+  {
+   "id": "未来",
+   "title": "未来",
+   "appearances": [
+    {
+     "release": "i-love-u",
+     "category": "studio",
+     "anchor": "track-03",
+     "no": 3,
+     "disc": null,
+     "title": "未来",
+     "version": null,
+     "date": "2005-09-21"
+    },
+    {
+     "release": "mrchildren-2001-2005-micro",
+     "category": "compilation",
+     "anchor": "track-14",
+     "no": 14,
+     "disc": null,
+     "title": "未来",
+     "version": null,
+     "date": "2012-05-10"
+    },
+    {
+     "release": "thanksgiving-25-2003-2015",
+     "category": "compilation",
+     "anchor": "track-05",
+     "no": 5,
+     "disc": null,
+     "title": "未来",
+     "version": null,
+     "date": "2017-05-10"
+    }
+   ],
+   "singles": [
+    {
+     "single": "single-27",
+     "no": 27,
+     "title": "四次元 Four Dimensions",
+     "date": "2005-06-29",
+     "track": 1,
+     "role": "double-a",
+     "version": null,
+     "cover": "list/single-27.webp",
+     "digitalOnly": false
+    }
+   ],
+   "home": {
+    "type": "release",
+    "release": "i-love-u",
+    "anchor": "track-03"
+   }
+  },
+  {
+   "id": "僕らの音",
+   "title": "僕らの音",
+   "appearances": [
+    {
+     "release": "i-love-u",
+     "category": "studio",
+     "anchor": "track-04",
+     "no": 4,
+     "disc": null,
+     "title": "僕らの音",
+     "version": null,
+     "date": "2005-09-21"
+    },
+    {
+     "release": "mrchildren-2005-2010-macro",
+     "category": "compilation",
+     "anchor": "track-02",
+     "no": 2,
+     "disc": null,
+     "title": "僕らの音",
+     "version": null,
+     "date": "2012-05-10"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "i-love-u",
+    "anchor": "track-04"
+   }
+  },
+  {
+   "id": "andiloveyou",
+   "title": "and I love you",
+   "appearances": [
+    {
+     "release": "i-love-u",
+     "category": "studio",
+     "anchor": "track-05",
+     "no": 5,
+     "disc": null,
+     "title": "and I love you",
+     "version": null,
+     "date": "2005-09-21"
+    },
+    {
+     "release": "mrchildren-2001-2005-micro",
+     "category": "compilation",
+     "anchor": "track-13",
+     "no": 13,
+     "disc": null,
+     "title": "and I love you",
+     "version": null,
+     "date": "2012-05-10"
+    },
+    {
+     "release": "thanksgiving-25-2003-2015",
+     "category": "compilation",
+     "anchor": "track-06",
+     "no": 6,
+     "disc": null,
+     "title": "and I love you",
+     "version": null,
+     "date": "2017-05-10"
+    }
+   ],
+   "singles": [
+    {
+     "single": "single-27",
+     "no": 27,
+     "title": "四次元 Four Dimensions",
+     "date": "2005-06-29",
+     "track": 2,
+     "role": "double-a",
+     "version": null,
+     "cover": "list/single-27.webp",
+     "digitalOnly": false
+    }
+   ],
+   "home": {
+    "type": "release",
+    "release": "i-love-u",
+    "anchor": "track-05"
+   }
+  },
+  {
+   "id": "靴ひも",
+   "title": "靴ひも",
+   "appearances": [
+    {
+     "release": "i-love-u",
+     "category": "studio",
+     "anchor": "track-06",
+     "no": 6,
+     "disc": null,
+     "title": "靴ひも",
+     "version": null,
+     "date": "2005-09-21"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "i-love-u",
+    "anchor": "track-06"
+   }
+  },
+  {
+   "id": "candy",
+   "title": "CANDY",
+   "appearances": [
+    {
+     "release": "i-love-u",
+     "category": "studio",
+     "anchor": "track-07",
+     "no": 7,
+     "disc": null,
+     "title": "CANDY",
+     "version": null,
+     "date": "2005-09-21"
+    }
+   ],
+   "singles": [
+    {
+     "single": "single-36",
+     "no": 36,
+     "title": "ヒカリノアトリエ",
+     "date": "2017-01-11",
+     "track": 4,
+     "role": "coupling",
+     "version": "Studio Live",
+     "cover": "list/single-36.webp",
+     "digitalOnly": false
+    }
+   ],
+   "home": {
+    "type": "release",
+    "release": "i-love-u",
+    "anchor": "track-07"
+   }
+  },
+  {
+   "id": "ランニングハイ",
+   "title": "ランニングハイ",
+   "appearances": [
+    {
+     "release": "i-love-u",
+     "category": "studio",
+     "anchor": "track-08",
+     "no": 8,
+     "disc": null,
+     "title": "ランニングハイ",
+     "version": null,
+     "date": "2005-09-21"
+    },
+    {
+     "release": "mrchildren-2001-2005-micro",
+     "category": "compilation",
+     "anchor": "track-15",
+     "no": 15,
+     "disc": null,
+     "title": "ランニングハイ",
+     "version": null,
+     "date": "2012-05-10"
+    },
+    {
+     "release": "thanksgiving-25-2003-2015",
+     "category": "compilation",
+     "anchor": "track-07",
+     "no": 7,
+     "disc": null,
+     "title": "ランニングハイ",
+     "version": null,
+     "date": "2017-05-10"
+    }
+   ],
+   "singles": [
+    {
+     "single": "single-27",
+     "no": 27,
+     "title": "四次元 Four Dimensions",
+     "date": "2005-06-29",
+     "track": 3,
+     "role": "double-a",
+     "version": null,
+     "cover": "list/single-27.webp",
+     "digitalOnly": false
+    },
+    {
+     "single": "single-36",
+     "no": 36,
+     "title": "ヒカリノアトリエ",
+     "date": "2017-01-11",
+     "track": 5,
+     "role": "coupling",
+     "version": "虹 Tour 2016.11.7 FUKUI",
+     "cover": "list/single-36.webp",
+     "digitalOnly": false
+    }
+   ],
+   "home": {
+    "type": "release",
+    "release": "i-love-u",
+    "anchor": "track-08"
+   }
+  },
+  {
+   "id": "sign",
+   "title": "Sign",
+   "appearances": [
+    {
+     "release": "i-love-u",
+     "category": "studio",
+     "anchor": "track-09",
+     "no": 9,
+     "disc": null,
+     "title": "Sign",
+     "version": null,
+     "date": "2005-09-21"
+    },
+    {
+     "release": "mrchildren-2001-2005-micro",
+     "category": "compilation",
+     "anchor": "track-12",
+     "no": 12,
+     "disc": null,
+     "title": "Sign",
+     "version": null,
+     "date": "2012-05-10"
+    },
+    {
+     "release": "mrchildren-2015-2021-and-now",
+     "category": "compilation",
+     "anchor": "d2-track-04",
+     "no": 4,
+     "disc": 2,
+     "title": "Sign",
+     "version": null,
+     "date": "2022-05-11"
+    },
+    {
+     "release": "thanksgiving-25-2003-2015",
+     "category": "compilation",
+     "anchor": "track-04",
+     "no": 4,
+     "disc": null,
+     "title": "Sign",
+     "version": null,
+     "date": "2017-05-10"
+    }
+   ],
+   "singles": [
+    {
+     "single": "single-26",
+     "no": 26,
+     "title": "Sign",
+     "date": "2004-05-26",
+     "track": 1,
+     "role": "title",
+     "version": null,
+     "cover": "list/single-26.webp",
+     "digitalOnly": false
+    }
+   ],
+   "home": {
+    "type": "release",
+    "release": "i-love-u",
+    "anchor": "track-09"
+   }
+  },
+  {
+   "id": "door",
+   "title": "Door",
+   "appearances": [
+    {
+     "release": "i-love-u",
+     "category": "studio",
+     "anchor": "track-10",
+     "no": 10,
+     "disc": null,
+     "title": "Door",
+     "version": null,
+     "date": "2005-09-21"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "i-love-u",
+    "anchor": "track-10"
+   }
+  },
+  {
+   "id": "跳べ",
+   "title": "跳べ",
+   "appearances": [
+    {
+     "release": "i-love-u",
+     "category": "studio",
+     "anchor": "track-11",
+     "no": 11,
+     "disc": null,
+     "title": "跳べ",
+     "version": null,
+     "date": "2005-09-21"
+    }
+   ],
+   "singles": [
+    {
+     "single": "single-37",
+     "no": 37,
+     "title": "himawari",
+     "date": "2017-07-26",
+     "track": 4,
+     "role": "coupling",
+     "version": "Hall Tour 2017ヒカリノアトリエ",
+     "cover": "list/single-37.webp",
+     "digitalOnly": false
+    }
+   ],
+   "home": {
+    "type": "release",
+    "release": "i-love-u",
+    "anchor": "track-11"
+   }
+  },
+  {
+   "id": "隔たり",
+   "title": "隔たり",
+   "appearances": [
+    {
+     "release": "i-love-u",
+     "category": "studio",
+     "anchor": "track-12",
+     "no": 12,
+     "disc": null,
+     "title": "隔たり",
+     "version": null,
+     "date": "2005-09-21"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "i-love-u",
+    "anchor": "track-12"
+   }
+  },
+  {
+   "id": "潜水",
+   "title": "潜水",
+   "appearances": [
+    {
+     "release": "i-love-u",
+     "category": "studio",
+     "anchor": "track-13",
+     "no": 13,
+     "disc": null,
+     "title": "潜水",
+     "version": null,
+     "date": "2005-09-21"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "i-love-u",
+    "anchor": "track-13"
+   }
+  },
+  {
+   "id": "overture",
+   "title": "overture",
+   "appearances": [
+    {
+     "release": "its-a-wonderful-world",
+     "category": "studio",
+     "anchor": "track-01",
+     "no": 1,
+     "disc": null,
+     "title": "overture",
+     "version": null,
+     "date": "2002-05-10"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "its-a-wonderful-world",
+    "anchor": "track-01"
+   }
+  },
+  {
+   "id": "蘇生",
+   "title": "蘇生",
+   "appearances": [
+    {
+     "release": "its-a-wonderful-world",
+     "category": "studio",
+     "anchor": "track-02",
+     "no": 2,
+     "disc": null,
+     "title": "蘇生",
+     "version": null,
+     "date": "2002-05-10"
+    },
+    {
+     "release": "mrchildren-2001-2005-micro",
+     "category": "compilation",
+     "anchor": "track-04",
+     "no": 4,
+     "disc": null,
+     "title": "蘇生",
+     "version": null,
+     "date": "2012-05-10"
+    },
+    {
+     "release": "thanksgiving-25-1992-2002",
+     "category": "compilation",
+     "anchor": "track-23",
+     "no": 23,
+     "disc": null,
+     "title": "蘇生",
+     "version": null,
+     "date": "2017-05-10"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "its-a-wonderful-world",
+    "anchor": "track-02"
+   }
+  },
+  {
+   "id": "dearwonderfulworld",
+   "title": "Dear wonderful world",
+   "appearances": [
+    {
+     "release": "its-a-wonderful-world",
+     "category": "studio",
+     "anchor": "track-03",
+     "no": 3,
+     "disc": null,
+     "title": "Dear wonderful world",
+     "version": null,
+     "date": "2002-05-10"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "its-a-wonderful-world",
+    "anchor": "track-03"
+   }
+  },
+  {
+   "id": "onetwothree",
+   "title": "one two three",
+   "appearances": [
+    {
+     "release": "its-a-wonderful-world",
+     "category": "studio",
+     "anchor": "track-04",
+     "no": 4,
+     "disc": null,
+     "title": "one two three",
+     "version": null,
+     "date": "2002-05-10"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "its-a-wonderful-world",
+    "anchor": "track-04"
+   }
+  },
+  {
+   "id": "渇いたkiss",
+   "title": "渇いたkiss",
+   "appearances": [
+    {
+     "release": "its-a-wonderful-world",
+     "category": "studio",
+     "anchor": "track-05",
+     "no": 5,
+     "disc": null,
+     "title": "渇いたkiss",
+     "version": null,
+     "date": "2002-05-10"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "its-a-wonderful-world",
+    "anchor": "track-05"
+   }
+  },
+  {
+   "id": "youthfuldays",
+   "title": "youthful days",
+   "appearances": [
+    {
+     "release": "its-a-wonderful-world",
+     "category": "studio",
+     "anchor": "track-06",
+     "no": 6,
+     "disc": null,
+     "title": "youthful days",
+     "version": null,
+     "date": "2002-05-10"
+    },
+    {
+     "release": "mrchildren-2001-2005-micro",
+     "category": "compilation",
+     "anchor": "track-02",
+     "no": 2,
+     "disc": null,
+     "title": "youthful days",
+     "version": null,
+     "date": "2012-05-10"
+    },
+    {
+     "release": "mrchildren-2015-2021-and-now",
+     "category": "compilation",
+     "anchor": "d2-track-01",
+     "no": 1,
+     "disc": 2,
+     "title": "youthful days",
+     "version": null,
+     "date": "2022-05-11"
+    },
+    {
+     "release": "thanksgiving-25-1992-2002",
+     "category": "compilation",
+     "anchor": "track-21",
+     "no": 21,
+     "disc": null,
+     "title": "youthful days",
+     "version": null,
+     "date": "2017-05-10"
+    }
+   ],
+   "singles": [
+    {
+     "single": "single-21",
+     "no": 21,
+     "title": "youthful days",
+     "date": "2001-11-07",
+     "track": 1,
+     "role": "title",
+     "version": null,
+     "cover": "list/single-21.webp",
+     "digitalOnly": false
+    }
+   ],
+   "home": {
+    "type": "release",
+    "release": "its-a-wonderful-world",
+    "anchor": "track-06"
+   }
+  },
+  {
+   "id": "ファスナー",
+   "title": "ファスナー",
+   "appearances": [
+    {
+     "release": "its-a-wonderful-world",
+     "category": "studio",
+     "anchor": "track-07",
+     "no": 7,
+     "disc": null,
+     "title": "ファスナー",
+     "version": null,
+     "date": "2002-05-10"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "its-a-wonderful-world",
+    "anchor": "track-07"
+   }
+  },
+  {
+   "id": "birdcage",
+   "title": "Bird Cage",
+   "appearances": [
+    {
+     "release": "its-a-wonderful-world",
+     "category": "studio",
+     "anchor": "track-08",
+     "no": 8,
+     "disc": null,
+     "title": "Bird Cage",
+     "version": null,
+     "date": "2002-05-10"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "its-a-wonderful-world",
+    "anchor": "track-08"
+   }
+  },
+  {
+   "id": "loveはじめました",
+   "title": "LOVE はじめました",
+   "appearances": [
+    {
+     "release": "its-a-wonderful-world",
+     "category": "studio",
+     "anchor": "track-09",
+     "no": 9,
+     "disc": null,
+     "title": "LOVE はじめました",
+     "version": null,
+     "date": "2002-05-10"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "its-a-wonderful-world",
+    "anchor": "track-09"
+   }
+  },
+  {
+   "id": "ufo",
+   "title": "UFO",
+   "appearances": [
+    {
+     "release": "its-a-wonderful-world",
+     "category": "studio",
+     "anchor": "track-10",
+     "no": 10,
+     "disc": null,
+     "title": "UFO",
+     "version": null,
+     "date": "2002-05-10"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "its-a-wonderful-world",
+    "anchor": "track-10"
+   }
+  },
+  {
+   "id": "drawing",
+   "title": "Drawing",
+   "appearances": [
+    {
+     "release": "its-a-wonderful-world",
+     "category": "studio",
+     "anchor": "track-11",
+     "no": 11,
+     "disc": null,
+     "title": "Drawing",
+     "version": null,
+     "date": "2002-05-10"
+    },
+    {
+     "release": "mrchildren-2001-2005-micro",
+     "category": "compilation",
+     "anchor": "track-05",
+     "no": 5,
+     "disc": null,
+     "title": "Drawing",
+     "version": null,
+     "date": "2012-05-10"
+    }
+   ],
+   "singles": [
+    {
+     "single": "single-21",
+     "no": 21,
+     "title": "youthful days",
+     "date": "2001-11-07",
+     "track": 2,
+     "role": "coupling",
+     "version": null,
+     "cover": "list/single-21.webp",
+     "digitalOnly": false
+    }
+   ],
+   "home": {
+    "type": "release",
+    "release": "its-a-wonderful-world",
+    "anchor": "track-11"
+   }
+  },
+  {
+   "id": "君が好き",
+   "title": "君が好き",
+   "appearances": [
+    {
+     "release": "its-a-wonderful-world",
+     "category": "studio",
+     "anchor": "track-12",
+     "no": 12,
+     "disc": null,
+     "title": "君が好き",
+     "version": null,
+     "date": "2002-05-10"
+    },
+    {
+     "release": "mrchildren-2001-2005-micro",
+     "category": "compilation",
+     "anchor": "track-03",
+     "no": 3,
+     "disc": null,
+     "title": "君が好き",
+     "version": null,
+     "date": "2012-05-10"
+    },
+    {
+     "release": "thanksgiving-25-1992-2002",
+     "category": "compilation",
+     "anchor": "track-22",
+     "no": 22,
+     "disc": null,
+     "title": "君が好き",
+     "version": null,
+     "date": "2017-05-10"
+    }
+   ],
+   "singles": [
+    {
+     "single": "single-22",
+     "no": 22,
+     "title": "君が好き",
+     "date": "2002-01-01",
+     "track": 1,
+     "role": "title",
+     "version": null,
+     "cover": "list/single-22.webp",
+     "digitalOnly": false
+    }
+   ],
+   "home": {
+    "type": "release",
+    "release": "its-a-wonderful-world",
+    "anchor": "track-12"
+   }
+  },
+  {
+   "id": "いつでも微笑みを",
+   "title": "いつでも微笑みを",
+   "appearances": [
+    {
+     "release": "its-a-wonderful-world",
+     "category": "studio",
+     "anchor": "track-13",
+     "no": 13,
+     "disc": null,
+     "title": "いつでも微笑みを",
+     "version": null,
+     "date": "2002-05-10"
+    },
+    {
+     "release": "mrchildren-2001-2005-micro",
+     "category": "compilation",
+     "anchor": "track-06",
+     "no": 6,
+     "disc": null,
+     "title": "いつでも微笑みを",
+     "version": null,
+     "date": "2012-05-10"
+    }
+   ],
+   "singles": [
+    {
+     "single": "single-31",
+     "no": 31,
+     "title": "旅立ちの唄",
+     "date": "2007-10-31",
+     "track": 3,
+     "role": "coupling",
+     "version": "from HOME TOUR 2007.06.15 NAGOYA",
+     "cover": "list/single-31.webp",
+     "digitalOnly": false
+    }
+   ],
+   "home": {
+    "type": "release",
+    "release": "its-a-wonderful-world",
+    "anchor": "track-13"
+   }
+  },
+  {
+   "id": "優しい歌",
+   "title": "優しい歌",
+   "appearances": [
+    {
+     "release": "its-a-wonderful-world",
+     "category": "studio",
+     "anchor": "track-14",
+     "no": 14,
+     "disc": null,
+     "title": "優しい歌",
+     "version": null,
+     "date": "2002-05-10"
+    },
+    {
+     "release": "mrchildren-2001-2005-micro",
+     "category": "compilation",
+     "anchor": "track-01",
+     "no": 1,
+     "disc": null,
+     "title": "優しい歌",
+     "version": null,
+     "date": "2012-05-10"
+    },
+    {
+     "release": "thanksgiving-25-1992-2002",
+     "category": "compilation",
+     "anchor": "track-20",
+     "no": 20,
+     "disc": null,
+     "title": "優しい歌",
+     "version": null,
+     "date": "2017-05-10"
+    }
+   ],
+   "singles": [
+    {
+     "single": "single-20",
+     "no": 20,
+     "title": "優しい歌",
+     "date": "2001-08-22",
+     "track": 1,
+     "role": "title",
+     "version": null,
+     "cover": "list/single-20.webp",
+     "digitalOnly": false
+    }
+   ],
+   "home": {
+    "type": "release",
+    "release": "its-a-wonderful-world",
+    "anchor": "track-14"
+   }
+  },
+  {
+   "id": "itsawonderfulworld",
+   "title": "It's a wonderful world",
+   "appearances": [
+    {
+     "release": "its-a-wonderful-world",
+     "category": "studio",
+     "anchor": "track-15",
+     "no": 15,
+     "disc": null,
+     "title": "It's a wonderful world",
+     "version": null,
+     "date": "2002-05-10"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "its-a-wonderful-world",
+    "anchor": "track-15"
+   }
+  },
+  {
+   "id": "yoursong",
+   "title": "Your Song",
+   "appearances": [
+    {
+     "release": "juryoku-to-kokyu",
+     "category": "studio",
+     "anchor": "track-01",
+     "no": 1,
+     "disc": null,
+     "title": "Your Song",
+     "version": null,
+     "date": "2018-10-03"
+    },
+    {
+     "release": "mrchildren-2015-2021-and-now",
+     "category": "compilation",
+     "anchor": "d1-track-07",
+     "no": 7,
+     "disc": 1,
+     "title": "Your Song",
+     "version": null,
+     "date": "2022-05-11"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "juryoku-to-kokyu",
+    "anchor": "track-01"
+   }
+  },
+  {
+   "id": "海にて、心は裸になりたがる",
+   "title": "海にて、心は裸になりたがる",
+   "appearances": [
+    {
+     "release": "juryoku-to-kokyu",
+     "category": "studio",
+     "anchor": "track-02",
+     "no": 2,
+     "disc": null,
+     "title": "海にて、心は裸になりたがる",
+     "version": null,
+     "date": "2018-10-03"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "juryoku-to-kokyu",
+    "anchor": "track-02"
+   }
+  },
+  {
+   "id": "singles",
+   "title": "SINGLES",
+   "appearances": [
+    {
+     "release": "juryoku-to-kokyu",
+     "category": "studio",
+     "anchor": "track-03",
+     "no": 3,
+     "disc": null,
+     "title": "SINGLES",
+     "version": null,
+     "date": "2018-10-03"
+    },
+    {
+     "release": "mrchildren-2015-2021-and-now",
+     "category": "compilation",
+     "anchor": "d1-track-06",
+     "no": 6,
+     "disc": 1,
+     "title": "SINGLES",
+     "version": null,
+     "date": "2022-05-11"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "juryoku-to-kokyu",
+    "anchor": "track-03"
+   }
+  },
+  {
+   "id": "herecomesmylove",
+   "title": "here comes my love",
+   "appearances": [
+    {
+     "release": "juryoku-to-kokyu",
+     "category": "studio",
+     "anchor": "track-04",
+     "no": 4,
+     "disc": null,
+     "title": "here comes my love",
+     "version": null,
+     "date": "2018-10-03"
+    },
+    {
+     "release": "mrchildren-2015-2021-and-now",
+     "category": "compilation",
+     "anchor": "d1-track-05",
+     "no": 5,
+     "disc": 1,
+     "title": "here comes my love",
+     "version": null,
+     "date": "2022-05-11"
+    }
+   ],
+   "singles": [
+    {
+     "single": "digital-07",
+     "no": 107,
+     "title": "here comes my love",
+     "date": "2018-01-19",
+     "track": 1,
+     "role": "title",
+     "version": null,
+     "cover": "list/digital-07.webp",
+     "digitalOnly": true
+    }
+   ],
+   "home": {
+    "type": "release",
+    "release": "juryoku-to-kokyu",
+    "anchor": "track-04"
+   }
+  },
+  {
+   "id": "箱庭",
+   "title": "箱庭",
+   "appearances": [
+    {
+     "release": "juryoku-to-kokyu",
+     "category": "studio",
+     "anchor": "track-05",
+     "no": 5,
+     "disc": null,
+     "title": "箱庭",
+     "version": null,
+     "date": "2018-10-03"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "juryoku-to-kokyu",
+    "anchor": "track-05"
+   }
+  },
+  {
+   "id": "addiction",
+   "title": "addiction",
+   "appearances": [
+    {
+     "release": "juryoku-to-kokyu",
+     "category": "studio",
+     "anchor": "track-06",
+     "no": 6,
+     "disc": null,
+     "title": "addiction",
+     "version": null,
+     "date": "2018-10-03"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "juryoku-to-kokyu",
+    "anchor": "track-06"
+   }
+  },
+  {
+   "id": "daybyday(愛犬クルの物語)",
+   "title": "day by day（愛犬クルの物語）",
+   "appearances": [
+    {
+     "release": "juryoku-to-kokyu",
+     "category": "studio",
+     "anchor": "track-07",
+     "no": 7,
+     "disc": null,
+     "title": "day by day（愛犬クルの物語）",
+     "version": null,
+     "date": "2018-10-03"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "juryoku-to-kokyu",
+    "anchor": "track-07"
+   }
+  },
+  {
+   "id": "秋がくれた切符",
+   "title": "秋がくれた切符",
+   "appearances": [
+    {
+     "release": "juryoku-to-kokyu",
+     "category": "studio",
+     "anchor": "track-08",
+     "no": 8,
+     "disc": null,
+     "title": "秋がくれた切符",
+     "version": null,
+     "date": "2018-10-03"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "juryoku-to-kokyu",
+    "anchor": "track-08"
+   }
+  },
+  {
+   "id": "himawari",
+   "title": "himawari",
+   "appearances": [
+    {
+     "release": "juryoku-to-kokyu",
+     "category": "studio",
+     "anchor": "track-09",
+     "no": 9,
+     "disc": null,
+     "title": "himawari",
+     "version": null,
+     "date": "2018-10-03"
+    },
+    {
+     "release": "mrchildren-2015-2021-and-now",
+     "category": "compilation",
+     "anchor": "d1-track-04",
+     "no": 4,
+     "disc": 1,
+     "title": "himawari",
+     "version": null,
+     "date": "2022-05-11"
+    }
+   ],
+   "singles": [
+    {
+     "single": "single-37",
+     "no": 37,
+     "title": "himawari",
+     "date": "2017-07-26",
+     "track": 1,
+     "role": "title",
+     "version": null,
+     "cover": "list/single-37.webp",
+     "digitalOnly": false
+    }
+   ],
+   "home": {
+    "type": "release",
+    "release": "juryoku-to-kokyu",
+    "anchor": "track-09"
+   }
+  },
+  {
+   "id": "皮膚呼吸",
+   "title": "皮膚呼吸",
+   "appearances": [
+    {
+     "release": "juryoku-to-kokyu",
+     "category": "studio",
+     "anchor": "track-10",
+     "no": 10,
+     "disc": null,
+     "title": "皮膚呼吸",
+     "version": null,
+     "date": "2018-10-03"
+    },
+    {
+     "release": "mrchildren-2015-2021-and-now",
+     "category": "compilation",
+     "anchor": "d1-track-08",
+     "no": 8,
+     "disc": 1,
+     "title": "皮膚呼吸",
+     "version": null,
+     "date": "2022-05-11"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "juryoku-to-kokyu",
+    "anchor": "track-10"
+   }
+  },
+  {
+   "id": "虹の彼方へ",
+   "title": "虹の彼方へ",
+   "appearances": [
+    {
+     "release": "kind-of-love",
+     "category": "studio",
+     "anchor": "track-01",
+     "no": 1,
+     "disc": null,
+     "title": "虹の彼方へ",
+     "version": null,
+     "date": "1992-12-01"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "kind-of-love",
+    "anchor": "track-01"
+   }
+  },
+  {
+   "id": "allbymyself",
+   "title": "All by myself",
+   "appearances": [
+    {
+     "release": "kind-of-love",
+     "category": "studio",
+     "anchor": "track-02",
+     "no": 2,
+     "disc": null,
+     "title": "All by myself",
+     "version": null,
+     "date": "1992-12-01"
+    }
+   ],
+   "singles": [
+    {
+     "single": "single-03",
+     "no": 3,
+     "title": "Replay",
+     "date": "1993-07-01",
+     "track": 2,
+     "role": "coupling",
+     "version": null,
+     "cover": "list/single-03.webp",
+     "digitalOnly": false
+    }
+   ],
+   "home": {
+    "type": "release",
+    "release": "kind-of-love",
+    "anchor": "track-02"
+   }
+  },
+  {
+   "id": "blue",
+   "title": "BLUE",
+   "appearances": [
+    {
+     "release": "kind-of-love",
+     "category": "studio",
+     "anchor": "track-03",
+     "no": 3,
+     "disc": null,
+     "title": "BLUE",
+     "version": null,
+     "date": "1992-12-01"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "kind-of-love",
+    "anchor": "track-03"
+   }
+  },
+  {
+   "id": "グッバイマイグルーミーデイズ",
+   "title": "グッバイ・マイ・グルーミーデイズ",
+   "appearances": [
+    {
+     "release": "kind-of-love",
+     "category": "studio",
+     "anchor": "track-05",
+     "no": 5,
+     "disc": null,
+     "title": "グッバイ・マイ・グルーミーデイズ",
+     "version": null,
+     "date": "1992-12-01"
+    }
+   ],
+   "singles": [
+    {
+     "single": "single-01",
+     "no": 1,
+     "title": "君がいた夏",
+     "date": "1992-08-21",
+     "track": 2,
+     "role": "coupling",
+     "version": null,
+     "cover": "list/single-01.webp",
+     "digitalOnly": false
+    }
+   ],
+   "home": {
+    "type": "release",
+    "release": "kind-of-love",
+    "anchor": "track-05"
+   }
+  },
+  {
+   "id": "distance",
+   "title": "Distance",
+   "appearances": [
+    {
+     "release": "kind-of-love",
+     "category": "studio",
+     "anchor": "track-06",
+     "no": 6,
+     "disc": null,
+     "title": "Distance",
+     "version": null,
+     "date": "1992-12-01"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "kind-of-love",
+    "anchor": "track-06"
+   }
+  },
+  {
+   "id": "車の中でかくれてキスをしよう",
+   "title": "車の中でかくれてキスをしよう",
+   "appearances": [
+    {
+     "release": "kind-of-love",
+     "category": "studio",
+     "anchor": "track-07",
+     "no": 7,
+     "disc": null,
+     "title": "車の中でかくれてキスをしよう",
+     "version": null,
+     "date": "1992-12-01"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "kind-of-love",
+    "anchor": "track-07"
+   }
+  },
+  {
+   "id": "思春期の夏君との恋が今も牧場に",
+   "title": "思春期の夏 〜君との恋が今も牧場に〜",
+   "appearances": [
+    {
+     "release": "kind-of-love",
+     "category": "studio",
+     "anchor": "track-08",
+     "no": 8,
+     "disc": null,
+     "title": "思春期の夏 〜君との恋が今も牧場に〜",
+     "version": null,
+     "date": "1992-12-01"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "kind-of-love",
+    "anchor": "track-08"
+   }
+  },
+  {
+   "id": "星になれたら",
+   "title": "星になれたら",
+   "appearances": [
+    {
+     "release": "kind-of-love",
+     "category": "studio",
+     "anchor": "track-09",
+     "no": 9,
+     "disc": null,
+     "title": "星になれたら",
+     "version": null,
+     "date": "1992-12-01"
+    },
+    {
+     "release": "mrchildren-1992-1995",
+     "category": "compilation",
+     "anchor": "track-02",
+     "no": 2,
+     "disc": null,
+     "title": "星になれたら",
+     "version": null,
+     "date": "2001-07-11"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "kind-of-love",
+    "anchor": "track-09"
+   }
+  },
+  {
+   "id": "ティーンエイジドリーム(iii)",
+   "title": "ティーンエイジ・ドリーム（I〜II）",
+   "appearances": [
+    {
+     "release": "kind-of-love",
+     "category": "studio",
+     "anchor": "track-10",
+     "no": 10,
+     "disc": null,
+     "title": "ティーンエイジ・ドリーム（I〜II）",
+     "version": null,
+     "date": "1992-12-01"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "kind-of-love",
+    "anchor": "track-10"
+   }
+  },
+  {
+   "id": "いつの日にか二人で",
+   "title": "いつの日にか二人で",
+   "appearances": [
+    {
+     "release": "kind-of-love",
+     "category": "studio",
+     "anchor": "track-11",
+     "no": 11,
+     "disc": null,
+     "title": "いつの日にか二人で",
+     "version": null,
+     "date": "1992-12-01"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "kind-of-love",
+    "anchor": "track-11"
+   }
+  },
+  {
+   "id": "imissyou",
+   "title": "I MISS YOU",
+   "appearances": [
+    {
+     "release": "miss-you",
+     "category": "studio",
+     "anchor": "track-01",
+     "no": 1,
+     "disc": null,
+     "title": "I MISS YOU",
+     "version": null,
+     "date": "2023-10-04"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "miss-you",
+    "anchor": "track-01"
+   }
+  },
+  {
+   "id": "fiftysmapおとなの地図",
+   "title": "Fifty's map 〜おとなの地図",
+   "appearances": [
+    {
+     "release": "miss-you",
+     "category": "studio",
+     "anchor": "track-02",
+     "no": 2,
+     "disc": null,
+     "title": "Fifty's map 〜おとなの地図",
+     "version": null,
+     "date": "2023-10-04"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "miss-you",
+    "anchor": "track-02"
+   }
+  },
+  {
+   "id": "青いリンゴ",
+   "title": "青いリンゴ",
+   "appearances": [
+    {
+     "release": "miss-you",
+     "category": "studio",
+     "anchor": "track-03",
+     "no": 3,
+     "disc": null,
+     "title": "青いリンゴ",
+     "version": null,
+     "date": "2023-10-04"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "miss-you",
+    "anchor": "track-03"
+   }
+  },
+  {
+   "id": "areyousleepingwellwithoutme",
+   "title": "Are you sleeping well without me?",
+   "appearances": [
+    {
+     "release": "miss-you",
+     "category": "studio",
+     "anchor": "track-04",
+     "no": 4,
+     "disc": null,
+     "title": "Are you sleeping well without me?",
+     "version": null,
+     "date": "2023-10-04"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "miss-you",
+    "anchor": "track-04"
+   }
+  },
+  {
+   "id": "lost",
+   "title": "LOST",
+   "appearances": [
+    {
+     "release": "miss-you",
+     "category": "studio",
+     "anchor": "track-05",
+     "no": 5,
+     "disc": null,
+     "title": "LOST",
+     "version": null,
+     "date": "2023-10-04"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "miss-you",
+    "anchor": "track-05"
+   }
+  },
+  {
+   "id": "アート=神の見えざる手",
+   "title": "アート=神の見えざる手",
+   "appearances": [
+    {
+     "release": "miss-you",
+     "category": "studio",
+     "anchor": "track-06",
+     "no": 6,
+     "disc": null,
+     "title": "アート=神の見えざる手",
+     "version": null,
+     "date": "2023-10-04"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "miss-you",
+    "anchor": "track-06"
+   }
+  },
+  {
+   "id": "雨の日のパレード",
+   "title": "雨の日のパレード",
+   "appearances": [
+    {
+     "release": "miss-you",
+     "category": "studio",
+     "anchor": "track-07",
+     "no": 7,
+     "disc": null,
+     "title": "雨の日のパレード",
+     "version": null,
+     "date": "2023-10-04"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "miss-you",
+    "anchor": "track-07"
+   }
+  },
+  {
+   "id": "partyisover",
+   "title": "Party is over",
+   "appearances": [
+    {
+     "release": "miss-you",
+     "category": "studio",
+     "anchor": "track-08",
+     "no": 8,
+     "disc": null,
+     "title": "Party is over",
+     "version": null,
+     "date": "2023-10-04"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "miss-you",
+    "anchor": "track-08"
+   }
+  },
+  {
+   "id": "wehavenotime",
+   "title": "We have no time",
+   "appearances": [
+    {
+     "release": "miss-you",
+     "category": "studio",
+     "anchor": "track-09",
+     "no": 9,
+     "disc": null,
+     "title": "We have no time",
+     "version": null,
+     "date": "2023-10-04"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "miss-you",
+    "anchor": "track-09"
+   }
+  },
+  {
+   "id": "ケモノミチ",
+   "title": "ケモノミチ",
+   "appearances": [
+    {
+     "release": "miss-you",
+     "category": "studio",
+     "anchor": "track-10",
+     "no": 10,
+     "disc": null,
+     "title": "ケモノミチ",
+     "version": null,
+     "date": "2023-10-04"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "miss-you",
+    "anchor": "track-10"
+   }
+  },
+  {
+   "id": "黄昏と積み木",
+   "title": "黄昏と積み木",
+   "appearances": [
+    {
+     "release": "miss-you",
+     "category": "studio",
+     "anchor": "track-11",
+     "no": 11,
+     "disc": null,
+     "title": "黄昏と積み木",
+     "version": null,
+     "date": "2023-10-04"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "miss-you",
+    "anchor": "track-11"
+   }
+  },
+  {
+   "id": "dejavu",
+   "title": "deja-vu",
+   "appearances": [
+    {
+     "release": "miss-you",
+     "category": "studio",
+     "anchor": "track-12",
+     "no": 12,
+     "disc": null,
+     "title": "deja-vu",
+     "version": null,
+     "date": "2023-10-04"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "miss-you",
+    "anchor": "track-12"
+   }
+  },
+  {
+   "id": "おはよう",
+   "title": "おはよう",
+   "appearances": [
+    {
+     "release": "miss-you",
+     "category": "studio",
+     "anchor": "track-13",
+     "no": 13,
+     "disc": null,
+     "title": "おはよう",
+     "version": null,
+     "date": "2023-10-04"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "miss-you",
+    "anchor": "track-13"
+   }
+  },
+  {
+   "id": "replay",
+   "title": "Replay",
+   "appearances": [
+    {
+     "release": "mrchildren-1992-1995",
+     "category": "compilation",
+     "anchor": "track-04",
+     "no": 4,
+     "disc": null,
+     "title": "Replay",
+     "version": null,
+     "date": "2001-07-11"
+    },
+    {
+     "release": "thanksgiving-25-1992-2002",
+     "category": "compilation",
+     "anchor": "track-03",
+     "no": 3,
+     "disc": null,
+     "title": "Replay",
+     "version": null,
+     "date": "2017-05-10"
+    },
+    {
+     "release": "versus",
+     "category": "studio",
+     "anchor": "track-04",
+     "no": 4,
+     "disc": null,
+     "title": "Replay",
+     "version": null,
+     "date": "1993-09-01"
+    }
+   ],
+   "singles": [
+    {
+     "single": "single-03",
+     "no": 3,
+     "title": "Replay",
+     "date": "1993-07-01",
+     "track": 1,
+     "role": "title",
+     "version": null,
+     "cover": "list/single-03.webp",
+     "digitalOnly": false
+    },
+    {
+     "single": "single-03",
+     "no": 3,
+     "title": "Replay",
+     "date": "1993-07-01",
+     "track": 3,
+     "role": "coupling",
+     "version": "Instrumental Version",
+     "cover": "list/single-03.webp",
+     "digitalOnly": false
+    }
+   ],
+   "home": {
+    "type": "release",
+    "release": "versus",
+    "anchor": "track-04"
+   }
+  },
+  {
+   "id": "love",
+   "title": "LOVE",
+   "appearances": [
+    {
+     "release": "mrchildren-1992-1995",
+     "category": "compilation",
+     "anchor": "track-05",
+     "no": 5,
+     "disc": null,
+     "title": "LOVE",
+     "version": null,
+     "date": "2001-07-11"
+    },
+    {
+     "release": "versus",
+     "category": "studio",
+     "anchor": "track-08",
+     "no": 8,
+     "disc": null,
+     "title": "LOVE",
+     "version": null,
+     "date": "1993-09-01"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "versus",
+    "anchor": "track-08"
+   }
+  },
+  {
+   "id": "mylife",
+   "title": "my life",
+   "appearances": [
+    {
+     "release": "mrchildren-1992-1995",
+     "category": "compilation",
+     "anchor": "track-06",
+     "no": 6,
+     "disc": null,
+     "title": "my life",
+     "version": null,
+     "date": "2001-07-11"
+    },
+    {
+     "release": "versus",
+     "category": "studio",
+     "anchor": "track-10",
+     "no": 10,
+     "disc": null,
+     "title": "my life",
+     "version": null,
+     "date": "1993-09-01"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "versus",
+    "anchor": "track-10"
+   }
+  },
+  {
+   "id": "mirror",
+   "title": "Mirror",
+   "appearances": [
+    {
+     "release": "mrchildren-1996-2000",
+     "category": "compilation",
+     "anchor": "track-03",
+     "no": 3,
+     "disc": null,
+     "title": "Mirror",
+     "version": null,
+     "date": "2001-07-11"
+    },
+    {
+     "release": "shinkai",
+     "category": "studio",
+     "anchor": "track-05",
+     "no": 5,
+     "disc": null,
+     "title": "Mirror",
+     "version": null,
+     "date": "1996-06-24"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "shinkai",
+    "anchor": "track-05"
+   }
+  },
+  {
+   "id": "つよがり",
+   "title": "つよがり",
+   "appearances": [
+    {
+     "release": "mrchildren-1996-2000",
+     "category": "compilation",
+     "anchor": "track-10",
+     "no": 10,
+     "disc": null,
+     "title": "つよがり",
+     "version": null,
+     "date": "2001-07-11"
+    },
+    {
+     "release": "mrchildren-2011-2015",
+     "category": "compilation",
+     "anchor": "d2-track-10",
+     "no": 10,
+     "disc": 2,
+     "title": "つよがり",
+     "version": null,
+     "date": "2022-05-11"
+    },
+    {
+     "release": "q",
+     "category": "studio",
+     "anchor": "track-06",
+     "no": 6,
+     "disc": null,
+     "title": "つよがり",
+     "version": null,
+     "date": "2000-09-27"
+    }
+   ],
+   "singles": [
+    {
+     "single": "single-36",
+     "no": 36,
+     "title": "ヒカリノアトリエ",
+     "date": "2017-01-11",
+     "track": 2,
+     "role": "coupling",
+     "version": "Studio Live",
+     "cover": "list/single-36.webp",
+     "digitalOnly": false
+    }
+   ],
+   "home": {
+    "type": "release",
+    "release": "q",
+    "anchor": "track-06"
+   }
+  },
+  {
+   "id": "口笛",
+   "title": "口笛",
+   "appearances": [
+    {
+     "release": "mrchildren-1996-2000",
+     "category": "compilation",
+     "anchor": "track-11",
+     "no": 11,
+     "disc": null,
+     "title": "口笛",
+     "version": null,
+     "date": "2001-07-11"
+    },
+    {
+     "release": "mrchildren-2011-2015",
+     "category": "compilation",
+     "anchor": "d2-track-11",
+     "no": 11,
+     "disc": 2,
+     "title": "口笛",
+     "version": null,
+     "date": "2022-05-11"
+    },
+    {
+     "release": "q",
+     "category": "studio",
+     "anchor": "track-11",
+     "no": 11,
+     "disc": null,
+     "title": "口笛",
+     "version": null,
+     "date": "2000-09-27"
+    },
+    {
+     "release": "thanksgiving-25-1992-2002",
+     "category": "compilation",
+     "anchor": "track-18",
+     "no": 18,
+     "disc": null,
+     "title": "口笛",
+     "version": null,
+     "date": "2017-05-10"
+    }
+   ],
+   "singles": [
+    {
+     "single": "single-18",
+     "no": 18,
+     "title": "口笛",
+     "date": "2000-01-13",
+     "track": 1,
+     "role": "title",
+     "version": null,
+     "cover": "list/single-18.webp",
+     "digitalOnly": false
+    }
+   ],
+   "home": {
+    "type": "release",
+    "release": "q",
+    "anchor": "track-11"
+   }
+  },
+  {
+   "id": "notfound",
+   "title": "NOT FOUND",
+   "appearances": [
+    {
+     "release": "mrchildren-1996-2000",
+     "category": "compilation",
+     "anchor": "track-12",
+     "no": 12,
+     "disc": null,
+     "title": "NOT FOUND",
+     "version": null,
+     "date": "2001-07-11"
+    },
+    {
+     "release": "mrchildren-2011-2015",
+     "category": "compilation",
+     "anchor": "d2-track-12",
+     "no": 12,
+     "disc": 2,
+     "title": "NOT FOUND",
+     "version": null,
+     "date": "2022-05-11"
+    },
+    {
+     "release": "q",
+     "category": "studio",
+     "anchor": "track-03",
+     "no": 3,
+     "disc": null,
+     "title": "NOT FOUND",
+     "version": null,
+     "date": "2000-09-27"
+    },
+    {
+     "release": "thanksgiving-25-1992-2002",
+     "category": "compilation",
+     "anchor": "track-19",
+     "no": 19,
+     "disc": null,
+     "title": "NOT FOUND",
+     "version": null,
+     "date": "2017-05-10"
+    }
+   ],
+   "singles": [
+    {
+     "single": "single-19",
+     "no": 19,
+     "title": "NOT FOUND",
+     "date": "2000-08-09",
+     "track": 1,
+     "role": "title",
+     "version": null,
+     "cover": "list/single-19.webp",
+     "digitalOnly": false
+    }
+   ],
+   "home": {
+    "type": "release",
+    "release": "q",
+    "anchor": "track-03"
+   }
+  },
+  {
+   "id": "hallelujah",
+   "title": "Hallelujah",
+   "appearances": [
+    {
+     "release": "mrchildren-1996-2000",
+     "category": "compilation",
+     "anchor": "track-13",
+     "no": 13,
+     "disc": null,
+     "title": "Hallelujah",
+     "version": null,
+     "date": "2001-07-11"
+    },
+    {
+     "release": "q",
+     "category": "studio",
+     "anchor": "track-12",
+     "no": 12,
+     "disc": null,
+     "title": "Hallelujah",
+     "version": null,
+     "date": "2000-09-27"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "q",
+    "anchor": "track-12"
+   }
+  },
+  {
+   "id": "any",
+   "title": "Any",
+   "appearances": [
+    {
+     "release": "mrchildren-2001-2005-micro",
+     "category": "compilation",
+     "anchor": "track-07",
+     "no": 7,
+     "disc": null,
+     "title": "Any",
+     "version": null,
+     "date": "2012-05-10"
+    },
+    {
+     "release": "shifuku-no-oto",
+     "category": "studio",
+     "anchor": "track-09",
+     "no": 9,
+     "disc": null,
+     "title": "Any",
+     "version": null,
+     "date": "2004-04-07"
+    },
+    {
+     "release": "thanksgiving-25-1992-2002",
+     "category": "compilation",
+     "anchor": "track-24",
+     "no": 24,
+     "disc": null,
+     "title": "Any",
+     "version": null,
+     "date": "2017-05-10"
+    }
+   ],
+   "singles": [
+    {
+     "single": "single-23",
+     "no": 23,
+     "title": "Any",
+     "date": "2002-07-10",
+     "track": 1,
+     "role": "title",
+     "version": null,
+     "cover": "list/single-23.webp",
+     "digitalOnly": false
+    }
+   ],
+   "home": {
+    "type": "release",
+    "release": "shifuku-no-oto",
+    "anchor": "track-09"
+   }
+  },
+  {
+   "id": "hero",
+   "title": "HERO",
+   "appearances": [
+    {
+     "release": "mrchildren-2001-2005-micro",
+     "category": "compilation",
+     "anchor": "track-08",
+     "no": 8,
+     "disc": null,
+     "title": "HERO",
+     "version": null,
+     "date": "2012-05-10"
+    },
+    {
+     "release": "mrchildren-2015-2021-and-now",
+     "category": "compilation",
+     "anchor": "d2-track-02",
+     "no": 2,
+     "disc": 2,
+     "title": "HERO",
+     "version": null,
+     "date": "2022-05-11"
+    },
+    {
+     "release": "shifuku-no-oto",
+     "category": "studio",
+     "anchor": "track-12",
+     "no": 12,
+     "disc": null,
+     "title": "HERO",
+     "version": null,
+     "date": "2004-04-07"
+    },
+    {
+     "release": "thanksgiving-25-1992-2002",
+     "category": "compilation",
+     "anchor": "track-25",
+     "no": 25,
+     "disc": null,
+     "title": "HERO",
+     "version": null,
+     "date": "2017-05-10"
+    }
+   ],
+   "singles": [
+    {
+     "single": "single-24",
+     "no": 24,
+     "title": "HERO",
+     "date": "2002-12-11",
+     "track": 1,
+     "role": "title",
+     "version": null,
+     "cover": "list/single-24.webp",
+     "digitalOnly": false
+    }
+   ],
+   "home": {
+    "type": "release",
+    "release": "shifuku-no-oto",
+    "anchor": "track-12"
+   }
+  },
+  {
+   "id": "タガタメ",
+   "title": "タガタメ",
+   "appearances": [
+    {
+     "release": "mrchildren-2001-2005-micro",
+     "category": "compilation",
+     "anchor": "track-09",
+     "no": 9,
+     "disc": null,
+     "title": "タガタメ",
+     "version": null,
+     "date": "2012-05-10"
+    },
+    {
+     "release": "mrchildren-2015-2021-and-now",
+     "category": "compilation",
+     "anchor": "d2-track-12",
+     "no": 12,
+     "disc": 2,
+     "title": "タガタメ",
+     "version": null,
+     "date": "2022-05-11"
+    },
+    {
+     "release": "shifuku-no-oto",
+     "category": "studio",
+     "anchor": "track-11",
+     "no": 11,
+     "disc": null,
+     "title": "タガタメ",
+     "version": null,
+     "date": "2004-04-07"
+    },
+    {
+     "release": "thanksgiving-25-2003-2015",
+     "category": "compilation",
+     "anchor": "track-03",
+     "no": 3,
+     "disc": null,
+     "title": "タガタメ",
+     "version": null,
+     "date": "2017-05-10"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "shifuku-no-oto",
+    "anchor": "track-11"
+   }
+  },
+  {
+   "id": "掌",
+   "title": "掌",
+   "appearances": [
+    {
+     "release": "mrchildren-2001-2005-micro",
+     "category": "compilation",
+     "anchor": "track-10",
+     "no": 10,
+     "disc": null,
+     "title": "掌",
+     "version": null,
+     "date": "2012-05-10"
+    },
+    {
+     "release": "shifuku-no-oto",
+     "category": "studio",
+     "anchor": "track-03",
+     "no": 3,
+     "disc": null,
+     "title": "掌",
+     "version": null,
+     "date": "2004-04-07"
+    },
+    {
+     "release": "thanksgiving-25-2003-2015",
+     "category": "compilation",
+     "anchor": "track-01",
+     "no": 1,
+     "disc": null,
+     "title": "掌",
+     "version": null,
+     "date": "2017-05-10"
+    }
+   ],
+   "singles": [
+    {
+     "single": "single-25",
+     "no": 25,
+     "title": "掌/くるみ",
+     "date": "2003-11-19",
+     "track": 1,
+     "role": "double-a",
+     "version": null,
+     "cover": "list/single-25.webp",
+     "digitalOnly": false
+    }
+   ],
+   "home": {
+    "type": "release",
+    "release": "shifuku-no-oto",
+    "anchor": "track-03"
+   }
+  },
+  {
+   "id": "旅立ちの唄",
+   "title": "旅立ちの唄",
+   "appearances": [
+    {
+     "release": "mrchildren-2005-2010-macro",
+     "category": "compilation",
+     "anchor": "track-07",
+     "no": 7,
+     "disc": null,
+     "title": "旅立ちの唄",
+     "version": null,
+     "date": "2012-05-10"
+    },
+    {
+     "release": "supermarket-fantasy",
+     "category": "studio",
+     "anchor": "track-06",
+     "no": 6,
+     "disc": null,
+     "title": "旅立ちの唄",
+     "version": null,
+     "date": "2008-12-10"
+    },
+    {
+     "release": "thanksgiving-25-2003-2015",
+     "category": "compilation",
+     "anchor": "track-11",
+     "no": 11,
+     "disc": null,
+     "title": "旅立ちの唄",
+     "version": null,
+     "date": "2017-05-10"
+    }
+   ],
+   "singles": [
+    {
+     "single": "single-31",
+     "no": 31,
+     "title": "旅立ちの唄",
+     "date": "2007-10-31",
+     "track": 1,
+     "role": "title",
+     "version": null,
+     "cover": "list/single-31.webp",
+     "digitalOnly": false
+    }
+   ],
+   "home": {
+    "type": "release",
+    "release": "supermarket-fantasy",
+    "anchor": "track-06"
+   }
+  },
+  {
+   "id": "gift",
+   "title": "GIFT",
+   "appearances": [
+    {
+     "release": "mrchildren-2005-2010-macro",
+     "category": "compilation",
+     "anchor": "track-08",
+     "no": 8,
+     "disc": null,
+     "title": "GIFT",
+     "version": null,
+     "date": "2012-05-10"
+    },
+    {
+     "release": "mrchildren-2015-2021-and-now",
+     "category": "compilation",
+     "anchor": "d2-track-08",
+     "no": 8,
+     "disc": 2,
+     "title": "GIFT",
+     "version": null,
+     "date": "2022-05-11"
+    },
+    {
+     "release": "supermarket-fantasy",
+     "category": "studio",
+     "anchor": "track-13",
+     "no": 13,
+     "disc": null,
+     "title": "GIFT",
+     "version": null,
+     "date": "2008-12-10"
+    },
+    {
+     "release": "thanksgiving-25-2003-2015",
+     "category": "compilation",
+     "anchor": "track-12",
+     "no": 12,
+     "disc": null,
+     "title": "GIFT",
+     "version": null,
+     "date": "2017-05-10"
+    }
+   ],
+   "singles": [
+    {
+     "single": "single-32",
+     "no": 32,
+     "title": "GIFT",
+     "date": "2008-07-30",
+     "track": 1,
+     "role": "title",
+     "version": null,
+     "cover": "list/single-32.webp",
+     "digitalOnly": false
+    }
+   ],
+   "home": {
+    "type": "release",
+    "release": "supermarket-fantasy",
+    "anchor": "track-13"
+   }
+  },
+  {
+   "id": "hanabi",
+   "title": "HANABI",
+   "appearances": [
+    {
+     "release": "mrchildren-2005-2010-macro",
+     "category": "compilation",
+     "anchor": "track-09",
+     "no": 9,
+     "disc": null,
+     "title": "HANABI",
+     "version": null,
+     "date": "2012-05-10"
+    },
+    {
+     "release": "mrchildren-2015-2021-and-now",
+     "category": "compilation",
+     "anchor": "d2-track-09",
+     "no": 9,
+     "disc": 2,
+     "title": "HANABI",
+     "version": null,
+     "date": "2022-05-11"
+    },
+    {
+     "release": "supermarket-fantasy",
+     "category": "studio",
+     "anchor": "track-02",
+     "no": 2,
+     "disc": null,
+     "title": "HANABI",
+     "version": null,
+     "date": "2008-12-10"
+    },
+    {
+     "release": "thanksgiving-25-2003-2015",
+     "category": "compilation",
+     "anchor": "track-13",
+     "no": 13,
+     "disc": null,
+     "title": "HANABI",
+     "version": null,
+     "date": "2017-05-10"
+    }
+   ],
+   "singles": [
+    {
+     "single": "single-33",
+     "no": 33,
+     "title": "HANABI",
+     "date": "2008-09-03",
+     "track": 1,
+     "role": "title",
+     "version": null,
+     "cover": "list/single-33.webp",
+     "digitalOnly": false
+    }
+   ],
+   "home": {
+    "type": "release",
+    "release": "supermarket-fantasy",
+    "anchor": "track-02"
+   }
+  },
+  {
+   "id": "花の匂い",
+   "title": "花の匂い",
+   "appearances": [
+    {
+     "release": "mrchildren-2005-2010-macro",
+     "category": "compilation",
+     "anchor": "track-10",
+     "no": 10,
+     "disc": null,
+     "title": "花の匂い",
+     "version": null,
+     "date": "2012-05-10"
+    },
+    {
+     "release": "supermarket-fantasy",
+     "category": "studio",
+     "anchor": "track-14",
+     "no": 14,
+     "disc": null,
+     "title": "花の匂い",
+     "version": null,
+     "date": "2008-12-10"
+    },
+    {
+     "release": "thanksgiving-25-2003-2015",
+     "category": "compilation",
+     "anchor": "track-14",
+     "no": 14,
+     "disc": null,
+     "title": "花の匂い",
+     "version": null,
+     "date": "2017-05-10"
+    }
+   ],
+   "singles": [
+    {
+     "single": "digital-01",
+     "no": 101,
+     "title": "花の匂い",
+     "date": "2008-10-01",
+     "track": 1,
+     "role": "title",
+     "version": null,
+     "cover": "list/digital-01.webp",
+     "digitalOnly": true
+    }
+   ],
+   "home": {
+    "type": "release",
+    "release": "supermarket-fantasy",
+    "anchor": "track-14"
+   }
+  },
+  {
+   "id": "エソラ",
+   "title": "エソラ",
+   "appearances": [
+    {
+     "release": "mrchildren-2005-2010-macro",
+     "category": "compilation",
+     "anchor": "track-11",
+     "no": 11,
+     "disc": null,
+     "title": "エソラ",
+     "version": null,
+     "date": "2012-05-10"
+    },
+    {
+     "release": "mrchildren-2015-2021-and-now",
+     "category": "compilation",
+     "anchor": "d2-track-10",
+     "no": 10,
+     "disc": 2,
+     "title": "エソラ",
+     "version": null,
+     "date": "2022-05-11"
+    },
+    {
+     "release": "supermarket-fantasy",
+     "category": "studio",
+     "anchor": "track-03",
+     "no": 3,
+     "disc": null,
+     "title": "エソラ",
+     "version": null,
+     "date": "2008-12-10"
+    },
+    {
+     "release": "thanksgiving-25-2003-2015",
+     "category": "compilation",
+     "anchor": "track-15",
+     "no": 15,
+     "disc": null,
+     "title": "エソラ",
+     "version": null,
+     "date": "2017-05-10"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "supermarket-fantasy",
+    "anchor": "track-03"
+   }
+  },
+  {
+   "id": "fanfare",
+   "title": "fanfare",
+   "appearances": [
+    {
+     "release": "mrchildren-2005-2010-macro",
+     "category": "compilation",
+     "anchor": "track-12",
+     "no": 12,
+     "disc": null,
+     "title": "fanfare",
+     "version": null,
+     "date": "2012-05-10"
+    },
+    {
+     "release": "sense",
+     "category": "studio",
+     "anchor": "track-09",
+     "no": 9,
+     "disc": null,
+     "title": "fanfare",
+     "version": null,
+     "date": "2010-12-01"
+    },
+    {
+     "release": "thanksgiving-25-2003-2015",
+     "category": "compilation",
+     "anchor": "track-16",
+     "no": 16,
+     "disc": null,
+     "title": "fanfare",
+     "version": null,
+     "date": "2017-05-10"
+    }
+   ],
+   "singles": [
+    {
+     "single": "digital-02",
+     "no": 102,
+     "title": "fanfare",
+     "date": "2009-11-16",
+     "track": 1,
+     "role": "title",
+     "version": null,
+     "cover": "list/digital-02.webp",
+     "digitalOnly": true
+    }
+   ],
+   "home": {
+    "type": "release",
+    "release": "sense",
+    "anchor": "track-09"
+   }
+  },
+  {
+   "id": "擬態",
+   "title": "擬態",
+   "appearances": [
+    {
+     "release": "mrchildren-2005-2010-macro",
+     "category": "compilation",
+     "anchor": "track-13",
+     "no": 13,
+     "disc": null,
+     "title": "擬態",
+     "version": null,
+     "date": "2012-05-10"
+    },
+    {
+     "release": "sense",
+     "category": "studio",
+     "anchor": "track-02",
+     "no": 2,
+     "disc": null,
+     "title": "擬態",
+     "version": null,
+     "date": "2010-12-01"
+    },
+    {
+     "release": "thanksgiving-25-2003-2015",
+     "category": "compilation",
+     "anchor": "track-18",
+     "no": 18,
+     "disc": null,
+     "title": "擬態",
+     "version": null,
+     "date": "2017-05-10"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "sense",
+    "anchor": "track-02"
+   }
+  },
+  {
+   "id": "365日",
+   "title": "365日",
+   "appearances": [
+    {
+     "release": "mrchildren-2005-2010-macro",
+     "category": "compilation",
+     "anchor": "track-14",
+     "no": 14,
+     "disc": null,
+     "title": "３６５日",
+     "version": null,
+     "date": "2012-05-10"
+    },
+    {
+     "release": "mrchildren-2015-2021-and-now",
+     "category": "compilation",
+     "anchor": "d2-track-11",
+     "no": 11,
+     "disc": 2,
+     "title": "365日",
+     "version": null,
+     "date": "2022-05-11"
+    },
+    {
+     "release": "sense",
+     "category": "studio",
+     "anchor": "track-05",
+     "no": 5,
+     "disc": null,
+     "title": "365日",
+     "version": null,
+     "date": "2010-12-01"
+    },
+    {
+     "release": "thanksgiving-25-2003-2015",
+     "category": "compilation",
+     "anchor": "track-17",
+     "no": 17,
+     "disc": null,
+     "title": "３６５日",
+     "version": null,
+     "date": "2017-05-10"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "sense",
+    "anchor": "track-05"
+   }
+  },
+  {
+   "id": "rem",
+   "title": "REM",
+   "appearances": [
+    {
+     "release": "mrchildren-2011-2015",
+     "category": "compilation",
+     "anchor": "d1-track-02",
+     "no": 2,
+     "disc": 1,
+     "title": "REM",
+     "version": null,
+     "date": "2022-05-11"
+    },
+    {
+     "release": "reflection",
+     "category": "studio",
+     "anchor": "track-15",
+     "no": 15,
+     "disc": null,
+     "title": "REM",
+     "version": null,
+     "date": "2015-06-04"
+    }
+   ],
+   "singles": [
+    {
+     "single": "digital-05",
+     "no": 105,
+     "title": "REM",
+     "date": "2013-05-29",
+     "track": 1,
+     "role": "title",
+     "version": null,
+     "cover": "list/digital-05.webp",
+     "digitalOnly": true
+    }
+   ],
+   "home": {
+    "type": "release",
+    "release": "reflection",
+    "anchor": "track-15"
+   }
+  },
+  {
+   "id": "melody",
+   "title": "Melody",
+   "appearances": [
+    {
+     "release": "mrchildren-2011-2015",
+     "category": "compilation",
+     "anchor": "d1-track-08",
+     "no": 8,
+     "disc": 1,
+     "title": "Melody",
+     "version": null,
+     "date": "2022-05-11"
+    },
+    {
+     "release": "reflection",
+     "category": "studio",
+     "anchor": "track-04",
+     "no": 4,
+     "disc": null,
+     "title": "Melody",
+     "version": null,
+     "date": "2015-06-04"
+    }
+   ],
+   "singles": [
+    {
+     "single": "single-35",
+     "no": 35,
+     "title": "足音 〜Be Strong",
+     "date": "2014-11-19",
+     "track": 3,
+     "role": "coupling",
+     "version": null,
+     "cover": "list/single-35.webp",
+     "digitalOnly": false
+    }
+   ],
+   "home": {
+    "type": "release",
+    "release": "reflection",
+    "anchor": "track-04"
+   }
+  },
+  {
+   "id": "足音bestrong",
+   "title": "足音 〜Be Strong",
+   "appearances": [
+    {
+     "release": "mrchildren-2011-2015",
+     "category": "compilation",
+     "anchor": "d1-track-09",
+     "no": 9,
+     "disc": 1,
+     "title": "足音 〜Be Strong",
+     "version": null,
+     "date": "2022-05-11"
+    },
+    {
+     "release": "reflection",
+     "category": "studio",
+     "anchor": "track-11",
+     "no": 11,
+     "disc": null,
+     "title": "足音 〜Be Strong",
+     "version": null,
+     "date": "2015-06-04"
+    },
+    {
+     "release": "thanksgiving-25-2003-2015",
+     "category": "compilation",
+     "anchor": "track-22",
+     "no": 22,
+     "disc": null,
+     "title": "足音 〜Be Strong",
+     "version": null,
+     "date": "2017-05-10"
+    }
+   ],
+   "singles": [
+    {
+     "single": "single-35",
+     "no": 35,
+     "title": "足音 〜Be Strong",
+     "date": "2014-11-19",
+     "track": 1,
+     "role": "title",
+     "version": null,
+     "cover": "list/single-35.webp",
+     "digitalOnly": false
+    }
+   ],
+   "home": {
+    "type": "release",
+    "release": "reflection",
+    "anchor": "track-11"
+   }
+  },
+  {
+   "id": "忘れ得ぬ人",
+   "title": "忘れ得ぬ人",
+   "appearances": [
+    {
+     "release": "mrchildren-2011-2015",
+     "category": "compilation",
+     "anchor": "d1-track-10",
+     "no": 10,
+     "disc": 1,
+     "title": "忘れ得ぬ人",
+     "version": null,
+     "date": "2022-05-11"
+    },
+    {
+     "release": "reflection",
+     "category": "studio",
+     "anchor": "track-12",
+     "no": 12,
+     "disc": null,
+     "title": "忘れ得ぬ人",
+     "version": null,
+     "date": "2015-06-04"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "reflection",
+    "anchor": "track-12"
+   }
+  },
+  {
+   "id": "放たれる",
+   "title": "放たれる",
+   "appearances": [
+    {
+     "release": "mrchildren-2011-2015",
+     "category": "compilation",
+     "anchor": "d1-track-11",
+     "no": 11,
+     "disc": 1,
+     "title": "放たれる",
+     "version": null,
+     "date": "2022-05-11"
+    },
+    {
+     "release": "reflection",
+     "category": "studio",
+     "anchor": "track-08",
+     "no": 8,
+     "disc": null,
+     "title": "放たれる",
+     "version": null,
+     "date": "2015-06-04"
+    }
+   ],
+   "singles": [
+    {
+     "single": "single-35",
+     "no": 35,
+     "title": "足音 〜Be Strong",
+     "date": "2014-11-19",
+     "track": 2,
+     "role": "coupling",
+     "version": null,
+     "cover": "list/single-35.webp",
+     "digitalOnly": false
+    },
+    {
+     "single": "digital-06",
+     "no": 106,
+     "title": "放たれる",
+     "date": "2014-05-24",
+     "track": 1,
+     "role": "title",
+     "version": null,
+     "cover": "list/digital-06.webp",
+     "digitalOnly": true
+    }
+   ],
+   "home": {
+    "type": "release",
+    "release": "reflection",
+    "anchor": "track-08"
+   }
+  },
+  {
+   "id": "幻聴",
+   "title": "幻聴",
+   "appearances": [
+    {
+     "release": "mrchildren-2011-2015",
+     "category": "compilation",
+     "anchor": "d1-track-12",
+     "no": 12,
+     "disc": 1,
+     "title": "幻聴",
+     "version": null,
+     "date": "2022-05-11"
+    },
+    {
+     "release": "reflection",
+     "category": "studio",
+     "anchor": "track-18",
+     "no": 18,
+     "disc": null,
+     "title": "幻聴",
+     "version": null,
+     "date": "2015-06-04"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "reflection",
+    "anchor": "track-18"
+   }
+  },
+  {
+   "id": "進化論",
+   "title": "進化論",
+   "appearances": [
+    {
+     "release": "mrchildren-2011-2015",
+     "category": "compilation",
+     "anchor": "d1-track-13",
+     "no": 13,
+     "disc": 1,
+     "title": "進化論",
+     "version": null,
+     "date": "2022-05-11"
+    },
+    {
+     "release": "reflection",
+     "category": "studio",
+     "anchor": "track-17",
+     "no": 17,
+     "disc": null,
+     "title": "進化論",
+     "version": null,
+     "date": "2015-06-04"
+    },
+    {
+     "release": "thanksgiving-25-2003-2015",
+     "category": "compilation",
+     "anchor": "track-24",
+     "no": 24,
+     "disc": null,
+     "title": "進化論",
+     "version": null,
+     "date": "2017-05-10"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "reflection",
+    "anchor": "track-17"
+   }
+  },
+  {
+   "id": "未完",
+   "title": "未完",
+   "appearances": [
+    {
+     "release": "mrchildren-2011-2015",
+     "category": "compilation",
+     "anchor": "d1-track-14",
+     "no": 14,
+     "disc": 1,
+     "title": "未完",
+     "version": null,
+     "date": "2022-05-11"
+    },
+    {
+     "release": "reflection",
+     "category": "studio",
+     "anchor": "track-23",
+     "no": 23,
+     "disc": null,
+     "title": "未完",
+     "version": null,
+     "date": "2015-06-04"
+    },
+    {
+     "release": "thanksgiving-25-2003-2015",
+     "category": "compilation",
+     "anchor": "track-25",
+     "no": 25,
+     "disc": null,
+     "title": "未完",
+     "version": null,
+     "date": "2017-05-10"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "reflection",
+    "anchor": "track-23"
+   }
+  },
+  {
+   "id": "startingover",
+   "title": "Starting Over",
+   "appearances": [
+    {
+     "release": "mrchildren-2015-2021-and-now",
+     "category": "compilation",
+     "anchor": "d1-track-01",
+     "no": 1,
+     "disc": 1,
+     "title": "Starting Over",
+     "version": null,
+     "date": "2022-05-11"
+    },
+    {
+     "release": "reflection",
+     "category": "studio",
+     "anchor": "track-22",
+     "no": 22,
+     "disc": null,
+     "title": "Starting Over",
+     "version": null,
+     "date": "2015-06-04"
+    },
+    {
+     "release": "thanksgiving-25-2003-2015",
+     "category": "compilation",
+     "anchor": "track-23",
+     "no": 23,
+     "disc": null,
+     "title": "Starting Over",
+     "version": null,
+     "date": "2017-05-10"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "reflection",
+    "anchor": "track-22"
+   }
+  },
+  {
+   "id": "fantasy",
+   "title": "fantasy",
+   "appearances": [
+    {
+     "release": "mrchildren-2015-2021-and-now",
+     "category": "compilation",
+     "anchor": "d1-track-02",
+     "no": 2,
+     "disc": 1,
+     "title": "fantasy",
+     "version": null,
+     "date": "2022-05-11"
+    },
+    {
+     "release": "reflection",
+     "category": "studio",
+     "anchor": "track-01",
+     "no": 1,
+     "disc": null,
+     "title": "fantasy",
+     "version": null,
+     "date": "2015-06-04"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "reflection",
+    "anchor": "track-01"
+   }
+  },
+  {
+   "id": "ヒカリノアトリエ",
+   "title": "ヒカリノアトリエ",
+   "appearances": [
+    {
+     "release": "mrchildren-2015-2021-and-now",
+     "category": "compilation",
+     "anchor": "d1-track-03",
+     "no": 3,
+     "disc": 1,
+     "title": "ヒカリノアトリエ",
+     "version": null,
+     "date": "2022-05-11"
+    }
+   ],
+   "singles": [
+    {
+     "single": "single-36",
+     "no": 36,
+     "title": "ヒカリノアトリエ",
+     "date": "2017-01-11",
+     "track": 1,
+     "role": "title",
+     "version": null,
+     "cover": "list/single-36.webp",
+     "digitalOnly": false
+    }
+   ],
+   "home": {
+    "type": "single",
+    "single": "single-36",
+    "anchor": "track-01"
+   }
+  },
+  {
+   "id": "birthday",
+   "title": "Birthday",
+   "appearances": [
+    {
+     "release": "mrchildren-2015-2021-and-now",
+     "category": "compilation",
+     "anchor": "d1-track-09",
+     "no": 9,
+     "disc": 1,
+     "title": "Birthday",
+     "version": null,
+     "date": "2022-05-11"
+    },
+    {
+     "release": "soundtracks",
+     "category": "studio",
+     "anchor": "track-07",
+     "no": 7,
+     "disc": null,
+     "title": "Birthday",
+     "version": null,
+     "date": "2020-12-02"
+    }
+   ],
+   "singles": [
+    {
+     "single": "single-38",
+     "no": 38,
+     "title": "Birthday / 君と重ねたモノローグ",
+     "date": "2020-03-04",
+     "track": 1,
+     "role": "double-a",
+     "version": null,
+     "cover": "list/single-38.webp",
+     "digitalOnly": false
+    }
+   ],
+   "home": {
+    "type": "release",
+    "release": "soundtracks",
+    "anchor": "track-07"
+   }
+  },
+  {
+   "id": "brandnewplanet",
+   "title": "Brand new planet",
+   "appearances": [
+    {
+     "release": "mrchildren-2015-2021-and-now",
+     "category": "compilation",
+     "anchor": "d1-track-10",
+     "no": 10,
+     "disc": 1,
+     "title": "Brand new planet",
+     "version": null,
+     "date": "2022-05-11"
+    },
+    {
+     "release": "soundtracks",
+     "category": "studio",
+     "anchor": "track-02",
+     "no": 2,
+     "disc": null,
+     "title": "Brand new planet",
+     "version": null,
+     "date": "2020-12-02"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "soundtracks",
+    "anchor": "track-02"
+   }
+  },
+  {
+   "id": "others",
+   "title": "others",
+   "appearances": [
+    {
+     "release": "mrchildren-2015-2021-and-now",
+     "category": "compilation",
+     "anchor": "d1-track-11",
+     "no": 11,
+     "disc": 1,
+     "title": "others",
+     "version": null,
+     "date": "2022-05-11"
+    },
+    {
+     "release": "soundtracks",
+     "category": "studio",
+     "anchor": "track-08",
+     "no": 8,
+     "disc": null,
+     "title": "others",
+     "version": null,
+     "date": "2020-12-02"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "soundtracks",
+    "anchor": "track-08"
+   }
+  },
+  {
+   "id": "documentaryfilm",
+   "title": "Documentary film",
+   "appearances": [
+    {
+     "release": "mrchildren-2015-2021-and-now",
+     "category": "compilation",
+     "anchor": "d1-track-12",
+     "no": 12,
+     "disc": 1,
+     "title": "Documentary film",
+     "version": null,
+     "date": "2022-05-11"
+    },
+    {
+     "release": "soundtracks",
+     "category": "studio",
+     "anchor": "track-06",
+     "no": 6,
+     "disc": null,
+     "title": "Documentary film",
+     "version": null,
+     "date": "2020-12-02"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "soundtracks",
+    "anchor": "track-06"
+   }
+  },
+  {
+   "id": "永遠",
+   "title": "永遠",
+   "appearances": [
+    {
+     "release": "mrchildren-2015-2021-and-now",
+     "category": "compilation",
+     "anchor": "d1-track-13",
+     "no": 13,
+     "disc": 1,
+     "title": "永遠",
+     "version": null,
+     "date": "2022-05-11"
+    }
+   ],
+   "singles": [
+    {
+     "single": "digital-09",
+     "no": 109,
+     "title": "永遠",
+     "date": "2022-03-24",
+     "track": 1,
+     "role": "title",
+     "version": null,
+     "cover": "list/digital-09.webp",
+     "digitalOnly": true
+    }
+   ],
+   "home": {
+    "type": "single",
+    "single": "digital-09",
+    "anchor": "track-01"
+   }
+  },
+  {
+   "id": "生きろ",
+   "title": "生きろ",
+   "appearances": [
+    {
+     "release": "mrchildren-2015-2021-and-now",
+     "category": "compilation",
+     "anchor": "d1-track-14",
+     "no": 14,
+     "disc": 1,
+     "title": "生きろ",
+     "version": null,
+     "date": "2022-05-11"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "mrchildren-2015-2021-and-now",
+    "anchor": "d1-track-14"
+   }
+  },
+  {
+   "id": "centerofuniverse",
+   "title": "CENTER OF UNIVERSE",
+   "appearances": [
+    {
+     "release": "q",
+     "category": "studio",
+     "anchor": "track-01",
+     "no": 1,
+     "disc": null,
+     "title": "CENTER OF UNIVERSE",
+     "version": null,
+     "date": "2000-09-27"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "q",
+    "anchor": "track-01"
+   }
+  },
+  {
+   "id": "その向こうへ行こう",
+   "title": "その向こうへ行こう",
+   "appearances": [
+    {
+     "release": "q",
+     "category": "studio",
+     "anchor": "track-02",
+     "no": 2,
+     "disc": null,
+     "title": "その向こうへ行こう",
+     "version": null,
+     "date": "2000-09-27"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "q",
+    "anchor": "track-02"
+   }
+  },
+  {
+   "id": "スロースターター",
+   "title": "スロースターター",
+   "appearances": [
+    {
+     "release": "q",
+     "category": "studio",
+     "anchor": "track-04",
+     "no": 4,
+     "disc": null,
+     "title": "スロースターター",
+     "version": null,
+     "date": "2000-09-27"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "q",
+    "anchor": "track-04"
+   }
+  },
+  {
+   "id": "surrender",
+   "title": "Surrender",
+   "appearances": [
+    {
+     "release": "q",
+     "category": "studio",
+     "anchor": "track-05",
+     "no": 5,
+     "disc": null,
+     "title": "Surrender",
+     "version": null,
+     "date": "2000-09-27"
+    }
+   ],
+   "singles": [
+    {
+     "single": "single-17",
+     "no": 17,
+     "title": "I'LL BE",
+     "date": "1999-05-12",
+     "track": 2,
+     "role": "coupling",
+     "version": null,
+     "cover": "list/single-17.webp",
+     "digitalOnly": false
+    }
+   ],
+   "home": {
+    "type": "release",
+    "release": "q",
+    "anchor": "track-05"
+   }
+  },
+  {
+   "id": "十二月のセントラルパークブルース",
+   "title": "十二月のセントラルパークブルース",
+   "appearances": [
+    {
+     "release": "q",
+     "category": "studio",
+     "anchor": "track-07",
+     "no": 7,
+     "disc": null,
+     "title": "十二月のセントラルパークブルース",
+     "version": null,
+     "date": "2000-09-27"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "q",
+    "anchor": "track-07"
+   }
+  },
+  {
+   "id": "友とコーヒーと嘘と胃袋",
+   "title": "友とコーヒーと嘘と胃袋",
+   "appearances": [
+    {
+     "release": "q",
+     "category": "studio",
+     "anchor": "track-08",
+     "no": 8,
+     "disc": null,
+     "title": "友とコーヒーと嘘と胃袋",
+     "version": null,
+     "date": "2000-09-27"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "q",
+    "anchor": "track-08"
+   }
+  },
+  {
+   "id": "ロードムービー",
+   "title": "ロードムービー",
+   "appearances": [
+    {
+     "release": "q",
+     "category": "studio",
+     "anchor": "track-09",
+     "no": 9,
+     "disc": null,
+     "title": "ロードムービー",
+     "version": null,
+     "date": "2000-09-27"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "q",
+    "anchor": "track-09"
+   }
+  },
+  {
+   "id": "everythingismadefromadream",
+   "title": "Everything is made from a dream",
+   "appearances": [
+    {
+     "release": "q",
+     "category": "studio",
+     "anchor": "track-10",
+     "no": 10,
+     "disc": null,
+     "title": "Everything is made from a dream",
+     "version": null,
+     "date": "2000-09-27"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "q",
+    "anchor": "track-10"
+   }
+  },
+  {
+   "id": "安らげる場所",
+   "title": "安らげる場所",
+   "appearances": [
+    {
+     "release": "q",
+     "category": "studio",
+     "anchor": "track-13",
+     "no": 13,
+     "disc": null,
+     "title": "安らげる場所",
+     "version": null,
+     "date": "2000-09-27"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "q",
+    "anchor": "track-13"
+   }
+  },
+  {
+   "id": "fightclub",
+   "title": "FIGHT CLUB",
+   "appearances": [
+    {
+     "release": "reflection",
+     "category": "studio",
+     "anchor": "track-02",
+     "no": 2,
+     "disc": null,
+     "title": "FIGHT CLUB",
+     "version": null,
+     "date": "2015-06-04"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "reflection",
+    "anchor": "track-02"
+   }
+  },
+  {
+   "id": "斜陽",
+   "title": "斜陽",
+   "appearances": [
+    {
+     "release": "reflection",
+     "category": "studio",
+     "anchor": "track-03",
+     "no": 3,
+     "disc": null,
+     "title": "斜陽",
+     "version": null,
+     "date": "2015-06-04"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "reflection",
+    "anchor": "track-03"
+   }
+  },
+  {
+   "id": "蜘蛛の糸",
+   "title": "蜘蛛の糸",
+   "appearances": [
+    {
+     "release": "reflection",
+     "category": "studio",
+     "anchor": "track-05",
+     "no": 5,
+     "disc": null,
+     "title": "蜘蛛の糸",
+     "version": null,
+     "date": "2015-06-04"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "reflection",
+    "anchor": "track-05"
+   }
+  },
+  {
+   "id": "icanmakeit",
+   "title": "I Can Make It",
+   "appearances": [
+    {
+     "release": "reflection",
+     "category": "studio",
+     "anchor": "track-06",
+     "no": 6,
+     "disc": null,
+     "title": "I Can Make It",
+     "version": null,
+     "date": "2015-06-04"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "reflection",
+    "anchor": "track-06"
+   }
+  },
+  {
+   "id": "rollinrolling一見は百聞に如かず",
+   "title": "ROLLIN' ROLLING 〜一見は百聞に如かず",
+   "appearances": [
+    {
+     "release": "reflection",
+     "category": "studio",
+     "anchor": "track-07",
+     "no": 7,
+     "disc": null,
+     "title": "ROLLIN' ROLLING 〜一見は百聞に如かず",
+     "version": null,
+     "date": "2015-06-04"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "reflection",
+    "anchor": "track-07"
+   }
+  },
+  {
+   "id": "街の風景",
+   "title": "街の風景",
+   "appearances": [
+    {
+     "release": "reflection",
+     "category": "studio",
+     "anchor": "track-09",
+     "no": 9,
+     "disc": null,
+     "title": "街の風景",
+     "version": null,
+     "date": "2015-06-04"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "reflection",
+    "anchor": "track-09"
+   }
+  },
+  {
+   "id": "運命",
+   "title": "運命",
+   "appearances": [
+    {
+     "release": "reflection",
+     "category": "studio",
+     "anchor": "track-10",
+     "no": 10,
+     "disc": null,
+     "title": "運命",
+     "version": null,
+     "date": "2015-06-04"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "reflection",
+    "anchor": "track-10"
+   }
+  },
+  {
+   "id": "youmakemehappy",
+   "title": "You make me happy",
+   "appearances": [
+    {
+     "release": "reflection",
+     "category": "studio",
+     "anchor": "track-13",
+     "no": 13,
+     "disc": null,
+     "title": "You make me happy",
+     "version": null,
+     "date": "2015-06-04"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "reflection",
+    "anchor": "track-13"
+   }
+  },
+  {
+   "id": "jewelry",
+   "title": "Jewelry",
+   "appearances": [
+    {
+     "release": "reflection",
+     "category": "studio",
+     "anchor": "track-14",
+     "no": 14,
+     "disc": null,
+     "title": "Jewelry",
+     "version": null,
+     "date": "2015-06-04"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "reflection",
+    "anchor": "track-14"
+   }
+  },
+  {
+   "id": "waltz",
+   "title": "WALTZ",
+   "appearances": [
+    {
+     "release": "reflection",
+     "category": "studio",
+     "anchor": "track-16",
+     "no": 16,
+     "disc": null,
+     "title": "WALTZ",
+     "version": null,
+     "date": "2015-06-04"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "reflection",
+    "anchor": "track-16"
+   }
+  },
+  {
+   "id": "reflection",
+   "title": "Reflection",
+   "appearances": [
+    {
+     "release": "reflection",
+     "category": "studio",
+     "anchor": "track-19",
+     "no": 19,
+     "disc": null,
+     "title": "Reflection",
+     "version": null,
+     "date": "2015-06-04"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "reflection",
+    "anchor": "track-19"
+   }
+  },
+  {
+   "id": "遠くへと",
+   "title": "遠くへと",
+   "appearances": [
+    {
+     "release": "reflection",
+     "category": "studio",
+     "anchor": "track-20",
+     "no": 20,
+     "disc": null,
+     "title": "遠くへと",
+     "version": null,
+     "date": "2015-06-04"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "reflection",
+    "anchor": "track-20"
+   }
+  },
+  {
+   "id": "iwannabethere",
+   "title": "I wanna be there",
+   "appearances": [
+    {
+     "release": "reflection",
+     "category": "studio",
+     "anchor": "track-21",
+     "no": 21,
+     "disc": null,
+     "title": "I wanna be there",
+     "version": null,
+     "date": "2015-06-04"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "reflection",
+    "anchor": "track-21"
+   }
+  },
+  {
+   "id": "i",
+   "title": "I",
+   "appearances": [
+    {
+     "release": "sense",
+     "category": "studio",
+     "anchor": "track-01",
+     "no": 1,
+     "disc": null,
+     "title": "I",
+     "version": null,
+     "date": "2010-12-01"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "sense",
+    "anchor": "track-01"
+   }
+  },
+  {
+   "id": "howl",
+   "title": "HOWL",
+   "appearances": [
+    {
+     "release": "sense",
+     "category": "studio",
+     "anchor": "track-03",
+     "no": 3,
+     "disc": null,
+     "title": "HOWL",
+     "version": null,
+     "date": "2010-12-01"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "sense",
+    "anchor": "track-03"
+   }
+  },
+  {
+   "id": "imtalkingaboutlovin",
+   "title": "I'm talking about Lovin'",
+   "appearances": [
+    {
+     "release": "sense",
+     "category": "studio",
+     "anchor": "track-04",
+     "no": 4,
+     "disc": null,
+     "title": "I'm talking about Lovin'",
+     "version": null,
+     "date": "2010-12-01"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "sense",
+    "anchor": "track-04"
+   }
+  },
+  {
+   "id": "ロックンロールは生きている",
+   "title": "ロックンロールは生きている",
+   "appearances": [
+    {
+     "release": "sense",
+     "category": "studio",
+     "anchor": "track-06",
+     "no": 6,
+     "disc": null,
+     "title": "ロックンロールは生きている",
+     "version": null,
+     "date": "2010-12-01"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "sense",
+    "anchor": "track-06"
+   }
+  },
+  {
+   "id": "ロザリータ",
+   "title": "ロザリータ",
+   "appearances": [
+    {
+     "release": "sense",
+     "category": "studio",
+     "anchor": "track-07",
+     "no": 7,
+     "disc": null,
+     "title": "ロザリータ",
+     "version": null,
+     "date": "2010-12-01"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "sense",
+    "anchor": "track-07"
+   }
+  },
+  {
+   "id": "蒼",
+   "title": "蒼",
+   "appearances": [
+    {
+     "release": "sense",
+     "category": "studio",
+     "anchor": "track-08",
+     "no": 8,
+     "disc": null,
+     "title": "蒼",
+     "version": null,
+     "date": "2010-12-01"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "sense",
+    "anchor": "track-08"
+   }
+  },
+  {
+   "id": "ハル",
+   "title": "ハル",
+   "appearances": [
+    {
+     "release": "sense",
+     "category": "studio",
+     "anchor": "track-10",
+     "no": 10,
+     "disc": null,
+     "title": "ハル",
+     "version": null,
+     "date": "2010-12-01"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "sense",
+    "anchor": "track-10"
+   }
+  },
+  {
+   "id": "prelude",
+   "title": "Prelude",
+   "appearances": [
+    {
+     "release": "sense",
+     "category": "studio",
+     "anchor": "track-11",
+     "no": 11,
+     "disc": null,
+     "title": "Prelude",
+     "version": null,
+     "date": "2010-12-01"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "sense",
+    "anchor": "track-11"
+   }
+  },
+  {
+   "id": "forever",
+   "title": "Forever",
+   "appearances": [
+    {
+     "release": "sense",
+     "category": "studio",
+     "anchor": "track-12",
+     "no": 12,
+     "disc": null,
+     "title": "Forever",
+     "version": null,
+     "date": "2010-12-01"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "sense",
+    "anchor": "track-12"
+   }
+  },
+  {
+   "id": "言わせてみてぇもんだ",
+   "title": "言わせてみてぇもんだ",
+   "appearances": [
+    {
+     "release": "shifuku-no-oto",
+     "category": "studio",
+     "anchor": "track-01",
+     "no": 1,
+     "disc": null,
+     "title": "言わせてみてぇもんだ",
+     "version": null,
+     "date": "2004-04-07"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "shifuku-no-oto",
+    "anchor": "track-01"
+   }
+  },
+  {
+   "id": "paddle",
+   "title": "PADDLE",
+   "appearances": [
+    {
+     "release": "shifuku-no-oto",
+     "category": "studio",
+     "anchor": "track-02",
+     "no": 2,
+     "disc": null,
+     "title": "PADDLE",
+     "version": null,
+     "date": "2004-04-07"
+    }
+   ],
+   "singles": [
+    {
+     "single": "single-36",
+     "no": 36,
+     "title": "ヒカリノアトリエ",
+     "date": "2017-01-11",
+     "track": 6,
+     "role": "coupling",
+     "version": "虹 Tour 2016.10.14 KUMAMOTO",
+     "cover": "list/single-36.webp",
+     "digitalOnly": false
+    }
+   ],
+   "home": {
+    "type": "release",
+    "release": "shifuku-no-oto",
+    "anchor": "track-02"
+   }
+  },
+  {
+   "id": "花言葉",
+   "title": "花言葉",
+   "appearances": [
+    {
+     "release": "shifuku-no-oto",
+     "category": "studio",
+     "anchor": "track-05",
+     "no": 5,
+     "disc": null,
+     "title": "花言葉",
+     "version": null,
+     "date": "2004-04-07"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "shifuku-no-oto",
+    "anchor": "track-05"
+   }
+  },
+  {
+   "id": "pink奇妙な夢",
+   "title": "Pink 〜奇妙な夢",
+   "appearances": [
+    {
+     "release": "shifuku-no-oto",
+     "category": "studio",
+     "anchor": "track-06",
+     "no": 6,
+     "disc": null,
+     "title": "Pink 〜奇妙な夢",
+     "version": null,
+     "date": "2004-04-07"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "shifuku-no-oto",
+    "anchor": "track-06"
+   }
+  },
+  {
+   "id": "血の管",
+   "title": "血の管",
+   "appearances": [
+    {
+     "release": "shifuku-no-oto",
+     "category": "studio",
+     "anchor": "track-07",
+     "no": 7,
+     "disc": null,
+     "title": "血の管",
+     "version": null,
+     "date": "2004-04-07"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "shifuku-no-oto",
+    "anchor": "track-07"
+   }
+  },
+  {
+   "id": "空風の帰り道",
+   "title": "空風の帰り道",
+   "appearances": [
+    {
+     "release": "shifuku-no-oto",
+     "category": "studio",
+     "anchor": "track-08",
+     "no": 8,
+     "disc": null,
+     "title": "空風の帰り道",
+     "version": null,
+     "date": "2004-04-07"
+    }
+   ],
+   "singles": [
+    {
+     "single": "single-24",
+     "no": 24,
+     "title": "HERO",
+     "date": "2002-12-11",
+     "track": 2,
+     "role": "coupling",
+     "version": null,
+     "cover": "list/single-24.webp",
+     "digitalOnly": false
+    }
+   ],
+   "home": {
+    "type": "release",
+    "release": "shifuku-no-oto",
+    "anchor": "track-08"
+   }
+  },
+  {
+   "id": "天頂バス",
+   "title": "天頂バス",
+   "appearances": [
+    {
+     "release": "shifuku-no-oto",
+     "category": "studio",
+     "anchor": "track-10",
+     "no": 10,
+     "disc": null,
+     "title": "天頂バス",
+     "version": null,
+     "date": "2004-04-07"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "shifuku-no-oto",
+    "anchor": "track-10"
+   }
+  },
+  {
+   "id": "dive",
+   "title": "Dive",
+   "appearances": [
+    {
+     "release": "shinkai",
+     "category": "studio",
+     "anchor": "track-01",
+     "no": 1,
+     "disc": null,
+     "title": "Dive",
+     "version": null,
+     "date": "1996-06-24"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "shinkai",
+    "anchor": "track-01"
+   }
+  },
+  {
+   "id": "シーラカンス",
+   "title": "シーラカンス",
+   "appearances": [
+    {
+     "release": "shinkai",
+     "category": "studio",
+     "anchor": "track-02",
+     "no": 2,
+     "disc": null,
+     "title": "シーラカンス",
+     "version": null,
+     "date": "1996-06-24"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "shinkai",
+    "anchor": "track-02"
+   }
+  },
+  {
+   "id": "手紙",
+   "title": "手紙",
+   "appearances": [
+    {
+     "release": "shinkai",
+     "category": "studio",
+     "anchor": "track-03",
+     "no": 3,
+     "disc": null,
+     "title": "手紙",
+     "version": null,
+     "date": "1996-06-24"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "shinkai",
+    "anchor": "track-03"
+   }
+  },
+  {
+   "id": "ありふれたlovestory男女問題はいつも面倒だ",
+   "title": "ありふれたLove Story 〜男女問題はいつも面倒だ〜",
+   "appearances": [
+    {
+     "release": "shinkai",
+     "category": "studio",
+     "anchor": "track-04",
+     "no": 4,
+     "disc": null,
+     "title": "ありふれたLove Story 〜男女問題はいつも面倒だ〜",
+     "version": null,
+     "date": "1996-06-24"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "shinkai",
+    "anchor": "track-04"
+   }
+  },
+  {
+   "id": "makingsongs",
+   "title": "Making songs",
+   "appearances": [
+    {
+     "release": "shinkai",
+     "category": "studio",
+     "anchor": "track-06",
+     "no": 6,
+     "disc": null,
+     "title": "Making songs",
+     "version": null,
+     "date": "1996-06-24"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "shinkai",
+    "anchor": "track-06"
+   }
+  },
+  {
+   "id": "soletsgettruth",
+   "title": "So Let's Get Truth",
+   "appearances": [
+    {
+     "release": "shinkai",
+     "category": "studio",
+     "anchor": "track-08",
+     "no": 8,
+     "disc": null,
+     "title": "So Let's Get Truth",
+     "version": null,
+     "date": "1996-06-24"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "shinkai",
+    "anchor": "track-08"
+   }
+  },
+  {
+   "id": "臨時ニュース",
+   "title": "臨時ニュース",
+   "appearances": [
+    {
+     "release": "shinkai",
+     "category": "studio",
+     "anchor": "track-09",
+     "no": 9,
+     "disc": null,
+     "title": "臨時ニュース",
+     "version": null,
+     "date": "1996-06-24"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "shinkai",
+    "anchor": "track-09"
+   }
+  },
+  {
+   "id": "マシンガンをぶっ放せ",
+   "title": "マシンガンをぶっ放せ",
+   "appearances": [
+    {
+     "release": "shinkai",
+     "category": "studio",
+     "anchor": "track-10",
+     "no": 10,
+     "disc": null,
+     "title": "マシンガンをぶっ放せ",
+     "version": null,
+     "date": "1996-06-24"
+    },
+    {
+     "release": "thanksgiving-25-1992-2002",
+     "category": "compilation",
+     "anchor": "track-12",
+     "no": 12,
+     "disc": null,
+     "title": "マシンガンをぶっ放せ－Mr.Children Bootleg－",
+     "version": "-Mr.Children Bootleg-",
+     "date": "2017-05-10"
+    }
+   ],
+   "singles": [
+    {
+     "single": "single-12",
+     "no": 12,
+     "title": "マシンガンをぶっ放せ －Mr.Children Bootleg－",
+     "date": "1996-08-08",
+     "track": 1,
+     "role": "title",
+     "version": "-Mr.Children Bootleg-",
+     "cover": "list/single-12.webp",
+     "digitalOnly": false
+    }
+   ],
+   "home": {
+    "type": "release",
+    "release": "shinkai",
+    "anchor": "track-10"
+   }
+  },
+  {
+   "id": "ゆりかごのある丘から",
+   "title": "ゆりかごのある丘から",
+   "appearances": [
+    {
+     "release": "shinkai",
+     "category": "studio",
+     "anchor": "track-11",
+     "no": 11,
+     "disc": null,
+     "title": "ゆりかごのある丘から",
+     "version": null,
+     "date": "1996-06-24"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "shinkai",
+    "anchor": "track-11"
+   }
+  },
+  {
+   "id": "虜",
+   "title": "虜",
+   "appearances": [
+    {
+     "release": "shinkai",
+     "category": "studio",
+     "anchor": "track-12",
+     "no": 12,
+     "disc": null,
+     "title": "虜",
+     "version": null,
+     "date": "1996-06-24"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "shinkai",
+    "anchor": "track-12"
+   }
+  },
+  {
+   "id": "深海",
+   "title": "深海",
+   "appearances": [
+    {
+     "release": "shinkai",
+     "category": "studio",
+     "anchor": "track-14",
+     "no": 14,
+     "disc": null,
+     "title": "深海",
+     "version": null,
+     "date": "1996-06-24"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "shinkai",
+    "anchor": "track-14"
+   }
+  },
+  {
+   "id": "dancingshoes",
+   "title": "DANCING SHOES",
+   "appearances": [
+    {
+     "release": "soundtracks",
+     "category": "studio",
+     "anchor": "track-01",
+     "no": 1,
+     "disc": null,
+     "title": "DANCING SHOES",
+     "version": null,
+     "date": "2020-12-02"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "soundtracks",
+    "anchor": "track-01"
+   }
+  },
+  {
+   "id": "turnover",
+   "title": "turn over?",
+   "appearances": [
+    {
+     "release": "soundtracks",
+     "category": "studio",
+     "anchor": "track-03",
+     "no": 3,
+     "disc": null,
+     "title": "turn over?",
+     "version": null,
+     "date": "2020-12-02"
+    }
+   ],
+   "singles": [
+    {
+     "single": "digital-08",
+     "no": 108,
+     "title": "turn over?",
+     "date": "2020-09-16",
+     "track": 1,
+     "role": "title",
+     "version": null,
+     "cover": "list/digital-08.webp",
+     "digitalOnly": true
+    }
+   ],
+   "home": {
+    "type": "release",
+    "release": "soundtracks",
+    "anchor": "track-03"
+   }
+  },
+  {
+   "id": "君と重ねたモノローグ",
+   "title": "君と重ねたモノローグ",
+   "appearances": [
+    {
+     "release": "soundtracks",
+     "category": "studio",
+     "anchor": "track-04",
+     "no": 4,
+     "disc": null,
+     "title": "君と重ねたモノローグ",
+     "version": null,
+     "date": "2020-12-02"
+    }
+   ],
+   "singles": [
+    {
+     "single": "single-38",
+     "no": 38,
+     "title": "Birthday / 君と重ねたモノローグ",
+     "date": "2020-03-04",
+     "track": 2,
+     "role": "double-a",
+     "version": null,
+     "cover": "list/single-38.webp",
+     "digitalOnly": false
+    }
+   ],
+   "home": {
+    "type": "release",
+    "release": "soundtracks",
+    "anchor": "track-04"
+   }
+  },
+  {
+   "id": "losstime",
+   "title": "losstime",
+   "appearances": [
+    {
+     "release": "soundtracks",
+     "category": "studio",
+     "anchor": "track-05",
+     "no": 5,
+     "disc": null,
+     "title": "losstime",
+     "version": null,
+     "date": "2020-12-02"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "soundtracks",
+    "anchor": "track-05"
+   }
+  },
+  {
+   "id": "thesongofpraise",
+   "title": "The song of praise",
+   "appearances": [
+    {
+     "release": "soundtracks",
+     "category": "studio",
+     "anchor": "track-09",
+     "no": 9,
+     "disc": null,
+     "title": "The song of praise",
+     "version": null,
+     "date": "2020-12-02"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "soundtracks",
+    "anchor": "track-09"
+   }
+  },
+  {
+   "id": "memories",
+   "title": "memories",
+   "appearances": [
+    {
+     "release": "soundtracks",
+     "category": "studio",
+     "anchor": "track-10",
+     "no": 10,
+     "disc": null,
+     "title": "memories",
+     "version": null,
+     "date": "2020-12-02"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "soundtracks",
+    "anchor": "track-10"
+   }
+  },
+  {
+   "id": "終末のコンフィデンスソング",
+   "title": "終末のコンフィデンスソング",
+   "appearances": [
+    {
+     "release": "supermarket-fantasy",
+     "category": "studio",
+     "anchor": "track-01",
+     "no": 1,
+     "disc": null,
+     "title": "終末のコンフィデンスソング",
+     "version": null,
+     "date": "2008-12-10"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "supermarket-fantasy",
+    "anchor": "track-01"
+   }
+  },
+  {
+   "id": "声",
+   "title": "声",
+   "appearances": [
+    {
+     "release": "supermarket-fantasy",
+     "category": "studio",
+     "anchor": "track-04",
+     "no": 4,
+     "disc": null,
+     "title": "声",
+     "version": null,
+     "date": "2008-12-10"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "supermarket-fantasy",
+    "anchor": "track-04"
+   }
+  },
+  {
+   "id": "少年",
+   "title": "少年",
+   "appearances": [
+    {
+     "release": "supermarket-fantasy",
+     "category": "studio",
+     "anchor": "track-05",
+     "no": 5,
+     "disc": null,
+     "title": "少年",
+     "version": null,
+     "date": "2008-12-10"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "supermarket-fantasy",
+    "anchor": "track-05"
+   }
+  },
+  {
+   "id": "口がすべって",
+   "title": "口がすべって",
+   "appearances": [
+    {
+     "release": "supermarket-fantasy",
+     "category": "studio",
+     "anchor": "track-07",
+     "no": 7,
+     "disc": null,
+     "title": "口がすべって",
+     "version": null,
+     "date": "2008-12-10"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "supermarket-fantasy",
+    "anchor": "track-07"
+   }
+  },
+  {
+   "id": "水上バス",
+   "title": "水上バス",
+   "appearances": [
+    {
+     "release": "supermarket-fantasy",
+     "category": "studio",
+     "anchor": "track-08",
+     "no": 8,
+     "disc": null,
+     "title": "水上バス",
+     "version": null,
+     "date": "2008-12-10"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "supermarket-fantasy",
+    "anchor": "track-08"
+   }
+  },
+  {
+   "id": "東京",
+   "title": "東京",
+   "appearances": [
+    {
+     "release": "supermarket-fantasy",
+     "category": "studio",
+     "anchor": "track-09",
+     "no": 9,
+     "disc": null,
+     "title": "東京",
+     "version": null,
+     "date": "2008-12-10"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "supermarket-fantasy",
+    "anchor": "track-09"
+   }
+  },
+  {
+   "id": "ロックンロール",
+   "title": "ロックンロール",
+   "appearances": [
+    {
+     "release": "supermarket-fantasy",
+     "category": "studio",
+     "anchor": "track-10",
+     "no": 10,
+     "disc": null,
+     "title": "ロックンロール",
+     "version": null,
+     "date": "2008-12-10"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "supermarket-fantasy",
+    "anchor": "track-10"
+   }
+  },
+  {
+   "id": "羊、吠える",
+   "title": "羊、吠える",
+   "appearances": [
+    {
+     "release": "supermarket-fantasy",
+     "category": "studio",
+     "anchor": "track-11",
+     "no": 11,
+     "disc": null,
+     "title": "羊、吠える",
+     "version": null,
+     "date": "2008-12-10"
+    }
+   ],
+   "singles": [
+    {
+     "single": "single-31",
+     "no": 31,
+     "title": "旅立ちの唄",
+     "date": "2007-10-31",
+     "track": 2,
+     "role": "coupling",
+     "version": null,
+     "cover": "list/single-31.webp",
+     "digitalOnly": false
+    }
+   ],
+   "home": {
+    "type": "release",
+    "release": "supermarket-fantasy",
+    "anchor": "track-11"
+   }
+  },
+  {
+   "id": "風と星とメビウスの輪",
+   "title": "風と星とメビウスの輪",
+   "appearances": [
+    {
+     "release": "supermarket-fantasy",
+     "category": "studio",
+     "anchor": "track-12",
+     "no": 12,
+     "disc": null,
+     "title": "風と星とメビウスの輪",
+     "version": null,
+     "date": "2008-12-10"
+    }
+   ],
+   "singles": [
+    {
+     "single": "single-32",
+     "no": 32,
+     "title": "GIFT",
+     "date": "2008-07-30",
+     "track": 3,
+     "role": "coupling",
+     "version": "Single Version",
+     "cover": "list/single-32.webp",
+     "digitalOnly": false
+    }
+   ],
+   "home": {
+    "type": "release",
+    "release": "supermarket-fantasy",
+    "anchor": "track-12"
+   }
+  },
+  {
+   "id": "キングスネークの憂鬱",
+   "title": "キングスネークの憂鬱",
+   "appearances": [
+    {
+     "release": "ubugoe",
+     "category": "studio",
+     "anchor": "track-01",
+     "no": 1,
+     "disc": null,
+     "title": "キングスネークの憂鬱",
+     "version": null,
+     "date": "2026-03-25"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "ubugoe",
+    "anchor": "track-01"
+   }
+  },
+  {
+   "id": "again",
+   "title": "Again",
+   "appearances": [
+    {
+     "release": "ubugoe",
+     "category": "studio",
+     "anchor": "track-02",
+     "no": 2,
+     "disc": null,
+     "title": "Again",
+     "version": null,
+     "date": "2026-03-25"
+    }
+   ],
+   "singles": [
+    {
+     "single": "digital-12",
+     "no": 112,
+     "title": "Again",
+     "date": "2026-01-19",
+     "track": 1,
+     "role": "title",
+     "version": null,
+     "cover": "list/digital-12.webp",
+     "digitalOnly": true
+    }
+   ],
+   "home": {
+    "type": "release",
+    "release": "ubugoe",
+    "anchor": "track-02"
+   }
+  },
+  {
+   "id": "saturday",
+   "title": "Saturday",
+   "appearances": [
+    {
+     "release": "ubugoe",
+     "category": "studio",
+     "anchor": "track-03",
+     "no": 3,
+     "disc": null,
+     "title": "Saturday",
+     "version": null,
+     "date": "2026-03-25"
+    }
+   ],
+   "singles": [
+    {
+     "single": "digital-13",
+     "no": 113,
+     "title": "Saturday",
+     "date": "2026-02-21",
+     "track": 1,
+     "role": "title",
+     "version": null,
+     "cover": "list/digital-13.webp",
+     "digitalOnly": true
+    }
+   ],
+   "home": {
+    "type": "release",
+    "release": "ubugoe",
+    "anchor": "track-03"
+   }
+  },
+  {
+   "id": "ウスバカゲロウ",
+   "title": "ウスバカゲロウ",
+   "appearances": [
+    {
+     "release": "ubugoe",
+     "category": "studio",
+     "anchor": "track-04",
+     "no": 4,
+     "disc": null,
+     "title": "ウスバカゲロウ",
+     "version": null,
+     "date": "2026-03-25"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "ubugoe",
+    "anchor": "track-04"
+   }
+  },
+  {
+   "id": "glastonbury",
+   "title": "Glastonbury",
+   "appearances": [
+    {
+     "release": "ubugoe",
+     "category": "studio",
+     "anchor": "track-05",
+     "no": 5,
+     "disc": null,
+     "title": "Glastonbury",
+     "version": null,
+     "date": "2026-03-25"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "ubugoe",
+    "anchor": "track-05"
+   }
+  },
+  {
+   "id": "禁断の実",
+   "title": "禁断の実",
+   "appearances": [
+    {
+     "release": "ubugoe",
+     "category": "studio",
+     "anchor": "track-06",
+     "no": 6,
+     "disc": null,
+     "title": "禁断の実",
+     "version": null,
+     "date": "2026-03-25"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "ubugoe",
+    "anchor": "track-06"
+   }
+  },
+  {
+   "id": "平熱",
+   "title": "平熱",
+   "appearances": [
+    {
+     "release": "ubugoe",
+     "category": "studio",
+     "anchor": "track-07",
+     "no": 7,
+     "disc": null,
+     "title": "平熱",
+     "version": null,
+     "date": "2026-03-25"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "ubugoe",
+    "anchor": "track-07"
+   }
+  },
+  {
+   "id": "空也上人",
+   "title": "空也上人",
+   "appearances": [
+    {
+     "release": "ubugoe",
+     "category": "studio",
+     "anchor": "track-08",
+     "no": 8,
+     "disc": null,
+     "title": "空也上人",
+     "version": null,
+     "date": "2026-03-25"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "ubugoe",
+    "anchor": "track-08"
+   }
+  },
+  {
+   "id": "stupidhero",
+   "title": "Stupid hero",
+   "appearances": [
+    {
+     "release": "ubugoe",
+     "category": "studio",
+     "anchor": "track-09",
+     "no": 9,
+     "disc": null,
+     "title": "Stupid hero",
+     "version": null,
+     "date": "2026-03-25"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "ubugoe",
+    "anchor": "track-09"
+   }
+  },
+  {
+   "id": "nowhereman喝采が聞こえる",
+   "title": "Nowhere Man 〜喝采が聞こえる",
+   "appearances": [
+    {
+     "release": "ubugoe",
+     "category": "studio",
+     "anchor": "track-10",
+     "no": 10,
+     "disc": null,
+     "title": "Nowhere Man 〜喝采が聞こえる",
+     "version": null,
+     "date": "2026-03-25"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "ubugoe",
+    "anchor": "track-10"
+   }
+  },
+  {
+   "id": "産声",
+   "title": "産声",
+   "appearances": [
+    {
+     "release": "ubugoe",
+     "category": "studio",
+     "anchor": "track-11",
+     "no": 11,
+     "disc": null,
+     "title": "産声",
+     "version": null,
+     "date": "2026-03-25"
+    }
+   ],
+   "singles": [
+    {
+     "single": "digital-14",
+     "no": 114,
+     "title": "産声",
+     "date": "2026-03-04",
+     "track": 1,
+     "role": "title",
+     "version": null,
+     "cover": "list/ubugoe.webp",
+     "digitalOnly": true
+    }
+   ],
+   "home": {
+    "type": "release",
+    "release": "ubugoe",
+    "anchor": "track-11"
+   }
+  },
+  {
+   "id": "umbrella",
+   "title": "Umbrella",
+   "appearances": [
+    {
+     "release": "ubugoe",
+     "category": "studio",
+     "anchor": "track-12",
+     "no": 12,
+     "disc": null,
+     "title": "Umbrella",
+     "version": null,
+     "date": "2026-03-25"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "ubugoe",
+    "anchor": "track-12"
+   }
+  },
+  {
+   "id": "家族",
+   "title": "家族",
+   "appearances": [
+    {
+     "release": "ubugoe",
+     "category": "studio",
+     "anchor": "track-13",
+     "no": 13,
+     "disc": null,
+     "title": "家族",
+     "version": null,
+     "date": "2026-03-25"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "ubugoe",
+    "anchor": "track-13"
+   }
+  },
+  {
+   "id": "anothermind",
+   "title": "Another Mind",
+   "appearances": [
+    {
+     "release": "versus",
+     "category": "studio",
+     "anchor": "track-01",
+     "no": 1,
+     "disc": null,
+     "title": "Another Mind",
+     "version": null,
+     "date": "1993-09-01"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "versus",
+    "anchor": "track-01"
+   }
+  },
+  {
+   "id": "メインストリートに行こう",
+   "title": "メインストリートに行こう",
+   "appearances": [
+    {
+     "release": "versus",
+     "category": "studio",
+     "anchor": "track-02",
+     "no": 2,
+     "disc": null,
+     "title": "メインストリートに行こう",
+     "version": null,
+     "date": "1993-09-01"
+    }
+   ],
+   "singles": [
+    {
+     "single": "single-37",
+     "no": 37,
+     "title": "himawari",
+     "date": "2017-07-26",
+     "track": 2,
+     "role": "coupling",
+     "version": "Hall Tour 2017ヒカリノアトリエ",
+     "cover": "list/single-37.webp",
+     "digitalOnly": false
+    }
+   ],
+   "home": {
+    "type": "release",
+    "release": "versus",
+    "anchor": "track-02"
+   }
+  },
+  {
+   "id": "andiclosetoyou",
+   "title": "and I close to you",
+   "appearances": [
+    {
+     "release": "versus",
+     "category": "studio",
+     "anchor": "track-03",
+     "no": 3,
+     "disc": null,
+     "title": "and I close to you",
+     "version": null,
+     "date": "1993-09-01"
+    }
+   ],
+   "singles": [
+    {
+     "single": "single-04",
+     "no": 4,
+     "title": "CROSS ROAD",
+     "date": "1993-11-10",
+     "track": 2,
+     "role": "coupling",
+     "version": null,
+     "cover": "list/single-04.webp",
+     "digitalOnly": false
+    }
+   ],
+   "home": {
+    "type": "release",
+    "release": "versus",
+    "anchor": "track-03"
+   }
+  },
+  {
+   "id": "マーマレードキッス",
+   "title": "マーマレード・キッス",
+   "appearances": [
+    {
+     "release": "versus",
+     "category": "studio",
+     "anchor": "track-05",
+     "no": 5,
+     "disc": null,
+     "title": "マーマレード・キッス",
+     "version": null,
+     "date": "1993-09-01"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "versus",
+    "anchor": "track-05"
+   }
+  },
+  {
+   "id": "蜃気楼",
+   "title": "蜃気楼",
+   "appearances": [
+    {
+     "release": "versus",
+     "category": "studio",
+     "anchor": "track-06",
+     "no": 6,
+     "disc": null,
+     "title": "蜃気楼",
+     "version": null,
+     "date": "1993-09-01"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "versus",
+    "anchor": "track-06"
+   }
+  },
+  {
+   "id": "逃亡者",
+   "title": "逃亡者",
+   "appearances": [
+    {
+     "release": "versus",
+     "category": "studio",
+     "anchor": "track-07",
+     "no": 7,
+     "disc": null,
+     "title": "逃亡者",
+     "version": null,
+     "date": "1993-09-01"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "versus",
+    "anchor": "track-07"
+   }
+  },
+  {
+   "id": "さよならは夢の中へ",
+   "title": "さよならは夢の中へ",
+   "appearances": [
+    {
+     "release": "versus",
+     "category": "studio",
+     "anchor": "track-09",
+     "no": 9,
+     "disc": null,
+     "title": "さよならは夢の中へ",
+     "version": null,
+     "date": "1993-09-01"
+    }
+   ],
+   "singles": [],
+   "home": {
+    "type": "release",
+    "release": "versus",
+    "anchor": "track-09"
+   }
+  },
+  {
+   "id": "ヨーイドン",
+   "title": "ヨーイドン",
+   "appearances": [],
+   "singles": [
+    {
+     "single": "single-27",
+     "no": 27,
+     "title": "四次元 Four Dimensions",
+     "date": "2005-06-29",
+     "track": 4,
+     "role": "double-a",
+     "version": null,
+     "cover": "list/single-27.webp",
+     "digitalOnly": false
+    },
+    {
+     "single": "single-27",
+     "no": 27,
+     "title": "四次元 Four Dimensions",
+     "date": "2005-06-29",
+     "track": 5,
+     "role": "coupling",
+     "version": "Instrumental",
+     "cover": "list/single-27.webp",
+     "digitalOnly": false
+    }
+   ],
+   "home": {
+    "type": "single",
+    "single": "single-27",
+    "anchor": "track-04"
+   }
+  },
+  {
+   "id": "横断歩道を渡る人たち",
+   "title": "横断歩道を渡る人たち",
+   "appearances": [],
+   "singles": [
+    {
+     "single": "single-32",
+     "no": 32,
+     "title": "GIFT",
+     "date": "2008-07-30",
+     "track": 2,
+     "role": "coupling",
+     "version": null,
+     "cover": "list/single-32.webp",
+     "digitalOnly": false
+    }
+   ],
+   "home": {
+    "type": "single",
+    "single": "single-32",
+    "anchor": "track-02"
+   }
+  },
+  {
+   "id": "タダダキアッテ",
+   "title": "タダダキアッテ",
+   "appearances": [],
+   "singles": [
+    {
+     "single": "single-33",
+     "no": 33,
+     "title": "HANABI",
+     "date": "2008-09-03",
+     "track": 2,
+     "role": "coupling",
+     "version": null,
+     "cover": "list/single-33.webp",
+     "digitalOnly": false
+    }
+   ],
+   "home": {
+    "type": "single",
+    "single": "single-33",
+    "anchor": "track-02"
+   }
+  },
+  {
+   "id": "夏が終わる夏の日のオマージュ",
+   "title": "夏が終わる 〜夏の日のオマージュ〜",
+   "appearances": [],
+   "singles": [
+    {
+     "single": "single-33",
+     "no": 33,
+     "title": "HANABI",
+     "date": "2008-09-03",
+     "track": 3,
+     "role": "coupling",
+     "version": null,
+     "cover": "list/single-33.webp",
+     "digitalOnly": false
+    }
+   ],
+   "home": {
+    "type": "single",
+    "single": "single-33",
+    "anchor": "track-03"
+   }
+  },
+  {
+   "id": "忙しい僕ら",
+   "title": "忙しい僕ら",
+   "appearances": [],
+   "singles": [
+    {
+     "single": "single-37",
+     "no": 37,
+     "title": "himawari",
+     "date": "2017-07-26",
+     "track": 6,
+     "role": "coupling",
+     "version": null,
+     "cover": "list/single-37.webp",
+     "digitalOnly": false
+    }
+   ],
+   "home": {
+    "type": "single",
+    "single": "single-37",
+    "anchor": "track-06"
+   }
+  },
+  {
+   "id": "記憶の旅人",
+   "title": "記憶の旅人",
+   "appearances": [],
+   "singles": [
+    {
+     "single": "digital-10",
+     "no": 110,
+     "title": "記憶の旅人",
+     "date": "2024-05-03",
+     "track": 1,
+     "role": "title",
+     "version": null,
+     "cover": "list/digital-10.webp",
+     "digitalOnly": true
+    }
+   ],
+   "home": {
+    "type": "single",
+    "single": "digital-10",
+    "anchor": "track-01"
+   }
+  },
+  {
+   "id": "inthepocket",
+   "title": "in the pocket",
+   "appearances": [],
+   "singles": [
+    {
+     "single": "digital-11",
+     "no": 111,
+     "title": "in the pocket",
+     "date": "2024-08-30",
+     "track": 1,
+     "role": "title",
+     "version": null,
+     "cover": "list/digital-11.webp",
+     "digitalOnly": true
+    }
+   ],
+   "home": {
+    "type": "single",
+    "single": "digital-11",
+    "anchor": "track-01"
+   }
+  },
+  {
+   "id": "お伽話",
+   "title": "お伽話",
+   "appearances": [],
+   "singles": [],
+   "firstDate": "2017-12-20",
+   "releaseStatus": "video-only-original",
+   "home": {
+    "type": "video",
+    "video": "hikari-no-atelier-documentary",
+    "anchor": "d1-03"
+   }
+  },
+  {
+   "id": "こころ",
+   "title": "こころ",
+   "appearances": [],
+   "singles": [],
+   "firstDate": "2017-12-20",
+   "releaseStatus": "video-only-original",
+   "home": {
+    "type": "video",
+    "video": "hikari-no-atelier-documentary",
+    "anchor": "d1-16"
+   }
+  }
+ ]
+}

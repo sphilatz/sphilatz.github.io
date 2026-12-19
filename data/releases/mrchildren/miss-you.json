@@ -1,0 +1,114 @@
+{
+ "id": "miss-you",
+ "sources": [
+  "mrc-bio",
+  "tf-disco",
+  "tf-disco-2",
+  "tf-missyou",
+  "jawiki-missyou",
+  "tft-missyou"
+ ],
+ "info": [
+  [
+   "발매일",
+   "2023.10.04"
+  ],
+  [
+   "레이블",
+   "TOY'S FACTORY"
+  ],
+  [
+   "통산 앨범 번호",
+   "21 — 공식 프로필 표기 「21st Album」"
+  ],
+  [
+   "형태",
+   "CD(완전생산한정반 · 통상반 — 수록 음원 같음)"
+  ],
+  [
+   "품번",
+   "TFCC-81050 / TFCC-81051"
+  ],
+  [
+   "수록곡",
+   "13곡"
+  ],
+  [
+   "앨범 아트",
+   "완전생산한정반 앨범 아트(통상반과 동일한 디자인인지는 미확인)"
+  ]
+ ],
+ "discs": [
+  {
+   "title": null,
+   "tracks": [
+    {
+     "no": 1,
+     "title": "I MISS YOU"
+    },
+    {
+     "no": 2,
+     "title": "Fifty's map 〜おとなの地図"
+    },
+    {
+     "no": 3,
+     "title": "青いリンゴ"
+    },
+    {
+     "no": 4,
+     "title": "Are you sleeping well without me?"
+    },
+    {
+     "no": 5,
+     "title": "LOST"
+    },
+    {
+     "no": 6,
+     "title": "アート=神の見えざる手"
+    },
+    {
+     "no": 7,
+     "title": "雨の日のパレード"
+    },
+    {
+     "no": 8,
+     "title": "Party is over"
+    },
+    {
+     "no": 9,
+     "title": "We have no time"
+    },
+    {
+     "no": 10,
+     "title": "ケモノミチ"
+    },
+    {
+     "no": 11,
+     "title": "黄昏と積み木"
+    },
+    {
+     "no": 12,
+     "title": "deja-vu"
+    },
+    {
+     "no": 13,
+     "title": "おはよう"
+    }
+   ]
+  }
+ ],
+ "editions": [
+  {
+   "label": "완전생산한정반(LIMITED BOX 사양)",
+   "date": "2023-10-04",
+   "catalog": "TFCC-81050",
+   "note": "CD + 가사·사진 부클릿"
+  },
+  {
+   "label": "통상반(삼면 슬리브 케이스 사양)",
+   "date": "2023-10-04",
+   "catalog": "TFCC-81051",
+   "note": "CD + 가사·사진 부클릿"
+  }
+ ]
+}

@@ -1,0 +1,40 @@
+{
+  "slug": "1-42",
+  "refs": {
+    "mrc-bio": {
+      "title": "Mr.Children BIOGRAPHY",
+      "pub": "Mr.Children 공식 사이트",
+      "url": "https://www.mrchildren.jp/bio/",
+      "kind": "공식 자료(아티스트)",
+      "note": "「8th Album」 표기·발매일 확인 · 페이지 열람 · 2026.12.06"
+    },
+    "mrc-album": {
+      "title": "1／42 — DISCOGRAPHY",
+      "pub": "Mr.Children 공식 사이트",
+      "url": "https://www.mrchildren.jp/disco/album/album08.html",
+      "kind": "공식 자료(아티스트)",
+      "note": "발매일·품번 2개(TFCC-88144·TFCC-88145)·「限定生産」·18곡 순서 확인 — 디스크 구분 없이 01~18 연속 번호 · 페이지 열람 · 2026.12.06"
+    },
+    "jawiki-142": {
+      "title": "1/42",
+      "pub": "Wikipedia(일본어판) — 2차 자료",
+      "url": "https://ja.wikipedia.org/wiki/1/42",
+      "kind": "백과사전(공동 편집)",
+      "note": "라이브 앨범·공식 통산 8번째·발매일·품번·2장·한정 50만 장·녹음일·18곡 순서 확인 · 페이지 열람 · 2026.12.06"
+    },
+    "netoff-142": {
+      "title": "1/42 One Forty-Second 상품 정보",
+      "pub": "ネットオフ",
+      "url": "https://www.netoff.co.jp/detail/0000922233/",
+      "kind": "판매처(중고)",
+      "note": "규격번호 TFCC-88144·2장·디스크별 곡순 확인 · 검색 결과 발췌만 확인(원문 페이지 미열람) · 2026.12.06"
+    },
+    "gen-142": {
+      "title": "1/42",
+      "pub": "generasia — 팬 데이터베이스(2차 자료)",
+      "url": "https://www.generasia.com/wiki/1/42",
+      "kind": "팬 데이터베이스",
+      "note": "발매일·품번·디스크별 곡순 확인 · 검색 결과 발췌만 확인(원문 페이지 미열람) · 2026.12.06"
+    }
+  }
+}

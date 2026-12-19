@@ -1,0 +1,261 @@
+{
+ "about": "Mr.Children 곡 별칭·home 규칙(STEP 09A). 제목 끝 괄호가 판본 표기가 아닌 곡은 별칭으로 곡 이름 전체를 지정한다.",
+ "aliases": {
+  "Everything (It's you)": {
+   "song": "Everything (It's you)"
+  },
+  "Asia (エイジア)": {
+   "song": "Asia (エイジア)"
+  },
+  "ティーンエイジ・ドリーム（I〜II）": {
+   "song": "ティーンエイジ・ドリーム（I〜II）"
+  },
+  "day by day（愛犬クルの物語）": {
+   "song": "day by day（愛犬クルの物語）"
+  },
+  "くるみ -for the Film- 幸福な食卓": {
+   "song": "くるみ",
+   "version": "-for the Film- 幸福な食卓"
+  },
+  "Tomorrow never knows (remix)": {
+   "song": "Tomorrow never knows",
+   "version": "remix"
+  },
+  "雨のち晴れ Remix Version": {
+   "song": "雨のち晴れ",
+   "version": "Remix Version"
+  },
+  "everybody goes ～秩序のない現代にドロップキック～": {
+   "song": "everybody goes －秩序のない現代にドロップキック－"
+  },
+  "【es】～Theme of es～": {
+   "song": "【es】 〜Theme of es〜"
+  },
+  "シーソーゲーム ～勇敢な恋の歌～": {
+   "song": "シーソーゲーム 〜勇敢な恋の歌〜"
+  },
+  "花 -Memento-Mori-": {
+   "song": "花 -Mémento-Mori-"
+  },
+  "Everything(It's you)": {
+   "song": "Everything (It's you)"
+  },
+  "３６５日": {
+   "song": "365日"
+  },
+  "everybody goes－秩序のない現代にドロップキック－": {
+   "song": "everybody goes －秩序のない現代にドロップキック－"
+  },
+  "【es】～ Theme of es ～": {
+   "song": "【es】 〜Theme of es〜"
+  },
+  "マシンガンをぶっ放せ－Mr.Children Bootleg－": {
+   "song": "マシンガンをぶっ放せ",
+   "version": "-Mr.Children Bootleg-"
+  },
+  "Everything（It's you）": {
+   "song": "Everything (It's you)"
+  },
+  "I'LL BE": {
+   "song": "I'll be"
+  },
+  "祈り ～涙の軌道": {
+   "song": "祈り 〜涙の軌道"
+  },
+  "足音 ～Be Strong": {
+   "song": "足音 〜Be Strong"
+  },
+  "君がいた夏（Instrumental Version）": {
+   "song": "君がいた夏",
+   "version": "Instrumental Version"
+  },
+  "抱きしめたい（Instrumental Version）": {
+   "song": "抱きしめたい",
+   "version": "Instrumental Version"
+  },
+  "Replay（Instrumental Version）": {
+   "song": "Replay",
+   "version": "Instrumental Version"
+  },
+  "CROSS ROAD（Instrumental Version）": {
+   "song": "CROSS ROAD",
+   "version": "Instrumental Version"
+  },
+  "innocent world（Instrumental Version）": {
+   "song": "innocent world",
+   "version": "Instrumental Version"
+  },
+  "Tomorrow never knows（Instrumental Version）": {
+   "song": "Tomorrow never knows",
+   "version": "Instrumental Version"
+  },
+  "everybody goes －秩序のない現代にドロップキック－": {
+   "song": "everybody goes －秩序のない現代にドロップキック－"
+  },
+  "everybody goes －秩序のない現代にドロップキック－（Instrumental Version）": {
+   "song": "everybody goes －秩序のない現代にドロップキック－",
+   "version": "Instrumental Version"
+  },
+  "シーソーゲーム～勇敢な恋の歌～": {
+   "song": "シーソーゲーム 〜勇敢な恋の歌〜"
+  },
+  "シーソーゲーム～勇敢な恋の歌～（Instrumental version）": {
+   "song": "シーソーゲーム 〜勇敢な恋の歌〜",
+   "version": "Instrumental version"
+  },
+  "名もなき詩（Instrumental version）": {
+   "song": "名もなき詩",
+   "version": "Instrumental version"
+  },
+  "花 －Memento-Mori－": {
+   "song": "花 -Mémento-Mori-"
+  },
+  "マシンガンをぶっ放せ －Mr.Children Bootleg－": {
+   "song": "マシンガンをぶっ放せ",
+   "version": "-Mr.Children Bootleg-"
+  },
+  "I’LL BE": {
+   "song": "I'll be"
+  },
+  "ヨーイドン（Instrumental）": {
+   "song": "ヨーイドン",
+   "version": "Instrumental"
+  },
+  "風と星とメビウスの輪 (Single Version)": {
+   "song": "風と星とメビウスの輪",
+   "version": "Single Version"
+  },
+  "祈り ～ 涙の軌道": {
+   "song": "祈り 〜涙の軌道"
+  },
+  "つよがり (Studio Live)": {
+   "song": "つよがり",
+   "version": "Studio Live"
+  },
+  "くるみ (Studio Live)": {
+   "song": "くるみ",
+   "version": "Studio Live"
+  },
+  "CANDY (Studio Live)": {
+   "song": "CANDY",
+   "version": "Studio Live"
+  },
+  "ランニングハイ (虹 Tour 2016.11.7 FUKUI)": {
+   "song": "ランニングハイ",
+   "version": "虹 Tour 2016.11.7 FUKUI"
+  },
+  "PADDLE (虹 Tour 2016.10.14 KUMAMOTO)": {
+   "song": "PADDLE",
+   "version": "虹 Tour 2016.10.14 KUMAMOTO"
+  },
+  "メインストリートに行こう ( Hall Tour 2017ヒカリノアトリエ )": {
+   "song": "メインストリートに行こう",
+   "version": "Hall Tour 2017ヒカリノアトリエ"
+  },
+  "PIANO MAN ( Hall Tour 2017ヒカリノアトリエ )": {
+   "song": "PIANO MAN",
+   "version": "Hall Tour 2017ヒカリノアトリエ"
+  },
+  "跳べ ( Hall Tour 2017ヒカリノアトリエ )": {
+   "song": "跳べ",
+   "version": "Hall Tour 2017ヒカリノアトリエ"
+  },
+  "ニシエヒガシエ EAST Remix": {
+   "song": "ニシエヒガシエ",
+   "version": "EAST Remix"
+  },
+  "ニシエヒガシエ WEST Remix": {
+   "song": "ニシエヒガシエ",
+   "version": "WEST Remix"
+  },
+  "くるみ - for the Film - 幸福な食卓": {
+   "song": "くるみ",
+   "version": "-for the Film- 幸福な食卓"
+  },
+  "いつでも微笑みを from HOME TOUR 2007.06.15 NAGOYA": {
+   "song": "いつでも微笑みを",
+   "version": "from HOME TOUR 2007.06.15 NAGOYA"
+  },
+  "everybody goes -秩序のない現代にドロップキック-": {
+   "song": "everybody goes －秩序のない現代にドロップキック－"
+  },
+  "everybody goes －秩序のない 現代にドロップキック－": {
+   "song": "everybody goes －秩序のない現代にドロップキック－"
+  },
+  "everybody goes 〜秩序のない現代にドロップキック〜": {
+   "song": "everybody goes －秩序のない現代にドロップキック－"
+  },
+  "花－Memento-Mori－": {
+   "song": "花 -Mémento-Mori-"
+  },
+  "花 -Mémento-Mori-": {
+   "song": "花 -Mémento-Mori-"
+  },
+  "シーソーゲーム ~勇敢な恋の歌~": {
+   "song": "シーソーゲーム 〜勇敢な恋の歌〜"
+  },
+  "シーソーゲーム 〜勇敢な恋の歌〜（Instrumental version）": {
+   "song": "シーソーゲーム 〜勇敢な恋の歌〜",
+   "version": "Instrumental version"
+  },
+  "夏が終わる～夏の日のオマージュ～": {
+   "song": "夏が終わる 〜夏の日のオマージュ〜"
+  },
+  "夏が終わる〜夏の日のオマージュ〜": {
+   "song": "夏が終わる 〜夏の日のオマージュ〜"
+  },
+  "Pink〜奇妙な夢": {
+   "song": "Pink 〜奇妙な夢"
+  },
+  "シーソーゲーム〜勇敢な恋の歌〜": {
+   "song": "シーソーゲーム 〜勇敢な恋の歌〜"
+  },
+  "【es】〜Theme of es〜": {
+   "song": "【es】 〜Theme of es〜"
+  }
+ },
+ "homeRules": {
+  "rank": {
+   "studio": 0,
+   "compilation": 3,
+   "other": 4,
+   "live": 5
+  },
+  "exclude": [
+   "1-42",
+   "land-in-asia",
+   "mrchildren-1992-1995",
+   "mrchildren-1996-2000",
+   "mrchildren-2001-2005-micro",
+   "mrchildren-2005-2010-macro",
+   "thanksgiving-25-1992-2002",
+   "thanksgiving-25-2003-2015",
+   "mrchildren-2011-2015",
+   "mrchildren-2015-2021-and-now"
+  ],
+  "late": [
+   "mrchildren-2015-2021-and-now"
+  ]
+ },
+ "songs": {
+  "花 -Mémento-Mori-": {
+   "title": "花 －Memento-Mori－"
+  }
+ },
+ "videoOriginals": [
+  {
+   "title": "お伽話",
+   "video": "hikari-no-atelier-documentary",
+   "anchor": "d1-03",
+   "firstDate": "2017-12-20",
+   "releaseStatus": "video-only-original"
+  },
+  {
+   "title": "こころ",
+   "video": "hikari-no-atelier-documentary",
+   "anchor": "d1-16",
+   "firstDate": "2017-12-20",
+   "releaseStatus": "video-only-original"
+  }
+ ]
+}

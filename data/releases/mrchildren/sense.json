@@ -1,0 +1,96 @@
+{
+ "id": "sense",
+ "sources": [
+  "mrc-bio",
+  "mrc-album",
+  "jawiki-sense",
+  "gen-sense",
+  "enwiki-disco"
+ ],
+ "info": [
+  [
+   "발매일",
+   "2010.12.01"
+  ],
+  [
+   "레이블",
+   "TOY'S FACTORY"
+  ],
+  [
+   "통산 앨범 번호",
+   "16 — 공식 프로필 표기 「16th Album」"
+  ],
+  [
+   "형태",
+   "CD"
+  ],
+  [
+   "품번",
+   "TFCC-86341"
+  ],
+  [
+   "수록곡",
+   "12곡"
+  ],
+  [
+   "판",
+   "통상반만"
+  ]
+ ],
+ "discs": [
+  {
+   "title": null,
+   "tracks": [
+    {
+     "no": 1,
+     "title": "I"
+    },
+    {
+     "no": 2,
+     "title": "擬態"
+    },
+    {
+     "no": 3,
+     "title": "HOWL"
+    },
+    {
+     "no": 4,
+     "title": "I'm talking about Lovin'"
+    },
+    {
+     "no": 5,
+     "title": "365日"
+    },
+    {
+     "no": 6,
+     "title": "ロックンロールは生きている"
+    },
+    {
+     "no": 7,
+     "title": "ロザリータ"
+    },
+    {
+     "no": 8,
+     "title": "蒼"
+    },
+    {
+     "no": 9,
+     "title": "fanfare"
+    },
+    {
+     "no": 10,
+     "title": "ハル"
+    },
+    {
+     "no": 11,
+     "title": "Prelude"
+    },
+    {
+     "no": 12,
+     "title": "Forever"
+    }
+   ]
+  }
+ ],
+ "editions": []
+}

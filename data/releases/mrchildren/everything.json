@@ -1,0 +1,76 @@
+{
+ "id": "everything",
+ "sources": [
+  "mrc-bio",
+  "mrc-album",
+  "jawiki-everything",
+  "jawiki-kindoflove",
+  "enwiki-disco"
+ ],
+ "info": [
+  [
+   "발매일",
+   "1992.05.10"
+  ],
+  [
+   "레이블",
+   "TOY'S FACTORY"
+  ],
+  [
+   "통산 앨범 번호",
+   "1 — 공식 프로필은 「1st mini Album」으로 적고 다음 작품 『Kind of Love』를 「2nd Album」으로 센다(7곡 미니 앨범 형태)"
+  ],
+  [
+   "형태",
+   "CD"
+  ],
+  [
+   "품번",
+   "TFCC-88020"
+  ],
+  [
+   "수록곡",
+   "7곡"
+  ],
+  [
+   "판",
+   "판 구분 없음(초회 프레스와 통상 프레스의 디스크 인쇄 차이만 알려짐 — 품번 구분 미확인)"
+  ]
+ ],
+ "discs": [
+  {
+   "title": null,
+   "tracks": [
+    {
+     "no": 1,
+     "title": "ロード・アイ・ミス・ユー"
+    },
+    {
+     "no": 2,
+     "title": "Mr.Shining Moon"
+    },
+    {
+     "no": 3,
+     "title": "君がいた夏"
+    },
+    {
+     "no": 4,
+     "title": "風 〜The wind knows how I feel〜"
+    },
+    {
+     "no": 5,
+     "title": "ためいきの日曜日"
+    },
+    {
+     "no": 6,
+     "title": "友達のままで"
+    },
+    {
+     "no": 7,
+     "title": "CHILDREN'S WORLD"
+    }
+   ]
+  }
+ ],
+ "editions": []
+}

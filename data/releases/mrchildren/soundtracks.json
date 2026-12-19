@@ -1,0 +1,111 @@
+{
+ "id": "soundtracks",
+ "sources": [
+  "mrc-bio",
+  "tf-disco",
+  "tf-disco-2",
+  "tf-soundtracks",
+  "jawiki-soundtracks",
+  "netoff-soundtracks",
+  "enwiki-disco"
+ ],
+ "info": [
+  [
+   "발매일",
+   "2020.12.02"
+  ],
+  [
+   "레이블",
+   "TOY'S FACTORY"
+  ],
+  [
+   "통산 앨범 번호",
+   "20 — 공식 프로필 표기 「20th Album」"
+  ],
+  [
+   "형태",
+   "CD(초회한정반 A CD+DVD · B CD+Blu-ray · 통상반 CD) · LP"
+  ],
+  [
+   "품번",
+   "TFCC-86733 / TFCC-86734 / TFCC-86735 / TFJC-38044"
+  ],
+  [
+   "수록곡",
+   "10곡"
+  ]
+ ],
+ "discs": [
+  {
+   "title": null,
+   "tracks": [
+    {
+     "no": 1,
+     "title": "DANCING SHOES"
+    },
+    {
+     "no": 2,
+     "title": "Brand new planet"
+    },
+    {
+     "no": 3,
+     "title": "turn over?"
+    },
+    {
+     "no": 4,
+     "title": "君と重ねたモノローグ"
+    },
+    {
+     "no": 5,
+     "title": "losstime"
+    },
+    {
+     "no": 6,
+     "title": "Documentary film"
+    },
+    {
+     "no": 7,
+     "title": "Birthday"
+    },
+    {
+     "no": 8,
+     "title": "others"
+    },
+    {
+     "no": 9,
+     "title": "The song of praise"
+    },
+    {
+     "no": 10,
+     "title": "memories"
+    }
+   ]
+  }
+ ],
+ "editions": [
+  {
+   "label": "초회한정반 A",
+   "date": "2020-12-02",
+   "catalog": "TFCC-86733",
+   "note": "CD+DVD — 다큐멘터리·「Documentary film」 뮤직비디오"
+  },
+  {
+   "label": "초회한정반 B",
+   "date": "2020-12-02",
+   "catalog": "TFCC-86734",
+   "note": "CD+Blu-ray — A와 같은 영상"
+  },
+  {
+   "label": "통상반",
+   "date": "2020-12-02",
+   "catalog": "TFCC-86735",
+   "note": "CD"
+  },
+  {
+   "label": "초회생산한정 아날로그반",
+   "date": "2020-12-02",
+   "catalog": "TFJC-38044",
+   "note": "LP"
+  }
+ ]
+}

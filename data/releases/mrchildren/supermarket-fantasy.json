@@ -1,0 +1,113 @@
+{
+ "id": "supermarket-fantasy",
+ "sources": [
+  "mrc-bio",
+  "mrc-album",
+  "jawiki-sf",
+  "gen-sf",
+  "enwiki-disco"
+ ],
+ "info": [
+  [
+   "발매일",
+   "2008.12.10"
+  ],
+  [
+   "레이블",
+   "TOY'S FACTORY"
+  ],
+  [
+   "통산 앨범 번호",
+   "15 — 공식 프로필 표기 「15th Album」"
+  ],
+  [
+   "형태",
+   "CD(초회한정반 CD+DVD · 통상반 CD)"
+  ],
+  [
+   "품번",
+   "TFCC-86291 / TFCC-86292"
+  ],
+  [
+   "수록곡",
+   "14곡"
+  ]
+ ],
+ "discs": [
+  {
+   "title": null,
+   "tracks": [
+    {
+     "no": 1,
+     "title": "終末のコンフィデンスソング"
+    },
+    {
+     "no": 2,
+     "title": "HANABI"
+    },
+    {
+     "no": 3,
+     "title": "エソラ"
+    },
+    {
+     "no": 4,
+     "title": "声"
+    },
+    {
+     "no": 5,
+     "title": "少年"
+    },
+    {
+     "no": 6,
+     "title": "旅立ちの唄"
+    },
+    {
+     "no": 7,
+     "title": "口がすべって"
+    },
+    {
+     "no": 8,
+     "title": "水上バス"
+    },
+    {
+     "no": 9,
+     "title": "東京"
+    },
+    {
+     "no": 10,
+     "title": "ロックンロール"
+    },
+    {
+     "no": 11,
+     "title": "羊、吠える"
+    },
+    {
+     "no": 12,
+     "title": "風と星とメビウスの輪"
+    },
+    {
+     "no": 13,
+     "title": "GIFT"
+    },
+    {
+     "no": 14,
+     "title": "花の匂い"
+    }
+   ]
+  }
+ ],
+ "editions": [
+  {
+   "label": "초회한정반",
+   "date": "2008-12-10",
+   "catalog": "TFCC-86291",
+   "note": "CD+DVD — 「旅立ちの唄」「GIFT」「HANABI」「花の匂い」「エソラ」 뮤직비디오"
+  },
+  {
+   "label": "통상반",
+   "date": "2008-12-10",
+   "catalog": "TFCC-86292",
+   "note": "CD"
+  }
+ ]
+}

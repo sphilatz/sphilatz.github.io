@@ -1,0 +1,93 @@
+{
+ "id": "juryoku-to-kokyu",
+ "sources": [
+  "mrc-bio",
+  "mrc-album",
+  "tf-juryoku",
+  "jawiki-juryoku",
+  "enwiki-disco"
+ ],
+ "info": [
+  [
+   "발매일",
+   "2018.10.03"
+  ],
+  [
+   "레이블",
+   "TOY'S FACTORY"
+  ],
+  [
+   "통산 앨범 번호",
+   "19 — 공식 프로필 표기 「19th Album」"
+  ],
+  [
+   "형태",
+   "CD(실버 삼면 BOX·28쪽 부클릿)"
+  ],
+  [
+   "품번",
+   "TFCC-86659"
+  ],
+  [
+   "수록곡",
+   "10곡"
+  ],
+  [
+   "판",
+   "통상반 1종(CD ONLY)"
+  ],
+  [
+   "크레딧(공식 표기)",
+   "Produced by Mr.Children"
+  ]
+ ],
+ "discs": [
+  {
+   "title": null,
+   "tracks": [
+    {
+     "no": 1,
+     "title": "Your Song"
+    },
+    {
+     "no": 2,
+     "title": "海にて、心は裸になりたがる"
+    },
+    {
+     "no": 3,
+     "title": "SINGLES"
+    },
+    {
+     "no": 4,
+     "title": "here comes my love"
+    },
+    {
+     "no": 5,
+     "title": "箱庭"
+    },
+    {
+     "no": 6,
+     "title": "addiction"
+    },
+    {
+     "no": 7,
+     "title": "day by day（愛犬クルの物語）",
+     "song": "day by day（愛犬クルの物語）"
+    },
+    {
+     "no": 8,
+     "title": "秋がくれた切符"
+    },
+    {
+     "no": 9,
+     "title": "himawari"
+    },
+    {
+     "no": 10,
+     "title": "皮膚呼吸"
+    }
+   ]
+  }
+ ],
+ "editions": []
+}

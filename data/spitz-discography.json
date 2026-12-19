@@ -51,7 +51,7 @@
    "labelKo": "싱글",
    "enabled": true,
    "order": 6,
-   "description": "공식 사이트 번호 기준 1~48. 실물 CD 싱글과 배신 한정 싱글 — 재킷 01~20은 Single Archives 재킷과 오리지널 재킷이 함께 담긴 이미지"
+   "description": "공식 사이트 번호 기준 1~48. 실물 CD 싱글과 디지털 싱글 — 재킷 01~20은 Single Archives 재킷과 오리지널 재킷이 함께 담긴 이미지"
   },
   {
    "id": "live-video",
@@ -780,7 +780,7 @@
    "titleKoCandidate": "화조풍월",
    "titleKoStatus": "review",
    "themeSource": "auto",
-   "coverLarge": "hd/kachofugetsu.webp",
+   "coverLarge": "hd/kachofugetsu.jpg",
    "coverAsset": "kachofugetsu",
    "pageStatus": "v5",
    "tracks": [
@@ -821,7 +821,7 @@
    "titleKoStatus": "review",
    "themeSource": "manual",
    "themeNote": "자동 추출색(겨자색)이 흰 바탕·파란 소품의 재킷 인상과 맞지 않아 파란 지구본 색으로 보정",
-   "coverLarge": "hd/iroirogoromo.webp",
+   "coverLarge": "hd/iroirogoromo.jpg",
    "coverAsset": "iroirogoromo",
    "pageStatus": "v5",
    "tracks": [
@@ -1173,7 +1173,7 @@
    "date": "2026-03-25",
    "cover": "list/cyclehit-playlist-2025-1991.webp",
    "format": "디지털",
-   "note": "최신 싱글 「灯を護る」부터 데뷔 싱글 「ヒバリのこころ」까지 51곡, 데뷔 기념일(2026.03.25)부터 1년간 기간 한정 배신",
+   "note": "최신 싱글 「灯を護る」부터 데뷔 싱글 「ヒバリのこころ」까지 51곡, 데뷔 기념일(2026.03.25)부터 1년간 기간 한정 공개",
    "theme": {
     "accent": "#3496B2",
     "soft": "#CBE4EB",
@@ -1299,7 +1299,7 @@
    "coverQuality": "high",
    "titleKoStatus": "none",
    "themeSource": "auto",
-   "coverLarge": "hd/99ep.webp",
+   "coverLarge": "hd/99ep.jpg",
    "coverAsset": "99ep",
    "pageStatus": "v5"
   },

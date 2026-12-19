@@ -1,0 +1,104 @@
+{
+ "id": "shinkai",
+ "sources": [
+  "mrc-bio",
+  "mrc-album",
+  "jawiki-shinkai",
+  "enwiki-disco"
+ ],
+ "info": [
+  [
+   "발매일",
+   "1996.06.24"
+  ],
+  [
+   "레이블",
+   "TOY'S FACTORY"
+  ],
+  [
+   "통산 앨범 번호",
+   "5 — 공식 프로필 표기 「5th Album」"
+  ],
+  [
+   "형태",
+   "CD"
+  ],
+  [
+   "품번",
+   "TFCC-88077"
+  ],
+  [
+   "수록곡",
+   "14곡"
+  ],
+  [
+   "판",
+   "통상반만"
+  ]
+ ],
+ "discs": [
+  {
+   "title": null,
+   "tracks": [
+    {
+     "no": 1,
+     "title": "Dive"
+    },
+    {
+     "no": 2,
+     "title": "シーラカンス"
+    },
+    {
+     "no": 3,
+     "title": "手紙"
+    },
+    {
+     "no": 4,
+     "title": "ありふれたLove Story 〜男女問題はいつも面倒だ〜"
+    },
+    {
+     "no": 5,
+     "title": "Mirror"
+    },
+    {
+     "no": 6,
+     "title": "Making songs"
+    },
+    {
+     "no": 7,
+     "title": "名もなき詩"
+    },
+    {
+     "no": 8,
+     "title": "So Let's Get Truth"
+    },
+    {
+     "no": 9,
+     "title": "臨時ニュース"
+    },
+    {
+     "no": 10,
+     "title": "マシンガンをぶっ放せ"
+    },
+    {
+     "no": 11,
+     "title": "ゆりかごのある丘から"
+    },
+    {
+     "no": 12,
+     "title": "虜"
+    },
+    {
+     "no": 13,
+     "title": "花 －Memento-Mori－",
+     "song": "花 -Mémento-Mori-"
+    },
+    {
+     "no": 14,
+     "title": "深海"
+    }
+   ]
+  }
+ ],
+ "editions": []
+}

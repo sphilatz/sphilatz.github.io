@@ -1,0 +1,3629 @@
+{
+ "about": "Mr.Children 공식 싱글 52종 (CD 싱글 1~38 + 디지털 싱글 1~14 · mrchildren.jp 공식 디스코그래피 기준; 앨범 선공개곡 「ケモノミチ」「Fifty's map 〜おとなの地図」 제외).",
+ "viewed": "2026-12-10",
+ "singles": [
+  {
+   "no": 1,
+   "id": "single-01",
+   "title": "君がいた夏",
+   "date": "1992-08-21",
+   "format": "8cm CD",
+   "digitalOnly": false,
+   "label": "TOY'S FACTORY",
+   "catalog": "TFDC-28012",
+   "catalogNote": null,
+   "tracks": [
+    {
+     "no": 1,
+     "title": "君がいた夏",
+     "song": "君がいた夏",
+     "version": null,
+     "role": "title",
+     "duration": "5:54",
+     "trackCredits": {
+      "lyrics": [
+       "桜井和寿"
+      ],
+      "music": [
+       "桜井和寿"
+      ]
+     }
+    },
+    {
+     "no": 2,
+     "title": "グッバイ・マイ・グルーミーデイズ",
+     "song": "グッバイ・マイ・グルーミーデイズ",
+     "version": null,
+     "role": "coupling",
+     "duration": "4:16",
+     "trackCredits": {
+      "lyrics": [
+       "桜井和寿"
+      ],
+      "music": [
+       "桜井和寿",
+       "小林武史"
+      ]
+     }
+    },
+    {
+     "no": 3,
+     "title": "君がいた夏（Instrumental Version）",
+     "song": "君がいた夏",
+     "version": "Instrumental Version",
+     "role": "coupling",
+     "duration": "5:53",
+     "trackCredits": {
+      "lyrics": [
+       "桜井和寿"
+      ],
+      "music": [
+       "桜井和寿"
+      ]
+     }
+    }
+   ],
+   "tieup": null,
+   "official": "https://www.mrchildren.jp/disco/single/single01.html",
+   "cover": "list/single-01.webp",
+   "coverLarge": "hd/single-01.jpg",
+   "coverAsset": "single-01",
+   "coverNote": null,
+   "sources": [
+    "page",
+    "jawiki"
+   ],
+   "refs": {
+    "page": {
+     "title": "Mr.Children 공식 디스코그래피 — 1th Single 「君がいた夏」",
+     "pub": "Mr.Children Official Website",
+     "url": "https://www.mrchildren.jp/disco/single/single01.html",
+     "kind": "공식 자료",
+     "note": "발매일·품번·수록곡 확인 · 페이지 열람 2026.12.10"
+    },
+    "jawiki": {
+     "title": "「君がいた夏 (曲)」 — Wikipedia (일본어)",
+     "pub": "Wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/君がいた夏_(曲)",
+     "kind": "공개 웹 자료",
+     "note": "트랙 재생 시간·작사·작곡·편곡 보조 확인 · 페이지 열람 2026.12.10"
+    }
+   },
+   "theme": {
+    "accent": "#7F725B",
+    "soft": "#F0EEEB"
+   },
+   "themeSource": "auto"
+  },
+  {
+   "no": 2,
+   "id": "single-02",
+   "title": "抱きしめたい",
+   "date": "1992-12-01",
+   "format": "8cm CD",
+   "digitalOnly": false,
+   "label": "TOY'S FACTORY",
+   "catalog": "TFDC-28014",
+   "catalogNote": null,
+   "tracks": [
+    {
+     "no": 1,
+     "title": "抱きしめたい",
+     "song": "抱きしめたい",
+     "version": null,
+     "role": "title",
+     "duration": "5:27"
+    },
+    {
+     "no": 2,
+     "title": "君の事以外は何も考えられない",
+     "song": "君の事以外は何も考えられない",
+     "version": null,
+     "role": "coupling",
+     "duration": "4:09"
+    },
+    {
+     "no": 3,
+     "title": "抱きしめたい（Instrumental Version）",
+     "song": "抱きしめたい",
+     "version": "Instrumental Version",
+     "role": "coupling",
+     "duration": "5:24"
+    }
+   ],
+   "tieup": null,
+   "official": "https://www.mrchildren.jp/disco/single/single02.html",
+   "cover": "list/single-02.webp",
+   "coverLarge": "hd/single-02.jpg",
+   "coverAsset": "single-02",
+   "coverNote": null,
+   "sources": [
+    "page",
+    "jawiki"
+   ],
+   "refs": {
+    "page": {
+     "title": "Mr.Children 공식 디스코그래피 — 2th Single 「抱きしめたい」",
+     "pub": "Mr.Children Official Website",
+     "url": "https://www.mrchildren.jp/disco/single/single02.html",
+     "kind": "공식 자료",
+     "note": "발매일·품번·수록곡 확인 · 페이지 열람 2026.12.10"
+    },
+    "jawiki": {
+     "title": "「抱きしめたい (Mr.Childrenの曲)」 — Wikipedia (일본어)",
+     "pub": "Wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/抱きしめたい_(Mr.Childrenの曲)",
+     "kind": "공개 웹 자료",
+     "note": "트랙 재생 시간·작사·작곡·편곡 보조 확인 · 페이지 열람 2026.12.10"
+    }
+   },
+   "theme": {
+    "accent": "#2A384C",
+    "soft": "#E5E7EA"
+   },
+   "themeSource": "auto"
+  },
+  {
+   "no": 3,
+   "id": "single-03",
+   "title": "Replay",
+   "date": "1993-07-01",
+   "format": "8cm CD",
+   "digitalOnly": false,
+   "label": "TOY'S FACTORY",
+   "catalog": "TFDC-28019",
+   "catalogNote": null,
+   "tracks": [
+    {
+     "no": 1,
+     "title": "Replay",
+     "song": "Replay",
+     "version": null,
+     "role": "title",
+     "duration": "4:32",
+     "trackCredits": {
+      "lyrics": [
+       "桜井和寿"
+      ],
+      "music": [
+       "桜井和寿"
+      ]
+     }
+    },
+    {
+     "no": 2,
+     "title": "All by myself",
+     "song": "All by myself",
+     "version": null,
+     "role": "coupling",
+     "duration": "4:34",
+     "trackCredits": {
+      "lyrics": [
+       "桜井和寿",
+       "小林武史"
+      ],
+      "music": [
+       "桜井和寿",
+       "小林武史"
+      ]
+     }
+    },
+    {
+     "no": 3,
+     "title": "Replay（Instrumental Version）",
+     "song": "Replay",
+     "version": "Instrumental Version",
+     "role": "coupling",
+     "duration": "4:30",
+     "trackCredits": {
+      "music": [
+       "桜井和寿"
+      ]
+     }
+    }
+   ],
+   "tieup": null,
+   "official": "https://www.mrchildren.jp/disco/single/single03.html",
+   "cover": "list/single-03.webp",
+   "coverLarge": "hd/single-03.jpg",
+   "coverAsset": "single-03",
+   "coverNote": null,
+   "sources": [
+    "page",
+    "jawiki"
+   ],
+   "refs": {
+    "page": {
+     "title": "Mr.Children 공식 디스코그래피 — 3th Single 「Replay」",
+     "pub": "Mr.Children Official Website",
+     "url": "https://www.mrchildren.jp/disco/single/single03.html",
+     "kind": "공식 자료",
+     "note": "발매일·품번·수록곡 확인 · 페이지 열람 2026.12.10"
+    },
+    "jawiki": {
+     "title": "「Replay (Mr.Childrenの曲)」 — Wikipedia (일본어)",
+     "pub": "Wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/Replay_(Mr.Childrenの曲)",
+     "kind": "공개 웹 자료",
+     "note": "트랙 재생 시간·작사·작곡·편곡 보조 확인 · 페이지 열람 2026.12.10"
+    }
+   },
+   "theme": {
+    "accent": "#524951",
+    "soft": "#EAE9EA"
+   },
+   "themeSource": "auto"
+  },
+  {
+   "no": 4,
+   "id": "single-04",
+   "title": "CROSS ROAD",
+   "date": "1993-11-10",
+   "format": "8cm CD",
+   "digitalOnly": false,
+   "label": "TOY'S FACTORY",
+   "catalog": "TFDC-28022",
+   "catalogNote": null,
+   "tracks": [
+    {
+     "no": 1,
+     "title": "CROSS ROAD",
+     "song": "CROSS ROAD",
+     "version": null,
+     "role": "title",
+     "duration": "4:34",
+     "trackCredits": {
+      "lyrics": [
+       "桜井和寿"
+      ],
+      "music": [
+       "桜井和寿"
+      ]
+     }
+    },
+    {
+     "no": 2,
+     "title": "and I close to you",
+     "song": "and I close to you",
+     "version": null,
+     "role": "coupling",
+     "duration": "4:16",
+     "trackCredits": {
+      "lyrics": [
+       "桜井和寿"
+      ],
+      "music": [
+       "桜井和寿",
+       "小林武史"
+      ]
+     }
+    },
+    {
+     "no": 3,
+     "title": "CROSS ROAD（Instrumental Version）",
+     "song": "CROSS ROAD",
+     "version": "Instrumental Version",
+     "role": "coupling",
+     "duration": "4:34",
+     "trackCredits": {
+      "lyrics": [
+       "桜井和寿"
+      ],
+      "music": [
+       "桜井和寿"
+      ]
+     }
+    }
+   ],
+   "tieup": null,
+   "official": "https://www.mrchildren.jp/disco/single/single04.html",
+   "cover": "list/single-04.webp",
+   "coverLarge": "hd/single-04.jpg",
+   "coverAsset": "single-04",
+   "coverNote": null,
+   "sources": [
+    "page",
+    "jawiki"
+   ],
+   "refs": {
+    "page": {
+     "title": "Mr.Children 공식 디스코그래피 — 4th Single 「CROSS ROAD」",
+     "pub": "Mr.Children Official Website",
+     "url": "https://www.mrchildren.jp/disco/single/single04.html",
+     "kind": "공식 자료",
+     "note": "발매일·품번·수록곡 확인 · 페이지 열람 2026.12.10"
+    },
+    "jawiki": {
+     "title": "「CROSS ROAD (Mr.Childrenの曲)」 — Wikipedia (일본어)",
+     "pub": "Wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/CROSS_ROAD_(Mr.Childrenの曲)",
+     "kind": "공개 웹 자료",
+     "note": "트랙 재생 시간·작사·작곡·편곡 보조 확인 · 페이지 열람 2026.12.10"
+    }
+   },
+   "theme": {
+    "accent": "#524E4E",
+    "soft": "#EAEAEA"
+   },
+   "themeSource": "auto"
+  },
+  {
+   "no": 5,
+   "id": "single-05",
+   "title": "innocent world",
+   "date": "1994-06-01",
+   "format": "8cm CD",
+   "digitalOnly": false,
+   "label": "TOY'S FACTORY",
+   "catalog": "TFDC-28025",
+   "catalogNote": null,
+   "tracks": [
+    {
+     "no": 1,
+     "title": "innocent world",
+     "song": "innocent world",
+     "version": null,
+     "role": "title",
+     "duration": "5:48"
+    },
+    {
+     "no": 2,
+     "title": "my confidence song",
+     "song": "my confidence song",
+     "version": null,
+     "role": "coupling",
+     "duration": "1:55"
+    },
+    {
+     "no": 3,
+     "title": "innocent world（Instrumental Version）",
+     "song": "innocent world",
+     "version": "Instrumental Version",
+     "role": "coupling",
+     "duration": "5:45"
+    }
+   ],
+   "tieup": null,
+   "official": "https://www.mrchildren.jp/disco/single/single05.html",
+   "cover": "list/single-05.webp",
+   "coverLarge": "hd/single-05.jpg",
+   "coverAsset": "single-05",
+   "coverNote": null,
+   "sources": [
+    "page",
+    "jawiki"
+   ],
+   "refs": {
+    "page": {
+     "title": "Mr.Children 공식 디스코그래피 — 5th Single 「innocent world」",
+     "pub": "Mr.Children Official Website",
+     "url": "https://www.mrchildren.jp/disco/single/single05.html",
+     "kind": "공식 자료",
+     "note": "발매일·품번·수록곡 확인 · 페이지 열람 2026.12.10"
+    },
+    "jawiki": {
+     "title": "「Innocent world」 — Wikipedia (일본어)",
+     "pub": "Wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/Innocent_world",
+     "kind": "공개 웹 자료",
+     "note": "트랙 재생 시간·작사·작곡·편곡 보조 확인 · 페이지 열람 2026.12.10"
+    }
+   },
+   "theme": {
+    "accent": "#466473",
+    "soft": "#E9ECEE"
+   },
+   "themeSource": "auto"
+  },
+  {
+   "no": 6,
+   "id": "single-06",
+   "title": "Tomorrow never knows",
+   "date": "1994-11-10",
+   "format": "8cm CD",
+   "digitalOnly": false,
+   "label": "TOY'S FACTORY",
+   "catalog": "TFDC-28028",
+   "catalogNote": null,
+   "tracks": [
+    {
+     "no": 1,
+     "title": "Tomorrow never knows",
+     "song": "Tomorrow never knows",
+     "version": null,
+     "role": "title",
+     "duration": "5:09",
+     "trackCredits": {
+      "lyrics": [
+       "桜井和寿"
+      ],
+      "music": [
+       "桜井和寿"
+      ]
+     }
+    },
+    {
+     "no": 2,
+     "title": "ラヴ コネクション",
+     "song": "ラヴ コネクション",
+     "version": null,
+     "role": "coupling",
+     "duration": "5:01",
+     "trackCredits": {
+      "lyrics": [
+       "桜井和寿"
+      ],
+      "music": [
+       "桜井和寿",
+       "小林武史"
+      ]
+     }
+    },
+    {
+     "no": 3,
+     "title": "Tomorrow never knows（Instrumental Version）",
+     "song": "Tomorrow never knows",
+     "version": "Instrumental Version",
+     "role": "coupling",
+     "duration": "5:09",
+     "trackCredits": {
+      "lyrics": [
+       "桜井和寿"
+      ],
+      "music": [
+       "桜井和寿"
+      ]
+     }
+    }
+   ],
+   "tieup": null,
+   "official": "https://www.mrchildren.jp/disco/single/single06.html",
+   "cover": "list/single-06.webp",
+   "coverLarge": "hd/single-06.jpg",
+   "coverAsset": "single-06",
+   "coverNote": null,
+   "sources": [
+    "page",
+    "jawiki"
+   ],
+   "refs": {
+    "page": {
+     "title": "Mr.Children 공식 디스코그래피 — 6th Single 「Tomorrow never knows」",
+     "pub": "Mr.Children Official Website",
+     "url": "https://www.mrchildren.jp/disco/single/single06.html",
+     "kind": "공식 자료",
+     "note": "발매일·품번·수록곡 확인 · 페이지 열람 2026.12.10"
+    },
+    "jawiki": {
+     "title": "「Tomorrow never knows (Mr.Childrenの曲)」 — Wikipedia (일본어)",
+     "pub": "Wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/Tomorrow_never_knows_(Mr.Childrenの曲)",
+     "kind": "공개 웹 자료",
+     "note": "트랙 재생 시간·작사·작곡·편곡 보조 확인 · 페이지 열람 2026.12.10"
+    }
+   },
+   "theme": {
+    "accent": "#E6CB8B",
+    "soft": "#FCF9F1"
+   },
+   "themeSource": "auto"
+  },
+  {
+   "no": 7,
+   "id": "single-07",
+   "title": "everybody goes －秩序のない現代にドロップキック－",
+   "date": "1994-12-12",
+   "format": "8cm CD",
+   "digitalOnly": false,
+   "label": "TOY'S FACTORY",
+   "catalog": "TFDC-28029",
+   "catalogNote": null,
+   "tracks": [
+    {
+     "no": 1,
+     "title": "everybody goes －秩序のない現代にドロップキック－",
+     "song": "everybody goes －秩序のない現代にドロップキック－",
+     "version": null,
+     "role": "title",
+     "duration": "4:38",
+     "trackCredits": {
+      "lyrics": [
+       "桜井和寿"
+      ],
+      "music": [
+       "桜井和寿",
+       "小林武史"
+      ]
+     }
+    },
+    {
+     "no": 2,
+     "title": "クラスメイト",
+     "song": "クラスメイト",
+     "version": null,
+     "role": "coupling",
+     "duration": "5:30",
+     "trackCredits": {
+      "lyrics": [
+       "桜井和寿"
+      ],
+      "music": [
+       "桜井和寿"
+      ]
+     }
+    },
+    {
+     "no": 3,
+     "title": "everybody goes －秩序のない現代にドロップキック－（Instrumental Version）",
+     "song": "everybody goes －秩序のない現代にドロップキック－",
+     "version": "Instrumental Version",
+     "role": "coupling",
+     "duration": "4:35",
+     "trackCredits": {
+      "lyrics": [
+       "桜井和寿"
+      ],
+      "music": [
+       "桜井和寿",
+       "小林武史"
+      ]
+     }
+    }
+   ],
+   "tieup": null,
+   "official": "https://www.mrchildren.jp/disco/single/single07.html",
+   "cover": "list/single-07.webp",
+   "coverLarge": "hd/single-07.jpg",
+   "coverAsset": "single-07",
+   "coverNote": null,
+   "sources": [
+    "page",
+    "jawiki"
+   ],
+   "refs": {
+    "page": {
+     "title": "Mr.Children 공식 디스코그래피 — 7th Single 「everybody goes －秩序のない現代にドロップキック－」",
+     "pub": "Mr.Children Official Website",
+     "url": "https://www.mrchildren.jp/disco/single/single07.html",
+     "kind": "공식 자료",
+     "note": "발매일·품번·수록곡 확인 · 페이지 열람 2026.12.10"
+    },
+    "jawiki": {
+     "title": "「Everybody goes -秩序のない現代にドロップキック-」 — Wikipedia (일본어)",
+     "pub": "Wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/Everybody_goes_-秩序のない現代にドロップキック-",
+     "kind": "공개 웹 자료",
+     "note": "트랙 재생 시간·작사·작곡·편곡 보조 확인 · 페이지 열람 2026.12.10"
+    }
+   },
+   "theme": {
+    "accent": "#CB2F2A",
+    "soft": "#F9E6E5"
+   },
+   "themeSource": "auto"
+  },
+  {
+   "no": 8,
+   "id": "single-08",
+   "title": "【es】 〜Theme of es〜",
+   "date": "1995-05-10",
+   "format": "8cm CD",
+   "digitalOnly": false,
+   "label": "TOY'S FACTORY",
+   "catalog": "TFDC-28030",
+   "catalogNote": null,
+   "tracks": [
+    {
+     "no": 1,
+     "title": "【es】 〜Theme of es〜",
+     "song": "【es】 〜Theme of es〜",
+     "version": null,
+     "role": "title",
+     "duration": "5:52",
+     "trackCredits": {
+      "lyrics": [
+       "桜井和寿"
+      ],
+      "music": [
+       "桜井和寿"
+      ]
+     }
+    },
+    {
+     "no": 2,
+     "title": "雨のち晴れ Remix Version",
+     "song": "雨のち晴れ Remix Version",
+     "version": null,
+     "role": "coupling",
+     "duration": "9:36",
+     "trackCredits": {
+      "lyrics": [
+       "桜井和寿"
+      ],
+      "music": [
+       "桜井和寿",
+       "小林武史"
+      ]
+     }
+    }
+   ],
+   "tieup": null,
+   "official": "https://www.mrchildren.jp/disco/single/single08.html",
+   "cover": "list/single-08.webp",
+   "coverLarge": "hd/single-08.jpg",
+   "coverAsset": "single-08",
+   "coverNote": null,
+   "sources": [
+    "page",
+    "jawiki"
+   ],
+   "refs": {
+    "page": {
+     "title": "Mr.Children 공식 디스코그래피 — 8th Single 「【es】 〜Theme of es〜」",
+     "pub": "Mr.Children Official Website",
+     "url": "https://www.mrchildren.jp/disco/single/single08.html",
+     "kind": "공식 자료",
+     "note": "발매일·품번·수록곡 확인 · 페이지 열람 2026.12.10"
+    },
+    "jawiki": {
+     "title": "「【es】 〜Theme of es〜」 — Wikipedia (일본어)",
+     "pub": "Wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/【es】_〜Theme_of_es〜",
+     "kind": "공개 웹 자료",
+     "note": "트랙 재생 시간·작사·작곡·편곡 보조 확인 · 페이지 열람 2026.12.10"
+    }
+   },
+   "theme": {
+    "accent": "#766F69",
+    "soft": "#EFEEED"
+   },
+   "themeSource": "auto"
+  },
+  {
+   "no": 9,
+   "id": "single-09",
+   "title": "シーソーゲーム 〜勇敢な恋の歌〜",
+   "date": "1995-08-10",
+   "format": "8cm CD",
+   "digitalOnly": false,
+   "label": "TOY'S FACTORY",
+   "catalog": "TFDC-28034",
+   "catalogNote": null,
+   "tracks": [
+    {
+     "no": 1,
+     "title": "シーソーゲーム 〜勇敢な恋の歌〜",
+     "song": "シーソーゲーム 〜勇敢な恋の歌〜",
+     "version": null,
+     "role": "title",
+     "duration": "4:31"
+    },
+    {
+     "no": 2,
+     "title": "フラジャイル",
+     "song": "フラジャイル",
+     "version": null,
+     "role": "coupling",
+     "duration": "5:10"
+    },
+    {
+     "no": 3,
+     "title": "シーソーゲーム 〜勇敢な恋の歌〜（Instrumental version）",
+     "song": "シーソーゲーム 〜勇敢な恋の歌〜",
+     "version": "Instrumental version",
+     "role": "coupling",
+     "duration": "4:29"
+    }
+   ],
+   "tieup": null,
+   "official": "https://www.mrchildren.jp/disco/single/single09.html",
+   "cover": "list/single-09.webp",
+   "coverLarge": "hd/single-09.jpg",
+   "coverAsset": "single-09",
+   "coverNote": null,
+   "sources": [
+    "page",
+    "jawiki"
+   ],
+   "refs": {
+    "page": {
+     "title": "Mr.Children 공식 디스코그래피 — 9th Single 「シーソーゲーム 〜勇敢な恋の歌〜」",
+     "pub": "Mr.Children Official Website",
+     "url": "https://www.mrchildren.jp/disco/single/single09.html",
+     "kind": "공식 자료",
+     "note": "발매일·품번·수록곡 확인 · 페이지 열람 2026.12.10"
+    },
+    "jawiki": {
+     "title": "「シーソーゲーム 〜勇敢な恋の歌〜」 — Wikipedia (일본어)",
+     "pub": "Wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/シーソーゲーム_〜勇敢な恋の歌〜",
+     "kind": "공개 웹 자료",
+     "note": "트랙 재생 시간·작사·작곡·편곡 보조 확인 · 페이지 열람 2026.12.10"
+    }
+   },
+   "theme": {
+    "accent": "#C3B286",
+    "soft": "#F8F6F0"
+   },
+   "themeSource": "auto"
+  },
+  {
+   "no": 10,
+   "id": "single-10",
+   "title": "名もなき詩",
+   "date": "1996-02-05",
+   "format": "8cm CD",
+   "digitalOnly": false,
+   "label": "TOY'S FACTORY",
+   "catalog": "TFDC-28039",
+   "catalogNote": null,
+   "tracks": [
+    {
+     "no": 1,
+     "title": "名もなき詩",
+     "song": "名もなき詩",
+     "version": null,
+     "role": "title",
+     "duration": "5:30"
+    },
+    {
+     "no": 2,
+     "title": "また会えるかな",
+     "song": "また会えるかな",
+     "version": null,
+     "role": "coupling",
+     "duration": "4:06"
+    },
+    {
+     "no": 3,
+     "title": "名もなき詩（Instrumental version）",
+     "song": "名もなき詩",
+     "version": "Instrumental version",
+     "role": "coupling",
+     "duration": "5:29"
+    }
+   ],
+   "tieup": null,
+   "official": "https://www.mrchildren.jp/disco/single/single10.html",
+   "cover": "list/single-10.webp",
+   "coverLarge": "hd/single-10.jpg",
+   "coverAsset": "single-10",
+   "coverNote": null,
+   "sources": [
+    "page",
+    "jawiki"
+   ],
+   "refs": {
+    "page": {
+     "title": "Mr.Children 공식 디스코그래피 — 10th Single 「名もなき詩」",
+     "pub": "Mr.Children Official Website",
+     "url": "https://www.mrchildren.jp/disco/single/single10.html",
+     "kind": "공식 자료",
+     "note": "발매일·품번·수록곡 확인 · 페이지 열람 2026.12.10"
+    },
+    "jawiki": {
+     "title": "「名もなき詩」 — Wikipedia (일본어)",
+     "pub": "Wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/名もなき詩",
+     "kind": "공개 웹 자료",
+     "note": "트랙 재생 시간·작사·작곡·편곡 보조 확인 · 페이지 열람 2026.12.10"
+    }
+   },
+   "theme": {
+    "accent": "#817C4B",
+    "soft": "#F0EFE9"
+   },
+   "themeSource": "auto"
+  },
+  {
+   "no": 11,
+   "id": "single-11",
+   "title": "花 －Memento-Mori－",
+   "date": "1996-04-10",
+   "format": "8cm CD",
+   "digitalOnly": false,
+   "label": "TOY'S FACTORY",
+   "catalog": "TFDC-28042",
+   "catalogNote": null,
+   "tracks": [
+    {
+     "no": 1,
+     "title": "花 －Memento-Mori－",
+     "song": "花 -Mémento-Mori-",
+     "version": null,
+     "role": "title"
+    }
+   ],
+   "tieup": null,
+   "official": "https://www.mrchildren.jp/disco/single/single11.html",
+   "cover": "list/single-11.webp",
+   "coverLarge": "hd/single-11.jpg",
+   "coverAsset": "single-11",
+   "coverNote": null,
+   "sources": [
+    "page",
+    "jawiki"
+   ],
+   "refs": {
+    "page": {
+     "title": "Mr.Children 공식 디스코그래피 — 11th Single 「花 －Memento-Mori－」",
+     "pub": "Mr.Children Official Website",
+     "url": "https://www.mrchildren.jp/disco/single/single11.html",
+     "kind": "공식 자료",
+     "note": "발매일·품번·수록곡 확인 · 페이지 열람 2026.12.10"
+    },
+    "jawiki": {
+     "title": "「花 -Mémento-Mori-」 — Wikipedia (일본어)",
+     "pub": "Wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/花_-Mémento-Mori-",
+     "kind": "공개 웹 자료",
+     "note": "트랙 재생 시간·작사·작곡·편곡 보조 확인 · 페이지 열람 2026.12.10"
+    }
+   },
+   "theme": {
+    "accent": "#D0A389",
+    "soft": "#F9F4F1"
+   },
+   "themeSource": "auto"
+  },
+  {
+   "no": 12,
+   "id": "single-12",
+   "title": "マシンガンをぶっ放せ －Mr.Children Bootleg－",
+   "date": "1996-08-08",
+   "format": "12cm CD",
+   "digitalOnly": false,
+   "label": "TOY'S FACTORY",
+   "catalog": "TFCC-88080",
+   "catalogNote": null,
+   "tracks": [
+    {
+     "no": 1,
+     "title": "マシンガンをぶっ放せ －Mr.Children Bootleg－",
+     "song": "マシンガンをぶっ放せ",
+     "version": "-Mr.Children Bootleg-",
+     "role": "title"
+    },
+    {
+     "no": 2,
+     "title": "Love is Blindness",
+     "song": "Love is Blindness",
+     "version": null,
+     "role": "coupling",
+     "duration": "3:25"
+    },
+    {
+     "no": 3,
+     "title": "旅人",
+     "song": "旅人",
+     "version": null,
+     "role": "coupling",
+     "duration": "3:18"
+    }
+   ],
+   "tieup": null,
+   "official": "https://www.mrchildren.jp/disco/single/single12.html",
+   "cover": "list/single-12.webp",
+   "coverLarge": "hd/single-12.jpg",
+   "coverAsset": "single-12",
+   "coverNote": null,
+   "sources": [
+    "page",
+    "jawiki"
+   ],
+   "refs": {
+    "page": {
+     "title": "Mr.Children 공식 디스코그래피 — 12th Single 「マシンガンをぶっ放せ －Mr.Children Bootleg－」",
+     "pub": "Mr.Children Official Website",
+     "url": "https://www.mrchildren.jp/disco/single/single12.html",
+     "kind": "공식 자료",
+     "note": "발매일·품번·수록곡 확인 · 페이지 열람 2026.12.10"
+    },
+    "jawiki": {
+     "title": "「マシンガンをぶっ放せ -Mr.Children Bootleg-」 — Wikipedia (일본어)",
+     "pub": "Wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/マシンガンをぶっ放せ_-Mr.Children_Bootleg-",
+     "kind": "공개 웹 자료",
+     "note": "트랙 재생 시간·작사·작곡·편곡 보조 확인 · 페이지 열람 2026.12.10"
+    }
+   },
+   "theme": {
+    "accent": "#5F3545",
+    "soft": "#ECE7E9"
+   },
+   "themeSource": "auto"
+  },
+  {
+   "no": 13,
+   "id": "single-13",
+   "title": "Everything（It's you）",
+   "date": "1997-02-05",
+   "format": "8cm CD",
+   "digitalOnly": false,
+   "label": "TOY'S FACTORY",
+   "catalog": "TFDC-28060",
+   "catalogNote": null,
+   "tracks": [
+    {
+     "no": 1,
+     "title": "Everything（It's you）",
+     "song": "Everything (It's you)",
+     "version": null,
+     "role": "title",
+     "duration": "5:23"
+    },
+    {
+     "no": 2,
+     "title": "デルモ",
+     "song": "デルモ",
+     "version": null,
+     "role": "coupling",
+     "duration": "5:24"
+    }
+   ],
+   "tieup": null,
+   "official": "https://www.mrchildren.jp/disco/single/single13.html",
+   "cover": "list/single-13.webp",
+   "coverLarge": "hd/single-13.jpg",
+   "coverAsset": "single-13",
+   "coverNote": null,
+   "sources": [
+    "page",
+    "jawiki"
+   ],
+   "refs": {
+    "page": {
+     "title": "Mr.Children 공식 디스코그래피 — 13th Single 「Everything（It's you）」",
+     "pub": "Mr.Children Official Website",
+     "url": "https://www.mrchildren.jp/disco/single/single13.html",
+     "kind": "공식 자료",
+     "note": "발매일·품번·수록곡 확인 · 페이지 열람 2026.12.10"
+    },
+    "jawiki": {
+     "title": "「Everything (It's you)」 — Wikipedia (일본어)",
+     "pub": "Wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/Everything_(It's_you)",
+     "kind": "공개 웹 자료",
+     "note": "트랙 재생 시간·작사·작곡·편곡 보조 확인 · 페이지 열람 2026.12.10"
+    }
+   },
+   "theme": {
+    "accent": "#694A57",
+    "soft": "#EDE9EB"
+   },
+   "themeSource": "auto"
+  },
+  {
+   "no": 14,
+   "id": "single-14",
+   "title": "ニシエヒガシエ",
+   "date": "1998-02-11",
+   "format": "8cm CD",
+   "digitalOnly": false,
+   "label": "TOY'S FACTORY",
+   "catalog": "TFDC-28080",
+   "catalogNote": null,
+   "tracks": [
+    {
+     "no": 1,
+     "title": "ニシエヒガシエ",
+     "song": "ニシエヒガシエ",
+     "version": null,
+     "role": "title",
+     "duration": "4:59",
+     "trackCredits": {
+      "arrangement": [
+       "小林武史",
+       "Mr.Children"
+      ]
+     }
+    },
+    {
+     "no": 2,
+     "title": "ニシエヒガシエ EAST Remix",
+     "song": "ニシエヒガシエ EAST Remix",
+     "version": null,
+     "role": "coupling",
+     "duration": "5:53"
+    },
+    {
+     "no": 3,
+     "title": "ニシエヒガシエ WEST Remix",
+     "song": "ニシエヒガシエ WEST Remix",
+     "version": null,
+     "role": "coupling",
+     "duration": "6:49"
+    }
+   ],
+   "tieup": null,
+   "official": "https://www.mrchildren.jp/disco/single/single14.html",
+   "cover": "list/single-14.webp",
+   "coverLarge": "hd/single-14.jpg",
+   "coverAsset": "single-14",
+   "coverNote": null,
+   "sources": [
+    "page",
+    "jawiki"
+   ],
+   "refs": {
+    "page": {
+     "title": "Mr.Children 공식 디스코그래피 — 14th Single 「ニシエヒガシエ」",
+     "pub": "Mr.Children Official Website",
+     "url": "https://www.mrchildren.jp/disco/single/single14.html",
+     "kind": "공식 자료",
+     "note": "발매일·품번·수록곡 확인 · 페이지 열람 2026.12.10"
+    },
+    "jawiki": {
+     "title": "「ニシエヒガシエ」 — Wikipedia (일본어)",
+     "pub": "Wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/ニシエヒガシエ",
+     "kind": "공개 웹 자료",
+     "note": "트랙 재생 시간·작사·작곡·편곡 보조 확인 · 페이지 열람 2026.12.10"
+    }
+   },
+   "theme": {
+    "accent": "#D3BF8D",
+    "soft": "#FAF7F1"
+   },
+   "themeSource": "auto"
+  },
+  {
+   "no": 15,
+   "id": "single-15",
+   "title": "終わりなき旅",
+   "date": "1998-10-21",
+   "format": "8cm CD",
+   "digitalOnly": false,
+   "label": "TOY'S FACTORY",
+   "catalog": "TFDC-28094",
+   "catalogNote": null,
+   "tracks": [
+    {
+     "no": 1,
+     "title": "終わりなき旅",
+     "song": "終わりなき旅",
+     "version": null,
+     "role": "title",
+     "duration": "7:07"
+    },
+    {
+     "no": 2,
+     "title": "Prism",
+     "song": "Prism",
+     "version": null,
+     "role": "coupling",
+     "duration": "4:40"
+    }
+   ],
+   "tieup": null,
+   "official": "https://www.mrchildren.jp/disco/single/single15.html",
+   "cover": "list/single-15.webp",
+   "coverLarge": "hd/single-15.jpg",
+   "coverAsset": "single-15",
+   "coverNote": null,
+   "sources": [
+    "page",
+    "jawiki"
+   ],
+   "refs": {
+    "page": {
+     "title": "Mr.Children 공식 디스코그래피 — 15th Single 「終わりなき旅」",
+     "pub": "Mr.Children Official Website",
+     "url": "https://www.mrchildren.jp/disco/single/single15.html",
+     "kind": "공식 자료",
+     "note": "발매일·품번·수록곡 확인 · 페이지 열람 2026.12.10"
+    },
+    "jawiki": {
+     "title": "「終わりなき旅」 — Wikipedia (일본어)",
+     "pub": "Wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/終わりなき旅",
+     "kind": "공개 웹 자료",
+     "note": "트랙 재생 시간·작사·작곡·편곡 보조 확인 · 페이지 열람 2026.12.10"
+    }
+   },
+   "theme": {
+    "accent": "#6C615F",
+    "soft": "#EDECEC"
+   },
+   "themeSource": "auto"
+  },
+  {
+   "no": 16,
+   "id": "single-16",
+   "title": "光の射す方へ",
+   "date": "1999-01-13",
+   "format": "8cm CD",
+   "digitalOnly": false,
+   "label": "TOY'S FACTORY",
+   "catalog": "TFDC-28099",
+   "catalogNote": null,
+   "tracks": [
+    {
+     "no": 1,
+     "title": "光の射す方へ",
+     "song": "光の射す方へ",
+     "version": null,
+     "role": "title",
+     "duration": "6:50"
+    },
+    {
+     "no": 2,
+     "title": "独り言",
+     "song": "独り言",
+     "version": null,
+     "role": "coupling",
+     "duration": "3:28"
+    }
+   ],
+   "tieup": null,
+   "official": "https://www.mrchildren.jp/disco/single/single16.html",
+   "cover": "list/single-16.webp",
+   "coverLarge": "hd/single-16.jpg",
+   "coverAsset": "single-16",
+   "coverNote": null,
+   "sources": [
+    "page",
+    "jawiki"
+   ],
+   "refs": {
+    "page": {
+     "title": "Mr.Children 공식 디스코그래피 — 16th Single 「光の射す方へ」",
+     "pub": "Mr.Children Official Website",
+     "url": "https://www.mrchildren.jp/disco/single/single16.html",
+     "kind": "공식 자료",
+     "note": "발매일·품번·수록곡 확인 · 페이지 열람 2026.12.10"
+    },
+    "jawiki": {
+     "title": "「光の射す方へ」 — Wikipedia (일본어)",
+     "pub": "Wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/光の射す方へ",
+     "kind": "공개 웹 자료",
+     "note": "트랙 재생 시간·작사·작곡·편곡 보조 확인 · 페이지 열람 2026.12.10"
+    }
+   },
+   "theme": {
+    "accent": "#1A3D63",
+    "soft": "#E4E8EC"
+   },
+   "themeSource": "auto"
+  },
+  {
+   "no": 17,
+   "id": "single-17",
+   "title": "I'LL BE",
+   "date": "1999-05-12",
+   "format": "8cm CD",
+   "digitalOnly": false,
+   "label": "TOY'S FACTORY",
+   "catalog": "TFDC-28102",
+   "catalogNote": null,
+   "tracks": [
+    {
+     "no": 1,
+     "title": "I’LL BE",
+     "song": "I'll be",
+     "version": null,
+     "role": "title"
+    },
+    {
+     "no": 2,
+     "title": "Surrender",
+     "song": "Surrender",
+     "version": null,
+     "role": "coupling",
+     "duration": "3:42"
+    }
+   ],
+   "tieup": null,
+   "official": "https://www.mrchildren.jp/disco/single/single17.html",
+   "cover": "list/single-17.webp",
+   "coverLarge": "hd/single-17.jpg",
+   "coverAsset": "single-17",
+   "coverNote": null,
+   "sources": [
+    "page",
+    "jawiki"
+   ],
+   "refs": {
+    "page": {
+     "title": "Mr.Children 공식 디스코그래피 — 17th Single 「I'LL BE」",
+     "pub": "Mr.Children Official Website",
+     "url": "https://www.mrchildren.jp/disco/single/single17.html",
+     "kind": "공식 자료",
+     "note": "발매일·품번·수록곡 확인 · 페이지 열람 2026.12.10"
+    },
+    "jawiki": {
+     "title": "「I'LL BE (Mr.Childrenの曲)」 — Wikipedia (일본어)",
+     "pub": "Wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/I'LL_BE_(Mr.Childrenの曲)",
+     "kind": "공개 웹 자료",
+     "note": "트랙 재생 시간·작사·작곡·편곡 보조 확인 · 페이지 열람 2026.12.10"
+    }
+   },
+   "theme": {
+    "accent": "#2B2925",
+    "soft": "#E6E5E5"
+   },
+   "themeSource": "auto"
+  },
+  {
+   "no": 18,
+   "id": "single-18",
+   "title": "口笛",
+   "date": "2000-01-13",
+   "format": "8cm CD",
+   "digitalOnly": false,
+   "label": "TOY'S FACTORY",
+   "catalog": "TFDC-28103",
+   "catalogNote": null,
+   "tracks": [
+    {
+     "no": 1,
+     "title": "口笛",
+     "song": "口笛",
+     "version": null,
+     "role": "title"
+    },
+    {
+     "no": 2,
+     "title": "Heavenly kiss",
+     "song": "Heavenly kiss",
+     "version": null,
+     "role": "coupling"
+    }
+   ],
+   "tieup": null,
+   "official": "https://www.mrchildren.jp/disco/single/single18.html",
+   "cover": "list/single-18.webp",
+   "coverLarge": "hd/single-18.jpg",
+   "coverAsset": "single-18",
+   "coverNote": null,
+   "sources": [
+    "page",
+    "jawiki"
+   ],
+   "refs": {
+    "page": {
+     "title": "Mr.Children 공식 디스코그래피 — 18th Single 「口笛」",
+     "pub": "Mr.Children Official Website",
+     "url": "https://www.mrchildren.jp/disco/single/single18.html",
+     "kind": "공식 자료",
+     "note": "발매일·품번·수록곡 확인 · 페이지 열람 2026.12.10"
+    },
+    "jawiki": {
+     "title": "「口笛 (Mr.Childrenの曲)」 — Wikipedia (일본어)",
+     "pub": "Wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/口笛_(Mr.Childrenの曲)",
+     "kind": "공개 웹 자료",
+     "note": "트랙 재생 시간·작사·작곡·편곡 보조 확인 · 페이지 열람 2026.12.10"
+    }
+   },
+   "theme": {
+    "accent": "#282E28",
+    "soft": "#E5E6E5"
+   },
+   "themeSource": "auto"
+  },
+  {
+   "no": 19,
+   "id": "single-19",
+   "title": "NOT FOUND",
+   "date": "2000-08-09",
+   "format": "12cm CD",
+   "digitalOnly": false,
+   "label": "TOY'S FACTORY",
+   "catalog": "TFCC-87063",
+   "catalogNote": null,
+   "tracks": [
+    {
+     "no": 1,
+     "title": "NOT FOUND",
+     "song": "NOT FOUND",
+     "version": null,
+     "role": "title",
+     "duration": "4:58"
+    },
+    {
+     "no": 2,
+     "title": "1999年、夏、沖縄",
+     "song": "1999年、夏、沖縄",
+     "version": null,
+     "role": "coupling",
+     "duration": "7:40"
+    }
+   ],
+   "tieup": null,
+   "official": "https://www.mrchildren.jp/disco/single/single19.html",
+   "cover": "list/single-19.webp",
+   "coverLarge": "hd/single-19.jpg",
+   "coverAsset": "single-19",
+   "coverNote": null,
+   "sources": [
+    "page",
+    "jawiki"
+   ],
+   "refs": {
+    "page": {
+     "title": "Mr.Children 공식 디스코그래피 — 19th Single 「NOT FOUND」",
+     "pub": "Mr.Children Official Website",
+     "url": "https://www.mrchildren.jp/disco/single/single19.html",
+     "kind": "공식 자료",
+     "note": "발매일·품번·수록곡 확인 · 페이지 열람 2026.12.10"
+    },
+    "jawiki": {
+     "title": "「NOT FOUND (Mr.Childrenの曲)」 — Wikipedia (일본어)",
+     "pub": "Wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/NOT_FOUND_(Mr.Childrenの曲)",
+     "kind": "공개 웹 자료",
+     "note": "트랙 재생 시간·작사·작곡·편곡 보조 확인 · 페이지 열람 2026.12.10"
+    }
+   },
+   "theme": {
+    "accent": "#C49273",
+    "soft": "#F8F2EE"
+   },
+   "themeSource": "auto"
+  },
+  {
+   "no": 20,
+   "id": "single-20",
+   "title": "優しい歌",
+   "date": "2001-08-22",
+   "format": "12cm CD",
+   "digitalOnly": false,
+   "label": "TOY'S FACTORY",
+   "catalog": "TFCC-89004",
+   "catalogNote": null,
+   "tracks": [
+    {
+     "no": 1,
+     "title": "優しい歌",
+     "song": "優しい歌",
+     "version": null,
+     "role": "title",
+     "duration": "3:38"
+    },
+    {
+     "no": 2,
+     "title": "花",
+     "song": "花",
+     "version": null,
+     "role": "coupling",
+     "duration": "5:30"
+    }
+   ],
+   "tieup": null,
+   "official": "https://www.mrchildren.jp/disco/single/single20.html",
+   "cover": "list/single-20.webp",
+   "coverLarge": "hd/single-20.jpg",
+   "coverAsset": "single-20",
+   "coverNote": null,
+   "sources": [
+    "page",
+    "jawiki"
+   ],
+   "refs": {
+    "page": {
+     "title": "Mr.Children 공식 디스코그래피 — 20th Single 「優しい歌」",
+     "pub": "Mr.Children Official Website",
+     "url": "https://www.mrchildren.jp/disco/single/single20.html",
+     "kind": "공식 자료",
+     "note": "발매일·품번·수록곡 확인 · 페이지 열람 2026.12.10"
+    },
+    "jawiki": {
+     "title": "「優しい歌 (Mr.Childrenの曲)」 — Wikipedia (일본어)",
+     "pub": "Wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/優しい歌_(Mr.Childrenの曲)",
+     "kind": "공개 웹 자료",
+     "note": "트랙 재생 시간·작사·작곡·편곡 보조 확인 · 페이지 열람 2026.12.10"
+    }
+   },
+   "theme": {
+    "accent": "#4D6B7C",
+    "soft": "#E9EDEF"
+   },
+   "themeSource": "auto"
+  },
+  {
+   "no": 21,
+   "id": "single-21",
+   "title": "youthful days",
+   "date": "2001-11-07",
+   "format": "12cm CD",
+   "digitalOnly": false,
+   "label": "TOY'S FACTORY",
+   "catalog": "TFCC-89014",
+   "catalogNote": null,
+   "tracks": [
+    {
+     "no": 1,
+     "title": "youthful days",
+     "song": "youthful days",
+     "version": null,
+     "role": "title",
+     "duration": "5:19"
+    },
+    {
+     "no": 2,
+     "title": "Drawing",
+     "song": "Drawing",
+     "version": null,
+     "role": "coupling",
+     "duration": "5:43"
+    }
+   ],
+   "tieup": null,
+   "official": "https://www.mrchildren.jp/disco/single/single21.html",
+   "cover": "list/single-21.webp",
+   "coverLarge": "hd/single-21.jpg",
+   "coverAsset": "single-21",
+   "coverNote": null,
+   "sources": [
+    "page",
+    "jawiki"
+   ],
+   "refs": {
+    "page": {
+     "title": "Mr.Children 공식 디스코그래피 — 21th Single 「youthful days」",
+     "pub": "Mr.Children Official Website",
+     "url": "https://www.mrchildren.jp/disco/single/single21.html",
+     "kind": "공식 자료",
+     "note": "발매일·품번·수록곡 확인 · 페이지 열람 2026.12.10"
+    },
+    "jawiki": {
+     "title": "「Youthful days」 — Wikipedia (일본어)",
+     "pub": "Wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/Youthful_days",
+     "kind": "공개 웹 자료",
+     "note": "트랙 재생 시간·작사·작곡·편곡 보조 확인 · 페이지 열람 2026.12.10"
+    }
+   },
+   "theme": {
+    "accent": "#778645",
+    "soft": "#EBEDE3"
+   },
+   "themeSource": "auto"
+  },
+  {
+   "no": 22,
+   "id": "single-22",
+   "title": "君が好き",
+   "date": "2002-01-01",
+   "format": "12cm CD",
+   "digitalOnly": false,
+   "label": "TOY'S FACTORY",
+   "catalog": "TFCC-89020",
+   "catalogNote": null,
+   "tracks": [
+    {
+     "no": 1,
+     "title": "君が好き",
+     "song": "君が好き",
+     "version": null,
+     "role": "title",
+     "duration": "4:31"
+    },
+    {
+     "no": 2,
+     "title": "さよなら2001年",
+     "song": "さよなら2001年",
+     "version": null,
+     "role": "coupling",
+     "duration": "6:27"
+    }
+   ],
+   "tieup": null,
+   "official": "https://www.mrchildren.jp/disco/single/single22.html",
+   "cover": "list/single-22.webp",
+   "coverLarge": "hd/single-22.jpg",
+   "coverAsset": "single-22",
+   "coverNote": null,
+   "sources": [
+    "page",
+    "jawiki"
+   ],
+   "refs": {
+    "page": {
+     "title": "Mr.Children 공식 디스코그래피 — 22th Single 「君が好き」",
+     "pub": "Mr.Children Official Website",
+     "url": "https://www.mrchildren.jp/disco/single/single22.html",
+     "kind": "공식 자료",
+     "note": "발매일·품번·수록곡 확인 · 페이지 열람 2026.12.10"
+    },
+    "jawiki": {
+     "title": "「君が好き (Mr.Childrenの曲)」 — Wikipedia (일본어)",
+     "pub": "Wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/君が好き_(Mr.Childrenの曲)",
+     "kind": "공개 웹 자료",
+     "note": "트랙 재생 시간·작사·작곡·편곡 보조 확인 · 페이지 열람 2026.12.10"
+    }
+   },
+   "theme": {
+    "accent": "#415682",
+    "soft": "#E8EBEF"
+   },
+   "themeSource": "auto"
+  },
+  {
+   "no": 23,
+   "id": "single-23",
+   "title": "Any",
+   "date": "2002-07-10",
+   "format": "12cm CD",
+   "digitalOnly": false,
+   "label": "TOY'S FACTORY",
+   "catalog": "TFCC-89040",
+   "catalogNote": null,
+   "tracks": [
+    {
+     "no": 1,
+     "title": "Any",
+     "song": "Any",
+     "version": null,
+     "role": "title",
+     "duration": "5:05"
+    },
+    {
+     "no": 2,
+     "title": "I'm sorry",
+     "song": "I'm sorry",
+     "version": null,
+     "role": "coupling",
+     "duration": "4:21"
+    }
+   ],
+   "tieup": null,
+   "official": "https://www.mrchildren.jp/disco/single/single23.html",
+   "cover": "list/single-23.webp",
+   "coverLarge": "hd/single-23.jpg",
+   "coverAsset": "single-23",
+   "coverNote": null,
+   "sources": [
+    "page",
+    "jawiki"
+   ],
+   "refs": {
+    "page": {
+     "title": "Mr.Children 공식 디스코그래피 — 23th Single 「Any」",
+     "pub": "Mr.Children Official Website",
+     "url": "https://www.mrchildren.jp/disco/single/single23.html",
+     "kind": "공식 자료",
+     "note": "발매일·품번·수록곡 확인 · 페이지 열람 2026.12.10"
+    },
+    "jawiki": {
+     "title": "「Any」 — Wikipedia (일본어)",
+     "pub": "Wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/Any",
+     "kind": "공개 웹 자료",
+     "note": "트랙 재생 시간·작사·작곡·편곡 보조 확인 · 페이지 열람 2026.12.10"
+    }
+   },
+   "theme": {
+    "accent": "#927063",
+    "soft": "#EEE0D8"
+   },
+   "themeSource": "auto"
+  },
+  {
+   "no": 24,
+   "id": "single-24",
+   "title": "HERO",
+   "date": "2002-12-11",
+   "format": "CD",
+   "digitalOnly": false,
+   "label": "TOY'S FACTORY",
+   "catalog": "TFCC-89065 / TFCC-89066",
+   "catalogNote": null,
+   "tracks": [
+    {
+     "no": 1,
+     "title": "HERO",
+     "song": "HERO",
+     "version": null,
+     "role": "title",
+     "duration": "5:41"
+    },
+    {
+     "no": 2,
+     "title": "空風の帰り道",
+     "song": "空風の帰り道",
+     "version": null,
+     "role": "coupling",
+     "duration": "4:08"
+    }
+   ],
+   "tieup": null,
+   "official": "https://www.mrchildren.jp/disco/single/single24.html",
+   "cover": "list/single-24.webp",
+   "coverLarge": "hd/single-24.jpg",
+   "coverAsset": "single-24",
+   "coverNote": null,
+   "sources": [
+    "page",
+    "jawiki"
+   ],
+   "refs": {
+    "page": {
+     "title": "Mr.Children 공식 디스코그래피 — 24th Single 「HERO」",
+     "pub": "Mr.Children Official Website",
+     "url": "https://www.mrchildren.jp/disco/single/single24.html",
+     "kind": "공식 자료",
+     "note": "발매일·품번·수록곡 확인 · 페이지 열람 2026.12.10"
+    },
+    "jawiki": {
+     "title": "「HERO (Mr.Childrenの曲)」 — Wikipedia (일본어)",
+     "pub": "Wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/HERO_(Mr.Childrenの曲)",
+     "kind": "공개 웹 자료",
+     "note": "트랙 재생 시간·작사·작곡·편곡 보조 확인 · 페이지 열람 2026.12.10"
+    }
+   },
+   "theme": {
+    "accent": "#B4A38D",
+    "soft": "#EFF1E3"
+   },
+   "themeSource": "auto",
+   "editionsTable": [
+    {
+     "label": "초회한정반",
+     "date": "2002-12-11",
+     "format": "CD",
+     "catalog": "TFCC-89065",
+     "note": "공식 디스코그래피 표기 품번"
+    },
+    {
+     "label": "통상반",
+     "date": "2002-12-11",
+     "format": "CD",
+     "catalog": "TFCC-89066",
+     "note": "공식 디스코그래피 표기 품번"
+    }
+   ]
+  },
+  {
+   "no": 25,
+   "id": "single-25",
+   "title": "掌/くるみ",
+   "date": "2003-11-19",
+   "format": "12cm CD",
+   "digitalOnly": false,
+   "label": "TOY'S FACTORY",
+   "catalog": "TFCC-89089",
+   "catalogNote": null,
+   "tracks": [
+    {
+     "no": 1,
+     "title": "掌",
+     "song": "掌",
+     "version": null,
+     "role": "double-a",
+     "duration": "5:04"
+    },
+    {
+     "no": 2,
+     "title": "くるみ",
+     "song": "くるみ",
+     "version": null,
+     "role": "double-a",
+     "duration": "5:32"
+    }
+   ],
+   "tieup": null,
+   "official": "https://www.mrchildren.jp/disco/single/single25.html",
+   "cover": "list/single-25.webp",
+   "coverLarge": "hd/single-25.jpg",
+   "coverAsset": "single-25",
+   "coverNote": null,
+   "sources": [
+    "page",
+    "jawiki"
+   ],
+   "refs": {
+    "page": {
+     "title": "Mr.Children 공식 디스코그래피 — 25th Single 「掌/くるみ」",
+     "pub": "Mr.Children Official Website",
+     "url": "https://www.mrchildren.jp/disco/single/single25.html",
+     "kind": "공식 자료",
+     "note": "발매일·품번·수록곡 확인 · 페이지 열람 2026.12.10"
+    },
+    "jawiki": {
+     "title": "「掌/くるみ」 — Wikipedia (일본어)",
+     "pub": "Wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/掌/くるみ",
+     "kind": "공개 웹 자료",
+     "note": "트랙 재생 시간·작사·작곡·편곡 보조 확인 · 페이지 열람 2026.12.10"
+    }
+   },
+   "theme": {
+    "accent": "#212B30",
+    "soft": "#E4E6E6"
+   },
+   "themeSource": "auto"
+  },
+  {
+   "no": 26,
+   "id": "single-26",
+   "title": "Sign",
+   "date": "2004-05-26",
+   "format": "12cm CD",
+   "digitalOnly": false,
+   "label": "TOY'S FACTORY",
+   "catalog": "TFCC-89107",
+   "catalogNote": null,
+   "tracks": [
+    {
+     "no": 1,
+     "title": "Sign",
+     "song": "Sign",
+     "version": null,
+     "role": "title",
+     "duration": "5:23",
+     "trackCredits": {
+      "lyrics": [
+       "桜井和寿"
+      ],
+      "music": [
+       "桜井和寿"
+      ]
+     }
+    },
+    {
+     "no": 2,
+     "title": "妄想満月",
+     "song": "妄想満月",
+     "version": null,
+     "role": "coupling",
+     "duration": "3:01",
+     "trackCredits": {
+      "lyrics": [
+       "桜井和寿"
+      ],
+      "music": [
+       "桜井和寿",
+       "寺岡呼人"
+      ]
+     }
+    },
+    {
+     "no": 3,
+     "title": "こんな風にひどく蒸し暑い日",
+     "song": "こんな風にひどく蒸し暑い日",
+     "version": null,
+     "role": "coupling",
+     "duration": "3:50",
+     "trackCredits": {
+      "lyrics": [
+       "桜井和寿"
+      ],
+      "music": [
+       "桜井和寿"
+      ]
+     }
+    }
+   ],
+   "tieup": null,
+   "official": "https://www.mrchildren.jp/disco/single/single26.html",
+   "cover": "list/single-26.webp",
+   "coverLarge": "hd/single-26.jpg",
+   "coverAsset": "single-26",
+   "coverNote": null,
+   "sources": [
+    "page",
+    "jawiki"
+   ],
+   "refs": {
+    "page": {
+     "title": "Mr.Children 공식 디스코그래피 — 26th Single 「Sign」",
+     "pub": "Mr.Children Official Website",
+     "url": "https://www.mrchildren.jp/disco/single/single26.html",
+     "kind": "공식 자료",
+     "note": "발매일·품번·수록곡 확인 · 페이지 열람 2026.12.10"
+    },
+    "jawiki": {
+     "title": "「Sign (Mr.Childrenの曲)」 — Wikipedia (일본어)",
+     "pub": "Wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/Sign_(Mr.Childrenの曲)",
+     "kind": "공개 웹 자료",
+     "note": "트랙 재생 시간·작사·작곡·편곡 보조 확인 · 페이지 열람 2026.12.10"
+    }
+   },
+   "theme": {
+    "accent": "#616B85",
+    "soft": "#EFEFF0"
+   },
+   "themeSource": "auto"
+  },
+  {
+   "no": 27,
+   "id": "single-27",
+   "title": "四次元 Four Dimensions",
+   "date": "2005-06-29",
+   "format": "12cm CD",
+   "digitalOnly": false,
+   "label": "TOY'S FACTORY",
+   "catalog": "TFCC-89139",
+   "catalogNote": null,
+   "tracks": [
+    {
+     "no": 1,
+     "title": "未来",
+     "song": "未来",
+     "version": null,
+     "role": "double-a",
+     "duration": "5:20"
+    },
+    {
+     "no": 2,
+     "title": "and I love you",
+     "song": "and I love you",
+     "version": null,
+     "role": "double-a",
+     "duration": "5:06"
+    },
+    {
+     "no": 3,
+     "title": "ランニングハイ",
+     "song": "ランニングハイ",
+     "version": null,
+     "role": "double-a",
+     "duration": "5:23"
+    },
+    {
+     "no": 4,
+     "title": "ヨーイドン",
+     "song": "ヨーイドン",
+     "version": null,
+     "role": "double-a",
+     "duration": "4:20"
+    },
+    {
+     "no": 5,
+     "title": "ヨーイドン（Instrumental）",
+     "song": "ヨーイドン",
+     "version": "Instrumental",
+     "role": "coupling",
+     "duration": "4:18"
+    }
+   ],
+   "tieup": null,
+   "official": "https://www.mrchildren.jp/disco/single/single27.html",
+   "cover": "list/single-27.webp",
+   "coverLarge": "hd/single-27.jpg",
+   "coverAsset": "single-27",
+   "coverNote": null,
+   "sources": [
+    "page",
+    "jawiki"
+   ],
+   "refs": {
+    "page": {
+     "title": "Mr.Children 공식 디스코그래피 — 27th Single 「四次元 Four Dimensions」",
+     "pub": "Mr.Children Official Website",
+     "url": "https://www.mrchildren.jp/disco/single/single27.html",
+     "kind": "공식 자료",
+     "note": "발매일·품번·수록곡 확인 · 페이지 열람 2026.12.10"
+    },
+    "jawiki": {
+     "title": "「四次元 Four Dimensions」 — Wikipedia (일본어)",
+     "pub": "Wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/四次元_Four_Dimensions",
+     "kind": "공개 웹 자료",
+     "note": "트랙 재생 시간·작사·작곡·편곡 보조 확인 · 페이지 열람 2026.12.10"
+    }
+   },
+   "theme": {
+    "accent": "#EED34A",
+    "soft": "#FBFAF1"
+   },
+   "themeSource": "auto"
+  },
+  {
+   "no": 28,
+   "id": "single-28",
+   "title": "箒星",
+   "date": "2006-07-05",
+   "format": "CD / CD+DVD",
+   "digitalOnly": false,
+   "label": "TOY'S FACTORY",
+   "catalog": "TFCC-89177 / TFCC-89178",
+   "catalogNote": null,
+   "tracks": [
+    {
+     "no": 1,
+     "title": "箒星",
+     "song": "箒星",
+     "version": null,
+     "role": "title",
+     "duration": "5:15"
+    },
+    {
+     "no": 2,
+     "title": "ほころび",
+     "song": "ほころび",
+     "version": null,
+     "role": "coupling",
+     "duration": "3:03"
+    },
+    {
+     "no": 3,
+     "title": "my sweet heart",
+     "song": "my sweet heart",
+     "version": null,
+     "role": "coupling",
+     "duration": "3:11"
+    }
+   ],
+   "tieup": null,
+   "official": "https://www.mrchildren.jp/disco/single/single28.html",
+   "cover": "list/single-28.webp",
+   "coverLarge": "hd/single-28.jpg",
+   "coverAsset": "single-28",
+   "coverNote": null,
+   "sources": [
+    "page",
+    "jawiki"
+   ],
+   "refs": {
+    "page": {
+     "title": "Mr.Children 공식 디스코그래피 — 28th Single 「箒星」",
+     "pub": "Mr.Children Official Website",
+     "url": "https://www.mrchildren.jp/disco/single/single28.html",
+     "kind": "공식 자료",
+     "note": "발매일·품번·수록곡 확인 · 페이지 열람 2026.12.10"
+    },
+    "jawiki": {
+     "title": "「箒星 (曲)」 — Wikipedia (일본어)",
+     "pub": "Wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/箒星_(曲)",
+     "kind": "공개 웹 자료",
+     "note": "트랙 재생 시간·작사·작곡·편곡 보조 확인 · 페이지 열람 2026.12.10"
+    }
+   },
+   "theme": {
+    "accent": "#716561",
+    "soft": "#E7D8D5"
+   },
+   "themeSource": "auto",
+   "editionsTable": [
+    {
+     "label": "초회한정반",
+     "date": "2006-07-05",
+     "format": "CD+DVD",
+     "catalog": "TFCC-89177",
+     "note": "공식 디스코그래피 표기 품번"
+    },
+    {
+     "label": "통상반",
+     "date": "2006-07-05",
+     "format": "CD",
+     "catalog": "TFCC-89178",
+     "note": "공식 디스코그래피 표기 품번"
+    }
+   ]
+  },
+  {
+   "no": 29,
+   "id": "single-29",
+   "title": "しるし",
+   "date": "2006-11-15",
+   "format": "12cm CD",
+   "digitalOnly": false,
+   "label": "TOY'S FACTORY",
+   "catalog": "TFCC-89189",
+   "catalogNote": null,
+   "tracks": [
+    {
+     "no": 1,
+     "title": "しるし",
+     "song": "しるし",
+     "version": null,
+     "role": "title",
+     "duration": "7:12"
+    },
+    {
+     "no": 2,
+     "title": "ひびき",
+     "song": "ひびき",
+     "version": null,
+     "role": "coupling",
+     "duration": "3:17"
+    },
+    {
+     "no": 3,
+     "title": "くるみ - for the Film - 幸福な食卓",
+     "song": "くるみ - for the Film - 幸福な食卓",
+     "version": null,
+     "role": "coupling",
+     "duration": "5:27"
+    }
+   ],
+   "tieup": null,
+   "official": "https://www.mrchildren.jp/disco/single/single29.html",
+   "cover": "list/single-29.webp",
+   "coverLarge": "hd/single-29.jpg",
+   "coverAsset": "single-29",
+   "coverNote": null,
+   "sources": [
+    "page",
+    "jawiki"
+   ],
+   "refs": {
+    "page": {
+     "title": "Mr.Children 공식 디스코그래피 — 29th Single 「しるし」",
+     "pub": "Mr.Children Official Website",
+     "url": "https://www.mrchildren.jp/disco/single/single29.html",
+     "kind": "공식 자료",
+     "note": "발매일·품번·수록곡 확인 · 페이지 열람 2026.12.10"
+    },
+    "jawiki": {
+     "title": "「しるし (Mr.Childrenの曲)」 — Wikipedia (일본어)",
+     "pub": "Wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/しるし_(Mr.Childrenの曲)",
+     "kind": "공개 웹 자료",
+     "note": "트랙 재생 시간·작사·작곡·편곡 보조 확인 · 페이지 열람 2026.12.10"
+    }
+   },
+   "theme": {
+    "accent": "#5C5955",
+    "soft": "#E2E1DD"
+   },
+   "themeSource": "auto"
+  },
+  {
+   "no": 30,
+   "id": "single-30",
+   "title": "フェイク",
+   "date": "2007-01-24",
+   "format": "12cm CD",
+   "digitalOnly": false,
+   "label": "TOY'S FACTORY",
+   "catalog": "TFCC-89199",
+   "catalogNote": null,
+   "tracks": [
+    {
+     "no": 1,
+     "title": "フェイク",
+     "song": "フェイク",
+     "version": null,
+     "role": "title",
+     "duration": "9:51"
+    }
+   ],
+   "tieup": null,
+   "official": "https://www.mrchildren.jp/disco/single/single30.html",
+   "cover": "list/single-30.webp",
+   "coverLarge": "hd/single-30.jpg",
+   "coverAsset": "single-30",
+   "coverNote": null,
+   "sources": [
+    "page",
+    "jawiki"
+   ],
+   "refs": {
+    "page": {
+     "title": "Mr.Children 공식 디스코그래피 — 30th Single 「フェイク」",
+     "pub": "Mr.Children Official Website",
+     "url": "https://www.mrchildren.jp/disco/single/single30.html",
+     "kind": "공식 자료",
+     "note": "발매일·품번·수록곡 확인 · 페이지 열람 2026.12.10"
+    },
+    "jawiki": {
+     "title": "「フェイク (Mr.Childrenの曲)」 — Wikipedia (일본어)",
+     "pub": "Wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/フェイク_(Mr.Childrenの曲)",
+     "kind": "공개 웹 자료",
+     "note": "트랙 재생 시간·작사·작곡·편곡 보조 확인 · 페이지 열람 2026.12.10"
+    }
+   },
+   "theme": {
+    "accent": "#DE3E71",
+    "soft": "#ECE3DD"
+   },
+   "themeSource": "auto"
+  },
+  {
+   "no": 31,
+   "id": "single-31",
+   "title": "旅立ちの唄",
+   "date": "2007-10-31",
+   "format": "12cm CD",
+   "digitalOnly": false,
+   "label": "TOY'S FACTORY",
+   "catalog": "TFCC-89221",
+   "catalogNote": null,
+   "tracks": [
+    {
+     "no": 1,
+     "title": "旅立ちの唄",
+     "song": "旅立ちの唄",
+     "version": null,
+     "role": "title",
+     "duration": "5:37"
+    },
+    {
+     "no": 2,
+     "title": "羊、吠える",
+     "song": "羊、吠える",
+     "version": null,
+     "role": "coupling",
+     "duration": "4:40"
+    },
+    {
+     "no": 3,
+     "title": "いつでも微笑みを from HOME TOUR 2007.06.15 NAGOYA",
+     "song": "いつでも微笑みを from HOME TOUR 2007.06.15 NAGOYA",
+     "version": null,
+     "role": "coupling",
+     "duration": "3:36"
+    }
+   ],
+   "tieup": null,
+   "official": "https://www.mrchildren.jp/disco/single/single31.html",
+   "cover": "list/single-31.webp",
+   "coverLarge": "hd/single-31.jpg",
+   "coverAsset": "single-31",
+   "coverNote": null,
+   "sources": [
+    "page",
+    "jawiki"
+   ],
+   "refs": {
+    "page": {
+     "title": "Mr.Children 공식 디스코그래피 — 31th Single 「旅立ちの唄」",
+     "pub": "Mr.Children Official Website",
+     "url": "https://www.mrchildren.jp/disco/single/single31.html",
+     "kind": "공식 자료",
+     "note": "발매일·품번·수록곡 확인 · 페이지 열람 2026.12.10"
+    },
+    "jawiki": {
+     "title": "「旅立ちの唄 (Mr.Childrenの曲)」 — Wikipedia (일본어)",
+     "pub": "Wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/旅立ちの唄_(Mr.Childrenの曲)",
+     "kind": "공개 웹 자료",
+     "note": "트랙 재생 시간·작사·작곡·편곡 보조 확인 · 페이지 열람 2026.12.10"
+    }
+   },
+   "theme": {
+    "accent": "#63563C",
+    "soft": "#E6DFCF"
+   },
+   "themeSource": "auto"
+  },
+  {
+   "no": 32,
+   "id": "single-32",
+   "title": "GIFT",
+   "date": "2008-07-30",
+   "format": "12cm CD",
+   "digitalOnly": false,
+   "label": "TOY'S FACTORY",
+   "catalog": "TFCC-89251",
+   "catalogNote": null,
+   "tracks": [
+    {
+     "no": 1,
+     "title": "GIFT",
+     "song": "GIFT",
+     "version": null,
+     "role": "title",
+     "duration": "5:51"
+    },
+    {
+     "no": 2,
+     "title": "横断歩道を渡る人たち",
+     "song": "横断歩道を渡る人たち",
+     "version": null,
+     "role": "coupling",
+     "duration": "4:34"
+    },
+    {
+     "no": 3,
+     "title": "風と星とメビウスの輪 (Single Version)",
+     "song": "風と星とメビウスの輪",
+     "version": "Single Version",
+     "role": "coupling",
+     "duration": "4:05"
+    }
+   ],
+   "tieup": null,
+   "official": "https://www.mrchildren.jp/disco/single/single32.html",
+   "cover": "list/single-32.webp",
+   "coverLarge": "hd/single-32.jpg",
+   "coverAsset": "single-32",
+   "coverNote": null,
+   "sources": [
+    "page",
+    "jawiki"
+   ],
+   "refs": {
+    "page": {
+     "title": "Mr.Children 공식 디스코그래피 — 32th Single 「GIFT」",
+     "pub": "Mr.Children Official Website",
+     "url": "https://www.mrchildren.jp/disco/single/single32.html",
+     "kind": "공식 자료",
+     "note": "발매일·품번·수록곡 확인 · 페이지 열람 2026.12.10"
+    },
+    "jawiki": {
+     "title": "「GIFT (Mr.Childrenの曲)」 — Wikipedia (일본어)",
+     "pub": "Wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/GIFT_(Mr.Childrenの曲)",
+     "kind": "공개 웹 자료",
+     "note": "트랙 재생 시간·작사·작곡·편곡 보조 확인 · 페이지 열람 2026.12.10"
+    }
+   },
+   "theme": {
+    "accent": "#323436",
+    "soft": "#F1F0F2"
+   },
+   "themeSource": "auto"
+  },
+  {
+   "no": 33,
+   "id": "single-33",
+   "title": "HANABI",
+   "date": "2008-09-03",
+   "format": "12cm CD",
+   "digitalOnly": false,
+   "label": "TOY'S FACTORY",
+   "catalog": "TFCC-89257",
+   "catalogNote": null,
+   "tracks": [
+    {
+     "no": 1,
+     "title": "HANABI",
+     "song": "HANABI",
+     "version": null,
+     "role": "title",
+     "duration": "5:46"
+    },
+    {
+     "no": 2,
+     "title": "タダダキアッテ",
+     "song": "タダダキアッテ",
+     "version": null,
+     "role": "coupling",
+     "duration": "5:20"
+    },
+    {
+     "no": 3,
+     "title": "夏が終わる 〜夏の日のオマージュ〜",
+     "song": "夏が終わる 〜夏の日のオマージュ〜",
+     "version": null,
+     "role": "coupling",
+     "duration": "4:54"
+    }
+   ],
+   "tieup": null,
+   "official": "https://www.mrchildren.jp/disco/single/single33.html",
+   "cover": "list/single-33.webp",
+   "coverLarge": "hd/single-33.jpg",
+   "coverAsset": "single-33",
+   "coverNote": null,
+   "sources": [
+    "page",
+    "jawiki"
+   ],
+   "refs": {
+    "page": {
+     "title": "Mr.Children 공식 디스코그래피 — 33th Single 「HANABI」",
+     "pub": "Mr.Children Official Website",
+     "url": "https://www.mrchildren.jp/disco/single/single33.html",
+     "kind": "공식 자료",
+     "note": "발매일·품번·수록곡 확인 · 페이지 열람 2026.12.10"
+    },
+    "jawiki": {
+     "title": "「HANABI (Mr.Childrenの曲)」 — Wikipedia (일본어)",
+     "pub": "Wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/HANABI_(Mr.Childrenの曲)",
+     "kind": "공개 웹 자료",
+     "note": "트랙 재생 시간·작사·작곡·편곡 보조 확인 · 페이지 열람 2026.12.10"
+    }
+   },
+   "theme": {
+    "accent": "#55A4D5",
+    "soft": "#E8F2F8"
+   },
+   "themeSource": "auto"
+  },
+  {
+   "no": 34,
+   "id": "single-34",
+   "title": "祈り 〜涙の軌道 / End of the day / pieces",
+   "date": "2012-04-18",
+   "format": "12cm CD",
+   "digitalOnly": false,
+   "label": "TOY'S FACTORY",
+   "catalog": "TFCC-89371",
+   "catalogNote": null,
+   "tracks": [
+    {
+     "no": 1,
+     "title": "祈り 〜涙の軌道",
+     "song": "祈り 〜涙の軌道",
+     "version": null,
+     "role": "double-a",
+     "duration": "5:46"
+    },
+    {
+     "no": 2,
+     "title": "End of the day",
+     "song": "End of the day",
+     "version": null,
+     "role": "double-a",
+     "duration": "5:51"
+    },
+    {
+     "no": 3,
+     "title": "pieces",
+     "song": "pieces",
+     "version": null,
+     "role": "double-a",
+     "duration": "6:32"
+    }
+   ],
+   "tieup": null,
+   "official": "https://www.mrchildren.jp/disco/single/single34.html",
+   "cover": "list/single-34.webp",
+   "coverLarge": "hd/single-34.jpg",
+   "coverAsset": "single-34",
+   "coverNote": null,
+   "sources": [
+    "page",
+    "jawiki"
+   ],
+   "refs": {
+    "page": {
+     "title": "Mr.Children 공식 디스코그래피 — 34th Single 「祈り 〜涙の軌道 / End of the day / pieces」",
+     "pub": "Mr.Children Official Website",
+     "url": "https://www.mrchildren.jp/disco/single/single34.html",
+     "kind": "공식 자료",
+     "note": "발매일·품번·수록곡 확인 · 페이지 열람 2026.12.10"
+    },
+    "jawiki": {
+     "title": "「祈り 〜涙の軌道/End of the day/pieces」 — Wikipedia (일본어)",
+     "pub": "Wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/祈り_〜涙の軌道/End_of_the_day/pieces",
+     "kind": "공개 웹 자료",
+     "note": "트랙 재생 시간·작사·작곡·편곡 보조 확인 · 페이지 열람 2026.12.10"
+    }
+   },
+   "theme": {
+    "accent": "#C5C2AF",
+    "soft": "#F8F7F4"
+   },
+   "themeSource": "auto"
+  },
+  {
+   "no": 35,
+   "id": "single-35",
+   "title": "足音 〜Be Strong",
+   "date": "2014-11-19",
+   "format": "12cm CD",
+   "digitalOnly": false,
+   "label": "TOY'S FACTORY",
+   "catalog": "TFCC-89531",
+   "catalogNote": null,
+   "tracks": [
+    {
+     "no": 1,
+     "title": "足音 〜Be Strong",
+     "song": "足音 〜Be Strong",
+     "version": null,
+     "role": "title",
+     "duration": "5:02",
+     "trackCredits": {
+      "arrangement": [
+       "Mr.Children"
+      ]
+     }
+    },
+    {
+     "no": 2,
+     "title": "放たれる",
+     "song": "放たれる",
+     "version": null,
+     "role": "coupling",
+     "duration": "5:36",
+     "trackCredits": {
+      "arrangement": [
+       "小林武史",
+       "Mr.Children"
+      ]
+     }
+    },
+    {
+     "no": 3,
+     "title": "Melody",
+     "song": "Melody",
+     "version": null,
+     "role": "coupling",
+     "duration": "5:02",
+     "trackCredits": {
+      "arrangement": [
+       "小林武史",
+       "Mr.Children"
+      ]
+     }
+    }
+   ],
+   "tieup": null,
+   "official": "https://www.mrchildren.jp/disco/single/single35.html",
+   "cover": "list/single-35.webp",
+   "coverLarge": "hd/single-35.jpg",
+   "coverAsset": "single-35",
+   "coverNote": null,
+   "sources": [
+    "page",
+    "jawiki"
+   ],
+   "refs": {
+    "page": {
+     "title": "Mr.Children 공식 디스코그래피 — 35th Single 「足音 〜Be Strong」",
+     "pub": "Mr.Children Official Website",
+     "url": "https://www.mrchildren.jp/disco/single/single35.html",
+     "kind": "공식 자료",
+     "note": "발매일·품번·수록곡 확인 · 페이지 열람 2026.12.10"
+    },
+    "jawiki": {
+     "title": "「足音 〜Be Strong」 — Wikipedia (일본어)",
+     "pub": "Wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/足音_〜Be_Strong",
+     "kind": "공개 웹 자료",
+     "note": "트랙 재생 시간·작사·작곡·편곡 보조 확인 · 페이지 열람 2026.12.10"
+    }
+   },
+   "theme": {
+    "accent": "#6D130B",
+    "soft": "#EDE1DE"
+   },
+   "themeSource": "auto"
+  },
+  {
+   "no": 36,
+   "id": "single-36",
+   "title": "ヒカリノアトリエ",
+   "date": "2017-01-11",
+   "format": "12cm CD",
+   "digitalOnly": false,
+   "label": "TOY'S FACTORY",
+   "catalog": "TFCC-89625",
+   "catalogNote": null,
+   "tracks": [
+    {
+     "no": 1,
+     "title": "ヒカリノアトリエ",
+     "song": "ヒカリノアトリエ",
+     "version": null,
+     "role": "title",
+     "duration": "4:37"
+    },
+    {
+     "no": 2,
+     "title": "つよがり (Studio Live)",
+     "song": "つよがり",
+     "version": "Studio Live",
+     "role": "coupling",
+     "duration": "5:11"
+    },
+    {
+     "no": 3,
+     "title": "くるみ (Studio Live)",
+     "song": "くるみ",
+     "version": "Studio Live",
+     "role": "coupling",
+     "duration": "5:51"
+    },
+    {
+     "no": 4,
+     "title": "CANDY (Studio Live)",
+     "song": "CANDY",
+     "version": "Studio Live",
+     "role": "coupling",
+     "duration": "4:43"
+    },
+    {
+     "no": 5,
+     "title": "ランニングハイ (虹 Tour 2016.11.7 FUKUI)",
+     "song": "ランニングハイ",
+     "version": "虹 Tour 2016.11.7 FUKUI",
+     "role": "coupling",
+     "duration": "5:35"
+    },
+    {
+     "no": 6,
+     "title": "PADDLE (虹 Tour 2016.10.14 KUMAMOTO)",
+     "song": "PADDLE",
+     "version": "虹 Tour 2016.10.14 KUMAMOTO",
+     "role": "coupling",
+     "duration": "4:55"
+    }
+   ],
+   "tieup": null,
+   "official": "https://www.mrchildren.jp/disco/single/single36.html",
+   "cover": "list/single-36.webp",
+   "coverLarge": "hd/single-36.jpg",
+   "coverAsset": "single-36",
+   "coverNote": null,
+   "sources": [
+    "page",
+    "jawiki"
+   ],
+   "refs": {
+    "page": {
+     "title": "Mr.Children 공식 디스코그래피 — 36th Single 「ヒカリノアトリエ」",
+     "pub": "Mr.Children Official Website",
+     "url": "https://www.mrchildren.jp/disco/single/single36.html",
+     "kind": "공식 자료",
+     "note": "발매일·품번·수록곡 확인 · 페이지 열람 2026.12.10"
+    },
+    "jawiki": {
+     "title": "「ヒカリノアトリエ」 — Wikipedia (일본어)",
+     "pub": "Wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/ヒカリノアトリエ",
+     "kind": "공개 웹 자료",
+     "note": "트랙 재생 시간·작사·작곡·편곡 보조 확인 · 페이지 열람 2026.12.10"
+    }
+   },
+   "theme": {
+    "accent": "#7B5D4C",
+    "soft": "#EFECEA"
+   },
+   "themeSource": "auto"
+  },
+  {
+   "no": 37,
+   "id": "single-37",
+   "title": "himawari",
+   "date": "2017-07-26",
+   "format": "CD / CD+DVD",
+   "digitalOnly": false,
+   "label": "TOY'S FACTORY",
+   "catalog": "TFCC-89627 / TFCC-89628",
+   "catalogNote": null,
+   "tracks": [
+    {
+     "no": 1,
+     "title": "himawari",
+     "song": "himawari",
+     "version": null,
+     "role": "title",
+     "duration": "5:57",
+     "trackCredits": {
+      "lyrics": [
+       "桜井和寿"
+      ],
+      "music": [
+       "桜井和寿"
+      ],
+      "arrangement": [
+       "Mr.Children"
+      ]
+     }
+    },
+    {
+     "no": 2,
+     "title": "メインストリートに行こう ( Hall Tour 2017ヒカリノアトリエ )",
+     "song": "メインストリートに行こう",
+     "version": "Hall Tour 2017ヒカリノアトリエ",
+     "role": "coupling",
+     "trackCredits": {
+      "lyrics": [
+       "桜井和寿"
+      ],
+      "music": [
+       "桜井和寿",
+       "小林武史"
+      ],
+      "arrangement": [
+       "ヒカリノアトリエ"
+      ]
+     }
+    },
+    {
+     "no": 3,
+     "title": "PIANO MAN ( Hall Tour 2017ヒカリノアトリエ )",
+     "song": "PIANO MAN",
+     "version": "Hall Tour 2017ヒカリノアトリエ",
+     "role": "coupling",
+     "trackCredits": {
+      "lyrics": [
+       "桜井和寿"
+      ],
+      "music": [
+       "桜井和寿"
+      ],
+      "arrangement": [
+       "ヒカリノアトリエ"
+      ]
+     }
+    },
+    {
+     "no": 4,
+     "title": "跳べ ( Hall Tour 2017ヒカリノアトリエ )",
+     "song": "跳べ",
+     "version": "Hall Tour 2017ヒカリノアトリエ",
+     "role": "coupling",
+     "trackCredits": {
+      "lyrics": [
+       "桜井和寿"
+      ],
+      "music": [
+       "桜井和寿"
+      ],
+      "arrangement": [
+       "ヒカリノアトリエ"
+      ]
+     }
+    },
+    {
+     "no": 5,
+     "title": "終わりなき旅 （ 2017.4.23 YOKOHAMA）",
+     "song": "終わりなき旅 （ 2017.4.23 YOKOHAMA）",
+     "version": null,
+     "role": "coupling",
+     "trackCredits": {
+      "lyrics": [
+       "桜井和寿"
+      ],
+      "music": [
+       "桜井和寿"
+      ],
+      "arrangement": [
+       "Mr.Children"
+      ]
+     }
+    },
+    {
+     "no": 6,
+     "title": "忙しい僕ら",
+     "song": "忙しい僕ら",
+     "version": null,
+     "role": "coupling",
+     "trackCredits": {
+      "lyrics": [
+       "桜井和寿"
+      ],
+      "music": [
+       "桜井和寿"
+      ],
+      "arrangement": [
+       "世武裕子"
+      ]
+     }
+    }
+   ],
+   "tieup": null,
+   "official": "https://www.mrchildren.jp/disco/single/single37.html",
+   "cover": "list/single-37.webp",
+   "coverLarge": "hd/single-37.jpg",
+   "coverAsset": "single-37",
+   "coverNote": null,
+   "sources": [
+    "page",
+    "jawiki"
+   ],
+   "refs": {
+    "page": {
+     "title": "Mr.Children 공식 디스코그래피 — 37th Single 「himawari」",
+     "pub": "Mr.Children Official Website",
+     "url": "https://www.mrchildren.jp/disco/single/single37.html",
+     "kind": "공식 자료",
+     "note": "발매일·품번·수록곡 확인 · 페이지 열람 2026.12.10"
+    },
+    "jawiki": {
+     "title": "「Himawari (Mr.Childrenの曲)」 — Wikipedia (일본어)",
+     "pub": "Wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/Himawari_(Mr.Childrenの曲)",
+     "kind": "공개 웹 자료",
+     "note": "트랙 재생 시간·작사·작곡·편곡 보조 확인 · 페이지 열람 2026.12.10"
+    }
+   },
+   "theme": {
+    "accent": "#324F76",
+    "soft": "#E5E9EC"
+   },
+   "themeSource": "auto",
+   "editionsTable": [
+    {
+     "label": "초회한정반",
+     "date": "2017-07-26",
+     "format": "CD+DVD",
+     "catalog": "TFCC-89627",
+     "note": "공식 디스코그래피 표기 품번"
+    },
+    {
+     "label": "통상반",
+     "date": "2017-07-26",
+     "format": "CD",
+     "catalog": "TFCC-89628",
+     "note": "공식 디스코그래피 표기 품번"
+    }
+   ]
+  },
+  {
+   "no": 38,
+   "id": "single-38",
+   "title": "Birthday / 君と重ねたモノローグ",
+   "date": "2020-03-04",
+   "format": "12cm CD",
+   "digitalOnly": false,
+   "label": "TOY'S FACTORY",
+   "catalog": "TFCC-89693",
+   "catalogNote": null,
+   "tracks": [
+    {
+     "no": 1,
+     "title": "Birthday",
+     "song": "Birthday",
+     "version": null,
+     "role": "double-a"
+    },
+    {
+     "no": 2,
+     "title": "君と重ねたモノローグ",
+     "song": "君と重ねたモノローグ",
+     "version": null,
+     "role": "double-a"
+    }
+   ],
+   "tieup": null,
+   "official": "https://www.mrchildren.jp/disco/single/single38.html",
+   "cover": "list/single-38.webp",
+   "coverLarge": "hd/single-38.jpg",
+   "coverAsset": "single-38",
+   "coverNote": null,
+   "sources": [
+    "page",
+    "jawiki"
+   ],
+   "refs": {
+    "page": {
+     "title": "Mr.Children 공식 디스코그래피 — 38th Single 「Birthday / 君と重ねたモノローグ」",
+     "pub": "Mr.Children Official Website",
+     "url": "https://www.mrchildren.jp/disco/single/single38.html",
+     "kind": "공식 자료",
+     "note": "발매일·품번·수록곡 확인 · 페이지 열람 2026.12.10"
+    },
+    "jawiki": {
+     "title": "「Birthday/君と重ねたモノローグ」 — Wikipedia (일본어)",
+     "pub": "Wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/Birthday/君と重ねたモノローグ",
+     "kind": "공개 웹 자료",
+     "note": "트랙 재생 시간·작사·작곡·편곡 보조 확인 · 페이지 열람 2026.12.10"
+    }
+   },
+   "theme": {
+    "accent": "#019DD4",
+    "soft": "#D1EDF7"
+   },
+   "themeSource": "auto"
+  },
+  {
+   "no": 101,
+   "digitalNo": 1,
+   "seqLabel": "Digital Single 1",
+   "id": "digital-01",
+   "title": "花の匂い",
+   "date": "2008-10-01",
+   "format": "디지털 싱글",
+   "digitalOnly": true,
+   "label": "TOY'S FACTORY",
+   "catalog": null,
+   "catalogNote": null,
+   "tracks": [
+    {
+     "no": 1,
+     "title": "花の匂い",
+     "song": "花の匂い",
+     "version": null,
+     "role": "title",
+     "duration": "5:10"
+    }
+   ],
+   "tieup": null,
+   "official": "https://www.mrchildren.jp/disco/download/download01.html",
+   "cover": "list/digital-01.webp",
+   "coverLarge": "hd/digital-01.png",
+   "coverAsset": "digital-01",
+   "coverNote": null,
+   "sources": [
+    "page",
+    "jawiki"
+   ],
+   "refs": {
+    "page": {
+     "title": "Mr.Children 공식 디스코그래피 — Digital Single 「花の匂い」",
+     "pub": "Mr.Children Official Website",
+     "url": "https://www.mrchildren.jp/disco/download/download01.html",
+     "kind": "공식 자료",
+     "note": "음원 발매일·수록곡 확인 · 페이지 열람 2026.12.10"
+    },
+    "jawiki": {
+     "title": "「花の匂い」 — Wikipedia (일본어)",
+     "pub": "Wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/花の匂い",
+     "kind": "공개 웹 자료",
+     "note": "재생 시간·크레딧 보조 확인 · 페이지 열람 2026.12.10"
+    }
+   },
+   "theme": {
+    "accent": "#8A9695",
+    "soft": "#DCDBD8"
+   },
+   "themeSource": "auto"
+  },
+  {
+   "no": 102,
+   "digitalNo": 2,
+   "seqLabel": "Digital Single 2",
+   "id": "digital-02",
+   "title": "fanfare",
+   "date": "2009-11-16",
+   "format": "디지털 싱글",
+   "digitalOnly": true,
+   "label": "TOY'S FACTORY",
+   "catalog": null,
+   "catalogNote": null,
+   "tracks": [
+    {
+     "no": 1,
+     "title": "fanfare",
+     "song": "fanfare",
+     "version": null,
+     "role": "title",
+     "duration": "6:15"
+    }
+   ],
+   "tieup": null,
+   "official": "https://www.mrchildren.jp/disco/download/download02.html",
+   "cover": "list/digital-02.webp",
+   "coverLarge": "hd/digital-02.jpeg",
+   "coverAsset": "digital-02",
+   "coverNote": null,
+   "sources": [
+    "page",
+    "jawiki"
+   ],
+   "refs": {
+    "page": {
+     "title": "Mr.Children 공식 디스코그래피 — Digital Single 「fanfare」",
+     "pub": "Mr.Children Official Website",
+     "url": "https://www.mrchildren.jp/disco/download/download02.html",
+     "kind": "공식 자료",
+     "note": "음원 발매일·수록곡 확인 · 페이지 열람 2026.12.10"
+    },
+    "jawiki": {
+     "title": "「Fanfare (Mr.Childrenの曲)」 — Wikipedia (일본어)",
+     "pub": "Wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/Fanfare_(Mr.Childrenの曲)",
+     "kind": "공개 웹 자료",
+     "note": "재생 시간·크레딧 보조 확인 · 페이지 열람 2026.12.10"
+    }
+   },
+   "theme": {
+    "accent": "#A22619",
+    "soft": "#F3F7E2"
+   },
+   "themeSource": "auto"
+  },
+  {
+   "no": 103,
+   "digitalNo": 3,
+   "seqLabel": "Digital Single 3",
+   "id": "digital-03",
+   "title": "かぞえうた",
+   "date": "2011-04-04",
+   "format": "디지털 싱글",
+   "digitalOnly": true,
+   "label": "TOY'S FACTORY",
+   "catalog": null,
+   "catalogNote": null,
+   "tracks": [
+    {
+     "no": 1,
+     "title": "かぞえうた",
+     "song": "かぞえうた",
+     "version": null,
+     "role": "title",
+     "duration": "4:41"
+    }
+   ],
+   "tieup": null,
+   "official": "https://www.mrchildren.jp/disco/download/download03.html",
+   "cover": "list/digital-03.webp",
+   "coverLarge": "hd/digital-03.png",
+   "coverAsset": "digital-03",
+   "coverNote": null,
+   "sources": [
+    "page",
+    "jawiki"
+   ],
+   "refs": {
+    "page": {
+     "title": "Mr.Children 공식 디스코그래피 — Digital Single 「かぞえうた」",
+     "pub": "Mr.Children Official Website",
+     "url": "https://www.mrchildren.jp/disco/download/download03.html",
+     "kind": "공식 자료",
+     "note": "음원 발매일·수록곡 확인 · 페이지 열람 2026.12.10"
+    },
+    "jawiki": {
+     "title": "「かぞえうた (Mr.Childrenの曲)」 — Wikipedia (일본어)",
+     "pub": "Wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/かぞえうた_(Mr.Childrenの曲)",
+     "kind": "공개 웹 자료",
+     "note": "재생 시간·크레딧 보조 확인 · 페이지 열람 2026.12.10"
+    }
+   },
+   "theme": {
+    "accent": "#456F9B",
+    "soft": "#DEE5ED"
+   },
+   "themeSource": "auto"
+  },
+  {
+   "no": 104,
+   "digitalNo": 4,
+   "seqLabel": "Digital Single 4",
+   "id": "digital-04",
+   "title": "hypnosis",
+   "date": "2012-07-11",
+   "format": "디지털 싱글 (着うた · 着うたフル)",
+   "digitalOnly": true,
+   "label": "TOY'S FACTORY",
+   "catalog": null,
+   "catalogNote": null,
+   "tracks": [
+    {
+     "no": 1,
+     "title": "hypnosis",
+     "song": "hypnosis",
+     "version": null,
+     "role": "title"
+    }
+   ],
+   "tieup": "니혼TV 계열 드라마 『トッカン 特別国税徴収官』 주제가",
+   "official": "https://www.mrchildren.jp/disco/download/download04.html",
+   "cover": null,
+   "coverLarge": null,
+   "coverAsset": null,
+   "coverNote": "공식 디스코그래피에 별도의 커버 이미지가 게시되어 있지 않음",
+   "sources": [
+    "page",
+    "jawiki"
+   ],
+   "refs": {
+    "page": {
+     "title": "Mr.Children 공식 디스코그래피 — Digital Single 「hypnosis」",
+     "pub": "Mr.Children Official Website",
+     "url": "https://www.mrchildren.jp/disco/download/download04.html",
+     "kind": "공식 자료",
+     "note": "착우타(2012.07.11)·착우타풀(2012.08.29) 음원 발매일·수록곡 및 공식 커버 미게시 확인 · 페이지 열람 2026.12.10"
+    },
+    "jawiki": {
+     "title": "「Hypnosis (Mr.Childrenの曲)」 — Wikipedia (일본어)",
+     "pub": "Wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/Hypnosis_(Mr.Childrenの曲)",
+     "kind": "공개 웹 자료",
+     "note": "타이업·풀트랙 발매일 보조 확인 · 페이지 열람 2026.12.10"
+    }
+   },
+   "theme": {
+    "accent": "#546E7A",
+    "soft": "#E3ECEF"
+   },
+   "themeSource": "manual",
+   "coverStatus": "official_no_artwork",
+   "editionsTable": [
+    {
+     "label": "착우타 (着うた)",
+     "date": "2012-07-11",
+     "format": "着うた (벨소리)",
+     "catalog": null,
+     "note": "공식 디스코그래피 기준 선행 음원 공개",
+     "refs": [
+      "page"
+     ]
+    },
+    {
+     "label": "착우타풀 (着うたフル)",
+     "date": "2012-08-29",
+     "format": "着うたフル (풀트랙 디지털 음원)",
+     "catalog": null,
+     "note": "풀트랙 디지털 싱글 발매",
+     "refs": [
+      "page",
+      "jawiki"
+     ]
+    }
+   ]
+  },
+  {
+   "no": 105,
+   "digitalNo": 5,
+   "seqLabel": "Digital Single 5",
+   "id": "digital-05",
+   "title": "REM",
+   "date": "2013-05-29",
+   "format": "디지털 싱글",
+   "digitalOnly": true,
+   "label": "TOY'S FACTORY",
+   "catalog": null,
+   "catalogNote": null,
+   "tracks": [
+    {
+     "no": 1,
+     "title": "REM",
+     "song": "REM",
+     "version": null,
+     "role": "title",
+     "duration": "4:30",
+     "trackCredits": {
+      "arrangement": [
+       "小林武史",
+       "Mr.Children"
+      ]
+     }
+    }
+   ],
+   "tieup": null,
+   "official": "https://www.mrchildren.jp/disco/download/download05.html",
+   "cover": "list/digital-05.webp",
+   "coverLarge": "hd/digital-05.png",
+   "coverAsset": "digital-05",
+   "coverNote": null,
+   "sources": [
+    "page",
+    "jawiki"
+   ],
+   "refs": {
+    "page": {
+     "title": "Mr.Children 공식 디스코그래피 — Digital Single 「REM」",
+     "pub": "Mr.Children Official Website",
+     "url": "https://www.mrchildren.jp/disco/download/download05.html",
+     "kind": "공식 자료",
+     "note": "음원 발매일·수록곡 확인 · 페이지 열람 2026.12.10"
+    },
+    "jawiki": {
+     "title": "「REM (Mr.Childrenの曲)」 — Wikipedia (일본어)",
+     "pub": "Wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/REM_(Mr.Childrenの曲)",
+     "kind": "공개 웹 자료",
+     "note": "재생 시간·크레딧 보조 확인 · 페이지 열람 2026.12.10"
+    }
+   },
+   "theme": {
+    "accent": "#42463E",
+    "soft": "#E9E9D7"
+   },
+   "themeSource": "auto"
+  },
+  {
+   "no": 106,
+   "digitalNo": 6,
+   "seqLabel": "Digital Single 6",
+   "id": "digital-06",
+   "title": "放たれる",
+   "date": "2014-05-24",
+   "format": "디지털 싱글",
+   "digitalOnly": true,
+   "label": "TOY'S FACTORY",
+   "catalog": null,
+   "catalogNote": null,
+   "tracks": [
+    {
+     "no": 1,
+     "title": "放たれる",
+     "song": "放たれる",
+     "version": null,
+     "role": "title",
+     "duration": "5:34",
+     "trackCredits": {
+      "arrangement": [
+       "小林武史",
+       "Mr.Children"
+      ]
+     }
+    }
+   ],
+   "tieup": null,
+   "official": "https://www.mrchildren.jp/disco/download/download06.html",
+   "cover": "list/digital-06.webp",
+   "coverLarge": "hd/digital-06.jpg",
+   "coverAsset": "digital-06",
+   "coverNote": null,
+   "sources": [
+    "page",
+    "jawiki"
+   ],
+   "refs": {
+    "page": {
+     "title": "Mr.Children 공식 디스코그래피 — Digital Single 「放たれる」",
+     "pub": "Mr.Children Official Website",
+     "url": "https://www.mrchildren.jp/disco/download/download06.html",
+     "kind": "공식 자료",
+     "note": "음원 발매일·수록곡 확인 · 페이지 열람 2026.12.10"
+    },
+    "jawiki": {
+     "title": "「放たれる」 — Wikipedia (일본어)",
+     "pub": "Wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/放たれる",
+     "kind": "공개 웹 자료",
+     "note": "재생 시간·크레딧 보조 확인 · 페이지 열람 2026.12.10"
+    }
+   },
+   "theme": {
+    "accent": "#E6BFA6",
+    "soft": "#EFE4CF"
+   },
+   "themeSource": "auto"
+  },
+  {
+   "no": 107,
+   "digitalNo": 7,
+   "seqLabel": "Digital Single 7",
+   "id": "digital-07",
+   "title": "here comes my love",
+   "date": "2018-01-19",
+   "format": "디지털 싱글",
+   "digitalOnly": true,
+   "label": "TOY'S FACTORY",
+   "catalog": null,
+   "catalogNote": null,
+   "tracks": [
+    {
+     "no": 1,
+     "title": "here comes my love",
+     "song": "here comes my love",
+     "version": null,
+     "role": "title",
+     "duration": "5:58",
+     "trackCredits": {
+      "arrangement": [
+       "Mr.Children"
+      ]
+     }
+    }
+   ],
+   "tieup": null,
+   "official": "https://www.mrchildren.jp/disco/download/download09.html",
+   "cover": "list/digital-07.webp",
+   "coverLarge": "hd/digital-07.jpg",
+   "coverAsset": "digital-07",
+   "coverNote": null,
+   "sources": [
+    "page",
+    "jawiki"
+   ],
+   "refs": {
+    "page": {
+     "title": "Mr.Children 공식 디스코그래피 — Digital Single 「here comes my love」",
+     "pub": "Mr.Children Official Website",
+     "url": "https://www.mrchildren.jp/disco/download/download09.html",
+     "kind": "공식 자료",
+     "note": "음원 발매일·수록곡 확인 · 페이지 열람 2026.12.10"
+    },
+    "jawiki": {
+     "title": "「Here comes my love」 — Wikipedia (일본어)",
+     "pub": "Wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/Here_comes_my_love",
+     "kind": "공개 웹 자료",
+     "note": "재생 시간·크레딧 보조 확인 · 페이지 열람 2026.12.10"
+    }
+   },
+   "theme": {
+    "accent": "#0C6BA6",
+    "soft": "#D3E4EF"
+   },
+   "themeSource": "auto"
+  },
+  {
+   "no": 108,
+   "digitalNo": 8,
+   "seqLabel": "Digital Single 8",
+   "id": "digital-08",
+   "title": "turn over?",
+   "date": "2020-09-16",
+   "format": "디지털 싱글",
+   "digitalOnly": true,
+   "label": "TOY'S FACTORY",
+   "catalog": null,
+   "catalogNote": null,
+   "tracks": [
+    {
+     "no": 1,
+     "title": "turn over?",
+     "song": "turn over?",
+     "version": null,
+     "role": "title",
+     "trackCredits": {
+      "arrangement": [
+       "Mr.Children",
+       "Steve Fitzmaurice",
+       "Ken Masui"
+      ]
+     }
+    }
+   ],
+   "tieup": null,
+   "official": "https://www.mrchildren.jp/disco/download/download10.html",
+   "cover": "list/digital-08.webp",
+   "coverLarge": "hd/digital-08.jpg",
+   "coverAsset": "digital-08",
+   "coverNote": null,
+   "sources": [
+    "page",
+    "jawiki"
+   ],
+   "refs": {
+    "page": {
+     "title": "Mr.Children 공식 디스코그래피 — Digital Single 「turn over?」",
+     "pub": "Mr.Children Official Website",
+     "url": "https://www.mrchildren.jp/disco/download/download10.html",
+     "kind": "공식 자료",
+     "note": "음원 발매일·수록곡 확인 · 페이지 열람 2026.12.10"
+    },
+    "jawiki": {
+     "title": "「Turn over?」 — Wikipedia (일본어)",
+     "pub": "Wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/Turn_over?",
+     "kind": "공개 웹 자료",
+     "note": "재생 시간·크레딧 보조 확인 · 페이지 열람 2026.12.10"
+    }
+   },
+   "theme": {
+    "accent": "#E8C14C",
+    "soft": "#F6F7F4"
+   },
+   "themeSource": "auto"
+  },
+  {
+   "no": 109,
+   "digitalNo": 9,
+   "seqLabel": "Digital Single 9",
+   "id": "digital-09",
+   "title": "永遠",
+   "date": "2022-03-24",
+   "format": "디지털 싱글",
+   "digitalOnly": true,
+   "label": "TOY'S FACTORY",
+   "catalog": null,
+   "catalogNote": null,
+   "tracks": [
+    {
+     "no": 1,
+     "title": "永遠",
+     "song": "永遠",
+     "version": null,
+     "role": "title",
+     "duration": "6:12",
+     "trackCredits": {
+      "arrangement": [
+       "Mr.Children",
+       "小林武史"
+      ]
+     }
+    }
+   ],
+   "tieup": null,
+   "official": "https://www.mrchildren.jp/disco/download/download11.html",
+   "cover": "list/digital-09.webp",
+   "coverLarge": "hd/digital-09.jpg",
+   "coverAsset": "digital-09",
+   "coverNote": null,
+   "sources": [
+    "page",
+    "jawiki"
+   ],
+   "refs": {
+    "page": {
+     "title": "Mr.Children 공식 디스코그래피 — Digital Single 「永遠」",
+     "pub": "Mr.Children Official Website",
+     "url": "https://www.mrchildren.jp/disco/download/download11.html",
+     "kind": "공식 자료",
+     "note": "음원 발매일·수록곡 확인 · 페이지 열람 2026.12.10"
+    },
+    "jawiki": {
+     "title": "「永遠 (Mr.Childrenの曲)」 — Wikipedia (일본어)",
+     "pub": "Wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/永遠_(Mr.Childrenの曲)",
+     "kind": "공개 웹 자료",
+     "note": "재생 시간·크레딧 보조 확인 · 페이지 열람 2026.12.10"
+    }
+   },
+   "theme": {
+    "accent": "#834C61",
+    "soft": "#E9DFE3"
+   },
+   "themeSource": "auto"
+  },
+  {
+   "no": 110,
+   "digitalNo": 10,
+   "seqLabel": "Digital Single 10",
+   "id": "digital-10",
+   "title": "記憶の旅人",
+   "date": "2024-05-03",
+   "format": "디지털 싱글",
+   "digitalOnly": true,
+   "label": "TOY'S FACTORY",
+   "catalog": null,
+   "catalogNote": null,
+   "tracks": [
+    {
+     "no": 1,
+     "title": "記憶の旅人",
+     "song": "記憶の旅人",
+     "version": null,
+     "role": "title",
+     "trackCredits": {
+      "arrangement": [
+       "Mr.Children"
+      ]
+     }
+    }
+   ],
+   "tieup": null,
+   "official": "https://www.mrchildren.jp/disco/download/download12.html",
+   "cover": "list/digital-10.webp",
+   "coverLarge": "hd/digital-10.jpg",
+   "coverAsset": "digital-10",
+   "coverNote": null,
+   "sources": [
+    "page",
+    "jawiki"
+   ],
+   "refs": {
+    "page": {
+     "title": "Mr.Children 공식 디스코그래피 — Digital Single 「記憶の旅人」",
+     "pub": "Mr.Children Official Website",
+     "url": "https://www.mrchildren.jp/disco/download/download12.html",
+     "kind": "공식 자료",
+     "note": "음원 발매일·수록곡 확인 · 페이지 열람 2026.12.10"
+    },
+    "jawiki": {
+     "title": "「記憶の旅人」 — Wikipedia (일본어)",
+     "pub": "Wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/記憶の旅人",
+     "kind": "공개 웹 자료",
+     "note": "재생 시간·크레딧 보조 확인 · 페이지 열람 2026.12.10"
+    }
+   },
+   "theme": {
+    "accent": "#656664",
+    "soft": "#E3E3E3"
+   },
+   "themeSource": "auto"
+  },
+  {
+   "no": 111,
+   "digitalNo": 11,
+   "seqLabel": "Digital Single 11",
+   "id": "digital-11",
+   "title": "in the pocket",
+   "date": "2024-08-30",
+   "format": "디지털 싱글",
+   "digitalOnly": true,
+   "label": "TOY'S FACTORY",
+   "catalog": null,
+   "catalogNote": null,
+   "tracks": [
+    {
+     "no": 1,
+     "title": "in the pocket",
+     "song": "in the pocket",
+     "version": null,
+     "role": "title",
+     "trackCredits": {
+      "arrangement": [
+       "Mr.Children",
+       "牛尾憲輔"
+      ]
+     }
+    }
+   ],
+   "tieup": null,
+   "official": "https://www.mrchildren.jp/disco/download/download13.html",
+   "cover": "list/digital-11.webp",
+   "coverLarge": "hd/digital-11.jpg",
+   "coverAsset": "digital-11",
+   "coverNote": null,
+   "sources": [
+    "page",
+    "jawiki"
+   ],
+   "refs": {
+    "page": {
+     "title": "Mr.Children 공식 디스코그래피 — Digital Single 「in the pocket」",
+     "pub": "Mr.Children Official Website",
+     "url": "https://www.mrchildren.jp/disco/download/download13.html",
+     "kind": "공식 자료",
+     "note": "음원 발매일·수록곡 확인 · 페이지 열람 2026.12.10"
+    },
+    "jawiki": {
+     "title": "「In the pocket (Mr.Childrenの曲)」 — Wikipedia (일본어)",
+     "pub": "Wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/In_the_pocket_(Mr.Childrenの曲)",
+     "kind": "공개 웹 자료",
+     "note": "재생 시간·크레딧 보조 확인 · 페이지 열람 2026.12.10"
+    }
+   },
+   "theme": {
+    "accent": "#9EB3CA",
+    "soft": "#E6E9E9"
+   },
+   "themeSource": "auto"
+  },
+  {
+   "no": 112,
+   "digitalNo": 12,
+   "seqLabel": "Digital Single 12",
+   "id": "digital-12",
+   "title": "Again",
+   "date": "2026-01-19",
+   "format": "디지털 싱글",
+   "digitalOnly": true,
+   "label": "TOY'S FACTORY",
+   "catalog": null,
+   "catalogNote": null,
+   "tracks": [
+    {
+     "no": 1,
+     "title": "Again",
+     "song": "Again",
+     "version": null,
+     "role": "title",
+     "duration": "4:53",
+     "trackCredits": {
+      "arrangement": [
+       "Mr.Children"
+      ]
+     }
+    }
+   ],
+   "tieup": null,
+   "official": "https://www.mrchildren.jp/disco/download/download14.html",
+   "cover": "list/digital-12.webp",
+   "coverLarge": "hd/digital-12.jpg",
+   "coverAsset": "digital-12",
+   "coverNote": null,
+   "sources": [
+    "page",
+    "jawiki"
+   ],
+   "refs": {
+    "page": {
+     "title": "Mr.Children 공식 디스코그래피 — Digital Single 「Again」",
+     "pub": "Mr.Children Official Website",
+     "url": "https://www.mrchildren.jp/disco/download/download14.html",
+     "kind": "공식 자료",
+     "note": "음원 발매일·수록곡 확인 · 페이지 열람 2026.12.10"
+    },
+    "jawiki": {
+     "title": "「Again (Mr.Childrenの曲)」 — Wikipedia (일본어)",
+     "pub": "Wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/Again_(Mr.Childrenの曲)",
+     "kind": "공개 웹 자료",
+     "note": "재생 시간·크레딧 보조 확인 · 페이지 열람 2026.12.10"
+    }
+   },
+   "theme": {
+    "accent": "#855942",
+    "soft": "#E6DEDA"
+   },
+   "themeSource": "auto"
+  },
+  {
+   "no": 113,
+   "digitalNo": 13,
+   "seqLabel": "Digital Single 13",
+   "id": "digital-13",
+   "title": "Saturday",
+   "date": "2026-02-21",
+   "format": "디지털 싱글",
+   "digitalOnly": true,
+   "label": "TOY'S FACTORY",
+   "catalog": null,
+   "catalogNote": null,
+   "tracks": [
+    {
+     "no": 1,
+     "title": "Saturday",
+     "song": "Saturday",
+     "version": null,
+     "role": "title",
+     "duration": "4:50",
+     "trackCredits": {
+      "arrangement": [
+       "Mr.Children"
+      ]
+     }
+    }
+   ],
+   "tieup": null,
+   "official": "https://www.mrchildren.jp/disco/download/download15.html",
+   "cover": "list/digital-13.webp",
+   "coverLarge": "hd/digital-13.jpg",
+   "coverAsset": "digital-13",
+   "coverNote": null,
+   "sources": [
+    "page",
+    "jawiki"
+   ],
+   "refs": {
+    "page": {
+     "title": "Mr.Children 공식 디스코그래피 — Digital Single 「Saturday」",
+     "pub": "Mr.Children Official Website",
+     "url": "https://www.mrchildren.jp/disco/download/download15.html",
+     "kind": "공식 자료",
+     "note": "음원 발매일·수록곡 확인 · 페이지 열람 2026.12.10"
+    },
+    "jawiki": {
+     "title": "「Saturday (Mr.Childrenの曲)」 — Wikipedia (일본어)",
+     "pub": "Wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/Saturday_(Mr.Childrenの曲)",
+     "kind": "공개 웹 자료",
+     "note": "재생 시간·크레딧 보조 확인 · 페이지 열람 2026.12.10"
+    }
+   },
+   "theme": {
+    "accent": "#A54D45",
+    "soft": "#F2EBDD"
+   },
+   "themeSource": "auto"
+  },
+  {
+   "no": 114,
+   "digitalNo": 14,
+   "seqLabel": "Digital Single 14",
+   "id": "digital-14",
+   "title": "産声",
+   "date": "2026-03-04",
+   "format": "디지털 싱글",
+   "digitalOnly": true,
+   "label": "TOY'S FACTORY",
+   "catalog": null,
+   "catalogNote": null,
+   "tracks": [
+    {
+     "no": 1,
+     "title": "産声",
+     "song": "産声",
+     "version": null,
+     "role": "title",
+     "duration": "5:57"
+    }
+   ],
+   "tieup": null,
+   "official": "https://www.mrchildren.jp/disco/download/download16.html",
+   "cover": "list/ubugoe.webp",
+   "coverLarge": "hd/ubugoe.webp",
+   "coverAsset": "ubugoe",
+   "coverNote": "정규 22집 『産声』과 동일 공식 표지 공유",
+   "sources": [
+    "page",
+    "jawiki"
+   ],
+   "refs": {
+    "page": {
+     "title": "Mr.Children 공식 디스코그래피 — Digital Single 「産声」",
+     "pub": "Mr.Children Official Website",
+     "url": "https://www.mrchildren.jp/disco/download/download16.html",
+     "kind": "공식 자료",
+     "note": "음원 발매일·수록곡 확인 · 페이지 열람 2026.12.10"
+    },
+    "jawiki": {
+     "title": "「産声 (Mr.Childrenのアルバム)」 — Wikipedia (일본어)",
+     "pub": "Wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/産声_(Mr.Childrenのアルバム)",
+     "kind": "공개 웹 자료",
+     "note": "재생 시간·크레딧 보조 확인 · 페이지 열람 2026.12.10"
+    }
+   },
+   "theme": {
+    "accent": "#D6A48B",
+    "soft": "#F6EFEC"
+   },
+   "themeSource": "auto"
+  }
+ ]
+}

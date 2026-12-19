@@ -1,0 +1,115 @@
+{
+ "id": "home",
+ "sources": [
+  "mrc-bio",
+  "mrc-album",
+  "tf-disco",
+  "jawiki-home",
+  "gen-home",
+  "natalie-home",
+  "enwiki-disco"
+ ],
+ "info": [
+  [
+   "발매일",
+   "2007.03.14"
+  ],
+  [
+   "레이블",
+   "TOY'S FACTORY"
+  ],
+  [
+   "통산 앨범 번호",
+   "13 — 공식 프로필 표기 「13th Album」"
+  ],
+  [
+   "형태",
+   "CD(초회한정반 CD+DVD · 통상반 CD)"
+  ],
+  [
+   "품번",
+   "TFCC-86221 — 공식 사이트(Mr.Children·TOY'S FACTORY)는 판 구분 없이 이 품번 하나만 적는다. 초회한정반이 같은 품번인지 다른 품번인지는 확인하지 못함"
+  ],
+  [
+   "수록곡",
+   "14곡"
+  ]
+ ],
+ "discs": [
+  {
+   "title": null,
+   "tracks": [
+    {
+     "no": 1,
+     "title": "叫び 祈り"
+    },
+    {
+     "no": 2,
+     "title": "Wake me up!"
+    },
+    {
+     "no": 3,
+     "title": "彩り"
+    },
+    {
+     "no": 4,
+     "title": "箒星"
+    },
+    {
+     "no": 5,
+     "title": "Another Story"
+    },
+    {
+     "no": 6,
+     "title": "PIANO MAN"
+    },
+    {
+     "no": 7,
+     "title": "もっと"
+    },
+    {
+     "no": 8,
+     "title": "やわらかい風"
+    },
+    {
+     "no": 9,
+     "title": "フェイク"
+    },
+    {
+     "no": 10,
+     "title": "ポケット カスタネット"
+    },
+    {
+     "no": 11,
+     "title": "SUNRISE"
+    },
+    {
+     "no": 12,
+     "title": "しるし"
+    },
+    {
+     "no": 13,
+     "title": "通り雨"
+    },
+    {
+     "no": 14,
+     "title": "あんまり覚えてないや"
+    }
+   ]
+  }
+ ],
+ "editions": [
+  {
+   "label": "초회한정반",
+   "date": "2007-03-14",
+   "catalog": null,
+   "note": "CD+DVD — 다큐멘터리 영상 DVD"
+  },
+  {
+   "label": "통상반",
+   "date": "2007-03-14",
+   "catalog": null,
+   "note": "CD"
+  }
+ ]
+}

@@ -1,0 +1,34 @@
+{
+  "id": "mrchildren-2011-2015",
+  "intro": [
+    "데뷔 30주년을 기념하여 『Mr.Children 2015 - 2021 & NOW』와 동시 발매된 2CD 베스트 앨범입니다.",
+    "DISC 1(STUDIO盤)에는 2011~2015년 대표곡 14곡의 2022년 리마스터 음원을, DISC 2(LIVE盤)에는 역대 라이브 음원 14곡을 수록했습니다. 초회생산한정반에는 토크·다큐멘터리 DVD 「THEN」(31분)이 포함됩니다."
+  ],
+  "introRefs": [
+    "mrc-off",
+    "jawiki"
+  ],
+  "refs": {
+    "mrc-off": {
+      "title": "Mr.Children 공식 디스코그래피 — 『Mr.Children 2011 - 2015』",
+      "pub": "Mr.Children Official Website",
+      "url": "https://www.mrchildren.jp/disco/album/album26.html",
+      "kind": "공식 자료",
+      "note": "발매일·품번·판 사양·수록곡 확인 · 페이지 열람 2026.12.10"
+    },
+    "jawiki": {
+      "title": "「Mr.Children 2011-2015」 — Wikipedia (일본어)",
+      "pub": "Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/Mr.Children_2011-2015",
+      "kind": "공개 웹 자료",
+      "note": "수록곡 재생 시간·크레딧·판본 보조 확인 · 페이지 열람 2026.12.10"
+    },
+    "tf-30th": {
+      "title": "Mr.Children 30th Anniversary Best Album 특설 페이지",
+      "pub": "TOY'S FACTORY",
+      "url": "https://www.toysfactory.co.jp/artist/mrchildren/20220511/",
+      "kind": "공식 자료",
+      "note": "DISC 2 LIVE 盤 수록곡 공연 출처 및 30주년 베스트 사양 확인 · 검색 결과 발췌 2026.12.17"
+    }
+  }
+}

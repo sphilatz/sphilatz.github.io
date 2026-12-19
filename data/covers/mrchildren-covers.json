@@ -1,0 +1,3295 @@
+{
+ "about": "Mr.Children 재킷 자산 목록(AG-05 갱신) — 음반 28장 · 싱글 50종 · 영상 작품 25종(총 등록 자산). 원본은 _private/cover_originals/ 에 무변경 보존.",
+ "total": 103,
+ "notProvided": [
+  "REFLECTION {Naked} 재킷",
+  "miss you 통상반 재킷(같은 그림인지 미확인)"
+ ],
+ "assets": [
+  {
+   "key": "its-a-wonderful-world",
+   "target": {
+    "type": "work",
+    "id": "its-a-wonderful-world"
+   },
+   "title": "IT'S A WONDERFUL WORLD 재킷",
+   "original": "01 Album Covers/10th Album IT'S A WONDERFUL WORLD｜発売：2002年05月10日.webp",
+   "archive": "MRCHILDREN_ARTWORK.zip",
+   "ext": "webp",
+   "format": "WEBP",
+   "size": [
+    1080,
+    1080
+   ],
+   "bytes": 37592,
+   "sha256": "69340ebb224e7f94d4a497440725f8f6de51627d54d6f024435668b1a1e31de2",
+   "rights": "미확인 (아카이브 표시용 · 권리자에게 있음)",
+   "quality": "high",
+   "note": null,
+   "display": {
+    "hd": "hd/its-a-wonderful-world.webp",
+    "list": "list/its-a-wonderful-world.webp",
+    "listSize": [
+     480,
+     480
+    ],
+    "listFrom": "69340ebb224e7f94d4a497440725f8f6de51627d54d6f024435668b1a1e31de2"
+   }
+  },
+  {
+   "key": "shifuku-no-oto",
+   "target": {
+    "type": "work",
+    "id": "shifuku-no-oto"
+   },
+   "title": "シフクノオト 재킷",
+   "original": "01 Album Covers/11th Album シフクノオト｜発売：2004年04月07日.webp",
+   "archive": "MRCHILDREN_ARTWORK.zip",
+   "ext": "webp",
+   "format": "WEBP",
+   "size": [
+    1080,
+    1080
+   ],
+   "bytes": 58482,
+   "sha256": "1af7d0509d28c1a0cdbe0b98314a4a9cb373f5cc1cd208ec7987abff8acebded",
+   "rights": "미확인 (아카이브 표시용 · 권리자에게 있음)",
+   "quality": "high",
+   "note": null,
+   "display": {
+    "hd": "hd/shifuku-no-oto.webp",
+    "list": "list/shifuku-no-oto.webp",
+    "listSize": [
+     480,
+     480
+    ],
+    "listFrom": "1af7d0509d28c1a0cdbe0b98314a4a9cb373f5cc1cd208ec7987abff8acebded"
+   }
+  },
+  {
+   "key": "i-love-u",
+   "target": {
+    "type": "work",
+    "id": "i-love-u"
+   },
+   "title": "I ♥ U 재킷",
+   "original": "01 Album Covers/12th Album I ♥ U｜発売：2005年09月21日.webp",
+   "archive": "MRCHILDREN_ARTWORK.zip",
+   "ext": "webp",
+   "format": "WEBP",
+   "size": [
+    2048,
+    2048
+   ],
+   "bytes": 270344,
+   "sha256": "1823e63e66616a7bddbaaea31eeddf5e1e00e89b3e59bd4069bba7166ef67865",
+   "rights": "미확인 (아카이브 표시용 · 권리자에게 있음)",
+   "quality": "high",
+   "note": null,
+   "display": {
+    "hd": "hd/i-love-u.webp",
+    "list": "list/i-love-u.webp",
+    "listSize": [
+     480,
+     480
+    ],
+    "listFrom": "1823e63e66616a7bddbaaea31eeddf5e1e00e89b3e59bd4069bba7166ef67865"
+   }
+  },
+  {
+   "key": "home",
+   "target": {
+    "type": "work",
+    "id": "home"
+   },
+   "title": "HOME 재킷",
+   "original": "01 Album Covers/13th Album HOME｜発売：2007年03月14日.webp",
+   "archive": "MRCHILDREN_ARTWORK.zip",
+   "ext": "webp",
+   "format": "WEBP",
+   "size": [
+    2014,
+    2014
+   ],
+   "bytes": 412992,
+   "sha256": "56234ac79b63b8a36db4e9d77541759167be8d609ce3fc6dc59b002c3a5e7750",
+   "rights": "미확인 (아카이브 표시용 · 권리자에게 있음)",
+   "quality": "high",
+   "note": null,
+   "display": {
+    "hd": "hd/home.webp",
+    "list": "list/home.webp",
+    "listSize": [
+     480,
+     480
+    ],
+    "listFrom": "56234ac79b63b8a36db4e9d77541759167be8d609ce3fc6dc59b002c3a5e7750"
+   }
+  },
+  {
+   "key": "b-side",
+   "target": {
+    "type": "work",
+    "id": "b-side"
+   },
+   "title": "B-SIDE 재킷",
+   "original": "01 Album Covers/14th Album B-SIDE｜発売：2007年05月10日.webp",
+   "archive": "MRCHILDREN_ARTWORK.zip",
+   "ext": "webp",
+   "format": "WEBP",
+   "size": [
+    1929,
+    1929
+   ],
+   "bytes": 405388,
+   "sha256": "1124539457342bd677fbace57724637ef1f4ab77b1a3bfb0f028d60a82c888da",
+   "rights": "미확인 (아카이브 표시용 · 권리자에게 있음)",
+   "quality": "high",
+   "note": null,
+   "display": {
+    "hd": "hd/b-side.webp",
+    "list": "list/b-side.webp",
+    "listSize": [
+     480,
+     480
+    ],
+    "listFrom": "1124539457342bd677fbace57724637ef1f4ab77b1a3bfb0f028d60a82c888da"
+   }
+  },
+  {
+   "key": "supermarket-fantasy",
+   "target": {
+    "type": "work",
+    "id": "supermarket-fantasy"
+   },
+   "title": "SUPERMARKET FANTASY 재킷",
+   "original": "01 Album Covers/15th Album SUPERMARKET FANTASY｜発売：2008年12月10日.webp",
+   "archive": "MRCHILDREN_ARTWORK.zip",
+   "ext": "webp",
+   "format": "WEBP",
+   "size": [
+    1001,
+    1001
+   ],
+   "bytes": 134234,
+   "sha256": "9f6e65bed8247866a0f02cbc7cc2b435de42f65a29858328fcc1980fb43250ab",
+   "rights": "미확인 (아카이브 표시용 · 권리자에게 있음)",
+   "quality": "high",
+   "note": null,
+   "display": {
+    "hd": "hd/supermarket-fantasy.webp",
+    "list": "list/supermarket-fantasy.webp",
+    "listSize": [
+     480,
+     480
+    ],
+    "listFrom": "9f6e65bed8247866a0f02cbc7cc2b435de42f65a29858328fcc1980fb43250ab"
+   }
+  },
+  {
+   "key": "sense",
+   "target": {
+    "type": "work",
+    "id": "sense"
+   },
+   "title": "SENSE 재킷",
+   "original": "01 Album Covers/16th Album SENSE｜発売：2010年12月01日.webp",
+   "archive": "MRCHILDREN_ARTWORK.zip",
+   "ext": "webp",
+   "format": "WEBP",
+   "size": [
+    1943,
+    1943
+   ],
+   "bytes": 381520,
+   "sha256": "5641897d59d54387ad30c476c52922f7d2382039800c87cfbeadd3b12eeaa9a1",
+   "rights": "미확인 (아카이브 표시용 · 권리자에게 있음)",
+   "quality": "high",
+   "note": null,
+   "display": {
+    "hd": "hd/sense.webp",
+    "list": "list/sense.webp",
+    "listSize": [
+     480,
+     480
+    ],
+    "listFrom": "5641897d59d54387ad30c476c52922f7d2382039800c87cfbeadd3b12eeaa9a1"
+   }
+  },
+  {
+   "key": "an-imitation-blood-orange",
+   "target": {
+    "type": "work",
+    "id": "an-imitation-blood-orange"
+   },
+   "title": "[(an imitation) blood orange] 재킷",
+   "original": "01 Album Covers/17th Album ［(an imitation) blood orange］｜発売：2012年11月28日.webp",
+   "archive": "MRCHILDREN_ARTWORK.zip",
+   "ext": "webp",
+   "format": "WEBP",
+   "size": [
+    700,
+    700
+   ],
+   "bytes": 18812,
+   "sha256": "e33cc94157f73abd21993ef90a05604e2dc7c41e846eacd1d49bfaab9b9e0830",
+   "rights": "미확인 (아카이브 표시용 · 권리자에게 있음)",
+   "quality": "high",
+   "note": null,
+   "display": {
+    "hd": "hd/an-imitation-blood-orange.webp",
+    "list": "list/an-imitation-blood-orange.webp",
+    "listSize": [
+     480,
+     480
+    ],
+    "listFrom": "e33cc94157f73abd21993ef90a05604e2dc7c41e846eacd1d49bfaab9b9e0830"
+   }
+  },
+  {
+   "key": "reflection",
+   "target": {
+    "type": "work",
+    "id": "reflection"
+   },
+   "title": "REFLECTION 재킷",
+   "original": "01 Album Covers/18th Album REFLECTION｛Drip｝｜発売：2015年06月04日.webp",
+   "archive": "MRCHILDREN_ARTWORK.zip",
+   "ext": "webp",
+   "format": "WEBP",
+   "size": [
+    1839,
+    1839
+   ],
+   "bytes": 606078,
+   "sha256": "db51ed6ad3c55dd88d0d5c1227349e1f68d1536b8e2962718e785bcbc1f09e9e",
+   "rights": "미확인 (아카이브 표시용 · 권리자에게 있음)",
+   "quality": "high",
+   "note": "파일명 표기: {Drip} 재킷",
+   "display": {
+    "hd": "hd/reflection.webp",
+    "list": "list/reflection.webp",
+    "listSize": [
+     480,
+     480
+    ],
+    "listFrom": "db51ed6ad3c55dd88d0d5c1227349e1f68d1536b8e2962718e785bcbc1f09e9e"
+   }
+  },
+  {
+   "key": "juryoku-to-kokyu",
+   "target": {
+    "type": "work",
+    "id": "juryoku-to-kokyu"
+   },
+   "title": "重力と呼吸 재킷",
+   "original": "01 Album Covers/19th Album 重力と呼吸｜発売：2018年10月03日.webp",
+   "archive": "MRCHILDREN_ARTWORK.zip",
+   "ext": "webp",
+   "format": "WEBP",
+   "size": [
+    1001,
+    1001
+   ],
+   "bytes": 56536,
+   "sha256": "cf6ece98f22b0b8452e142638607e9a2e7ae59371b6d0a4810adaa00c01dbb05",
+   "rights": "미확인 (아카이브 표시용 · 권리자에게 있음)",
+   "quality": "high",
+   "note": null,
+   "display": {
+    "hd": "hd/juryoku-to-kokyu.webp",
+    "list": "list/juryoku-to-kokyu.webp",
+    "listSize": [
+     480,
+     480
+    ],
+    "listFrom": "cf6ece98f22b0b8452e142638607e9a2e7ae59371b6d0a4810adaa00c01dbb05"
+   }
+  },
+  {
+   "key": "everything",
+   "target": {
+    "type": "work",
+    "id": "everything"
+   },
+   "title": "EVERYTHING 재킷",
+   "original": "01 Album Covers/1st Album EVERYTHING｜発売：1992年05月10日.webp",
+   "archive": "MRCHILDREN_ARTWORK.zip",
+   "ext": "webp",
+   "format": "WEBP",
+   "size": [
+    1897,
+    1897
+   ],
+   "bytes": 493688,
+   "sha256": "3799f2f37635e4e50fed2bf0566bab29b6ad7453af1487776080c8184a2ee6e5",
+   "rights": "미확인 (아카이브 표시용 · 권리자에게 있음)",
+   "quality": "high",
+   "note": null,
+   "display": {
+    "hd": "hd/everything.webp",
+    "list": "list/everything.webp",
+    "listSize": [
+     480,
+     480
+    ],
+    "listFrom": "3799f2f37635e4e50fed2bf0566bab29b6ad7453af1487776080c8184a2ee6e5"
+   }
+  },
+  {
+   "key": "soundtracks",
+   "target": {
+    "type": "work",
+    "id": "soundtracks"
+   },
+   "title": "SOUNDTRACKS 재킷",
+   "original": "01 Album Covers/20th Album SOUNDTRACKS｜発売：2020年12月02日.webp",
+   "archive": "MRCHILDREN_ARTWORK.zip",
+   "ext": "webp",
+   "format": "WEBP",
+   "size": [
+    1200,
+    1200
+   ],
+   "bytes": 512022,
+   "sha256": "0f22826b7d82efbe9f8406ec2ee9eef8f6d6b3c1d1eb7268bf26dc8c778bee98",
+   "rights": "미확인 (아카이브 표시용 · 권리자에게 있음)",
+   "quality": "high",
+   "note": null,
+   "display": {
+    "hd": "hd/soundtracks.webp",
+    "list": "list/soundtracks.webp",
+    "listSize": [
+     480,
+     480
+    ],
+    "listFrom": "0f22826b7d82efbe9f8406ec2ee9eef8f6d6b3c1d1eb7268bf26dc8c778bee98"
+   }
+  },
+  {
+   "key": "miss-you",
+   "target": {
+    "type": "work",
+    "id": "miss-you"
+   },
+   "title": "miss you 재킷",
+   "original": "01 Album Covers/21st Album miss you [完全生産限定盤]｜発売：2023年10月04日.webp",
+   "archive": "MRCHILDREN_ARTWORK.zip",
+   "ext": "webp",
+   "format": "WEBP",
+   "size": [
+    800,
+    800
+   ],
+   "bytes": 22364,
+   "sha256": "5f3f1a09d1a0356a31ca6d823d41d4288392661fe25365d7950f5a17e103d71f",
+   "rights": "미확인 (아카이브 표시용 · 권리자에게 있음)",
+   "quality": "high",
+   "note": "파일명 표기: 完全生産限定盤 재킷",
+   "display": {
+    "hd": "hd/miss-you.webp",
+    "list": "list/miss-you.webp",
+    "listSize": [
+     480,
+     480
+    ],
+    "listFrom": "5f3f1a09d1a0356a31ca6d823d41d4288392661fe25365d7950f5a17e103d71f"
+   }
+  },
+  {
+   "key": "ubugoe",
+   "target": {
+    "type": "work",
+    "id": "ubugoe"
+   },
+   "title": "産声 재킷",
+   "original": "01 Album Covers/22nd Album 産声｜発売：2026年03月25日.webp",
+   "archive": "MRCHILDREN_ARTWORK.zip",
+   "ext": "webp",
+   "format": "WEBP",
+   "size": [
+    1000,
+    1000
+   ],
+   "bytes": 205134,
+   "sha256": "8e6dac2ae6a74eaa9f0747d557a35f618eaad72ae2a85be3107aaa0a461af533",
+   "rights": "미확인 (아카이브 표시용 · 권리자에게 있음)",
+   "quality": "high",
+   "note": "정규 22집 『産声』 및 선공개 디지털 싱글 「産声」(digital-14) 동일 공식 표지 공유(이미지 파일 중복 미생성)",
+   "display": {
+    "hd": "hd/ubugoe.webp",
+    "list": "list/ubugoe.webp",
+    "listSize": [
+     480,
+     480
+    ],
+    "listFrom": "8e6dac2ae6a74eaa9f0747d557a35f618eaad72ae2a85be3107aaa0a461af533"
+   },
+   "sharedWith": [
+    {
+     "type": "single",
+     "id": "digital-14"
+    }
+   ]
+  },
+  {
+   "key": "kind-of-love",
+   "target": {
+    "type": "work",
+    "id": "kind-of-love"
+   },
+   "title": "Kind of Love 재킷",
+   "original": "01 Album Covers/2nd Album Kind of Love｜発売：1992年12月01日.webp",
+   "archive": "MRCHILDREN_ARTWORK.zip",
+   "ext": "webp",
+   "format": "WEBP",
+   "size": [
+    1001,
+    1001
+   ],
+   "bytes": 55732,
+   "sha256": "297040769c53164f1cf1e95bc300069bdc750726b0dbbd4272cd4cd8c8929e0c",
+   "rights": "미확인 (아카이브 표시용 · 권리자에게 있음)",
+   "quality": "high",
+   "note": null,
+   "display": {
+    "hd": "hd/kind-of-love.webp",
+    "list": "list/kind-of-love.webp",
+    "listSize": [
+     480,
+     480
+    ],
+    "listFrom": "297040769c53164f1cf1e95bc300069bdc750726b0dbbd4272cd4cd8c8929e0c"
+   }
+  },
+  {
+   "key": "versus",
+   "target": {
+    "type": "work",
+    "id": "versus"
+   },
+   "title": "Versus 재킷",
+   "original": "01 Album Covers/3rd Album Versus｜発売：1993年09月01日.webp",
+   "archive": "MRCHILDREN_ARTWORK.zip",
+   "ext": "webp",
+   "format": "WEBP",
+   "size": [
+    996,
+    996
+   ],
+   "bytes": 66670,
+   "sha256": "27147bf007876bbd8bafc9879cfec6faf399154de5bcb08a06d357ee14df8d93",
+   "rights": "미확인 (아카이브 표시용 · 권리자에게 있음)",
+   "quality": "high",
+   "note": null,
+   "display": {
+    "hd": "hd/versus.webp",
+    "list": "list/versus.webp",
+    "listSize": [
+     480,
+     480
+    ],
+    "listFrom": "27147bf007876bbd8bafc9879cfec6faf399154de5bcb08a06d357ee14df8d93"
+   }
+  },
+  {
+   "key": "atomic-heart",
+   "target": {
+    "type": "work",
+    "id": "atomic-heart"
+   },
+   "title": "Atomic Heart 재킷",
+   "original": "01 Album Covers/4th Album Atomic Heart｜発売：1994年09月01日.webp",
+   "archive": "MRCHILDREN_ARTWORK.zip",
+   "ext": "webp",
+   "format": "WEBP",
+   "size": [
+    640,
+    640
+   ],
+   "bytes": 4286,
+   "sha256": "6131d87156e2c415fbcaef67b5c59298ac1065a2aff52db2a597b4090aa71644",
+   "rights": "미확인 (아카이브 표시용 · 권리자에게 있음)",
+   "quality": "high",
+   "note": null,
+   "display": {
+    "hd": "hd/atomic-heart.webp",
+    "list": "list/atomic-heart.webp",
+    "listSize": [
+     480,
+     480
+    ],
+    "listFrom": "6131d87156e2c415fbcaef67b5c59298ac1065a2aff52db2a597b4090aa71644"
+   }
+  },
+  {
+   "key": "shinkai",
+   "target": {
+    "type": "work",
+    "id": "shinkai"
+   },
+   "title": "深海 재킷",
+   "original": "01 Album Covers/5th Album 深海｜発売：1996年06月24日.webp",
+   "archive": "MRCHILDREN_ARTWORK.zip",
+   "ext": "webp",
+   "format": "WEBP",
+   "size": [
+    1650,
+    1650
+   ],
+   "bytes": 282196,
+   "sha256": "f5bd097dfee05cfc589bccd6b21a73013a4c89b49bdd4e3dffbb604ba0ca3c07",
+   "rights": "미확인 (아카이브 표시용 · 권리자에게 있음)",
+   "quality": "high",
+   "note": null,
+   "display": {
+    "hd": "hd/shinkai.webp",
+    "list": "list/shinkai.webp",
+    "listSize": [
+     480,
+     480
+    ],
+    "listFrom": "f5bd097dfee05cfc589bccd6b21a73013a4c89b49bdd4e3dffbb604ba0ca3c07"
+   }
+  },
+  {
+   "key": "bolero",
+   "target": {
+    "type": "work",
+    "id": "bolero"
+   },
+   "title": "BOLERO 재킷",
+   "original": "01 Album Covers/6th Album BOLERO｜発売：1997年03月05日.webp",
+   "archive": "MRCHILDREN_ARTWORK.zip",
+   "ext": "webp",
+   "format": "WEBP",
+   "size": [
+    1001,
+    1001
+   ],
+   "bytes": 111408,
+   "sha256": "da99f11e360280ac74014f672ada594c33c6c3bd00a6b2d8b0badba2638ec8ac",
+   "rights": "미확인 (아카이브 표시용 · 권리자에게 있음)",
+   "quality": "high",
+   "note": null,
+   "display": {
+    "hd": "hd/bolero.webp",
+    "list": "list/bolero.webp",
+    "listSize": [
+     480,
+     480
+    ],
+    "listFrom": "da99f11e360280ac74014f672ada594c33c6c3bd00a6b2d8b0badba2638ec8ac"
+   }
+  },
+  {
+   "key": "discovery",
+   "target": {
+    "type": "work",
+    "id": "discovery"
+   },
+   "title": "DISCOVERY 재킷",
+   "original": "01 Album Covers/7th Album DISCOVERY｜発売：1999年02月03日.webp",
+   "archive": "MRCHILDREN_ARTWORK.zip",
+   "ext": "webp",
+   "format": "WEBP",
+   "size": [
+    2048,
+    2048
+   ],
+   "bytes": 169276,
+   "sha256": "8a655ef427043a9d22a36bcd07daeb7c269a238190df3c065b144dd089d8a8e1",
+   "rights": "미확인 (아카이브 표시용 · 권리자에게 있음)",
+   "quality": "high",
+   "note": null,
+   "display": {
+    "hd": "hd/discovery.webp",
+    "list": "list/discovery.webp",
+    "listSize": [
+     480,
+     480
+    ],
+    "listFrom": "8a655ef427043a9d22a36bcd07daeb7c269a238190df3c065b144dd089d8a8e1"
+   }
+  },
+  {
+   "key": "1-42",
+   "target": {
+    "type": "work",
+    "id": "1-42"
+   },
+   "title": "1/42 재킷",
+   "original": "01 Album Covers/8th Album 1／42｜発売：1999年09月08日 [SQUARE].webp",
+   "archive": "MRCHILDREN_ARTWORK.zip",
+   "ext": "webp",
+   "format": "WEBP",
+   "size": [
+    2048,
+    2048
+   ],
+   "bytes": 88664,
+   "sha256": "1ac872912f45c9a3c7a020f57eabd76ebf53ae9f0c5a2f0c899189c48d121cf3",
+   "rights": "미확인 (아카이브 표시용 · 권리자에게 있음)",
+   "quality": "high",
+   "note": "파일명 [SQUARE] — 받은 파일이 정사각(실물 패키지 비율과 다를 수 있음, 여백 포함 여부는 운영자 확인)",
+   "display": {
+    "hd": "hd/1-42.webp",
+    "list": "list/1-42.webp",
+    "listSize": [
+     480,
+     480
+    ],
+    "listFrom": "1ac872912f45c9a3c7a020f57eabd76ebf53ae9f0c5a2f0c899189c48d121cf3"
+   }
+  },
+  {
+   "key": "q",
+   "target": {
+    "type": "work",
+    "id": "q"
+   },
+   "title": "Q 재킷",
+   "original": "01 Album Covers/9th Album Q｜発売：2000年09月27日.webp",
+   "archive": "MRCHILDREN_ARTWORK.zip",
+   "ext": "webp",
+   "format": "WEBP",
+   "size": [
+    1200,
+    1200
+   ],
+   "bytes": 71918,
+   "sha256": "d49b69a81411124d0fdb76641879ec296b3fb955f5f09caa8acb8d57e2b3eb8d",
+   "rights": "미확인 (아카이브 표시용 · 권리자에게 있음)",
+   "quality": "high",
+   "note": null,
+   "display": {
+    "hd": "hd/q.webp",
+    "list": "list/q.webp",
+    "listSize": [
+     480,
+     480
+    ],
+    "listFrom": "d49b69a81411124d0fdb76641879ec296b3fb955f5f09caa8acb8d57e2b3eb8d"
+   }
+  },
+  {
+   "key": "mrchildren-1992-1995",
+   "target": {
+    "type": "work",
+    "id": "mrchildren-1992-1995"
+   },
+   "title": "Mr.Children 1992-1995 앨범 아트",
+   "original": "02 Additional Artwork/05 Compilation/Mr.Children 1992-1995｜発売：2001年07月11日.jpg",
+   "archive": "MRCHILDREN_ARTWORK.zip",
+   "ext": "jpg",
+   "format": "JPEG",
+   "size": [
+    1000,
+    874
+   ],
+   "bytes": 120193,
+   "sha256": "dac25dc8f9f4882623cae2cf5e2a3a9440a2e6f9c7f88c52ee3acac068e949be",
+   "rights": "권리자 소유 (아카이브 수록 음반 표지)",
+   "quality": "high",
+   "note": null,
+   "display": {
+    "hd": "hd/mrchildren-1992-1995.jpg",
+    "list": "list/mrchildren-1992-1995.webp",
+    "listSize": [
+     480,
+     420
+    ],
+    "listFrom": "dac25dc8f9f4882623cae2cf5e2a3a9440a2e6f9c7f88c52ee3acac068e949be"
+   }
+  },
+  {
+   "key": "mrchildren-1996-2000",
+   "target": {
+    "type": "work",
+    "id": "mrchildren-1996-2000"
+   },
+   "title": "Mr.Children 1996-2000 앨범 아트",
+   "original": "02 Additional Artwork/05 Compilation/Mr.Children 1996-2000｜発売：2001年07月11日.jpg",
+   "archive": "MRCHILDREN_ARTWORK.zip",
+   "ext": "jpg",
+   "format": "JPEG",
+   "size": [
+    1080,
+    1080
+   ],
+   "bytes": 334501,
+   "sha256": "ca40fcff0aad70f018b367cb0ef99b55b66db7e06d20e4c20054a07ab3e7ec87",
+   "rights": "권리자 소유 (아카이브 수록 음반 표지)",
+   "quality": "high",
+   "note": null,
+   "display": {
+    "hd": "hd/mrchildren-1996-2000.jpg",
+    "list": "list/mrchildren-1996-2000.webp",
+    "listSize": [
+     480,
+     480
+    ],
+    "listFrom": "ca40fcff0aad70f018b367cb0ef99b55b66db7e06d20e4c20054a07ab3e7ec87"
+   }
+  },
+  {
+   "key": "mrchildren-2001-2005-micro",
+   "target": {
+    "type": "work",
+    "id": "mrchildren-2001-2005-micro"
+   },
+   "title": "Mr.Children 2001-2005 <micro> 앨범 아트",
+   "original": "02 Additional Artwork/05 Compilation/Mr.Children 2001-2005 ＜micro＞｜発売：2012年05月10日.jpg",
+   "archive": "MRCHILDREN_ARTWORK.zip",
+   "ext": "jpg",
+   "format": "JPEG",
+   "size": [
+    1361,
+    1211
+   ],
+   "bytes": 336323,
+   "sha256": "ec537dffd0e13f1fcb3f3f5e704187c9ae43414b30714b66e18c2c13c71c2893",
+   "rights": "권리자 소유 (아카이브 수록 음반 표지)",
+   "quality": "high",
+   "note": null,
+   "display": {
+    "hd": "hd/mrchildren-2001-2005-micro.jpg",
+    "list": "list/mrchildren-2001-2005-micro.webp",
+    "listSize": [
+     480,
+     427
+    ],
+    "listFrom": "ec537dffd0e13f1fcb3f3f5e704187c9ae43414b30714b66e18c2c13c71c2893"
+   }
+  },
+  {
+   "key": "mrchildren-2005-2010-macro",
+   "target": {
+    "type": "work",
+    "id": "mrchildren-2005-2010-macro"
+   },
+   "title": "Mr.Children 2005-2010 <macro> 앨범 아트",
+   "original": "02 Additional Artwork/05 Compilation/Mr.Children 2005-2010 ＜macro＞｜発売：2012年05月10日.jpg",
+   "archive": "MRCHILDREN_ARTWORK.zip",
+   "ext": "jpg",
+   "format": "JPEG",
+   "size": [
+    1943,
+    1730
+   ],
+   "bytes": 470728,
+   "sha256": "64c3111cad12bbbfc5d33c3ae9024e6fa7956f32cc48fbc0b15142fdb48f0ca2",
+   "rights": "권리자 소유 (아카이브 수록 음반 표지)",
+   "quality": "high",
+   "note": null,
+   "display": {
+    "hd": "hd/mrchildren-2005-2010-macro.jpg",
+    "list": "list/mrchildren-2005-2010-macro.webp",
+    "listSize": [
+     480,
+     427
+    ],
+    "listFrom": "64c3111cad12bbbfc5d33c3ae9024e6fa7956f32cc48fbc0b15142fdb48f0ca2"
+   }
+  },
+  {
+   "key": "mrchildren-2011-2015",
+   "target": {
+    "type": "work",
+    "id": "mrchildren-2011-2015"
+   },
+   "title": "Mr.Children 2011 - 2015 앨범 아트",
+   "original": "02 Additional Artwork/05 Compilation/Mr.Children 2011 - 2015｜発売：2022年05月11日.jpg",
+   "archive": "MRCHILDREN_ARTWORK.zip",
+   "ext": "jpg",
+   "format": "JPEG",
+   "size": [
+    840,
+    820
+   ],
+   "bytes": 148243,
+   "sha256": "81bdc906b1e2dff411df5c6b099b027cabe1335cdb03edaab6e56060c03a19c3",
+   "rights": "권리자 소유 (아카이브 수록 음반 표지)",
+   "quality": "high",
+   "note": null,
+   "display": {
+    "hd": "hd/mrchildren-2011-2015.jpg",
+    "list": "list/mrchildren-2011-2015.webp",
+    "listSize": [
+     480,
+     469
+    ],
+    "listFrom": "81bdc906b1e2dff411df5c6b099b027cabe1335cdb03edaab6e56060c03a19c3"
+   }
+  },
+  {
+   "key": "mrchildren-2015-2021-and-now",
+   "target": {
+    "type": "work",
+    "id": "mrchildren-2015-2021-and-now"
+   },
+   "title": "Mr.Children 2015 - 2021 & NOW 앨범 아트",
+   "original": "02 Additional Artwork/05 Compilation/Mr.Children 2015 - 2021 & NOW｜発売：2022年05月11日.jpg",
+   "archive": "MRCHILDREN_ARTWORK.zip",
+   "ext": "jpg",
+   "format": "JPEG",
+   "size": [
+    840,
+    820
+   ],
+   "bytes": 140384,
+   "sha256": "ecf8c1ef3d556e79b245520e7dd1be0ab1e071a7cc75f736ec4aea0edd85f527",
+   "rights": "권리자 소유 (아카이브 수록 음반 표지)",
+   "quality": "high",
+   "note": null,
+   "display": {
+    "hd": "hd/mrchildren-2015-2021-and-now.jpg",
+    "list": "list/mrchildren-2015-2021-and-now.webp",
+    "listSize": [
+     480,
+     469
+    ],
+    "listFrom": "ecf8c1ef3d556e79b245520e7dd1be0ab1e071a7cc75f736ec4aea0edd85f527"
+   }
+  },
+  {
+   "key": "single-01",
+   "target": {
+    "type": "single",
+    "id": "single-01"
+   },
+   "title": "君がいた夏 싱글 표지",
+   "original": "02 Additional Artwork/02 Single/01 Physical Single/1st Single 君がいた夏｜発売：1992年08月21日.jpg",
+   "archive": "MRCHILDREN_ARTWORK.zip",
+   "ext": "jpg",
+   "format": "JPEG",
+   "size": [
+    640,
+    640
+   ],
+   "bytes": 118585,
+   "sha256": "d7ac68b8697be216a43c524ed28efdb30bea2923659ef2d5c764f9158f481953",
+   "rights": "권리자 소유 (아카이브 수록 음반 표지)",
+   "quality": "high",
+   "note": null,
+   "display": {
+    "hd": "hd/single-01.jpg",
+    "list": "list/single-01.webp",
+    "listSize": [
+     480,
+     480
+    ],
+    "listFrom": "d7ac68b8697be216a43c524ed28efdb30bea2923659ef2d5c764f9158f481953"
+   }
+  },
+  {
+   "key": "single-02",
+   "target": {
+    "type": "single",
+    "id": "single-02"
+   },
+   "title": "抱きしめたい 싱글 표지",
+   "original": "02 Additional Artwork/02 Single/01 Physical Single/2nd Single 抱きしめたい｜発売：1992年12月01日.jpg",
+   "archive": "MRCHILDREN_ARTWORK.zip",
+   "ext": "jpg",
+   "format": "JPEG",
+   "size": [
+    640,
+    640
+   ],
+   "bytes": 101912,
+   "sha256": "962186d59e8306266ca5ce8ce35e59afed21b92d890c6f4fd36dc3d2c3b9e1b4",
+   "rights": "권리자 소유 (아카이브 수록 음반 표지)",
+   "quality": "high",
+   "note": null,
+   "display": {
+    "hd": "hd/single-02.jpg",
+    "list": "list/single-02.webp",
+    "listSize": [
+     480,
+     480
+    ],
+    "listFrom": "962186d59e8306266ca5ce8ce35e59afed21b92d890c6f4fd36dc3d2c3b9e1b4"
+   }
+  },
+  {
+   "key": "single-03",
+   "target": {
+    "type": "single",
+    "id": "single-03"
+   },
+   "title": "Replay 싱글 표지",
+   "original": "02 Additional Artwork/02 Single/01 Physical Single/3rd Single Replay｜発売：1993年07月01日.jpg",
+   "archive": "MRCHILDREN_ARTWORK.zip",
+   "ext": "jpg",
+   "format": "JPEG",
+   "size": [
+    640,
+    640
+   ],
+   "bytes": 127498,
+   "sha256": "3f02f6c456c273e171e3fc67fda78436dc615b091d5141e4d43e3ea42b60feee",
+   "rights": "권리자 소유 (아카이브 수록 음반 표지)",
+   "quality": "high",
+   "note": null,
+   "display": {
+    "hd": "hd/single-03.jpg",
+    "list": "list/single-03.webp",
+    "listSize": [
+     480,
+     480
+    ],
+    "listFrom": "3f02f6c456c273e171e3fc67fda78436dc615b091d5141e4d43e3ea42b60feee"
+   }
+  },
+  {
+   "key": "single-04",
+   "target": {
+    "type": "single",
+    "id": "single-04"
+   },
+   "title": "CROSS ROAD 싱글 표지",
+   "original": "02 Additional Artwork/02 Single/01 Physical Single/4th Single CROSS ROAD｜発売：1993年11月10日.jpg",
+   "archive": "MRCHILDREN_ARTWORK.zip",
+   "ext": "jpg",
+   "format": "JPEG",
+   "size": [
+    640,
+    640
+   ],
+   "bytes": 168132,
+   "sha256": "fdf1cf91985dfcabbea969cb6b6d1994500beb16ea3f3c8372e0946c84a1318e",
+   "rights": "권리자 소유 (아카이브 수록 음반 표지)",
+   "quality": "high",
+   "note": null,
+   "display": {
+    "hd": "hd/single-04.jpg",
+    "list": "list/single-04.webp",
+    "listSize": [
+     480,
+     480
+    ],
+    "listFrom": "fdf1cf91985dfcabbea969cb6b6d1994500beb16ea3f3c8372e0946c84a1318e"
+   }
+  },
+  {
+   "key": "single-05",
+   "target": {
+    "type": "single",
+    "id": "single-05"
+   },
+   "title": "innocent world 싱글 표지",
+   "original": "02 Additional Artwork/02 Single/01 Physical Single/5th Single innocent world｜発売：1994年06月01日.jpg",
+   "archive": "MRCHILDREN_ARTWORK.zip",
+   "ext": "jpg",
+   "format": "JPEG",
+   "size": [
+    640,
+    640
+   ],
+   "bytes": 114530,
+   "sha256": "79200ba8d6da3d52ccbf885df77bef8898040aeb56b7200b031e3d62ba6be737",
+   "rights": "권리자 소유 (아카이브 수록 음반 표지)",
+   "quality": "high",
+   "note": null,
+   "display": {
+    "hd": "hd/single-05.jpg",
+    "list": "list/single-05.webp",
+    "listSize": [
+     480,
+     480
+    ],
+    "listFrom": "79200ba8d6da3d52ccbf885df77bef8898040aeb56b7200b031e3d62ba6be737"
+   }
+  },
+  {
+   "key": "single-06",
+   "target": {
+    "type": "single",
+    "id": "single-06"
+   },
+   "title": "Tomorrow never knows 싱글 표지",
+   "original": "02 Additional Artwork/02 Single/01 Physical Single/6th Single Tomorrow never knows｜発売：1994年11月10日.jpg",
+   "archive": "MRCHILDREN_ARTWORK.zip",
+   "ext": "jpg",
+   "format": "JPEG",
+   "size": [
+    640,
+    640
+   ],
+   "bytes": 80622,
+   "sha256": "5a7962a78677abaa794aadc5981e87ae65ef8c5d7b2cd7c8ebe41a25155f55ed",
+   "rights": "권리자 소유 (아카이브 수록 음반 표지)",
+   "quality": "high",
+   "note": null,
+   "display": {
+    "hd": "hd/single-06.jpg",
+    "list": "list/single-06.webp",
+    "listSize": [
+     480,
+     480
+    ],
+    "listFrom": "5a7962a78677abaa794aadc5981e87ae65ef8c5d7b2cd7c8ebe41a25155f55ed"
+   }
+  },
+  {
+   "key": "single-07",
+   "target": {
+    "type": "single",
+    "id": "single-07"
+   },
+   "title": "everybody goes －秩序のない現代にドロップキック－ 싱글 표지",
+   "original": "02 Additional Artwork/02 Single/01 Physical Single/7th Single everybody goes－秩序のない現代にドロップキック－｜発売：1994年12月12日.jpg",
+   "archive": "MRCHILDREN_ARTWORK.zip",
+   "ext": "jpg",
+   "format": "JPEG",
+   "size": [
+    640,
+    640
+   ],
+   "bytes": 117167,
+   "sha256": "0a0e523da6c4a73b7336ce364f63c111c40290a64ed22535341320b7a2f6f875",
+   "rights": "권리자 소유 (아카이브 수록 음반 표지)",
+   "quality": "high",
+   "note": null,
+   "display": {
+    "hd": "hd/single-07.jpg",
+    "list": "list/single-07.webp",
+    "listSize": [
+     480,
+     480
+    ],
+    "listFrom": "0a0e523da6c4a73b7336ce364f63c111c40290a64ed22535341320b7a2f6f875"
+   }
+  },
+  {
+   "key": "single-08",
+   "target": {
+    "type": "single",
+    "id": "single-08"
+   },
+   "title": "【es】 〜Theme of es〜 싱글 표지",
+   "original": "02 Additional Artwork/02 Single/01 Physical Single/8th Single 【es】 〜Theme of es〜｜発売：1995年05月10日.jpg",
+   "archive": "MRCHILDREN_ARTWORK.zip",
+   "ext": "jpg",
+   "format": "JPEG",
+   "size": [
+    640,
+    640
+   ],
+   "bytes": 112730,
+   "sha256": "3a039a1c59b875b5e7689dcba2558a85ec2701e9df2e44ee90cd3f76a1d381a8",
+   "rights": "권리자 소유 (아카이브 수록 음반 표지)",
+   "quality": "high",
+   "note": null,
+   "display": {
+    "hd": "hd/single-08.jpg",
+    "list": "list/single-08.webp",
+    "listSize": [
+     480,
+     480
+    ],
+    "listFrom": "3a039a1c59b875b5e7689dcba2558a85ec2701e9df2e44ee90cd3f76a1d381a8"
+   }
+  },
+  {
+   "key": "single-09",
+   "target": {
+    "type": "single",
+    "id": "single-09"
+   },
+   "title": "シーソーゲーム 〜勇敢な恋の歌〜 싱글 표지",
+   "original": "02 Additional Artwork/02 Single/01 Physical Single/9th Single シーソーゲーム 〜勇敢な恋の歌〜｜発売：1995年08月10日.jpg",
+   "archive": "MRCHILDREN_ARTWORK.zip",
+   "ext": "jpg",
+   "format": "JPEG",
+   "size": [
+    640,
+    640
+   ],
+   "bytes": 79541,
+   "sha256": "8606e3427a86aa51304e68df5ab47207566814fa961cb80c2af062056df058da",
+   "rights": "권리자 소유 (아카이브 수록 음반 표지)",
+   "quality": "high",
+   "note": null,
+   "display": {
+    "hd": "hd/single-09.jpg",
+    "list": "list/single-09.webp",
+    "listSize": [
+     480,
+     480
+    ],
+    "listFrom": "8606e3427a86aa51304e68df5ab47207566814fa961cb80c2af062056df058da"
+   }
+  },
+  {
+   "key": "single-10",
+   "target": {
+    "type": "single",
+    "id": "single-10"
+   },
+   "title": "名もなき詩 싱글 표지",
+   "original": "02 Additional Artwork/02 Single/01 Physical Single/10th Single 名もなき詩｜発売：1996年02月05日.jpg",
+   "archive": "MRCHILDREN_ARTWORK.zip",
+   "ext": "jpg",
+   "format": "JPEG",
+   "size": [
+    640,
+    640
+   ],
+   "bytes": 85350,
+   "sha256": "d61996e078560747e9e34d8c53adb8acc0f981e727b8dc49a55611ff29dec1d4",
+   "rights": "권리자 소유 (아카이브 수록 음반 표지)",
+   "quality": "high",
+   "note": null,
+   "display": {
+    "hd": "hd/single-10.jpg",
+    "list": "list/single-10.webp",
+    "listSize": [
+     480,
+     480
+    ],
+    "listFrom": "d61996e078560747e9e34d8c53adb8acc0f981e727b8dc49a55611ff29dec1d4"
+   }
+  },
+  {
+   "key": "single-11",
+   "target": {
+    "type": "single",
+    "id": "single-11"
+   },
+   "title": "花 －Memento-Mori－ 싱글 표지",
+   "original": "02 Additional Artwork/02 Single/01 Physical Single/11th Single 花 -Memento-Mori-｜発売：1996年04月10日.jpg",
+   "archive": "MRCHILDREN_ARTWORK.zip",
+   "ext": "jpg",
+   "format": "JPEG",
+   "size": [
+    640,
+    640
+   ],
+   "bytes": 151762,
+   "sha256": "7801970dbb147b45dc436e70507108c6e6d267bc4c8ac0699e4c8a1a6072eb2c",
+   "rights": "권리자 소유 (아카이브 수록 음반 표지)",
+   "quality": "high",
+   "note": null,
+   "display": {
+    "hd": "hd/single-11.jpg",
+    "list": "list/single-11.webp",
+    "listSize": [
+     480,
+     480
+    ],
+    "listFrom": "7801970dbb147b45dc436e70507108c6e6d267bc4c8ac0699e4c8a1a6072eb2c"
+   }
+  },
+  {
+   "key": "single-12",
+   "target": {
+    "type": "single",
+    "id": "single-12"
+   },
+   "title": "マシンガンをぶっ放せ －Mr.Children Bootleg－ 싱글 표지",
+   "original": "02 Additional Artwork/02 Single/01 Physical Single/12th Single マシンガンをぶっ放せ -Mr.Children Bootleg-｜発売：1996年08月08日.jpg",
+   "archive": "MRCHILDREN_ARTWORK.zip",
+   "ext": "jpg",
+   "format": "JPEG",
+   "size": [
+    640,
+    640
+   ],
+   "bytes": 92568,
+   "sha256": "89d4a6de8bf3f92b5eaf520f804afb0f151fa9aad265d8286c43b1a5b7cab228",
+   "rights": "권리자 소유 (아카이브 수록 음반 표지)",
+   "quality": "high",
+   "note": null,
+   "display": {
+    "hd": "hd/single-12.jpg",
+    "list": "list/single-12.webp",
+    "listSize": [
+     480,
+     480
+    ],
+    "listFrom": "89d4a6de8bf3f92b5eaf520f804afb0f151fa9aad265d8286c43b1a5b7cab228"
+   }
+  },
+  {
+   "key": "single-13",
+   "target": {
+    "type": "single",
+    "id": "single-13"
+   },
+   "title": "Everything（It's you） 싱글 표지",
+   "original": "02 Additional Artwork/02 Single/01 Physical Single/13th Single Everything（It's you）｜発売：1997年02月05日.jpg",
+   "archive": "MRCHILDREN_ARTWORK.zip",
+   "ext": "jpg",
+   "format": "JPEG",
+   "size": [
+    640,
+    640
+   ],
+   "bytes": 99465,
+   "sha256": "f79478cc8555faafa4e73bdaadfa13cab4c65580c0a951e2da5b365417a32841",
+   "rights": "권리자 소유 (아카이브 수록 음반 표지)",
+   "quality": "high",
+   "note": null,
+   "display": {
+    "hd": "hd/single-13.jpg",
+    "list": "list/single-13.webp",
+    "listSize": [
+     480,
+     480
+    ],
+    "listFrom": "f79478cc8555faafa4e73bdaadfa13cab4c65580c0a951e2da5b365417a32841"
+   }
+  },
+  {
+   "key": "single-14",
+   "target": {
+    "type": "single",
+    "id": "single-14"
+   },
+   "title": "ニシエヒガシエ 싱글 표지",
+   "original": "02 Additional Artwork/02 Single/01 Physical Single/14th Single ニシエヒガシエ｜発売：1998年02月11日.jpg",
+   "archive": "MRCHILDREN_ARTWORK.zip",
+   "ext": "jpg",
+   "format": "JPEG",
+   "size": [
+    640,
+    640
+   ],
+   "bytes": 81331,
+   "sha256": "376decbf8d42f1788669e2d9044f2667107b4a2258fc389c25ca552869a7ebe3",
+   "rights": "권리자 소유 (아카이브 수록 음반 표지)",
+   "quality": "high",
+   "note": null,
+   "display": {
+    "hd": "hd/single-14.jpg",
+    "list": "list/single-14.webp",
+    "listSize": [
+     480,
+     480
+    ],
+    "listFrom": "376decbf8d42f1788669e2d9044f2667107b4a2258fc389c25ca552869a7ebe3"
+   }
+  },
+  {
+   "key": "single-15",
+   "target": {
+    "type": "single",
+    "id": "single-15"
+   },
+   "title": "終わりなき旅 싱글 표지",
+   "original": "02 Additional Artwork/02 Single/01 Physical Single/15th Single 終わりなき旅｜発売：1998年10月21日.jpg",
+   "archive": "MRCHILDREN_ARTWORK.zip",
+   "ext": "jpg",
+   "format": "JPEG",
+   "size": [
+    640,
+    640
+   ],
+   "bytes": 127040,
+   "sha256": "50c8d80f80a6403f706a9ef1fdcbe9f6ac3fe5db01efad78e21875ca3b0fe549",
+   "rights": "권리자 소유 (아카이브 수록 음반 표지)",
+   "quality": "high",
+   "note": null,
+   "display": {
+    "hd": "hd/single-15.jpg",
+    "list": "list/single-15.webp",
+    "listSize": [
+     480,
+     480
+    ],
+    "listFrom": "50c8d80f80a6403f706a9ef1fdcbe9f6ac3fe5db01efad78e21875ca3b0fe549"
+   }
+  },
+  {
+   "key": "single-16",
+   "target": {
+    "type": "single",
+    "id": "single-16"
+   },
+   "title": "光の射す方へ 싱글 표지",
+   "original": "02 Additional Artwork/02 Single/01 Physical Single/16th Single 光の射す方へ｜発売：1999年01月13日.jpg",
+   "archive": "MRCHILDREN_ARTWORK.zip",
+   "ext": "jpg",
+   "format": "JPEG",
+   "size": [
+    640,
+    640
+   ],
+   "bytes": 162689,
+   "sha256": "c569db46add20a4af7fd480f0d9dcc7cd51f96aef292ff7b36dc5c09b0e4f204",
+   "rights": "권리자 소유 (아카이브 수록 음반 표지)",
+   "quality": "high",
+   "note": null,
+   "display": {
+    "hd": "hd/single-16.jpg",
+    "list": "list/single-16.webp",
+    "listSize": [
+     480,
+     480
+    ],
+    "listFrom": "c569db46add20a4af7fd480f0d9dcc7cd51f96aef292ff7b36dc5c09b0e4f204"
+   }
+  },
+  {
+   "key": "single-17",
+   "target": {
+    "type": "single",
+    "id": "single-17"
+   },
+   "title": "I'LL BE 싱글 표지",
+   "original": "02 Additional Artwork/02 Single/01 Physical Single/17th Single I'LL BE｜発売：1999年05月12日.jpg",
+   "archive": "MRCHILDREN_ARTWORK.zip",
+   "ext": "jpg",
+   "format": "JPEG",
+   "size": [
+    640,
+    640
+   ],
+   "bytes": 76876,
+   "sha256": "cedc09d44f25cae1ae9a9923d63280e8053bcfe8cfe1e9f3a19e5c9708848ddb",
+   "rights": "권리자 소유 (아카이브 수록 음반 표지)",
+   "quality": "high",
+   "note": null,
+   "display": {
+    "hd": "hd/single-17.jpg",
+    "list": "list/single-17.webp",
+    "listSize": [
+     480,
+     480
+    ],
+    "listFrom": "cedc09d44f25cae1ae9a9923d63280e8053bcfe8cfe1e9f3a19e5c9708848ddb"
+   }
+  },
+  {
+   "key": "single-18",
+   "target": {
+    "type": "single",
+    "id": "single-18"
+   },
+   "title": "口笛 싱글 표지",
+   "original": "02 Additional Artwork/02 Single/01 Physical Single/18th Single 口笛｜発売：2000年01月13日.jpg",
+   "archive": "MRCHILDREN_ARTWORK.zip",
+   "ext": "jpg",
+   "format": "JPEG",
+   "size": [
+    640,
+    640
+   ],
+   "bytes": 89096,
+   "sha256": "53998e50e760db8031332a61366cd312a02b4504d68159ca8ef3492161c6d996",
+   "rights": "권리자 소유 (아카이브 수록 음반 표지)",
+   "quality": "high",
+   "note": null,
+   "display": {
+    "hd": "hd/single-18.jpg",
+    "list": "list/single-18.webp",
+    "listSize": [
+     480,
+     480
+    ],
+    "listFrom": "53998e50e760db8031332a61366cd312a02b4504d68159ca8ef3492161c6d996"
+   }
+  },
+  {
+   "key": "single-19",
+   "target": {
+    "type": "single",
+    "id": "single-19"
+   },
+   "title": "NOT FOUND 싱글 표지",
+   "original": "02 Additional Artwork/02 Single/01 Physical Single/19th Single NOT FOUND｜発売：2000年08月09日.jpg",
+   "archive": "MRCHILDREN_ARTWORK.zip",
+   "ext": "jpg",
+   "format": "JPEG",
+   "size": [
+    640,
+    640
+   ],
+   "bytes": 167467,
+   "sha256": "1bc21563e882f5d79d88d11368f871f1e2d058b7cbfb5cbe90113c6dbec789ef",
+   "rights": "권리자 소유 (아카이브 수록 음반 표지)",
+   "quality": "high",
+   "note": null,
+   "display": {
+    "hd": "hd/single-19.jpg",
+    "list": "list/single-19.webp",
+    "listSize": [
+     480,
+     480
+    ],
+    "listFrom": "1bc21563e882f5d79d88d11368f871f1e2d058b7cbfb5cbe90113c6dbec789ef"
+   }
+  },
+  {
+   "key": "single-20",
+   "target": {
+    "type": "single",
+    "id": "single-20"
+   },
+   "title": "優しい歌 싱글 표지",
+   "original": "02 Additional Artwork/02 Single/01 Physical Single/20th Single 優しい歌｜発売：2001年08月22日.jpg",
+   "archive": "MRCHILDREN_ARTWORK.zip",
+   "ext": "jpg",
+   "format": "JPEG",
+   "size": [
+    640,
+    640
+   ],
+   "bytes": 156078,
+   "sha256": "d5d55b0045706f4d898c6dea109ab5add0b9c1734393fa1a5a1df815a3ad69bc",
+   "rights": "권리자 소유 (아카이브 수록 음반 표지)",
+   "quality": "high",
+   "note": null,
+   "display": {
+    "hd": "hd/single-20.jpg",
+    "list": "list/single-20.webp",
+    "listSize": [
+     480,
+     480
+    ],
+    "listFrom": "d5d55b0045706f4d898c6dea109ab5add0b9c1734393fa1a5a1df815a3ad69bc"
+   }
+  },
+  {
+   "key": "single-21",
+   "target": {
+    "type": "single",
+    "id": "single-21"
+   },
+   "title": "youthful days 싱글 표지",
+   "original": "02 Additional Artwork/02 Single/01 Physical Single/21st Single youthful days｜発売：2001年11月07日.jpg",
+   "archive": "MRCHILDREN_ARTWORK.zip",
+   "ext": "jpg",
+   "format": "JPEG",
+   "size": [
+    640,
+    640
+   ],
+   "bytes": 323793,
+   "sha256": "9e3fa9e06f35274a056e122bf68e011385d97d5f3de341b456b5c5f6f64a1a9b",
+   "rights": "권리자 소유 (아카이브 수록 음반 표지)",
+   "quality": "high",
+   "note": null,
+   "display": {
+    "hd": "hd/single-21.jpg",
+    "list": "list/single-21.webp",
+    "listSize": [
+     480,
+     480
+    ],
+    "listFrom": "9e3fa9e06f35274a056e122bf68e011385d97d5f3de341b456b5c5f6f64a1a9b"
+   }
+  },
+  {
+   "key": "single-22",
+   "target": {
+    "type": "single",
+    "id": "single-22"
+   },
+   "title": "君が好き 싱글 표지",
+   "original": "02 Additional Artwork/02 Single/01 Physical Single/22nd Single 君が好き｜発売：2002年01月01日.jpg",
+   "archive": "MRCHILDREN_ARTWORK.zip",
+   "ext": "jpg",
+   "format": "JPEG",
+   "size": [
+    640,
+    640
+   ],
+   "bytes": 194473,
+   "sha256": "da9982dae9fabcb07fef85efea8a670629fc8e4a5e00574a8853ecc2e565d336",
+   "rights": "권리자 소유 (아카이브 수록 음반 표지)",
+   "quality": "high",
+   "note": null,
+   "display": {
+    "hd": "hd/single-22.jpg",
+    "list": "list/single-22.webp",
+    "listSize": [
+     480,
+     480
+    ],
+    "listFrom": "da9982dae9fabcb07fef85efea8a670629fc8e4a5e00574a8853ecc2e565d336"
+   }
+  },
+  {
+   "key": "single-23",
+   "target": {
+    "type": "single",
+    "id": "single-23"
+   },
+   "title": "Any 싱글 표지",
+   "original": "02 Additional Artwork/02 Single/01 Physical Single/23rd Single Any｜発売：2002年07月10日.jpg",
+   "archive": "MRCHILDREN_ARTWORK.zip",
+   "ext": "jpg",
+   "format": "JPEG",
+   "size": [
+    640,
+    640
+   ],
+   "bytes": 89345,
+   "sha256": "4d20a408e61754d230c523e6643c7232b2e37e227741b4cdf5d4bd8a9e66fba4",
+   "rights": "권리자 소유 (아카이브 수록 음반 표지)",
+   "quality": "high",
+   "note": null,
+   "display": {
+    "hd": "hd/single-23.jpg",
+    "list": "list/single-23.webp",
+    "listSize": [
+     480,
+     480
+    ],
+    "listFrom": "4d20a408e61754d230c523e6643c7232b2e37e227741b4cdf5d4bd8a9e66fba4"
+   }
+  },
+  {
+   "key": "single-24",
+   "target": {
+    "type": "single",
+    "id": "single-24"
+   },
+   "title": "HERO 싱글 표지",
+   "original": "02 Additional Artwork/02 Single/01 Physical Single/24th Single HERO｜発売：2002年12月11日.jpg",
+   "archive": "MRCHILDREN_ARTWORK.zip",
+   "ext": "jpg",
+   "format": "JPEG",
+   "size": [
+    640,
+    640
+   ],
+   "bytes": 109665,
+   "sha256": "4c67541a288c624ff9ab80517f3ce20e39c30948da834b49a40bef49e0919295",
+   "rights": "권리자 소유 (아카이브 수록 음반 표지)",
+   "quality": "high",
+   "note": null,
+   "display": {
+    "hd": "hd/single-24.jpg",
+    "list": "list/single-24.webp",
+    "listSize": [
+     480,
+     480
+    ],
+    "listFrom": "4c67541a288c624ff9ab80517f3ce20e39c30948da834b49a40bef49e0919295"
+   }
+  },
+  {
+   "key": "single-25",
+   "target": {
+    "type": "single",
+    "id": "single-25"
+   },
+   "title": "掌/くるみ 싱글 표지",
+   "original": "02 Additional Artwork/02 Single/01 Physical Single/25th Single 掌／くるみ｜発売：2003年11月19日.jpg",
+   "archive": "MRCHILDREN_ARTWORK.zip",
+   "ext": "jpg",
+   "format": "JPEG",
+   "size": [
+    640,
+    640
+   ],
+   "bytes": 142141,
+   "sha256": "d4334f0f7dd4705eaf481881ac948a868b1859d41e8e56b5e20e8005eebe8f65",
+   "rights": "권리자 소유 (아카이브 수록 음반 표지)",
+   "quality": "high",
+   "note": null,
+   "display": {
+    "hd": "hd/single-25.jpg",
+    "list": "list/single-25.webp",
+    "listSize": [
+     480,
+     480
+    ],
+    "listFrom": "d4334f0f7dd4705eaf481881ac948a868b1859d41e8e56b5e20e8005eebe8f65"
+   }
+  },
+  {
+   "key": "single-26",
+   "target": {
+    "type": "single",
+    "id": "single-26"
+   },
+   "title": "Sign 싱글 표지",
+   "original": "02 Additional Artwork/02 Single/01 Physical Single/26th Single Sign｜発売：2004年05月26日.jpg",
+   "archive": "MRCHILDREN_ARTWORK.zip",
+   "ext": "jpg",
+   "format": "JPEG",
+   "size": [
+    640,
+    640
+   ],
+   "bytes": 85193,
+   "sha256": "23d61acba5af689f9e9fdbcc4efd2e1c44600bcf46319e7748246e350c259ccd",
+   "rights": "권리자 소유 (아카이브 수록 음반 표지)",
+   "quality": "high",
+   "note": null,
+   "display": {
+    "hd": "hd/single-26.jpg",
+    "list": "list/single-26.webp",
+    "listSize": [
+     480,
+     480
+    ],
+    "listFrom": "23d61acba5af689f9e9fdbcc4efd2e1c44600bcf46319e7748246e350c259ccd"
+   }
+  },
+  {
+   "key": "single-27",
+   "target": {
+    "type": "single",
+    "id": "single-27"
+   },
+   "title": "四次元 Four Dimensions 싱글 표지",
+   "original": "02 Additional Artwork/02 Single/01 Physical Single/27th Single 四次元 Four Dimensions｜発売：2005年06月29日.jpg",
+   "archive": "MRCHILDREN_ARTWORK.zip",
+   "ext": "jpg",
+   "format": "JPEG",
+   "size": [
+    640,
+    640
+   ],
+   "bytes": 98818,
+   "sha256": "cee5693258f2aaaab7430373cead5e751f2afb6793f3296350251b0a0424ce05",
+   "rights": "권리자 소유 (아카이브 수록 음반 표지)",
+   "quality": "high",
+   "note": null,
+   "display": {
+    "hd": "hd/single-27.jpg",
+    "list": "list/single-27.webp",
+    "listSize": [
+     480,
+     480
+    ],
+    "listFrom": "cee5693258f2aaaab7430373cead5e751f2afb6793f3296350251b0a0424ce05"
+   }
+  },
+  {
+   "key": "single-28",
+   "target": {
+    "type": "single",
+    "id": "single-28"
+   },
+   "title": "箒星 싱글 표지",
+   "original": "02 Additional Artwork/02 Single/01 Physical Single/28th Single 箒星｜発売：2006年07月05日.jpg",
+   "archive": "MRCHILDREN_ARTWORK.zip",
+   "ext": "jpg",
+   "format": "JPEG",
+   "size": [
+    640,
+    640
+   ],
+   "bytes": 84450,
+   "sha256": "91437db75c3b6a99b29b1fe25888ce9ca8a61f716d363e8ffeed36905828c1c5",
+   "rights": "권리자 소유 (아카이브 수록 음반 표지)",
+   "quality": "high",
+   "note": null,
+   "display": {
+    "hd": "hd/single-28.jpg",
+    "list": "list/single-28.webp",
+    "listSize": [
+     480,
+     480
+    ],
+    "listFrom": "91437db75c3b6a99b29b1fe25888ce9ca8a61f716d363e8ffeed36905828c1c5"
+   }
+  },
+  {
+   "key": "single-29",
+   "target": {
+    "type": "single",
+    "id": "single-29"
+   },
+   "title": "しるし 싱글 표지",
+   "original": "02 Additional Artwork/02 Single/01 Physical Single/29th Single しるし｜発売：2006年11月15日.jpg",
+   "archive": "MRCHILDREN_ARTWORK.zip",
+   "ext": "jpg",
+   "format": "JPEG",
+   "size": [
+    640,
+    640
+   ],
+   "bytes": 111611,
+   "sha256": "ac99c5912734b01afa5b1593ac03eb2c2aed905c2a01e1e7c8d45c5f1dee08e4",
+   "rights": "권리자 소유 (아카이브 수록 음반 표지)",
+   "quality": "high",
+   "note": null,
+   "display": {
+    "hd": "hd/single-29.jpg",
+    "list": "list/single-29.webp",
+    "listSize": [
+     480,
+     480
+    ],
+    "listFrom": "ac99c5912734b01afa5b1593ac03eb2c2aed905c2a01e1e7c8d45c5f1dee08e4"
+   }
+  },
+  {
+   "key": "single-30",
+   "target": {
+    "type": "single",
+    "id": "single-30"
+   },
+   "title": "フェイク 싱글 표지",
+   "original": "02 Additional Artwork/02 Single/01 Physical Single/30th Single フェイク｜発売：2007年01月24日.jpg",
+   "archive": "MRCHILDREN_ARTWORK.zip",
+   "ext": "jpg",
+   "format": "JPEG",
+   "size": [
+    544,
+    544
+   ],
+   "bytes": 97102,
+   "sha256": "8b40a7fd4138b078bf46746544a75afc0266d773e59e18a519fc288a7701be14",
+   "rights": "권리자 소유 (아카이브 수록 음반 표지)",
+   "quality": "medium",
+   "note": null,
+   "display": {
+    "hd": "hd/single-30.jpg",
+    "list": "list/single-30.webp",
+    "listSize": [
+     480,
+     480
+    ],
+    "listFrom": "8b40a7fd4138b078bf46746544a75afc0266d773e59e18a519fc288a7701be14"
+   }
+  },
+  {
+   "key": "single-31",
+   "target": {
+    "type": "single",
+    "id": "single-31"
+   },
+   "title": "旅立ちの唄 싱글 표지",
+   "original": "02 Additional Artwork/02 Single/01 Physical Single/31st Single 旅立ちの唄｜発売：2007年10月31日.jpg",
+   "archive": "MRCHILDREN_ARTWORK.zip",
+   "ext": "jpg",
+   "format": "JPEG",
+   "size": [
+    640,
+    640
+   ],
+   "bytes": 150116,
+   "sha256": "5c4ec76f18586f72bc504c541e243fe414f49921fb75f1c107a630fcf49e5525",
+   "rights": "권리자 소유 (아카이브 수록 음반 표지)",
+   "quality": "high",
+   "note": null,
+   "display": {
+    "hd": "hd/single-31.jpg",
+    "list": "list/single-31.webp",
+    "listSize": [
+     480,
+     480
+    ],
+    "listFrom": "5c4ec76f18586f72bc504c541e243fe414f49921fb75f1c107a630fcf49e5525"
+   }
+  },
+  {
+   "key": "single-32",
+   "target": {
+    "type": "single",
+    "id": "single-32"
+   },
+   "title": "GIFT 싱글 표지",
+   "original": "02 Additional Artwork/02 Single/01 Physical Single/32nd Single GIFT｜発売：2008年07月30日.jpg",
+   "archive": "MRCHILDREN_ARTWORK.zip",
+   "ext": "jpg",
+   "format": "JPEG",
+   "size": [
+    640,
+    640
+   ],
+   "bytes": 136997,
+   "sha256": "781f7f5267c08535c62748dc509612cf8901ea5739244eee7602fd5e6cf20776",
+   "rights": "권리자 소유 (아카이브 수록 음반 표지)",
+   "quality": "high",
+   "note": null,
+   "display": {
+    "hd": "hd/single-32.jpg",
+    "list": "list/single-32.webp",
+    "listSize": [
+     480,
+     480
+    ],
+    "listFrom": "781f7f5267c08535c62748dc509612cf8901ea5739244eee7602fd5e6cf20776"
+   }
+  },
+  {
+   "key": "single-33",
+   "target": {
+    "type": "single",
+    "id": "single-33"
+   },
+   "title": "HANABI 싱글 표지",
+   "original": "02 Additional Artwork/02 Single/01 Physical Single/33rd HANABI｜発売：2008年09月03日.jpg",
+   "archive": "MRCHILDREN_ARTWORK.zip",
+   "ext": "jpg",
+   "format": "JPEG",
+   "size": [
+    640,
+    640
+   ],
+   "bytes": 88660,
+   "sha256": "45f18f5455fe4c26edc84e436cd1eda5d02d5b639607b18c67f791813148122e",
+   "rights": "권리자 소유 (아카이브 수록 음반 표지)",
+   "quality": "high",
+   "note": null,
+   "display": {
+    "hd": "hd/single-33.jpg",
+    "list": "list/single-33.webp",
+    "listSize": [
+     480,
+     480
+    ],
+    "listFrom": "45f18f5455fe4c26edc84e436cd1eda5d02d5b639607b18c67f791813148122e"
+   }
+  },
+  {
+   "key": "single-34",
+   "target": {
+    "type": "single",
+    "id": "single-34"
+   },
+   "title": "祈り 〜涙の軌道 / End of the day / pieces 싱글 표지",
+   "original": "02 Additional Artwork/02 Single/01 Physical Single/34th Single 祈り ～涙の軌道／End of the day／pieces｜発売：2012年04月18日.jpg",
+   "archive": "MRCHILDREN_ARTWORK.zip",
+   "ext": "jpg",
+   "format": "JPEG",
+   "size": [
+    600,
+    600
+   ],
+   "bytes": 157120,
+   "sha256": "da07e24a7498c4b6318eb8c9a78d9a9d9eaa75ddc36af3dc9b9921923ac6a6e7",
+   "rights": "권리자 소유 (아카이브 수록 음반 표지)",
+   "quality": "high",
+   "note": null,
+   "display": {
+    "hd": "hd/single-34.jpg",
+    "list": "list/single-34.webp",
+    "listSize": [
+     480,
+     480
+    ],
+    "listFrom": "da07e24a7498c4b6318eb8c9a78d9a9d9eaa75ddc36af3dc9b9921923ac6a6e7"
+   }
+  },
+  {
+   "key": "single-35",
+   "target": {
+    "type": "single",
+    "id": "single-35"
+   },
+   "title": "足音 〜Be Strong 싱글 표지",
+   "original": "02 Additional Artwork/02 Single/01 Physical Single/35th Single 足音 ～Be Strong｜発売：2014年11月19日.jpg",
+   "archive": "MRCHILDREN_ARTWORK.zip",
+   "ext": "jpg",
+   "format": "JPEG",
+   "size": [
+    640,
+    640
+   ],
+   "bytes": 198790,
+   "sha256": "3caaea7d0cdfde72fba86ba0c5455c5b84ee4003bece6ec1555d2a60227d70c2",
+   "rights": "권리자 소유 (아카이브 수록 음반 표지)",
+   "quality": "high",
+   "note": null,
+   "display": {
+    "hd": "hd/single-35.jpg",
+    "list": "list/single-35.webp",
+    "listSize": [
+     480,
+     480
+    ],
+    "listFrom": "3caaea7d0cdfde72fba86ba0c5455c5b84ee4003bece6ec1555d2a60227d70c2"
+   }
+  },
+  {
+   "key": "single-36",
+   "target": {
+    "type": "single",
+    "id": "single-36"
+   },
+   "title": "ヒカリノアトリエ 싱글 표지",
+   "original": "02 Additional Artwork/02 Single/01 Physical Single/36th Single ヒカリノアトリエ｜発売：2017年01月11日.jpg",
+   "archive": "MRCHILDREN_ARTWORK.zip",
+   "ext": "jpg",
+   "format": "JPEG",
+   "size": [
+    640,
+    640
+   ],
+   "bytes": 67326,
+   "sha256": "ccb67249ddde683a08be63bed977643d40e9fc022af3fe07a7ca9813b3fb1af3",
+   "rights": "권리자 소유 (아카이브 수록 음반 표지)",
+   "quality": "high",
+   "note": null,
+   "display": {
+    "hd": "hd/single-36.jpg",
+    "list": "list/single-36.webp",
+    "listSize": [
+     480,
+     480
+    ],
+    "listFrom": "ccb67249ddde683a08be63bed977643d40e9fc022af3fe07a7ca9813b3fb1af3"
+   }
+  },
+  {
+   "key": "single-37",
+   "target": {
+    "type": "single",
+    "id": "single-37"
+   },
+   "title": "himawari 싱글 표지",
+   "original": "02 Additional Artwork/02 Single/01 Physical Single/37th Single himawari｜発売：2017年07月26日.jpg",
+   "archive": "MRCHILDREN_ARTWORK.zip",
+   "ext": "jpg",
+   "format": "JPEG",
+   "size": [
+    640,
+    640
+   ],
+   "bytes": 79990,
+   "sha256": "b3f794d2f1b25f07a023338eeaab533a11dd2f26d0972cd6f11a3c40d62ef6c5",
+   "rights": "권리자 소유 (아카이브 수록 음반 표지)",
+   "quality": "high",
+   "note": null,
+   "display": {
+    "hd": "hd/single-37.jpg",
+    "list": "list/single-37.webp",
+    "listSize": [
+     480,
+     480
+    ],
+    "listFrom": "b3f794d2f1b25f07a023338eeaab533a11dd2f26d0972cd6f11a3c40d62ef6c5"
+   }
+  },
+  {
+   "key": "single-38",
+   "target": {
+    "type": "single",
+    "id": "single-38"
+   },
+   "title": "Birthday / 君と重ねたモノローグ 싱글 표지",
+   "original": "02 Additional Artwork/02 Single/01 Physical Single/38th Single Birthday／君と重ねたモノローグ｜発売：2020年03月04日.jpg",
+   "archive": "MRCHILDREN_ARTWORK.zip",
+   "ext": "jpg",
+   "format": "JPEG",
+   "size": [
+    640,
+    640
+   ],
+   "bytes": 75516,
+   "sha256": "55237bb8172cc280cbaeef0698c999936bc5ffadbda486a764e5e97567ad98b9",
+   "rights": "권리자 소유 (아카이브 수록 음반 표지)",
+   "quality": "high",
+   "note": null,
+   "display": {
+    "hd": "hd/single-38.jpg",
+    "list": "list/single-38.webp",
+    "listSize": [
+     480,
+     480
+    ],
+    "listFrom": "55237bb8172cc280cbaeef0698c999936bc5ffadbda486a764e5e97567ad98b9"
+   }
+  },
+  {
+   "key": "digital-01",
+   "target": {
+    "type": "single",
+    "id": "digital-01"
+   },
+   "title": "花の匂い 디지털 싱글 표지",
+   "original": "02 Additional Artwork/02 Single/02 Digital Single/2008.10.01 花の匂い.png",
+   "archive": "MRCHILDREN_ARTWORK.zip",
+   "ext": "png",
+   "format": "PNG",
+   "size": [
+    750,
+    750
+   ],
+   "bytes": 754934,
+   "sha256": "0fe4342d0163a75bad647bb5c21cdc683a694728a0468456fee40033e7e58d3f",
+   "rights": "권리자 소유 (아카이브 수록 음반 표지)",
+   "quality": "high",
+   "note": null,
+   "display": {
+    "hd": "hd/digital-01.png",
+    "list": "list/digital-01.webp",
+    "listSize": [
+     480,
+     480
+    ],
+    "listFrom": "0fe4342d0163a75bad647bb5c21cdc683a694728a0468456fee40033e7e58d3f"
+   }
+  },
+  {
+   "key": "digital-02",
+   "target": {
+    "type": "single",
+    "id": "digital-02"
+   },
+   "title": "fanfare 디지털 싱글 표지",
+   "original": "02 Additional Artwork/02 Single/02 Digital Single/2009.11.16 fanfare.jpeg",
+   "archive": "MRCHILDREN_ARTWORK.zip",
+   "ext": "jpeg",
+   "format": "JPEG",
+   "size": [
+    221,
+    221
+   ],
+   "bytes": 50231,
+   "sha256": "2db3627f8617dfe4941382ce4480fe142029ecd01cd4bd9fb3e7df3a716f17fb",
+   "rights": "권리자 소유 (아카이브 수록 음반 표지)",
+   "quality": "medium",
+   "note": null,
+   "display": {
+    "hd": "hd/digital-02.jpeg",
+    "list": "list/digital-02.webp",
+    "listSize": [
+     221,
+     221
+    ],
+    "listFrom": "2db3627f8617dfe4941382ce4480fe142029ecd01cd4bd9fb3e7df3a716f17fb"
+   }
+  },
+  {
+   "key": "digital-03",
+   "target": {
+    "type": "single",
+    "id": "digital-03"
+   },
+   "title": "かぞえうた 디지털 싱글 표지",
+   "original": "02 Additional Artwork/02 Single/02 Digital Single/2011.04.04 かぞえうた.png",
+   "archive": "MRCHILDREN_ARTWORK.zip",
+   "ext": "png",
+   "format": "PNG",
+   "size": [
+    750,
+    791
+   ],
+   "bytes": 452878,
+   "sha256": "58935ef18f82e4969283f278c4a671753a436767a72b0f707d68a69988bd7dbe",
+   "rights": "권리자 소유 (아카이브 수록 음반 표지)",
+   "quality": "high",
+   "note": null,
+   "display": {
+    "hd": "hd/digital-03.png",
+    "list": "list/digital-03.webp",
+    "listSize": [
+     455,
+     480
+    ],
+    "listFrom": "58935ef18f82e4969283f278c4a671753a436767a72b0f707d68a69988bd7dbe"
+   }
+  },
+  {
+   "key": "digital-05",
+   "target": {
+    "type": "single",
+    "id": "digital-05"
+   },
+   "title": "REM 디지털 싱글 표지",
+   "original": "02 Additional Artwork/02 Single/02 Digital Single/2013.05.29 REM.png",
+   "archive": "MRCHILDREN_ARTWORK.zip",
+   "ext": "png",
+   "format": "PNG",
+   "size": [
+    750,
+    750
+   ],
+   "bytes": 917950,
+   "sha256": "335473e43de91d4bafeca46c1595da0f3575b2902f7e53288b44ea1617f4f58f",
+   "rights": "권리자 소유 (아카이브 수록 음반 표지)",
+   "quality": "high",
+   "note": null,
+   "display": {
+    "hd": "hd/digital-05.png",
+    "list": "list/digital-05.webp",
+    "listSize": [
+     480,
+     480
+    ],
+    "listFrom": "335473e43de91d4bafeca46c1595da0f3575b2902f7e53288b44ea1617f4f58f"
+   }
+  },
+  {
+   "key": "digital-06",
+   "target": {
+    "type": "single",
+    "id": "digital-06"
+   },
+   "title": "放たれる 디지털 싱글 표지",
+   "original": "02 Additional Artwork/02 Single/02 Digital Single/2014.05.24 放たれる.jpg",
+   "archive": "MRCHILDREN_ARTWORK.zip",
+   "ext": "jpg",
+   "format": "JPEG",
+   "size": [
+    544,
+    544
+   ],
+   "bytes": 120308,
+   "sha256": "9a3658707bfa1803bc583e431b3ff35175db81df5dcec7678ca2bcb0281ffa75",
+   "rights": "권리자 소유 (아카이브 수록 음반 표지)",
+   "quality": "medium",
+   "note": null,
+   "display": {
+    "hd": "hd/digital-06.jpg",
+    "list": "list/digital-06.webp",
+    "listSize": [
+     480,
+     480
+    ],
+    "listFrom": "9a3658707bfa1803bc583e431b3ff35175db81df5dcec7678ca2bcb0281ffa75"
+   }
+  },
+  {
+   "key": "digital-07",
+   "target": {
+    "type": "single",
+    "id": "digital-07"
+   },
+   "title": "here comes my love 디지털 싱글 표지",
+   "original": "02 Additional Artwork/02 Single/02 Digital Single/2018.01.19 here comes my love.jpg",
+   "archive": "MRCHILDREN_ARTWORK.zip",
+   "ext": "jpg",
+   "format": "JPEG",
+   "size": [
+    1080,
+    1080
+   ],
+   "bytes": 936147,
+   "sha256": "99f6d2fff16d934b6c419f20169db7568ee019c059302d553c893a7e1e0abb86",
+   "rights": "권리자 소유 (아카이브 수록 음반 표지)",
+   "quality": "high",
+   "note": null,
+   "display": {
+    "hd": "hd/digital-07.jpg",
+    "list": "list/digital-07.webp",
+    "listSize": [
+     480,
+     480
+    ],
+    "listFrom": "99f6d2fff16d934b6c419f20169db7568ee019c059302d553c893a7e1e0abb86"
+   }
+  },
+  {
+   "key": "digital-08",
+   "target": {
+    "type": "single",
+    "id": "digital-08"
+   },
+   "title": "turn over? 디지털 싱글 표지",
+   "original": "02 Additional Artwork/02 Single/02 Digital Single/2020.09.16 turn over？.jpg",
+   "archive": "MRCHILDREN_ARTWORK.zip",
+   "ext": "jpg",
+   "format": "JPEG",
+   "size": [
+    1080,
+    1080
+   ],
+   "bytes": 698098,
+   "sha256": "631923d0fde40e9711734331caefba1a3ae7302e86e7dbfb9fa6e315eeeae58f",
+   "rights": "권리자 소유 (아카이브 수록 음반 표지)",
+   "quality": "high",
+   "note": null,
+   "display": {
+    "hd": "hd/digital-08.jpg",
+    "list": "list/digital-08.webp",
+    "listSize": [
+     480,
+     480
+    ],
+    "listFrom": "631923d0fde40e9711734331caefba1a3ae7302e86e7dbfb9fa6e315eeeae58f"
+   }
+  },
+  {
+   "key": "digital-09",
+   "target": {
+    "type": "single",
+    "id": "digital-09"
+   },
+   "title": "永遠 디지털 싱글 표지",
+   "original": "02 Additional Artwork/02 Single/02 Digital Single/2022.03.24 永遠.jpg",
+   "archive": "MRCHILDREN_ARTWORK.zip",
+   "ext": "jpg",
+   "format": "JPEG",
+   "size": [
+    1080,
+    1080
+   ],
+   "bytes": 698728,
+   "sha256": "2fff2b2f7ad87c5c71b4c562b3b5b38648c43c9681d1703d9ce3ff44b5c5cd00",
+   "rights": "권리자 소유 (아카이브 수록 음반 표지)",
+   "quality": "high",
+   "note": null,
+   "display": {
+    "hd": "hd/digital-09.jpg",
+    "list": "list/digital-09.webp",
+    "listSize": [
+     480,
+     480
+    ],
+    "listFrom": "2fff2b2f7ad87c5c71b4c562b3b5b38648c43c9681d1703d9ce3ff44b5c5cd00"
+   }
+  },
+  {
+   "key": "digital-10",
+   "target": {
+    "type": "single",
+    "id": "digital-10"
+   },
+   "title": "記憶の旅人 디지털 싱글 표지",
+   "original": "02 Additional Artwork/02 Single/02 Digital Single/2024.05.03 記憶の旅人.jpg",
+   "archive": "MRCHILDREN_ARTWORK.zip",
+   "ext": "jpg",
+   "format": "JPEG",
+   "size": [
+    1080,
+    1080
+   ],
+   "bytes": 1016445,
+   "sha256": "a1ff07940f55c1313e79df571ea72dfc84f804c24e33efb3bdd378af4d1b4685",
+   "rights": "권리자 소유 (아카이브 수록 음반 표지)",
+   "quality": "high",
+   "note": null,
+   "display": {
+    "hd": "hd/digital-10.jpg",
+    "list": "list/digital-10.webp",
+    "listSize": [
+     480,
+     480
+    ],
+    "listFrom": "a1ff07940f55c1313e79df571ea72dfc84f804c24e33efb3bdd378af4d1b4685"
+   }
+  },
+  {
+   "key": "digital-11",
+   "target": {
+    "type": "single",
+    "id": "digital-11"
+   },
+   "title": "in the pocket 디지털 싱글 표지",
+   "original": "02 Additional Artwork/02 Single/02 Digital Single/2024.08.30 in the pocket.jpg",
+   "archive": "MRCHILDREN_ARTWORK.zip",
+   "ext": "jpg",
+   "format": "JPEG",
+   "size": [
+    1080,
+    1080
+   ],
+   "bytes": 398053,
+   "sha256": "0bb504cbac29381970e716e9872c2cdf4197d3de461a61d6feb1e3c058a3fe95",
+   "rights": "권리자 소유 (아카이브 수록 음반 표지)",
+   "quality": "high",
+   "note": null,
+   "display": {
+    "hd": "hd/digital-11.jpg",
+    "list": "list/digital-11.webp",
+    "listSize": [
+     480,
+     480
+    ],
+    "listFrom": "0bb504cbac29381970e716e9872c2cdf4197d3de461a61d6feb1e3c058a3fe95"
+   }
+  },
+  {
+   "key": "digital-12",
+   "target": {
+    "type": "single",
+    "id": "digital-12"
+   },
+   "title": "Again 디지털 싱글 표지",
+   "original": "02 Additional Artwork/02 Single/02 Digital Single/2026.01.19 Again.jpg",
+   "archive": "MRCHILDREN_ARTWORK.zip",
+   "ext": "jpg",
+   "format": "JPEG",
+   "size": [
+    1000,
+    1000
+   ],
+   "bytes": 903830,
+   "sha256": "3347bee7c4c167a6f5d3d5334fc0fb97bc93f8014d417893cf68c9486e54a548",
+   "rights": "권리자 소유 (아카이브 수록 음반 표지)",
+   "quality": "high",
+   "note": null,
+   "display": {
+    "hd": "hd/digital-12.jpg",
+    "list": "list/digital-12.webp",
+    "listSize": [
+     480,
+     480
+    ],
+    "listFrom": "3347bee7c4c167a6f5d3d5334fc0fb97bc93f8014d417893cf68c9486e54a548"
+   }
+  },
+  {
+   "key": "digital-13",
+   "target": {
+    "type": "single",
+    "id": "digital-13"
+   },
+   "title": "Saturday 디지털 싱글 표지",
+   "original": "02 Additional Artwork/02 Single/02 Digital Single/2026.02.21 Saturday.jpg",
+   "archive": "MRCHILDREN_ARTWORK.zip",
+   "ext": "jpg",
+   "format": "JPEG",
+   "size": [
+    1000,
+    1000
+   ],
+   "bytes": 1173612,
+   "sha256": "9022a37e38d936e426bae94085ae841b6b317fe12920a6605b852796e13c8ef3",
+   "rights": "권리자 소유 (아카이브 수록 음반 표지)",
+   "quality": "high",
+   "note": null,
+   "display": {
+    "hd": "hd/digital-13.jpg",
+    "list": "list/digital-13.webp",
+    "listSize": [
+     480,
+     480
+    ],
+    "listFrom": "9022a37e38d936e426bae94085ae841b6b317fe12920a6605b852796e13c8ef3"
+   }
+  },
+  {
+   "key": "video-es-in-film",
+   "target": {
+    "type": "video",
+    "id": "es-in-film"
+   },
+   "title": "【es】Mr.Children in FILM 영상물 표지",
+   "original": "../ag06_covers/1995年12月15日｜【es】Mr.Children in FILM [SQUARE].jpg",
+   "archive": "AG06_NEW_MATERIALS",
+   "ext": "jpg",
+   "format": "JPEG",
+   "size": [
+    2229,
+    2229
+   ],
+   "bytes": 1246117,
+   "sha256": "f6efa17d77f60865ee9008a550e1881942e10fd26d8f5287b7f2b42306ccca5f",
+   "rights": "권리자 소유 (아카이브 수록 음반·영상물 표지)",
+   "quality": "high",
+   "note": "AG-06 고해상도 정사각형 VHS 표지 원본(2229×2229)으로 교체 · 기존 420×420 대체",
+   "replaced": {
+    "original": "../ag04_square/mrchildren_video/1995年12月15日 【es】Mr.Children in FILM.jpg",
+    "size": [
+     420,
+     420
+    ],
+    "bytes": 51325,
+    "sha256": "e0707f2e082009c34b3d8c6f6137b6ee9705406a9438c4fe174d9152d651887f"
+   },
+   "display": {
+    "hd": "hd/video-es-in-film.jpg",
+    "list": "list/video-es-in-film.webp",
+    "listSize": [
+     480,
+     480
+    ],
+    "listFrom": "f6efa17d77f60865ee9008a550e1881942e10fd26d8f5287b7f2b42306ccca5f"
+   }
+  },
+  {
+   "key": "video-regress-or-progress-tokyo-dome",
+   "target": {
+    "type": "video",
+    "id": "regress-or-progress-tokyo-dome"
+   },
+   "title": "regress or progress '96〜'97 IN TOKYO DOME 영상물 표지",
+   "original": "../ag04_square/mrchildren_video/1997年10月08日 regress or progress '96〜'97 IN TOKYO DOME｜録音：1997年03月28日 at 東京ドーム.jpg",
+   "archive": "Mr.Children DVD and Blu-ray｜SQUARE.zip",
+   "ext": "jpg",
+   "format": "JPEG",
+   "size": [
+    640,
+    640
+   ],
+   "bytes": 140142,
+   "sha256": "97b889c3aa99d19b6c5f2fd879a52fc9ec5ff50600d72e74e21b6f474395018a",
+   "rights": "권리자 소유 (아카이브 수록 영상물 표지)",
+   "quality": "high",
+   "note": null,
+   "display": {
+    "hd": "hd/video-regress-or-progress-tokyo-dome.jpg",
+    "list": "list/video-regress-or-progress-tokyo-dome.webp",
+    "listSize": [
+     480,
+     480
+    ],
+    "listFrom": "97b889c3aa99d19b6c5f2fd879a52fc9ec5ff50600d72e74e21b6f474395018a"
+   }
+  },
+  {
+   "key": "video-tour-99-discovery",
+   "target": {
+    "type": "video",
+    "id": "tour-99-discovery"
+   },
+   "title": "TOUR '99 DISCOVERY 영상물 표지",
+   "original": "../ag04_square/mrchildren_video/2001年06月21日 TOUR '99 DISCOVERY｜録音：1999年5月8日 at 国立代々木競技場第一体育館.jpg",
+   "archive": "Mr.Children DVD and Blu-ray｜SQUARE.zip",
+   "ext": "jpg",
+   "format": "JPEG",
+   "size": [
+    640,
+    640
+   ],
+   "bytes": 71725,
+   "sha256": "9c248640afac050d74f877e751860aed5aef31f183c2040f7eaeee08fad67579",
+   "rights": "권리자 소유 (아카이브 수록 영상물 표지)",
+   "quality": "high",
+   "note": null,
+   "display": {
+    "hd": "hd/video-tour-99-discovery.jpg",
+    "list": "list/video-tour-99-discovery.webp",
+    "listSize": [
+     480,
+     480
+    ],
+    "listFrom": "9c248640afac050d74f877e751860aed5aef31f183c2040f7eaeee08fad67579"
+   }
+  },
+  {
+   "key": "video-concert-tour-q-2000-2001",
+   "target": {
+    "type": "video",
+    "id": "concert-tour-q-2000-2001"
+   },
+   "title": "Mr.Children Concert Tour Q 2000〜2001 영상물 표지",
+   "original": "../ag04_square/mrchildren_video/2001年08月22日 Mr.Children Concert Tour Q 2000〜2001｜録音：2001年02月04日 at さいたまスーパーアリーナ.jpg",
+   "archive": "Mr.Children DVD and Blu-ray｜SQUARE.zip",
+   "ext": "jpg",
+   "format": "JPEG",
+   "size": [
+    640,
+    640
+   ],
+   "bytes": 80619,
+   "sha256": "6e6e55dd402446d636c4f49496191f7081f3b039b72683da7632401310a6be06",
+   "rights": "권리자 소유 (아카이브 수록 영상물 표지)",
+   "quality": "high",
+   "note": null,
+   "display": {
+    "hd": "hd/video-concert-tour-q-2000-2001.jpg",
+    "list": "list/video-concert-tour-q-2000-2001.webp",
+    "listSize": [
+     480,
+     480
+    ],
+    "listFrom": "6e6e55dd402446d636c4f49496191f7081f3b039b72683da7632401310a6be06"
+   }
+  },
+  {
+   "key": "video-concert-tour-popsaurus-2001",
+   "target": {
+    "type": "video",
+    "id": "concert-tour-popsaurus-2001"
+   },
+   "title": "Mr.Children CONCERT TOUR POPSAURUS 2001 영상물 표지",
+   "original": "../ag04_square/mrchildren_video/2002年01月01日 Mr.Children CONCERT TOUR POPSAURUS 2001｜録音：2001年08月26日.jpg",
+   "archive": "Mr.Children DVD and Blu-ray｜SQUARE.zip",
+   "ext": "jpg",
+   "format": "JPEG",
+   "size": [
+    640,
+    640
+   ],
+   "bytes": 132881,
+   "sha256": "a6ac1c77bf0f741a7db443087108a323fc2d728522b1122c69245c0c6e543dc5",
+   "rights": "권리자 소유 (아카이브 수록 영상물 표지)",
+   "quality": "high",
+   "note": null,
+   "display": {
+    "hd": "hd/video-concert-tour-popsaurus-2001.jpg",
+    "list": "list/video-concert-tour-popsaurus-2001.webp",
+    "listSize": [
+     480,
+     480
+    ],
+    "listFrom": "a6ac1c77bf0f741a7db443087108a323fc2d728522b1122c69245c0c6e543dc5"
+   }
+  },
+  {
+   "key": "video-wonederful-world-on-dec-21",
+   "target": {
+    "type": "video",
+    "id": "wonederful-world-on-dec-21"
+   },
+   "title": "wonederful world on DEC 21 영상물 표지",
+   "original": "../ag04_square/mrchildren_video/2003年03月26日 wonederful world on DEC 21｜録音：2002年12月21日 at 横浜アリーナ.jpg",
+   "archive": "Mr.Children DVD and Blu-ray｜SQUARE.zip",
+   "ext": "jpg",
+   "format": "JPEG",
+   "size": [
+    640,
+    640
+   ],
+   "bytes": 102549,
+   "sha256": "54ba8c79d62dda955d60a2a35f6c774551dced06d8a27b68e6539321e286c001",
+   "rights": "권리자 소유 (아카이브 수록 영상물 표지)",
+   "quality": "high",
+   "note": null,
+   "display": {
+    "hd": "hd/video-wonederful-world-on-dec-21.jpg",
+    "list": "list/video-wonederful-world-on-dec-21.webp",
+    "listSize": [
+     480,
+     480
+    ],
+    "listFrom": "54ba8c79d62dda955d60a2a35f6c774551dced06d8a27b68e6539321e286c001"
+   }
+  },
+  {
+   "key": "video-tour-2004-shifuku-no-oto",
+   "target": {
+    "type": "video",
+    "id": "tour-2004-shifuku-no-oto"
+   },
+   "title": "Mr.Children Tour 2004 シフクノオト 영상물 표지",
+   "original": "../ag04_square/mrchildren_video/2004年12月21日 Mr.Children Tour 2004 シフクノオト｜録音：2004年09月11日 - 12日 at 横浜国際総合競技場.jpg",
+   "archive": "Mr.Children DVD and Blu-ray｜SQUARE.zip",
+   "ext": "jpg",
+   "format": "JPEG",
+   "size": [
+    640,
+    640
+   ],
+   "bytes": 64363,
+   "sha256": "d46d71be375c9d14af90fbeb10af896b355ab455317073efd4e44d2874f6c101",
+   "rights": "권리자 소유 (아카이브 수록 영상물 표지)",
+   "quality": "high",
+   "note": null,
+   "display": {
+    "hd": "hd/video-tour-2004-shifuku-no-oto.jpg",
+    "list": "list/video-tour-2004-shifuku-no-oto.webp",
+    "listSize": [
+     480,
+     480
+    ],
+    "listFrom": "d46d71be375c9d14af90fbeb10af896b355ab455317073efd4e44d2874f6c101"
+   }
+  },
+  {
+   "key": "video-dome-tour-2005-i-love-u",
+   "target": {
+    "type": "video",
+    "id": "dome-tour-2005-i-love-u"
+   },
+   "title": "MR.CHILDREN DOME TOUR 2005 “I ♥ U” 〜FINAL IN TOKYO DOME〜 영상물 표지",
+   "original": "../ag04_square/mrchildren_video/2006年05月10日 MR.CHILDREN DOME TOUR 2005 “I ♥ U” 〜FINAL IN TOKYO DOME〜.jpg",
+   "archive": "Mr.Children DVD and Blu-ray｜SQUARE.zip",
+   "ext": "jpg",
+   "format": "JPEG",
+   "size": [
+    640,
+    640
+   ],
+   "bytes": 88589,
+   "sha256": "9391ff3287c77855bfb3edfb590186850f67cccdef1f60bd7edaef29c5645cce",
+   "rights": "권리자 소유 (아카이브 수록 영상물 표지)",
+   "quality": "high",
+   "note": null,
+   "display": {
+    "hd": "hd/video-dome-tour-2005-i-love-u.jpg",
+    "list": "list/video-dome-tour-2005-i-love-u.webp",
+    "listSize": [
+     480,
+     480
+    ],
+    "listFrom": "9391ff3287c77855bfb3edfb590186850f67cccdef1f60bd7edaef29c5645cce"
+   }
+  },
+  {
+   "key": "video-home-tour-2007",
+   "target": {
+    "type": "video",
+    "id": "home-tour-2007"
+   },
+   "title": "Mr.Children \"HOME\" TOUR 2007 영상물 표지",
+   "original": "../ag04_square/mrchildren_video/2007年11月14日 Mr.Children ”HOME” TOUR 2007｜録音：2007年06月15日 at 日本ガイシホール.jpg",
+   "archive": "Mr.Children DVD and Blu-ray｜SQUARE.zip",
+   "ext": "jpg",
+   "format": "JPEG",
+   "size": [
+    640,
+    640
+   ],
+   "bytes": 83408,
+   "sha256": "08f559c92c39b49244a21e421da4adfaba1b94a9366a75cfef682d42bb86509f",
+   "rights": "권리자 소유 (아카이브 수록 영상물 표지)",
+   "quality": "high",
+   "note": null,
+   "display": {
+    "hd": "hd/video-home-tour-2007.jpg",
+    "list": "list/video-home-tour-2007.webp",
+    "listSize": [
+     480,
+     480
+    ],
+    "listFrom": "08f559c92c39b49244a21e421da4adfaba1b94a9366a75cfef682d42bb86509f"
+   }
+  },
+  {
+   "key": "video-home-tour-2007-in-the-field",
+   "target": {
+    "type": "video",
+    "id": "home-tour-2007-in-the-field"
+   },
+   "title": "Mr.Children \"HOME\" TOUR 2007 〜in the field〜 영상물 표지",
+   "original": "../ag04_square/mrchildren_video/2008年08月06日 Mr.Children ”HOME” TOUR 2007 〜in the field〜｜録音：2007年09月08日 - 09日 at 日産スタジアム.jpg",
+   "archive": "Mr.Children DVD and Blu-ray｜SQUARE.zip",
+   "ext": "jpg",
+   "format": "JPEG",
+   "size": [
+    640,
+    640
+   ],
+   "bytes": 92002,
+   "sha256": "f8c038568138b4b78de225beaf6dbc441c518ee801def11d0f5458986e3e8094",
+   "rights": "권리자 소유 (아카이브 수록 영상물 표지)",
+   "quality": "high",
+   "note": null,
+   "display": {
+    "hd": "hd/video-home-tour-2007-in-the-field.jpg",
+    "list": "list/video-home-tour-2007-in-the-field.webp",
+    "listSize": [
+     480,
+     480
+    ],
+    "listFrom": "f8c038568138b4b78de225beaf6dbc441c518ee801def11d0f5458986e3e8094"
+   }
+  },
+  {
+   "key": "video-tour-2009-shumatsu",
+   "target": {
+    "type": "video",
+    "id": "tour-2009-shumatsu"
+   },
+   "title": "Mr.Children Tour 2009 〜終末のコンフィデンスソングス〜 영상물 표지",
+   "original": "../ag04_square/mrchildren_video/2009年11月11日 Mr.Children Tour 2009 〜終末のコンフィデンスソングス〜｜録音：2009年05月14日 - 15日 at 日本武道館.jpg",
+   "archive": "Mr.Children DVD and Blu-ray｜SQUARE.zip",
+   "ext": "jpg",
+   "format": "JPEG",
+   "size": [
+    640,
+    640
+   ],
+   "bytes": 153548,
+   "sha256": "b59adc6c7903edcae14000ae5da53a7cf6d5c5664ff14ec65634d190aa9e61e7",
+   "rights": "권리자 소유 (아카이브 수록 영상물 표지)",
+   "quality": "high",
+   "note": null,
+   "display": {
+    "hd": "hd/video-tour-2009-shumatsu.jpg",
+    "list": "list/video-tour-2009-shumatsu.webp",
+    "listSize": [
+     480,
+     480
+    ],
+    "listFrom": "b59adc6c7903edcae14000ae5da53a7cf6d5c5664ff14ec65634d190aa9e61e7"
+   }
+  },
+  {
+   "key": "video-dome-tour-2009-supermarket-fantasy",
+   "target": {
+    "type": "video",
+    "id": "dome-tour-2009-supermarket-fantasy"
+   },
+   "title": "Mr.Children DOME TOUR 2009 〜SUPERMARKET FANTASY〜 IN TOKYO DOME 영상물 표지",
+   "original": "../ag04_square/mrchildren_video/2010年05月10日 Mr.Children DOME TOUR 2009 〜SUPERMARKET FANTASY〜 IN TOKYO DOME｜録音：2009年12月24日、26日 - 27日 at 東京ドーム.jpg",
+   "archive": "Mr.Children DVD and Blu-ray｜SQUARE.zip",
+   "ext": "jpg",
+   "format": "JPEG",
+   "size": [
+    640,
+    640
+   ],
+   "bytes": 66981,
+   "sha256": "736dffcc87de72861b5ca7320d53eb92ac467d5c57388c2e0de48d70b52ed959",
+   "rights": "권리자 소유 (아카이브 수록 영상물 표지)",
+   "quality": "high",
+   "note": null,
+   "display": {
+    "hd": "hd/video-dome-tour-2009-supermarket-fantasy.jpg",
+    "list": "list/video-dome-tour-2009-supermarket-fantasy.webp",
+    "listSize": [
+     480,
+     480
+    ],
+    "listFrom": "736dffcc87de72861b5ca7320d53eb92ac467d5c57388c2e0de48d70b52ed959"
+   }
+  },
+  {
+   "key": "video-split-the-difference",
+   "target": {
+    "type": "video",
+    "id": "split-the-difference"
+   },
+   "title": "Split the Difference 영상물 표지",
+   "original": "../ag04_square/mrchildren_video/2010年11月10日 Split the Difference.jpg",
+   "archive": "Mr.Children DVD and Blu-ray｜SQUARE.zip",
+   "ext": "jpg",
+   "format": "JPEG",
+   "size": [
+    640,
+    640
+   ],
+   "bytes": 63014,
+   "sha256": "99068d86f3f570f1fe163268b59515669fc4702e263fd026b8b8c5949cdacb12",
+   "rights": "권리자 소유 (아카이브 수록 영상물 표지)",
+   "quality": "high",
+   "note": null,
+   "display": {
+    "hd": "hd/video-split-the-difference.jpg",
+    "list": "list/video-split-the-difference.webp",
+    "listSize": [
+     480,
+     480
+    ],
+    "listFrom": "99068d86f3f570f1fe163268b59515669fc4702e263fd026b8b8c5949cdacb12"
+   }
+  },
+  {
+   "key": "video-tour-2011-sense",
+   "target": {
+    "type": "video",
+    "id": "tour-2011-sense"
+   },
+   "title": "Mr.Children TOUR 2011 “SENSE” 영상물 표지",
+   "original": "../ag04_square/mrchildren_video/2011年11月23日 Mr.Children TOUR 2011 ”SENSE”.jpg",
+   "archive": "Mr.Children DVD and Blu-ray｜SQUARE.zip",
+   "ext": "jpg",
+   "format": "JPEG",
+   "size": [
+    640,
+    640
+   ],
+   "bytes": 158150,
+   "sha256": "9354d73de97d5df959f4985a182990b006f21918b76bcd982c780f9e2a3db81a",
+   "rights": "권리자 소유 (아카이브 수록 영상물 표지)",
+   "quality": "high",
+   "note": null,
+   "display": {
+    "hd": "hd/video-tour-2011-sense.jpg",
+    "list": "list/video-tour-2011-sense.webp",
+    "listSize": [
+     480,
+     480
+    ],
+    "listFrom": "9354d73de97d5df959f4985a182990b006f21918b76bcd982c780f9e2a3db81a"
+   }
+  },
+  {
+   "key": "video-stadium-tour-2011-sense-in-the-field",
+   "target": {
+    "type": "video",
+    "id": "stadium-tour-2011-sense-in-the-field"
+   },
+   "title": "Mr.Children STADIUM TOUR 2011 SENSE -in the field- 영상물 표지",
+   "original": "../ag04_square/mrchildren_video/2012年04月18日 Mr.Children STADIUM TOUR 2011 SENSE －in the field－｜録音：2011年09月19日 at 長居陸上競技場.jpg",
+   "archive": "Mr.Children DVD and Blu-ray｜SQUARE.zip",
+   "ext": "jpg",
+   "format": "JPEG",
+   "size": [
+    640,
+    640
+   ],
+   "bytes": 76804,
+   "sha256": "870bd0fdcb0f1803f0051e5f5eb7b255af3d3badd117597aefb5120970c42ea9",
+   "rights": "권리자 소유 (아카이브 수록 영상물 표지)",
+   "quality": "high",
+   "note": null,
+   "display": {
+    "hd": "hd/video-stadium-tour-2011-sense-in-the-field.jpg",
+    "list": "list/video-stadium-tour-2011-sense-in-the-field.webp",
+    "listSize": [
+     480,
+     480
+    ],
+    "listFrom": "870bd0fdcb0f1803f0051e5f5eb7b255af3d3badd117597aefb5120970c42ea9"
+   }
+  },
+  {
+   "key": "video-tour-popsaurus-2012",
+   "target": {
+    "type": "video",
+    "id": "tour-popsaurus-2012"
+   },
+   "title": "Mr.Children TOUR POPSAURUS 2012 영상물 표지",
+   "original": "../ag04_square/mrchildren_video/2012年12月19日 Mr.Children TOUR POPSAURUS 2012｜録音：2012年05月10日 at 京セラドーム大阪.jpg",
+   "archive": "Mr.Children DVD and Blu-ray｜SQUARE.zip",
+   "ext": "jpg",
+   "format": "JPEG",
+   "size": [
+    640,
+    640
+   ],
+   "bytes": 114283,
+   "sha256": "f005840b6c0a692b83a97b70ca61c31fa0dc0ee35a6049e825caf37b757958c7",
+   "rights": "권리자 소유 (아카이브 수록 영상물 표지)",
+   "quality": "high",
+   "note": null,
+   "display": {
+    "hd": "hd/video-tour-popsaurus-2012.jpg",
+    "list": "list/video-tour-popsaurus-2012.webp",
+    "listSize": [
+     480,
+     480
+    ],
+    "listFrom": "f005840b6c0a692b83a97b70ca61c31fa0dc0ee35a6049e825caf37b757958c7"
+   }
+  },
+  {
+   "key": "video-an-imitation-blood-orange-tour",
+   "target": {
+    "type": "video",
+    "id": "an-imitation-blood-orange-tour"
+   },
+   "title": "Mr.Children [(an imitation) blood orange] Tour 영상물 표지",
+   "original": "../ag04_square/mrchildren_video/2013年12月18日 Mr.Children［(an imitation) blood orange］Tour｜録音：2013年05月12日 at 盛岡市アイスアリーナ.jpg",
+   "archive": "Mr.Children DVD and Blu-ray｜SQUARE.zip",
+   "ext": "jpg",
+   "format": "JPEG",
+   "size": [
+    640,
+    640
+   ],
+   "bytes": 84323,
+   "sha256": "fb3cd0ff342f098d2230edd51098664008c79d51f193f8519285c9857977a54d",
+   "rights": "권리자 소유 (아카이브 수록 영상물 표지)",
+   "quality": "high",
+   "note": null,
+   "display": {
+    "hd": "hd/video-an-imitation-blood-orange-tour.jpg",
+    "list": "list/video-an-imitation-blood-orange-tour.webp",
+    "listSize": [
+     480,
+     480
+    ],
+    "listFrom": "fb3cd0ff342f098d2230edd51098664008c79d51f193f8519285c9857977a54d"
+   }
+  },
+  {
+   "key": "video-reflection-live-and-film",
+   "target": {
+    "type": "video",
+    "id": "reflection-live-and-film"
+   },
+   "title": "Mr.Children REFLECTION {Live & Film} 영상물 표지",
+   "original": "../ag04_square/mrchildren_video/2015年12月16日 REFLECTION {Live & Film}/01 2015年12月16日 LIVE『Mr.Children TOUR 2015 REFLECTION』.png",
+   "archive": "Mr.Children DVD and Blu-ray｜SQUARE.zip",
+   "ext": "png",
+   "format": "PNG",
+   "size": [
+    800,
+    800
+   ],
+   "bytes": 928815,
+   "sha256": "381370b9c2a5acbad8e23a22408561470ff05c739d382f7aeff3a77294f6c1e3",
+   "rights": "권리자 소유 (아카이브 수록 영상물 표지)",
+   "quality": "high",
+   "note": null,
+   "display": {
+    "hd": "hd/video-reflection-live-and-film.png",
+    "list": "list/video-reflection-live-and-film.webp",
+    "listSize": [
+     480,
+     480
+    ],
+    "listFrom": "381370b9c2a5acbad8e23a22408561470ff05c739d382f7aeff3a77294f6c1e3"
+   }
+  },
+  {
+   "key": "video-stadium-tour-2015-mikan",
+   "target": {
+    "type": "video",
+    "id": "stadium-tour-2015-mikan"
+   },
+   "title": "Mr.Children Stadium Tour 2015 未完 영상물 표지",
+   "original": "../ag04_square/mrchildren_video/2016年03月16日 Mr.Children Stadium Tour 2015 未完 [SQUARE].jpg",
+   "archive": "Mr.Children DVD and Blu-ray｜SQUARE.zip",
+   "ext": "jpg",
+   "format": "JPEG",
+   "size": [
+    1063,
+    1063
+   ],
+   "bytes": 270826,
+   "sha256": "67d6465be20ac948da09a32aaa4472d6d0211f8953c5b6140c21894653f39ba1",
+   "rights": "권리자 소유 (아카이브 수록 영상물 표지)",
+   "quality": "high",
+   "note": null,
+   "display": {
+    "hd": "hd/video-stadium-tour-2015-mikan.jpg",
+    "list": "list/video-stadium-tour-2015-mikan.webp",
+    "listSize": [
+     480,
+     480
+    ],
+    "listFrom": "67d6465be20ac948da09a32aaa4472d6d0211f8953c5b6140c21894653f39ba1"
+   }
+  },
+  {
+   "key": "video-hikari-no-atelier-documentary",
+   "target": {
+    "type": "video",
+    "id": "hikari-no-atelier-documentary"
+   },
+   "title": "Mr.Children、ヒカリノアトリエで虹の絵を描く 영상물 표지",
+   "original": "../ag04_square/mrchildren_video/2017年12月20日 Mr.Children、ヒカリノアトリエで虹の絵を描く.jpg",
+   "archive": "Mr.Children DVD and Blu-ray｜SQUARE.zip",
+   "ext": "jpg",
+   "format": "JPEG",
+   "size": [
+    640,
+    640
+   ],
+   "bytes": 116248,
+   "sha256": "26e81cd48146322225c17056f8a3efa2904c5594f0bbc37e8c43b8e9ac74badc",
+   "rights": "권리자 소유 (아카이브 수록 영상물 표지)",
+   "quality": "high",
+   "note": null,
+   "display": {
+    "hd": "hd/video-hikari-no-atelier-documentary.jpg",
+    "list": "list/video-hikari-no-atelier-documentary.webp",
+    "listSize": [
+     480,
+     480
+    ],
+    "listFrom": "26e81cd48146322225c17056f8a3efa2904c5594f0bbc37e8c43b8e9ac74badc"
+   }
+  },
+  {
+   "key": "video-thanksgiving-25-tour",
+   "target": {
+    "type": "video",
+    "id": "thanksgiving-25-tour"
+   },
+   "title": "Mr.Children DOME & STADIUM TOUR 2017 Thanksgiving 25 영상물 표지",
+   "original": "../ag04_square/mrchildren_video/2018年03月21日 Mr.Children DOME & STADIUM TOUR 2017 Thanksgiving 25.jpg",
+   "archive": "Mr.Children DVD and Blu-ray｜SQUARE.zip",
+   "ext": "jpg",
+   "format": "JPEG",
+   "size": [
+    640,
+    640
+   ],
+   "bytes": 132342,
+   "sha256": "e2f50c306dd6c6c4d825c965585cd1f20e81aa2636b23e894973bb8d5792be53",
+   "rights": "권리자 소유 (아카이브 수록 영상물 표지)",
+   "quality": "high",
+   "note": null,
+   "display": {
+    "hd": "hd/video-thanksgiving-25-tour.jpg",
+    "list": "list/video-thanksgiving-25-tour.webp",
+    "listSize": [
+     480,
+     480
+    ],
+    "listFrom": "e2f50c306dd6c6c4d825c965585cd1f20e81aa2636b23e894973bb8d5792be53"
+   }
+  },
+  {
+   "key": "video-tour-2018-19-juryoku-to-kokyu",
+   "target": {
+    "type": "video",
+    "id": "tour-2018-19-juryoku-to-kokyu"
+   },
+   "title": "Mr.Children Tour 2018-19 重力と呼吸 영상물 표지",
+   "original": "../ag04_square/mrchildren_video/2019年06月26日 Mr.Children Tour 2018-19 重力と呼吸｜録音：2018年12月23日 at 大阪城ホール [SQUARE].jpg",
+   "archive": "Mr.Children DVD and Blu-ray｜SQUARE.zip",
+   "ext": "jpg",
+   "format": "JPEG",
+   "size": [
+    800,
+    800
+   ],
+   "bytes": 167919,
+   "sha256": "c81f501937cb4aabbfeb3fe19f86d55e7a113770959750989857b8a964402e89",
+   "rights": "권리자 소유 (아카이브 수록 영상물 표지)",
+   "quality": "high",
+   "note": null,
+   "display": {
+    "hd": "hd/video-tour-2018-19-juryoku-to-kokyu.jpg",
+    "list": "list/video-tour-2018-19-juryoku-to-kokyu.webp",
+    "listSize": [
+     480,
+     480
+    ],
+    "listFrom": "c81f501937cb4aabbfeb3fe19f86d55e7a113770959750989857b8a964402e89"
+   }
+  },
+  {
+   "key": "video-dome-tour-2019-against-all-gravity",
+   "target": {
+    "type": "video",
+    "id": "dome-tour-2019-against-all-gravity"
+   },
+   "title": "Mr.Children Dome Tour 2019 “Against All GRAVITY” 영상물 표지",
+   "original": "../ag04_square/mrchildren_video/2019年12月25日 Mr.Children Dome Tour 2019 “Against All GRAVITY”｜録音：2019年05月20日 at TOKYO DOME [SQUARE].jpg",
+   "archive": "Mr.Children DVD and Blu-ray｜SQUARE.zip",
+   "ext": "jpg",
+   "format": "JPEG",
+   "size": [
+    800,
+    800
+   ],
+   "bytes": 228388,
+   "sha256": "cbfd453ed78dcd2db18e3c6dcd6d956d8bc556b4adb5df432a7c37ba7ce827a2",
+   "rights": "권리자 소유 (아카이브 수록 영상물 표지)",
+   "quality": "high",
+   "note": null,
+   "display": {
+    "hd": "hd/video-dome-tour-2019-against-all-gravity.jpg",
+    "list": "list/video-dome-tour-2019-against-all-gravity.webp",
+    "listSize": [
+     480,
+     480
+    ],
+    "listFrom": "cbfd453ed78dcd2db18e3c6dcd6d956d8bc556b4adb5df432a7c37ba7ce827a2"
+   }
+  },
+  {
+   "key": "video-tour-2022-hanseiki-e-no-entrance",
+   "target": {
+    "type": "video",
+    "id": "tour-2022-hanseiki-e-no-entrance"
+   },
+   "title": "Mr.Children 30th Anniversary Tour 半世紀へのエントランス 영상물 표지",
+   "original": "../ag04_square/mrchildren_video/2023年01月25日 Mr.Children 30th Anniversary Tour 半世紀へのエントランス [SQUARE].jpg",
+   "archive": "Mr.Children DVD and Blu-ray｜SQUARE.zip",
+   "ext": "jpg",
+   "format": "JPEG",
+   "size": [
+    2727,
+    2727
+   ],
+   "bytes": 565552,
+   "sha256": "3123d5dd7713b0895523b4f528426bb29b66668e78869469d7f501c51c1103ec",
+   "rights": "권리자 소유 (아카이브 수록 영상물 표지)",
+   "quality": "high",
+   "note": null,
+   "display": {
+    "hd": "hd/video-tour-2022-hanseiki-e-no-entrance.jpg",
+    "list": "list/video-tour-2022-hanseiki-e-no-entrance.webp",
+    "listSize": [
+     480,
+     480
+    ],
+    "listFrom": "3123d5dd7713b0895523b4f528426bb29b66668e78869469d7f501c51c1103ec"
+   }
+  },
+  {
+   "key": "video-miss-you-live",
+   "target": {
+    "type": "video",
+    "id": "miss-you-live"
+   },
+   "title": "miss you LIVE 영상물 표지",
+   "original": "../ag04_square/mrchildren_video/2025年06月25日 miss you LIVE｜1172✕1172.webp",
+   "archive": "Mr.Children DVD and Blu-ray｜SQUARE.zip",
+   "ext": "webp",
+   "format": "WEBP",
+   "size": [
+    1172,
+    1172
+   ],
+   "bytes": 382936,
+   "sha256": "b24d529c5c8f8adb937d8cc2ad8498cef9cef8c87dddc2fe64c24e87333b0ce8",
+   "rights": "권리자 소유 (아카이브 수록 영상물 표지)",
+   "quality": "high",
+   "note": null,
+   "display": {
+    "hd": "hd/video-miss-you-live.webp",
+    "list": "list/video-miss-you-live.webp",
+    "listSize": [
+     480,
+     480
+    ],
+    "listFrom": "b24d529c5c8f8adb937d8cc2ad8498cef9cef8c87dddc2fe64c24e87333b0ce8"
+   }
+  },
+  {
+   "key": "thanksgiving-25-1992-2002",
+   "target": {
+    "type": "work",
+    "id": "thanksgiving-25-1992-2002"
+   },
+   "title": "Mr.Children 1992-2002 Thanksgiving 25 재킷",
+   "original": "../ag06_covers/Mr.Children 1992-2002 Thanksgiving 25.jpg",
+   "archive": "AG06_NEW_MATERIALS",
+   "ext": "jpg",
+   "format": "JPEG",
+   "size": [
+    300,
+    300
+   ],
+   "bytes": 159905,
+   "sha256": "323780bd558a5628d89b6294487bb677caae6cb0c34c9fa695999e07e06e7b4f",
+   "rights": "권리자 소유 (아카이브 수록 음반·영상물 표지)",
+   "quality": "medium",
+   "note": "AG-06 신규 등록(디지털 베스트 앨범 공식 표지 · 원본 300×300 무손실 보존)",
+   "display": {
+    "hd": "hd/thanksgiving-25-1992-2002.jpg",
+    "list": "list/thanksgiving-25-1992-2002.webp",
+    "listSize": [
+     300,
+     300
+    ],
+    "listFrom": "323780bd558a5628d89b6294487bb677caae6cb0c34c9fa695999e07e06e7b4f"
+   }
+  },
+  {
+   "key": "thanksgiving-25-2003-2015",
+   "target": {
+    "type": "work",
+    "id": "thanksgiving-25-2003-2015"
+   },
+   "title": "Mr.Children 2003-2015 Thanksgiving 25 재킷",
+   "original": "../ag06_covers/Mr.Children 2003-2015 Thanksgiving 25.jpg",
+   "archive": "AG06_NEW_MATERIALS",
+   "ext": "jpg",
+   "format": "JPEG",
+   "size": [
+    300,
+    300
+   ],
+   "bytes": 159903,
+   "sha256": "9282e5421fc7e82479e2e5ac7e981d22e2b37e319d3b2baa354478efa5341976",
+   "rights": "권리자 소유 (아카이브 수록 음반·영상물 표지)",
+   "quality": "medium",
+   "note": "AG-06 신규 등록(디지털 베스트 앨범 공식 표지 · 원본 300×300 무손실 보존)",
+   "display": {
+    "hd": "hd/thanksgiving-25-2003-2015.jpg",
+    "list": "list/thanksgiving-25-2003-2015.webp",
+    "listSize": [
+     300,
+     300
+    ],
+    "listFrom": "9282e5421fc7e82479e2e5ac7e981d22e2b37e319d3b2baa354478efa5341976"
+   }
+  },
+  {
+   "key": "video-music-clips-alive",
+   "target": {
+    "type": "video",
+    "id": "music-clips-alive"
+   },
+   "title": "music clips ALIVE 영상물 표지",
+   "original": "../ag06_covers/1997年09月10日｜ALIVE [SQUARE].jpg",
+   "archive": "AG06_NEW_MATERIALS",
+   "ext": "jpg",
+   "format": "JPEG",
+   "size": [
+    340,
+    340
+   ],
+   "bytes": 22598,
+   "sha256": "1ab156ff5bfd8d2b5c4f831da156a8bb1d7b1c92539dde5140ce4344c04f1b73",
+   "rights": "권리자 소유 (아카이브 수록 음반·영상물 표지)",
+   "quality": "medium",
+   "note": "AG-06 신규 등록(VHS TFVQ-68022 표지 · 원본 340×340 무손실 보존 · 파일명 날짜 1997.09.10은 제공 파일 원명이며 공식 발매일은 1997.04.25)",
+   "display": {
+    "hd": "hd/video-music-clips-alive.jpg",
+    "list": "list/video-music-clips-alive.webp",
+    "listSize": [
+     340,
+     340
+    ],
+    "listFrom": "1ab156ff5bfd8d2b5c4f831da156a8bb1d7b1c92539dde5140ce4344c04f1b73"
+   }
+  },
+  {
+   "key": "video-regress-or-progress-document",
+   "target": {
+    "type": "video",
+    "id": "regress-or-progress-document"
+   },
+   "title": "regress or progress '96〜'97 DOCUMENT 영상물 표지",
+   "original": "../ag06_covers/1997年09月10日｜regress or progress '96～'97 DOCUMENT [SQUARE].jpg",
+   "archive": "AG06_NEW_MATERIALS",
+   "ext": "jpg",
+   "format": "JPEG",
+   "size": [
+    340,
+    340
+   ],
+   "bytes": 21067,
+   "sha256": "91f483821bef2d15ca0957ff220cd278571cc3b7124b0df069cb31b9640f738b",
+   "rights": "권리자 소유 (아카이브 수록 음반·영상물 표지)",
+   "quality": "medium",
+   "note": "AG-06 신규 등록(VHS 표지 · 원본 340×340 무손실 보존)",
+   "display": {
+    "hd": "hd/video-regress-or-progress-document.jpg",
+    "list": "list/video-regress-or-progress-document.webp",
+    "listSize": [
+     340,
+     340
+    ],
+    "listFrom": "91f483821bef2d15ca0957ff220cd278571cc3b7124b0df069cb31b9640f738b"
+   }
+  },
+  {
+   "key": "land-in-asia",
+   "target": {
+    "type": "work",
+    "id": "land-in-asia"
+   },
+   "title": "LAND IN ASIA 앨범 표지",
+   "original": "../ag06_covers/LAND IN ASIA [SQUARE].jpg",
+   "archive": "AG06_FINAL_ADDENDUM",
+   "ext": "jpg",
+   "format": "JPEG",
+   "size": [
+    408,
+    408
+   ],
+   "bytes": 65971,
+   "sha256": "3daf92312d4d81e15ce9579812278e417054b8a25d9f0f9991a6f7d4bb3c3c19",
+   "rights": "권리자 소유 (아카이브 수록 음반·영화 포스터 이미지)",
+   "quality": "medium",
+   "note": "1996년 아시아 지역 한정 공식 베스트 앨범 표지(원본 표지상 품번 MUS003-2 표기 확인 · 408×408 정사각형 원본 바이트 무손실 보존)",
+   "display": {
+    "hd": "hd/land-in-asia.jpg",
+    "list": "list/land-in-asia.webp",
+    "listSize": [
+     408,
+     408
+    ],
+    "listFrom": "3daf92312d4d81e15ce9579812278e417054b8a25d9f0f9991a6f7d4bb3c3c19"
+   }
+  },
+  {
+   "key": "video-gift-for-you",
+   "target": {
+    "type": "video",
+    "id": "gift-for-you"
+   },
+   "title": "Mr.Children「GIFT for you」 영화 포스터",
+   "original": "../ag06_covers/Mr.Children「GIFT for you」｜SQUARE.jpg",
+   "archive": "AG06_FINAL_ADDENDUM",
+   "ext": "jpg",
+   "format": "JPEG",
+   "size": [
+    1981,
+    1981
+   ],
+   "bytes": 864823,
+   "sha256": "eb88308a7ede798cabd18d6918f906814c49a36eba37dbe3252b589972633fe7",
+   "rights": "권리자 소유 (아카이브 수록 음반·영화 포스터 이미지)",
+   "quality": "high",
+   "note": "2022년 극장 공개 다큐멘터리 영화 공식 포스터(정사각형 구성 · 1981×1981 원본 바이트 무손실 보존 · 음반/패키지 표지가 아닌 극장용 영화 포스터)",
+   "display": {
+    "hd": "hd/video-gift-for-you.jpg",
+    "list": "list/video-gift-for-you.webp",
+    "listSize": [
+     480,
+     480
+    ],
+    "listFrom": "eb88308a7ede798cabd18d6918f906814c49a36eba37dbe3252b589972633fe7"
+   }
+  }
+ ]
+}

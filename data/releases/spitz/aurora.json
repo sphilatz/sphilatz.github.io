@@ -1,6 +1,6 @@
 {
  "label": "ポリドール",
- "catalog": "UPCH-1183",
+ "catalog": "POCH-1133",
  "format": "CD",
  "sources": [
   "off_aurora",
@@ -13,11 +13,11 @@
   ],
   [
    "형태",
-   "CD 1장 · 5곡"
+   "CD 1장 · 5곡 · 23:08"
   ],
   [
    "품번",
-   "UPCH-1183 (공식 사이트 현행 표기 · 최초 품번 미확인)"
+   "POCH-1133 (오리지널반) · UPCH-1183 (2002 리마스터반)"
   ],
   [
    "레이블",
@@ -33,7 +33,7 @@
   ],
   [
    "재발매",
-   "2002.10.16 리마스터(Stephen Marcussen) · 오리지널반 생산 종료"
+   "2002.10.16 리마스터(UPCH-1183) · 2008.12.17 SHM-CD(UPCH-1673) · 2017.07.05 30주년 LP(UPJH-9026)"
   ]
  ],
  "discs": [
@@ -42,31 +42,61 @@
     {
      "no": 1,
      "title": "魔法",
-     "song": "魔法"
+     "song": "魔法",
+     "duration": "4:31"
     },
     {
      "no": 2,
      "title": "田舎の生活",
-     "song": "田舎の生活"
+     "song": "田舎の生活",
+     "duration": "3:18"
     },
     {
      "no": 3,
      "title": "ナイフ",
-     "song": "ナイフ"
+     "song": "ナイフ",
+     "duration": "6:56"
     },
     {
      "no": 4,
      "title": "海ねこ",
-     "song": "海ねこ"
+     "song": "海ねこ",
+     "duration": "4:02"
     },
     {
      "no": 5,
      "title": "涙",
-     "song": "涙"
+     "song": "涙",
+     "duration": "4:21"
     }
    ]
   }
  ],
- "editions": [],
+ "editions": [
+  {
+   "label": "오리지널 CD",
+   "date": "1992-04-25",
+   "catalog": "POCH-1133",
+   "note": "최초 발매반(폴리도르 · 현재 생산 종료)"
+  },
+  {
+   "label": "리마스터 재발매 CD",
+   "date": "2002-10-16",
+   "catalog": "UPCH-1183",
+   "note": "Stephen Marcussen 리마스터링 · 라이너 노트 봉입 · 공식 사이트 현행 표기 품번"
+  },
+  {
+   "label": "SHM-CD 컬렉션",
+   "date": "2008-12-17",
+   "catalog": "UPCH-1673",
+   "note": "SHM-CD 사양 재발매"
+  },
+  {
+   "label": "결성 30주년 기념 아날로그 LP",
+   "date": "2017-07-05",
+   "catalog": "UPJH-9026",
+   "note": "완전 수주 한정 생산 12인치 중량반(180g)"
+  }
+ ],
  "id": "aurora"
 }

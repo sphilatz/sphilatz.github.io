@@ -1,0 +1,784 @@
+{
+  "slug": "single-17",
+  "updated": "2026-12-17",
+  "about": "스핏츠 17th Single 『運命の人』 심층 작품 해설·전곡 연구·Single/Album Version 및 「仲良し」 좌우 믹스 비교·제작진·참고문헌.",
+  "intro": [
+    "『運命の人』는 스핏츠가 1997년 11월 27일 발매한 17th 싱글이자, 이듬해 3월 나온 정규 8집 <a href=\"../../albums/fake-fur/index.html\">『フェイクファー』</a>의 선행 싱글이다. 4집 『Crispy!』부터 4년간 밴드의 황금기를 함께한 프로듀서 사사지 마사노리(笹路正徳)의 곁을 떠나, 카네이션의 키보디스트·편곡가 <strong>타나야 유이치(棚谷祐一)</strong>와 손잡고 셀프 프로듀스 체제로 전환한 새 장의 첫 싱글이다.",
+    "초판은 단책형 8cm CD(PODH-1387)로 발매되었고, 2000년 6월 28일 『Spitz Single Archives』 제17탄 12cm 맥시 싱글(POCH-1989)로 재발매되었다. 오리콘 주간 싱글 랭킹 최고 <strong>3위</strong>(등장 11주, 2차 집계 누계 287,450장)를 기록하며 새 체제의 기반을 굳혔다. 수록된 두 곡 모두 8집 『フェイクファー』에 다른 판본으로 담겨, 표제곡 <strong>「運命の人」</strong>은 반음 낮춰 완전히 다시 녹음한 Album Version(Key: D♭)으로, 커플링곡 <strong>「仲良し」</strong>는 기타 좌우(L/R) 채널을 뒤집은 무표기 Album Mix로 분기한다."
+  ],
+  "introRefs": [
+    "umj_poch1989",
+    "oricon_podh1387",
+    "official_bio",
+    "discogs_podh1387",
+    "jawiki_unmei",
+    "jawiki_fakefur",
+    "note_entame"
+  ],
+  "story": {
+    "title": "작품 해설",
+    "toc": "작품 해설",
+    "lede": "사사지 마사노리 체제를 마무리하고 타나야 유이치와 새 출발에 나선 1997년 가을의 제작 배경, 「スピカ」와의 선행 싱글 경합, 4개월 만의 재녹음 일화와 두 곡의 믹스 분기, 타케우치 테츠로의 블랙 유머 MV와 장기 수용사를 정리한다.",
+    "chapters": [
+      {
+        "id": "story-new-era",
+        "h": "사사지 마사노리로부터의 독립과 타나야 유이치 체제의 출범",
+        "body": [
+          "1995~1996년 연속 대히트와 70회 규모의 장기 투어 『SPITZ JAMBOREE TOUR '96-'97』(1996년 10월~1997년 5월)을 완주한 스핏츠는 1997년 가을 밴드사의 큰 갈림길에 섰다. 15th 싱글 <a href=\"../single-15/index.html\">『スカーレット』</a>(신곡 기준)를 끝으로 4년간 함께한 프로듀서 사사지 마사노리의 품을 떠나, 결성 10주년을 넘긴 시점에 밴드 주도의 셀프 프로듀스 체제로 방향을 전환한 것이다.",
+          "새 공동 프로듀서 겸 서포터로 합류한 인물이 당시 밴드 카네이션 소속이던 키보디스트·편곡가 <strong>타나야 유이치(棚谷祐一)</strong>다. 외부에서 방향을 지시하기보다 다섯 번째 멤버처럼 멤버들과 같은 눈높이에서 호흡을 맞춘 타나야와의 협업은 표제곡 「運命の人」에서 곧바로 색다른 사운드로 드러났다. 쿠사노 마사무네가 녹음에서 오랜만에 어쿠스틱 기타를 잡고, 타나야의 오르간·신시사이저·샘플러와 이토 토시하루(伊藤俊治)의 브레이크비트 프로그래밍이 어우러지며 모던한 팝 록 질감을 열었다.",
+          "다만 오랜 버팀목이던 사사지를 떠난 직후의 스튜디오 작업에는 적지 않은 갈등이 따랐다. 믹스다운의 음상과 방향성을 놓고 고심하던 분위기 속에서, 싱글 발매 불과 4개월 뒤 8집 『フェイクファー』에 수록할 때 멤버들이 싱글 완성도에 납득하지 못해 표제곡을 반음 낮춰 전면 재녹음하기에 이르렀다. 한편 드러머 사키야마 타츠오는 『ドラム・マガジン』 1998년 7월호 인터뷰에서 『フェイクファー』 시기의 연주에 대해 성장 과정에서 자신 안에서 가장 질 높은 연주가 아니었나 생각한다고 밝혀, 고투와 연주 완성도의 도약이 함께 맞물린 시기였음을 보여 주었다."
+        ],
+        "refs": [
+          "official_bio",
+          "jawiki_unmei",
+          "jawiki_fakefur",
+          "drums_1990s"
+        ]
+      },
+      {
+        "id": "story-selection-credits",
+        "h": "「スピカ」와의 선행 싱글 경합과 히토쿠치자카 스튜디오 녹음",
+        "body": [
+          "8집 『フェイクファー』의 첫 선행 싱글 자리를 놓고는 같은 1997년 가을에 녹음된 「スピカ」와 「運命の人」가 끝까지 경합했다. 최종적으로 새 체제의 변화를 가장 선명하게 알리는 「運命の人」가 17th 싱글 표제곡으로 뽑혔고, 「スピカ」는 이듬해 19th 양A면 싱글 <a href=\"../single-19/index.html\">『楓／スピカ』</a>와 1999년 <a href=\"../../albums/kachofugetsu/index.html\">『花鳥風月』</a>로 이어졌다. 커플링곡 「仲良し」 역시 애초에 쿠사노가 A면 후보로 쓴 곡이어서, 두 곡의 연번 배치(1번 「運命の人」 → 2번 「仲良し」)는 4개월 뒤 8집 4~5번 트랙 순서로 그대로 계승되었다.",
+          "베스트 음반 『RECYCLE Greatest Hits of SPITZ』 크레딧 전거에 따르면 표제곡 「運命の人」는 1997년 9~10월 히토쿠치자카 스튜디오(HITOKUCHI-ZAKA STUDIO)에서 녹음되고 같은 해 10월 믹스다운을 마쳤다. 녹음과 믹싱은 엔지니어 <strong>미야지마 테츠히로(宮島哲博)</strong>가 맡았고, 디렉터는 타케우치 오사무(竹内修)와 퍼스널 매니저 겸임 사카구치 유지(坂口優治)가 담당했다."
+        ],
+        "refs": [
+          "jawiki_unmei",
+          "jawiki_fakefur",
+          "discogs_podh1387",
+          "discogs_recycle",
+          "ystmokzk_kachofugetsu",
+          "weblio_kaede"
+        ]
+      },
+      {
+        "id": "story-editions-artwork",
+        "h": "8cm 초판·12cm 재발매반 판본 구분과 아트워크",
+        "body": [
+          "실물 싱글은 1997년 11월 27일 폴리도르 초판 8cm CD(PODH-1387, JAN 4988005208446, 발매 당시 5% 세금 포함 1,020엔·세금 별도 971엔)와 2000년 6월 28일 『Spitz Single Archives』 제17탄 12cm 맥시 재발매반(POCH-1989, JAN 4988005248282, 리뉴얼 표지·초회 ‘Spitz’ 로고 각인 플라스틱 케이스) 두 판본으로 나왔다. 두 판본 모두 보너스 트랙이나 가라오케·부속 영상 없이 순수 2곡(약 7분 51초) 구성이며 현재 모두 제조가 중단되었다.",
+          "스핏츠 공식 디스코그래피 페이지에는 초판 발매일과 2000년 재발매 품번 POCH-1989가 함께 적혀 있으나 초판 8cm 품번은 PODH-1387이다. 스핏츠 명의의 단독 7인치 아날로그 싱글은 확인되지 않으며(2022년 7인치 『RAINY／運命の人』은 타 아티스트 ‘月の満ちかけ’의 커버반), 디지털에서는 『CYCLE HIT 1997-2005』 및 2026년 35주년 한정 플레이리스트 <a href=\"../../albums/cyclehit-playlist-2025-1991/index.html\">『CYCLE HIT PLAYLIST 2025→1991』</a>(35번 트랙)로 싱글 버전 「運命の人」이 제공된다. 반면 아트워크 개별 사진작가·모델·촬영지는 1차 자료로 확인되지 않았다(팬 조사 블로그에서 지바현 항공과학박물관을 거론하나 공식 확인 없음)."
+        ],
+        "refs": [
+          "umj_poch1989",
+          "oricon_podh1387",
+          "discogs_podh1387",
+          "discogs_master_unmei",
+          "jawiki_spitz_works",
+          "samo_singles",
+          "hmv_tsuki_7inch",
+          "spiloca_covers",
+          "yt_unmei_topic",
+          "umj_upjh9032",
+          "umj_20171002"
+        ]
+      },
+      {
+        "id": "story-mv-commercial",
+        "h": "타케우치 테츠로의 블랙 유머 MV, 오리콘 3위와 장기 수용",
+        "body": [
+          "표제곡 공식 뮤직비디오는 타케우치 테츠로(竹内鉄郎)가 감독했다. 들것에 실려 수술실로 옮겨진 스핏츠 멤버 4명을 배우 <strong>야마모토 류지(山本竜二)</strong>가 의사 역으로 맞이하는 블랙 유머와 부조리극 색채의 영상으로, 2000년 <a href=\"../../videos/soratovideo-3/index.html\">『ソラトビデオ3』</a>에 처음 수록된 뒤 <a href=\"../../videos/soratovideo-custom/index.html\">『ソラトビデオ・カスタム』</a>과 <a href=\"../../videos/soratovideo-complete/index.html\">『ソラトビデオCOMPLETE 1991-2011』</a>에 담겼으며 공식 YouTube 채널에서도 1,200만 회 이상 재생되었다.",
+          "상업적으로는 1995~1996년의 폭발적 과열기가 진정된 시점에 별도 타이업 없이 출발했음에도 <strong>오리콘 주간 싱글 랭킹 최고 3위</strong>(등장 11주, 1997년 12월 월간 9위, 1998년 연간 85위)에 올랐다. 2차 집계 누계 판매량은 <strong>287,450장</strong>(스핏츠 역대 CD 싱글 9위)으로, 이어지는 8집 관련 싱글 『冷たい頬／謝々！』(88,040장)와 『楓／スピカ』(142,060장)를 크게 웃돌며 새 체제가 안정적으로 자리 잡는 발판이 되었다. 이후 1999년 영화 『月光の囁き』 주제가, 2010년대 방송·드라마·CM 기용과 2012년 공연 재개, 2024년 오비히로 시크릿 세션 수록에 이르기까지 꾸준히 재조명되었다."
+        ],
+        "refs": [
+          "oricon_podh1387",
+          "jawiki_unmei",
+          "note_entame",
+          "official_video05",
+          "official_video06",
+          "official_video11",
+          "jawiki_soratovideo3",
+          "jawiki_takeuchi",
+          "yt_unmei_mv",
+          "nfaj_gekko",
+          "natalie_gekko",
+          "jawiki_kusano",
+          "official_news_5088",
+          "natalie_kitazawa",
+          "cdjournal_nantyara",
+          "official_video17",
+          "official_album14",
+          "official_video20"
+        ]
+      }
+    ]
+  },
+  "creditsSection": {
+    "id": "credits",
+    "title": "제작진 및 참여진",
+    "toc": "제작진",
+    "lede": "초판 8cm 싱글(PODH-1387)·『RECYCLE』 크레딧 및 관련 데이터베이스에서 확인된 제작진과 연주자 정보다. 트랙별 참여자 차이(이토 토시하루의 Track 1 단독 참여, 타나야 유이치의 악기 구분)를 분리해 기재했다.",
+    "groups": [
+      {
+        "category": "core-staff",
+        "items": [
+          {
+            "role": "프로듀서 · 편곡",
+            "roleOriginal": "Produced & Arranged by",
+            "entries": [
+              {
+                "name": "스핏츠",
+                "original": "スピッツ",
+                "works": "전곡 (트랙 01~02)"
+              },
+              {
+                "name": "타나야 유이치",
+                "original": "棚谷祐一",
+                "works": "전곡 (트랙 01~02)"
+              }
+            ],
+            "refs": [
+              "jawiki_unmei",
+              "discogs_podh1387"
+            ]
+          },
+          {
+            "role": "작사 · 작곡",
+            "entries": [
+              {
+                "name": "쿠사노 마사무네",
+                "original": "草野正宗",
+                "works": "전곡 (트랙 01~02)"
+              }
+            ],
+            "refs": [
+              "jawiki_unmei"
+            ]
+          },
+          {
+            "role": "디렉터 · 매니지먼트",
+            "entries": [
+              {
+                "name": "타케우치 오사무",
+                "original": "竹内修",
+                "note": "Director"
+              },
+              {
+                "name": "사카구치 유지",
+                "original": "坂口優治",
+                "note": "Director / Personal Manager 겸임"
+              }
+            ],
+            "refs": [
+              "discogs_podh1387"
+            ]
+          }
+        ]
+      },
+      {
+        "category": "musicians",
+        "items": [
+          {
+            "role": "스핏츠",
+            "entries": [
+              {
+                "name": "쿠사노 마사무네",
+                "original": "草野マサムネ",
+                "instrument": "Vocals, Guitars (Track 1 어쿠스틱 기타 연주; Track 2는 Vocals 단독 표기와 vocal/guitar 일괄 표기가 공존)"
+              },
+              {
+                "name": "미와 테츠야",
+                "original": "三輪テツヤ",
+                "instrument": "Guitars"
+              },
+              {
+                "name": "타무라 아키히로",
+                "original": "田村明浩",
+                "instrument": "Bass Guitar"
+              },
+              {
+                "name": "사키야마 타츠오",
+                "original": "﨑山龍男",
+                "instrument": "Drums (Track 2 Drums, Percussion)"
+              }
+            ],
+            "refs": [
+              "jawiki_unmei",
+              "discogs_podh1387"
+            ]
+          }
+        ]
+      },
+      {
+        "category": "support-musicians",
+        "items": [
+          {
+            "role": "건반 · 프로그래밍",
+            "entries": [
+              {
+                "name": "타나야 유이치",
+                "original": "棚谷祐一",
+                "instrument": "Organ, Synthesizer, Sampler (Track 1) / Acoustic Piano, Organ (Track 2)"
+              },
+              {
+                "name": "이토 토시하루",
+                "original": "伊藤俊治",
+                "instrument": "Programming",
+                "works": "「運命の人」 (트랙 01 단독 참여)"
+              }
+            ],
+            "refs": [
+              "jawiki_unmei"
+            ]
+          }
+        ]
+      },
+      {
+        "category": "recording-sound",
+        "items": [
+          {
+            "role": "녹음 · 믹싱 엔지니어",
+            "roleOriginal": "Recorded & Mixed by",
+            "entries": [
+              {
+                "name": "미야지마 테츠히로",
+                "original": "宮島哲博",
+                "note": "Track 1 1997년 9~10월 HITOKUCHI-ZAKA STUDIO 녹음·10월 믹스 (Track 2 스튜디오는 개별 미확인)"
+              }
+            ],
+            "refs": [
+              "discogs_podh1387",
+              "discogs_recycle"
+            ]
+          }
+        ]
+      },
+      {
+        "category": "cinematography-post",
+        "items": [
+          {
+            "role": "뮤직비디오 감독 · 출연",
+            "entries": [
+              {
+                "name": "타케우치 테츠로",
+                "original": "竹内鉄郎",
+                "works": "「運命の人」 공식 뮤직비디오 감독"
+              },
+              {
+                "name": "야마모토 류지",
+                "original": "山本竜二",
+                "works": "「運命の人」 MV 의사 역 출연"
+              }
+            ],
+            "refs": [
+              "jawiki_unmei",
+              "jawiki_takeuchi",
+              "jawiki_soratovideo3"
+            ]
+          }
+        ]
+      },
+      {
+        "category": "production-distribution",
+        "items": [
+          {
+            "role": "레이블 · 발매사",
+            "entries": [
+              {
+                "name": "폴리도르",
+                "original": "Polydor (Polygram K.K.)",
+                "note": "1997년 8cm 초판(PODH-1387 · JAN 4988005208446)"
+              },
+              {
+                "name": "폴리도르 / 유니버설 뮤직 재팬",
+                "original": "Polydor / UNIVERSAL MUSIC JAPAN",
+                "note": "2000년 12cm 재발매반(POCH-1989 · JAN 4988005248282)"
+              }
+            ],
+            "refs": [
+              "discogs_podh1387",
+              "umj_poch1989"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "songs": {
+    "track-01": {
+      "body": [
+        "1997년 11월 27일 발매된 17th 싱글 표제곡으로, 타나야 유이치 공동 프로듀스 체제의 신호탄이 된 대표곡이다. 4/4박자, 템포 BPM 106 안팎, 오리지널 싱글 버전은 <strong>D장조(5분 11초, 2017년 리마스터 디지털 5분 09초)</strong>이며, 2차 악보 자료상 JASRAC 작품 코드는 053-5855-8이다. 팬 아카이브에 따르면 곡의 원형은 1995년경 만들어졌고 「ベティちゃん」「ピンキー」 같은 가제가 붙어 있었다. 1절 B멜로디 끝부분의 가사는 당초 영어식 구어 ‘굿’으로 마무리하려다 오자와 겐지 느낌이 난다는 이유로 고쳤다는 일화가 널리 알려져 있으며, CINRA(2023)는 버스 흔들림이라는 평범한 일상과 인생의 의미라는 거창한 주제를 첫머리에 나란히 놓아 ‘찢겨 나감’의 미학을 빚어낸 대표작으로 꼽았다.",
+        "음원 계보에서 가장 중요한 지점은 <strong>1997년 싱글판(Key: D)과 1998년 8집 <a href=\"../../albums/fake-fur/index.html#track-04\">『フェイクファー』</a> 앨범판(Key: D♭)이 완전히 별도로 녹음된 다른 테이크</strong>라는 사실이다. 멤버들이 싱글 키가 다소 높고 완성도에 아쉬움이 남는다고 판단해, 피치 조정이 아니라 반음 낮춘 키로 1997년 말~1998년 1월경 전면 재녹음했다. 비교 검증에 따르면 Album Version은 ① 반음 낮은 D♭장조이고 ② 싱글판 C멜로디에 있던 돌림노래 코러스가 빠졌으며 ③ 아우트로 드럼 솔로에 짧은 베이스 프레이즈가 더해졌다(Apple Music 크레딧에도 Single Version과 달리 이토 토시하루 표기가 없다). 싱글판은 1999년 <a href=\"../../albums/recycle-greatest-hits/index.html\">『RECYCLE』</a>과 <a href=\"../../albums/cyclehit-1997-2005/index.html#track-02\">『CYCLE HIT 1997-2005』</a>(2006·2017·LP)에 계승되었다.",
+        "발매 당시에는 타이업이 없었으나 1999년 10월 개봉한 시오타 아키히코 감독의 영화 『月光の囁き』 주제가로 깊은 인상을 남겼고, 이 인연이 시오타 감독의 차기작 『害虫』(2002) 삽입곡 작사·작곡 의뢰로 이어졌다. 이후 닛폰TV 『有吉ゼミ』 삽입곡(2013~), MBS·TBS 드라마 『伊藤くん A to E』 제7·8화 엔딩 테마(2017), 배우 안(杏)의 『CYCLE HIT』 TV-CM 커버(2017)로 꾸준히 재조명되었다. 공연에서는 1998년 투어 이후 오랫동안 세트리스트에서 빠져 사실상 ‘봉인’ 상태였으나, 2012년 팬클럽 투어와 『ROCK IN JAPAN FESTIVAL 2012』에서 다시 선보이며 무대로 돌아왔다. 이후 반음 낮춘 편곡으로 <a href=\"../../videos/samenai-2016/index.html\">『醒めない』</a>(2017), <a href=\"../../videos/thirty30fifty50/index.html\">『THIRTY30FIFTY50』</a>(2017), <a href=\"../../videos/go-go-scandinavia-8/index.html\">『GO!GO!スカンジナビア vol.8』</a>에 잇달아 실렸고, 2021년 오비히로 옛 후타바 유치원 시크릿 세션 <a href=\"../../videos/yasashii-spitz-obihiro/index.html\">『劇場版 優しいスピッツ a secret session in Obihiro』</a>(2024년 BD·CD·Dolby Atmos 출시)에서는 마지막 곡을 장식했다."
+      ],
+      "table": {
+        "caption": "「運命の人」 주요 공식 음원 버전 비교 (반음 하향 완전 재녹음 구분)",
+        "head": [
+          "버전 구분",
+          "키 · 길이",
+          "주요 음향·크레딧 차이",
+          "수록 음반·매체"
+        ],
+        "rows": [
+          [
+            "Single Version (1997.09~10)",
+            "Key: D · 5:11 (2017 디지털 5:09)",
+            "오리지널 녹음(히토쿠치자카 스튜디오, 미야지마 믹스). C멜로디 돌림노래 코러스 있음. 이토 토시하루 프로그래밍 참여",
+            "17th 싱글(PODH-1387 / POCH-1989), 『RECYCLE』, 『CYCLE HIT 1997-2005』(2006/2017/LP), 『CYCLE HIT PLAYLIST 2025→1991』"
+          ],
+          [
+            "Album Version (1997 말~1998 초)",
+            "Key: D♭ (반음 하향) · 5:11",
+            "피치 가공이 아닌 전면 재녹음. C멜로디 돌림노래 없음, 아우트로 드럼 솔로에 짧은 베이스 추가",
+            "8집 『フェイクファー』(Track 04, 1998 CD/LP · 2002 리마스터 · 2017 LP · 디지털)"
+          ],
+          [
+            "a secret session in Obihiro (2021.10)",
+            "세션 라이브 · 5:13",
+            "오비히로 옛 후타바 유치원 원사 수록. 타카야마 토오루 Dolby Atmos 대응",
+            "『劇場版 優しいスピッツ a secret session in Obihiro』(2024.06.19 수주 한정 BD/DVD 부속 CD·디지털)"
+          ]
+        ]
+      },
+      "refs": [
+        "jawiki_unmei",
+        "jawiki_fakefur",
+        "discogs_recycle",
+        "apple_unmei",
+        "chordwiki_unmei",
+        "tunebat_unmei",
+        "cinra_2023",
+        "livedoor_kamishiraishi",
+        "official_obihiro",
+        "jawiki_obihiro",
+        "apple_obihiro",
+        "fan_spifake",
+        "live_spitz1998",
+        "blog_unmei_unseal",
+        "jdwyl_unmei",
+        "barks_2018",
+        "drums_1990s"
+      ]
+    },
+    "track-02": {
+      "body": [
+        "원래 쿠사노 마사무네가 싱글 A면 후보로 썼다가 표제곡으로 「運命の人」가 선정되면서 17th 싱글 2번 트랙에 자리 잡은 곡이다. BPM 98, 4/4박자, F장조의 단출한 구성으로, 기타의 섬세한 F–Fadd9–Fsus4–F 아르페지오로 문을 열어 2분 40초(앨범판 2분 41초) 안에 애틋한 선율을 응축했다. 프로그래밍의 이토 토시하루 없이 밴드 4명과 타나야 유이치(어쿠스틱 피아노·오르간) 5인 편성으로 유기적인 밴드 울림을 빚어냈으며, 친구 관계의 울타리 안에서 품은 짝사랑의 씁쓸한 감정을 평이한 말로 풀어내 커플링곡임에도 두터운 팬층을 모았다.",
+        "음원 판본에서는 <strong>싱글판(2분 40초)과 8집 <a href=\"../../albums/fake-fur/index.html#track-05\">『フェイクファー』</a> 수록판(2분 41초) 사이의 무표기 좌우(L/R) 믹스 차이</strong>가 핵심이다. 8집 트랙리스트에는 「運命の人 (Album Version)」이나 「スカーレット (Album Mix)」와 달리 별도 버전 표기가 없지만, 실제로는 앨범 수록 과정에서 기타 채널의 좌우 배치를 싱글판과 반대로 뒤집었다(Wikipedia 『フェイクファー』에 따르면 특별한 음악적 의도라기보다 ‘단순한 장난’이었다고 전해진다). 이 때문에 스페셜 앨범 『花鳥風月』·『花鳥風月+』에 실리지 않았고, 현재 Apple Music·YouTube Topic 등 주요 디지털 서비스에서 들을 수 있는 음원도 모두 1998년 8집 좌우 반전 믹스여서 오리지널 정위의 싱글 버전은 CD 싱글에서만 들을 수 있는 희귀 음원으로 남아 있다(2000년 12cm POCH-1989의 파형 일치 여부는 미확인).",
+        "발매 약 9년 뒤인 2006년 6월 후지TV 애니메이션 『ハチミツとクローバーII』 제1화 삽입곡으로 쓰이며 새 청취층을 얻었다. 공연에서는 1998년 이후 약 20년간 자취를 감췄으나, 2018년 합동 공연 『EARTH×HEART LIVE 2018』에서 이 곡을 가장 좋아하는 노래로 꼽던 후배 밴드 sumika의 카타오카 켄타(片岡健太)를 위해 스핏츠가 앙코르에서 아무 예고 없이 20년 만에 깜짝 연주하고 퇴장한 일화가 큰 화제를 모았다. 이후 2022년 팬클럽 투어 <a href=\"../../videos/go-go-scandinavia-8/index.html\">『GO!GO!スカンジナビア vol.8』</a> 본편 11번 트랙(센터 스테이지 첫 곡)으로 연주되어 팬클럽 한정 영상 작품에도 수록되었다(공식 뮤직비디오는 미제작)."
+      ],
+      "table": {
+        "caption": "「仲良し」 스튜디오 믹스 비교 (무표기 좌우 채널 반전)",
+        "head": [
+          "버전 구분",
+          "길이",
+          "확인된 믹스 차이",
+          "수록 음반 및 접근성"
+        ],
+        "rows": [
+          [
+            "Single Version",
+            "2:40",
+            "1997년 오리지널 기타 좌우(L/R) 정위",
+            "17th 싱글(PODH-1387; POCH-1989 동일 마스터 여부는 실물 미대조) — 앨범·『花鳥風月+』·주요 디지털 미수록"
+          ],
+          [
+            "Album Mix (버전 표기 없음)",
+            "2:41",
+            "싱글판 대비 기타 채널 좌우(L/R) 반전 배치",
+            "8집 『フェイクファー』(Track 05, 1998 CD/LP · 2002 리마스터 · 2017 LP) 및 현행 주요 디지털·스트리밍"
+          ]
+        ]
+      },
+      "refs": [
+        "jawiki_unmei",
+        "jawiki_fakefur",
+        "jawiki_kachofugetsu",
+        "apple_nakayoshi",
+        "yt_nakayoshi_topic",
+        "chordwiki_nakayoshi",
+        "note_nakayoshi",
+        "coconuts_sumika",
+        "hapiuta_spitz",
+        "official_video20",
+        "blog_gosca8",
+        "fan_spifake"
+      ]
+    }
+  },
+  "refs": {
+    "official_bio": {
+      "title": "BIOGRAPHY | SPITZ OFFICIAL WEB SITE",
+      "pub": "SPITZ OFFICIAL WEB SITE",
+      "url": "https://spitz-web.com/profile/biography/",
+      "kind": "공식 자료",
+      "note": "1997~1998년 투어 및 발매 연혁 확인"
+    },
+    "official_album14": {
+      "title": "小さな生き物 | SPITZ OFFICIAL WEB SITE",
+      "pub": "SPITZ OFFICIAL WEB SITE",
+      "url": "https://spitz-web.com/discography/album-14/",
+      "kind": "공식 자료",
+      "note": "『小さな生き物』 디럭스 특전 요코하마 BLITZ 라이브 수록 확인"
+    },
+    "official_video05": {
+      "title": "ソラトビデオ3 | SPITZ OFFICIAL WEB SITE",
+      "pub": "SPITZ OFFICIAL WEB SITE",
+      "url": "https://spitz-web.com/discography/video-05/",
+      "kind": "공식 자료",
+      "note": "『ソラトビデオ3』 9번 트랙 MV 최초 상품화 확인"
+    },
+    "official_video06": {
+      "title": "ソラトビデオ・カスタム | SPITZ OFFICIAL WEB SITE",
+      "pub": "SPITZ OFFICIAL WEB SITE",
+      "url": "https://spitz-web.com/discography/video-06/",
+      "kind": "공식 자료",
+      "note": "『ソラトビデオ・カスタム』 14번 트랙 MV 수록 확인"
+    },
+    "official_video11": {
+      "title": "ソラトビデオCOMPLETE 1991-2011 | SPITZ OFFICIAL WEB SITE",
+      "pub": "SPITZ OFFICIAL WEB SITE",
+      "url": "https://spitz-web.com/discography/video-11/",
+      "kind": "공식 자료",
+      "note": "『ソラトビデオCOMPLETE 1991-2011』 DISC1 16번 트랙 MV 수록 확인"
+    },
+    "official_video17": {
+      "title": "SPITZ 30th ANNIVERSARY TOUR “THIRTY30FIFTY50”",
+      "pub": "SPITZ OFFICIAL WEB SITE",
+      "url": "https://spitz-web.com/discography/video-17/",
+      "kind": "공식 자료",
+      "note": "『THIRTY30FIFTY50』 19번 트랙 및 디럭스 LIVE CD 수록 확인"
+    },
+    "official_video20": {
+      "title": "Spitzbergen 30th Anniversary Tour “GO!GO!スカンジナビア vol.8”",
+      "pub": "SPITZ OFFICIAL WEB SITE",
+      "url": "https://spitz-web.com/discography/video-20/",
+      "kind": "공식 자료",
+      "note": "팬클럽 한정 영상 「仲良し」(11)·「運命の人」(16) 동시 수록 확인"
+    },
+    "official_obihiro": {
+      "title": "Blu-ray & DVD『劇場版 優しいスピッツ a secret session in Obihiro",
+      "pub": "SPITZ OFFICIAL WEB SITE",
+      "url": "https://spitz-web.com/news/7455/",
+      "kind": "공식 자료",
+      "note": "2024.06.19 오비히로 세션 BD/DVD+CD 및 디지털 공개 확인"
+    },
+    "official_news_5088": {
+      "title": "30th Anniversary BOX-』のTVCMに女優・杏さんが出演！ - Spitz",
+      "pub": "SPITZ OFFICIAL WEB SITE",
+      "url": "https://spitz-web.com/news/5088/",
+      "kind": "공식 자료",
+      "note": "2017년 배우 안(杏) 『CYCLE HIT』 TV-CM 가창 커버 확인"
+    },
+    "umj_poch1989": {
+      "title": "スピッツ SPITZ - 運命の人[CD MAXI] - ユニバーサル ミュージック",
+      "pub": "UNIVERSAL MUSIC JAPAN",
+      "url": "https://www.universal-music.co.jp/spitz/products/poch-1989/",
+      "kind": "공식 자료(음반사)",
+      "note": "2000.06.28 12cm 재발매반(POCH-1989)·2곡 구성 확인"
+    },
+    "umj_upjh9032": {
+      "title": "フェイクファー [完全受注限定生産][アナログ] - スピッツ",
+      "pub": "UNIVERSAL MUSIC JAPAN",
+      "url": "https://www.universal-music.co.jp/spitz/products/upjh-9032/",
+      "kind": "공식 자료(음반사)",
+      "note": "2017년 8집 30주년 LP(UPJH-9032) 수록 확인"
+    },
+    "umj_20171002": {
+      "title": "2017年7月5日(水)に発売された『CYCLE HIT 1991-2017 Spitz",
+      "pub": "UNIVERSAL MUSIC JAPAN",
+      "url": "https://www.universal-music.co.jp/spitz/news/2017-10-02/",
+      "kind": "공식 자료(음반사)",
+      "note": "2017년 『CYCLE HIT』 아날로그 BOX 발매 안내"
+    },
+    "oricon_podh1387": {
+      "title": "運命の人 | スピッツ - オリコンニュース（ORICON NEWS）",
+      "pub": "ORICON NEWS",
+      "url": "https://www.oricon.co.jp/prof/96133/products/195355/2/",
+      "kind": "공식 차트·매체",
+      "note": "오리콘 주간 최고 3위·등장 11주·초판 발매일 확인"
+    },
+    "discogs_podh1387": {
+      "title": "スピッツ – 運命の人 – CD (Mini, Single, Stereo), 1997 [r5981613]",
+      "pub": "Discogs",
+      "url": "https://www.discogs.com/release/5981613-%E3%82%B9%E3%83%94%E3%83%83%E3%83%84-%E9%81%8B%E5%91%BD%E3%81%AE%E4%BA%BA",
+      "kind": "음반 데이터베이스",
+      "note": "초판 8cm(PODH-1387)·Polydor·미야지마·타케우치·사카구치 크레딧 확인"
+    },
+    "discogs_master_unmei": {
+      "title": "スピッツ – 運命の人 | Releases - Discogs",
+      "pub": "Discogs",
+      "url": "https://www.discogs.com/ja/master/3740001-%E3%82%B9%E3%83%94%E3%83%83%E3%83%84-%E9%81%8B%E5%91%BD%E3%81%AE%E4%BA%BA",
+      "kind": "음반 데이터베이스",
+      "note": "초판·견본반 판본 목록 확인"
+    },
+    "discogs_recycle": {
+      "title": "Recycle - Greatest Hits Of Spitz - Discogs",
+      "pub": "Discogs",
+      "url": "https://www.discogs.com/release/23555123-Spitz-Recycle-Greatest-Hits-Of-Spitz",
+      "kind": "음반 데이터베이스",
+      "note": "1997.09~10 히토쿠치자카 스튜디오 녹음·믹스 크레딧 확인"
+    },
+    "apple_unmei": {
+      "title": "運命の人 - スピッツの曲（歌詞付き） - Apple Music",
+      "pub": "Apple Music",
+      "url": "https://music.apple.com/jp/song/%E9%81%8B%E5%91%BD%E3%81%AE%E4%BA%BA/1440893421",
+      "kind": "공식 음원 배급",
+      "note": "싱글/앨범 버전 디지털 크레딧 및 길이(5:09) 확인"
+    },
+    "apple_nakayoshi": {
+      "title": "仲良し - スピッツの曲（歌詞付き） - Apple Music",
+      "pub": "Apple Music",
+      "url": "https://music.apple.com/jp/song/%E4%BB%B2%E8%89%AF%E3%81%97/1440649493",
+      "kind": "공식 음원 배급",
+      "note": "디지털 「仲良し」가 8집 수록 음원(2:41)임 확인"
+    },
+    "apple_obihiro": {
+      "title": "‎劇場版 優しいスピッツ a secret session in Obihiro - Apple Music",
+      "pub": "Apple Music",
+      "url": "https://music.apple.com/jp/album/yasashii-spitz-a-secret-session-in-obihiro/1750477923",
+      "kind": "공식 음원 배급",
+      "note": "2021년 오비히로 세션판(5:13) 확인"
+    },
+    "drums_1990s": {
+      "title": "スピッツ、デビュー35周年記念｜﨑山龍男のドラミングから辿る90",
+      "pub": "リズム＆ドラム・マガジン",
+      "url": "https://drumsmagazine.jp/special/spitz-tatsuo-sakiyama-discography-1990s/",
+      "kind": "음악 전문지",
+      "note": "사키야마 타츠오 『フェイクファー』기 연주 회고 및 드러밍 평론"
+    },
+    "cinra_2023": {
+      "title": "スピッツに宿る「引き裂かれ」と「捻じれ」の感覚。『ひみつ",
+      "pub": "Kompass(CINRA)",
+      "url": "https://kompass.cinra.net/article/202306-spitz",
+      "kind": "음악 평론",
+      "note": "「運命の人」 가사의 일상·비범 대조 분석"
+    },
+    "nfaj_gekko": {
+      "title": "山戸結希監督が塩田明彦監督に聞く - 国立映画アーカイブ",
+      "pub": "국립영화아카이브(NFAJ)",
+      "url": "https://www.nfaj.go.jp/program/pff39_2017-9-24/",
+      "kind": "공적 기관 아카이브",
+      "note": "영화 『月光の囁き』(1999) 주제가 기용 확인"
+    },
+    "natalie_gekko": {
+      "title": "塩田明彦の「月光の囁き」「害虫」新宿武蔵野館 - 映画ナタリー",
+      "pub": "映画ナタリー",
+      "url": "https://natalie.mu/eiga/news/459260",
+      "kind": "영화 매체",
+      "note": "『月光の囁き』 2022년 리바이벌 상영 보도"
+    },
+    "natalie_kitazawa": {
+      "title": "the peggies北澤ゆうほ、スピッツ「運命の人」を弾き語りカバー",
+      "pub": "音楽ナタリー",
+      "url": "https://natalie.mu/music/news/376435",
+      "kind": "음악 매체",
+      "note": "키타자와 유호(the peggies) 2020년 커버 보도"
+    },
+    "cdjournal_nantyara": {
+      "title": "なんちゃらアイドル - CDJournal.com",
+      "pub": "CDJournal",
+      "url": "https://artist.cdjournal.com/a/nantyara-idol/240107",
+      "kind": "음악 매체",
+      "note": "후년 커버 이력 참고"
+    },
+    "hmv_tsuki_7inch": {
+      "title": "RAINY / 運命の人 (7インチシングルレコード) - HMV&BOOKS online",
+      "pub": "HMV&BOOKS online",
+      "url": "https://www.hmv.co.jp/artist_%E6%9C%88%E3%81%AE%E6%BA%80%E3%81%A1%E3%81%8B%E3%81%91_000000000765198/item_RAINY-%E9%81%8B%E5%91%BD%E3%81%AE%E4%BA%BA-7%E3%82%A4%E3%83%B3%E3%83%81%E3%82%B7%E3%83%B3%E3%82%B0%E3%83%AB%E3%83%AC%E3%82%B3%E3%83%BC%E3%83%89_12592755",
+      "kind": "유통 데이터베이스",
+      "note": "2022년 7인치가 타 아티스트 커버반임 구분"
+    },
+    "barks_2018": {
+      "title": "【速レポ】モンパチフェス＜WWW!! 18＞、スピッツ「ようやくお",
+      "pub": "BARKS",
+      "url": "https://barks.jp/news/828950/",
+      "kind": "음악 매체",
+      "note": "후년 페스티벌 실황 평가 참고"
+    },
+    "coconuts_sumika": {
+      "title": "sumika片岡健太「僕の心に深い傷を作って去って行きましたよ",
+      "pub": "COCONUTS",
+      "url": "https://coconutsjapan.com/entertainment/sumika-spitz/56947/",
+      "kind": "연예·음악 매체",
+      "note": "2018년 『EARTH×HEART LIVE』 「仲良し」 20년 만의 부활 일화"
+    },
+    "livedoor_kamishiraishi": {
+      "title": "【エンタがビタミン 】『＃衝撃を受けたスピッツの歌詞』に",
+      "pub": "livedoor News",
+      "url": "https://news.livedoor.com/article/detail/17491726/",
+      "kind": "연예 보도",
+      "note": "카미시라이시 모카 가사 언급 보도"
+    },
+    "yt_unmei_topic": {
+      "title": "Unmeino Hito - YouTube",
+      "pub": "YouTube",
+      "url": "https://www.youtube.com/watch?v=hP8R_XNOZ1w",
+      "kind": "공식 자동 생성 음원",
+      "note": "1997년 싱글 표기 Topic 오디오 공개 확인"
+    },
+    "yt_unmei_mv": {
+      "title": "スピッツ-運命の人 - YouTube",
+      "pub": "YouTube",
+      "url": "https://www.youtube.com/watch?v=04uv9HPafP8",
+      "kind": "영상 플랫폼",
+      "note": "공식 MV 재생 규모 참고"
+    },
+    "yt_nakayoshi_topic": {
+      "title": "Nakayoshi - YouTube",
+      "pub": "YouTube",
+      "url": "https://www.youtube.com/watch?v=WPazJIly--Y",
+      "kind": "공식 자동 생성 음원",
+      "note": "1998년 『フェイクファー』 음원 기반 오디오 확인"
+    },
+    "jawiki_unmei": {
+      "title": "運命の人 (スピッツの曲) - Wikipedia",
+      "pub": "Wikipedia(ja)",
+      "url": "https://ja.wikipedia.org/wiki/%E9%81%8B%E5%91%BD%E3%81%AE%E4%BA%BA_(%E3%82%B9%E3%83%94%E3%83%83%E3%83%84%E3%81%AE%E6%9B%B2)",
+      "kind": "백과 2차 자료",
+      "note": "싱글 전반·타나야 체제·재녹음·가사 퇴고·MV·타이업 보조"
+    },
+    "jawiki_fakefur": {
+      "title": "フェイクファー (アルバム) - Wikipedia",
+      "pub": "Wikipedia(ja)",
+      "url": "https://ja.wikipedia.org/wiki/%E3%83%95%E3%82%A7%E3%82%A4%E3%82%AF%E3%83%95%E3%82%A1%E3%83%BC_(%E3%82%A2%E3%83%AB%E3%83%90%E3%83%A0)",
+      "kind": "백과 2차 자료",
+      "note": "Album Version 차이 및 「仲良し」 좌우 믹스 반전 보조"
+    },
+    "jawiki_kachofugetsu": {
+      "title": "花鳥風月 (スピッツのアルバム) - Wikipedia",
+      "pub": "Wikipedia(ja)",
+      "url": "https://ja.wikipedia.org/wiki/%E8%8A%B1%E9%B3%A5%E9%A2%A8%E6%9C%88_(%E3%82%B9%E3%83%94%E3%83%83%E3%83%84%E3%81%AE%E3%82%A2%E3%83%AB%E3%83%90%E3%83%A0)",
+      "kind": "백과 2차 자료",
+      "note": "「仲良し」 싱글 버전 앨범 미수록 주석 확인"
+    },
+    "jawiki_spitz_works": {
+      "title": "スピッツの作品 - Wikipedia",
+      "pub": "Wikipedia(ja)",
+      "url": "https://ja.wikipedia.org/wiki/%E3%82%B9%E3%83%94%E3%83%83%E3%83%84%E3%81%AE%E4%BD%9C%E5%93%81",
+      "kind": "백과 2차 자료",
+      "note": "8cm·12cm 제조 중단 확인"
+    },
+    "jawiki_soratovideo3": {
+      "title": "ソラトビデオ3 - Wikipedia",
+      "pub": "Wikipedia(ja)",
+      "url": "https://ja.wikipedia.org/wiki/%E3%82%BD%E3%83%A9%E3%83%88%E3%83%93%E3%83%87%E3%82%AA3",
+      "kind": "백과 2차 자료",
+      "note": "타케우치 테츠로 MV 감독 확인"
+    },
+    "jawiki_takeuchi": {
+      "title": "竹内鉄郎 - Wikipedia",
+      "pub": "Wikipedia(ja)",
+      "url": "https://ja.wikipedia.org/wiki/%E7%AB%B9%E5%86%85%E9%89%84%E9%83%8E",
+      "kind": "백과 2차 자료",
+      "note": "MV 필모그래피 보조"
+    },
+    "jawiki_kusano": {
+      "title": "草野マサムネ - Wikipedia",
+      "pub": "Wikipedia(ja)",
+      "url": "https://ja.wikipedia.org/wiki/%E8%8D%89%E9%87%8E%E3%83%9E%E3%82%B5%E3%83%A0%E3%83%8D",
+      "kind": "백과 2차 자료",
+      "note": "시오타 아키히코 감독 『害虫』(2002) 곡 제공 인연 보조"
+    },
+    "jawiki_obihiro": {
+      "title": "劇場版 優しいスピッツ a secret session in Obihiro - Wikipedia",
+      "pub": "Wikipedia(ja)",
+      "url": "https://ja.wikipedia.org/wiki/%E5%8A%87%E5%A0%B4%E7%89%88_%E5%84%AA%E3%81%97%E3%81%84%E3%82%B9%E3%83%94%E3%83%83%E3%83%84_a_secret_session_in_Obihiro",
+      "kind": "백과 2차 자료",
+      "note": "2021년 10월 오비히로 옛 후타바 유치원 수록 상세 보조"
+    },
+    "note_entame": {
+      "title": "｢スピッツ｣全データ｜エンタメの殿堂",
+      "pub": "note(개인 게시)",
+      "url": "https://note.com/entamenodendo/n/n8e7add64e0e4",
+      "kind": "차트 2차 집계",
+      "note": "누계 판매 287,450장(역대 9위) 참고"
+    },
+    "samo_singles": {
+      "title": "スピッツシングルＣＤ",
+      "pub": "개인 사이트(samo)",
+      "url": "https://samo.my.coocan.jp/spitz/single/index.htm",
+      "kind": "팬 음반 검증 자료",
+      "note": "발매 당시 세율 기준 정가(1,020엔 / 1,100엔) 기록"
+    },
+    "spiloca_covers": {
+      "title": "スピッツCDジャケット撮影地一覧 - スピロケ。 - はてなブログ",
+      "pub": "개인 블로그(Hatena)",
+      "url": "https://spi-loca.hateblo.jp/entry/2021/02/01/142702",
+      "kind": "팬 현지 조사",
+      "note": "표지 촬영지 추정(공식 미확인 구분)"
+    },
+    "ystmokzk_kachofugetsu": {
+      "title": "『花鳥風月』スピッツ(リリース:1999年3月)",
+      "pub": "개인 블로그(Hatena)",
+      "url": "https://ystmokzk.hatenablog.jp/entry/2021/08/29/183106",
+      "kind": "음반 리뷰",
+      "note": "「スピカ」와의 17th 선행 싱글 경합 참고"
+    },
+    "weblio_kaede": {
+      "title": "楓/スピカとは？ わかりやすく解説 - Weblio辞書",
+      "pub": "Weblio",
+      "url": "https://www.weblio.jp/content/%E6%A5%93/%E3%82%B9%E3%83%94%E3%82%AB",
+      "kind": "사전 2차 자료",
+      "note": "「スピカ」 19th 싱글 이월 경위 참고"
+    },
+    "chordwiki_unmei": {
+      "title": "草野正宗 - 運命の人 （歌：スピッツ 作詞・作曲 - ChordWiki",
+      "pub": "ChordWiki",
+      "url": "https://ja.chordwiki.org/wiki/%E9%81%8B%E5%91%BD%E3%81%AE%E4%BA%BA+%28%E3%82%B9%E3%83%94%E3%83%83%E3%83%84%29",
+      "kind": "음악 데이터베이스",
+      "note": "JASRAC 053-5855-8 참고"
+    },
+    "chordwiki_nakayoshi": {
+      "title": "歌：スピッツ 作詞・作曲：草野正宗 - 仲良し - ChordWiki",
+      "pub": "ChordWiki",
+      "url": "https://ja.chordwiki.org/wiki/%E4%BB%B2%E8%89%AF%E3%81%97",
+      "kind": "음악 데이터베이스",
+      "note": "BPM 98·Key=F 참고"
+    },
+    "tunebat_unmei": {
+      "title": "Key & BPM for 運命の人 by SPITZ - Tunebat",
+      "pub": "Tunebat",
+      "url": "https://tunebat.com/Info/-SPITZ/3s09o4Fv4Mc5DfqPL0uRcE",
+      "kind": "음악 데이터베이스",
+      "note": "BPM 106 참고"
+    },
+    "fan_spifake": {
+      "title": "フェイクファー",
+      "pub": "팬 아카이브",
+      "url": "http://home.catv.ne.jp/pp/myuhime/ao/spifake.html",
+      "kind": "팬 2차 아카이브",
+      "note": "1995년 원형·가제 및 「仲良し」 1997년 제작 기록 참고"
+    },
+    "live_spitz1998": {
+      "title": "SPITZ LIVE REPORT!!",
+      "pub": "팬 아카이브",
+      "url": "http://home.catv.ne.jp/pp/myuhime/ao/spitzlive98.html",
+      "kind": "공연 기록",
+      "note": "1998년 투어 및 초기 팬클럽 연주 기록"
+    },
+    "blog_unmei_unseal": {
+      "title": "スピッツ「フェイクファー」 : Mr.chicken - ライブドアブログ",
+      "pub": "개인 블로그",
+      "url": "http://blog.livedoor.jp/reflectionsaiko/archives/2377577.html",
+      "kind": "공연 감상 기록",
+      "note": "2012년 라이브 해금 언급 참고"
+    },
+    "jdwyl_unmei": {
+      "title": "スピッツの「運命の人」の歌詞を読む",
+      "pub": "개인 사이트(jdwyl)",
+      "url": "https://jdwyl.com/unmeinohito_spitz/",
+      "kind": "음악 해설",
+      "note": "해금 이후 반음 하향 라이브 편곡 참고"
+    },
+    "note_nakayoshi": {
+      "title": "スピッツ歌詞考察（第126回）仲良し｜のぉ - note",
+      "pub": "note(개인 게시)",
+      "url": "https://note.com/lygalph/n/n9ac755da960b",
+      "kind": "가사 해설",
+      "note": "「仲良し」 짝사랑 가사 분석 참고"
+    },
+    "hapiuta_spitz": {
+      "title": "スピッツ - HAPPY!うたフル",
+      "pub": "HAPPY!うたフル",
+      "url": "https://full.hapiuta.jp/web/feature.php/sp_artist/1ADGS",
+      "kind": "음악 데이터베이스",
+      "note": "『ハチミツとクローバーII』 제1화 삽입곡 참고"
+    },
+    "blog_gosca8": {
+      "title": "【セトリバレあり】スピッツベルゲン会員になって初めてゴースカ",
+      "pub": "개인 블로그(Hatena)",
+      "url": "https://paulownia-dec-1.hatenablog.com/entry/gosca8-20221113",
+      "kind": "공연 기록",
+      "note": "2022년 『GO!GO!スカンジナビア vol.8』 센터 스테이지 실황 참고"
+    }
+  }
+}

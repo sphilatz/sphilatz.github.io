@@ -1,0 +1,341 @@
+{
+ "id": "mrchildren-2015-2021-and-now",
+ "sources": [
+  "mrc-off",
+  "jawiki",
+  "tf-30th"
+ ],
+ "info": [
+  [
+   "발매일",
+   "2022.05.11"
+  ],
+  [
+   "레이블",
+   "TOY'S FACTORY"
+  ],
+  [
+   "분류",
+   "Best Album"
+  ],
+  [
+   "품번",
+   "TFCC-86856〜86858"
+  ],
+  [
+   "수록곡",
+   "26곡 (DISC 1 14곡 · DISC 2 12곡)"
+  ]
+ ],
+ "discs": [
+  {
+   "tracks": [
+    {
+     "no": 1,
+     "title": "Starting Over",
+     "duration": "4:59",
+     "trackCredits": {
+      "arrangement": [
+       "Mr.Children"
+      ]
+     }
+    },
+    {
+     "no": 2,
+     "title": "fantasy",
+     "trackCredits": {
+      "arrangement": [
+       "Mr.Children"
+      ]
+     }
+    },
+    {
+     "no": 3,
+     "title": "ヒカリノアトリエ",
+     "trackCredits": {
+      "arrangement": [
+       "ヒカリノアトリエ"
+      ]
+     }
+    },
+    {
+     "no": 4,
+     "title": "himawari",
+     "duration": "5:59",
+     "trackCredits": {
+      "arrangement": [
+       "Mr.Children"
+      ]
+     }
+    },
+    {
+     "no": 5,
+     "title": "here comes my love",
+     "duration": "5:59",
+     "trackCredits": {
+      "arrangement": [
+       "Mr.Children"
+      ]
+     }
+    },
+    {
+     "no": 6,
+     "title": "SINGLES",
+     "trackCredits": {
+      "arrangement": [
+       "Mr.Children"
+      ]
+     }
+    },
+    {
+     "no": 7,
+     "title": "Your Song",
+     "trackCredits": {
+      "arrangement": [
+       "Mr.Children"
+      ]
+     }
+    },
+    {
+     "no": 8,
+     "title": "皮膚呼吸",
+     "duration": "6:09",
+     "trackCredits": {
+      "arrangement": [
+       "Mr.Children"
+      ]
+     }
+    },
+    {
+     "no": 9,
+     "title": "Birthday",
+     "duration": "4:40",
+     "trackCredits": {
+      "arrangement": [
+       "Mr.Children",
+       "Steve Fitzmaurice",
+       "Ken Masui"
+      ]
+     }
+    },
+    {
+     "no": 10,
+     "title": "Brand new planet",
+     "duration": "4:26",
+     "trackCredits": {
+      "arrangement": [
+       "Mr.Children",
+       "Steve Fitzmaurice",
+       "Ken Masui"
+      ]
+     }
+    },
+    {
+     "no": 11,
+     "title": "others",
+     "duration": "6:01",
+     "trackCredits": {
+      "arrangement": [
+       "Mr.Children",
+       "Steve Fitzmaurice",
+       "Ken Masui"
+      ]
+     }
+    },
+    {
+     "no": 12,
+     "title": "Documentary film",
+     "duration": "4:43",
+     "trackCredits": {
+      "arrangement": [
+       "Mr.Children",
+       "Steve Fitzmaurice",
+       "Ken Masui"
+      ]
+     }
+    },
+    {
+     "no": 13,
+     "title": "永遠",
+     "duration": "6:12",
+     "trackCredits": {
+      "arrangement": [
+       "Mr.Children",
+       "小林武史"
+      ]
+     }
+    },
+    {
+     "no": 14,
+     "title": "生きろ",
+     "duration": "5:20",
+     "trackCredits": {
+      "arrangement": [
+       "Mr.Children"
+      ]
+     }
+    }
+   ],
+   "title": "DISC 1（STUDIO盤）RE:MASTERING 2022"
+  },
+  {
+   "tracks": [
+    {
+     "no": 1,
+     "title": "youthful days",
+     "liveSource": "Mr.Children TOUR POPSAURUS 2012",
+     "duration": "6:05",
+     "trackCredits": {
+      "arrangement": [
+       "Mr.Children",
+       "小林武史"
+      ]
+     }
+    },
+    {
+     "no": 2,
+     "title": "HERO",
+     "liveSource": "Mr.Children [(an imitation) blood orange] Tour",
+     "duration": "6:16",
+     "trackCredits": {
+      "arrangement": [
+       "Mr.Children",
+       "小林武史"
+      ]
+     }
+    },
+    {
+     "no": 3,
+     "title": "くるみ",
+     "liveSource": "MR.CHILDREN DOME TOUR 2005 “I ♥ U” 〜FINAL IN TOKYO DOME〜",
+     "duration": "6:20",
+     "trackCredits": {
+      "arrangement": [
+       "Mr.Children",
+       "小林武史"
+      ]
+     }
+    },
+    {
+     "no": 4,
+     "title": "Sign",
+     "liveSource": "MR.CHILDREN DOME TOUR 2005 “I ♥ U” 〜FINAL IN TOKYO DOME〜",
+     "duration": "5:28",
+     "trackCredits": {
+      "arrangement": [
+       "Mr.Children",
+       "小林武史"
+      ]
+     }
+    },
+    {
+     "no": 5,
+     "title": "Worlds end",
+     "liveSource": "Mr.Children Tour 2018-19 重力と呼吸",
+     "duration": "7:03",
+     "trackCredits": {
+      "arrangement": [
+       "Mr.Children"
+      ]
+     }
+    },
+    {
+     "no": 6,
+     "title": "しるし",
+     "liveSource": "Mr.Children “HOME” TOUR 2007 〜in the field〜",
+     "duration": "7:25",
+     "trackCredits": {
+      "arrangement": [
+       "Mr.Children",
+       "小林武史"
+      ]
+     }
+    },
+    {
+     "no": 7,
+     "title": "フェイク",
+     "liveSource": "Mr.Children “HOME” TOUR 2007 〜in the field〜",
+     "duration": "6:18",
+     "trackCredits": {
+      "arrangement": [
+       "Mr.Children",
+       "小林武史"
+      ]
+     }
+    },
+    {
+     "no": 8,
+     "title": "GIFT",
+     "liveSource": "Mr.Children DOME & STADIUM TOUR 2017 Thanksgiving 25",
+     "duration": "6:56",
+     "trackCredits": {
+      "arrangement": [
+       "Mr.Children"
+      ]
+     }
+    },
+    {
+     "no": 9,
+     "title": "HANABI",
+     "liveSource": "Mr.Children TOUR 2015 REFLECTION",
+     "duration": "5:56",
+     "trackCredits": {
+      "arrangement": [
+       "Mr.Children"
+      ]
+     }
+    },
+    {
+     "no": 10,
+     "title": "エソラ",
+     "liveSource": "Mr.Children STADIUM TOUR 2011 SENSE -in the field-",
+     "duration": "5:41",
+     "trackCredits": {
+      "arrangement": [
+       "Mr.Children",
+       "小林武史"
+      ]
+     }
+    },
+    {
+     "no": 11,
+     "title": "365日",
+     "liveSource": "Mr.Children TOUR 2011 “SENSE”",
+     "duration": "5:48",
+     "trackCredits": {
+      "arrangement": [
+       "Mr.Children",
+       "小林武史"
+      ]
+     }
+    },
+    {
+     "no": 12,
+     "title": "タガタメ",
+     "liveSource": "Mr.Children Stadium Tour 2015 未完",
+     "duration": "7:23",
+     "trackCredits": {
+      "arrangement": [
+       "Mr.Children"
+      ]
+     }
+    }
+   ],
+   "title": "DISC 2『Mr.Children 30th giving 2』（LIVE盤）"
+  }
+ ],
+ "editions": [
+  {
+   "label": "초회생산한정반 (2CD+DVD)",
+   "date": "2022-05-11",
+   "catalog": "TFCC-86856〜86858",
+   "note": "DISC 1(STUDIO盤 14곡) + DISC 2(LIVE盤 12곡) + BONUS DVD 「NOW」(42분)"
+  },
+  {
+   "label": "통상반 (2CD)",
+   "date": "2022-05-11",
+   "catalog": "TFCC-86859〜86860",
+   "note": "DISC 1(STUDIO盤 14곡) + DISC 2(LIVE盤 12곡)"
+  }
+ ]
+}

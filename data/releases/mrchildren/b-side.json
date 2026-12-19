@@ -1,0 +1,161 @@
+{
+ "id": "b-side",
+ "sources": [
+  "mrc-bio",
+  "mrc-album",
+  "jawiki-bside",
+  "natalie-home",
+  "enwiki-disco"
+ ],
+ "info": [
+  [
+   "발매일",
+   "2007.05.10"
+  ],
+  [
+   "레이블",
+   "TOY'S FACTORY"
+  ],
+  [
+   "통산 앨범 번호",
+   "14 — 공식 프로필 표기 「14th Album」 · 형태는 싱글 커플링곡 모음"
+  ],
+  [
+   "형태",
+   "CD 2장"
+  ],
+  [
+   "품번",
+   "TFCC-86231"
+  ],
+  [
+   "수록곡",
+   "20곡 (DISC 1 10곡 · DISC 2 10곡)"
+  ],
+  [
+   "판",
+   "통상반만"
+  ],
+  [
+   "숨은 트랙",
+   "각 디스크 끝에 「ニシエヒガシエ」 리믹스(DISC 1 EAST Remix · DISC 2 WEST Remix)가 숨은 트랙으로 실렸다고 알려져 있다(일본어 Wikipedia) — 트랙 번호는 확인하지 못해 수록곡 목록에 넣지 않았다"
+  ]
+ ],
+ "discs": [
+  {
+   "title": "DISC 1",
+   "tracks": [
+    {
+     "no": 1,
+     "title": "君の事以外は何も考えられない",
+     "origin": "2nd Single 「抱きしめたい」"
+    },
+    {
+     "no": 2,
+     "title": "my confidence song",
+     "origin": "5th Single 「innocent world」"
+    },
+    {
+     "no": 3,
+     "title": "雨のち晴れ Remix Version",
+     "song": "雨のち晴れ",
+     "version": "Remix Version",
+     "origin": "8th Single 「【es】 〜Theme of es〜」"
+    },
+    {
+     "no": 4,
+     "title": "フラジャイル",
+     "origin": "9th Single 「シーソーゲーム 〜勇敢な恋の歌〜」"
+    },
+    {
+     "no": 5,
+     "title": "また会えるかな",
+     "origin": "10th Single 「名もなき詩」"
+    },
+    {
+     "no": 6,
+     "title": "Love is Blindness",
+     "origin": "12th Single 「マシンガンをぶっ放せ -Mr.Children Bootleg-」"
+    },
+    {
+     "no": 7,
+     "title": "旅人",
+     "origin": "12th Single 「マシンガンをぶっ放せ -Mr.Children Bootleg-」"
+    },
+    {
+     "no": 8,
+     "title": "デルモ",
+     "origin": "13th Single 「Everything (It's you)」"
+    },
+    {
+     "no": 9,
+     "title": "独り言",
+     "origin": "16th Single 「光の射す方へ」"
+    },
+    {
+     "no": 10,
+     "title": "Heavenly kiss",
+     "origin": "18th Single 「口笛」"
+    }
+   ]
+  },
+  {
+   "title": "DISC 2",
+   "tracks": [
+    {
+     "no": 1,
+     "title": "1999年、夏、沖縄",
+     "origin": "19th Single 「NOT FOUND」"
+    },
+    {
+     "no": 2,
+     "title": "花",
+     "origin": "20th Single 「優しい歌」"
+    },
+    {
+     "no": 3,
+     "title": "さよなら2001年",
+     "origin": "22nd Single 「君が好き」"
+    },
+    {
+     "no": 4,
+     "title": "I'm sorry",
+     "origin": "23rd Single 「Any」"
+    },
+    {
+     "no": 5,
+     "title": "妄想満月",
+     "origin": "26th Single 「Sign」"
+    },
+    {
+     "no": 6,
+     "title": "こんな風にひどく蒸し暑い日",
+     "origin": "26th Single 「Sign」"
+    },
+    {
+     "no": 7,
+     "title": "ほころび",
+     "origin": "28th Single 「箒星」"
+    },
+    {
+     "no": 8,
+     "title": "my sweet heart",
+     "origin": "28th Single 「箒星」"
+    },
+    {
+     "no": 9,
+     "title": "ひびき",
+     "origin": "29th Single 「しるし」"
+    },
+    {
+     "no": 10,
+     "title": "くるみ -for the Film- 幸福な食卓",
+     "song": "くるみ",
+     "version": "-for the Film- 幸福な食卓",
+     "origin": "29th Single 「しるし」"
+    }
+   ]
+  }
+ ],
+ "editions": []
+}
