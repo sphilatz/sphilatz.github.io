@@ -28,7 +28,7 @@ import artist_profile as AP
 SITE_TOOLS = [
     'build.py', 'migrate_album.py', 'render_shell.py', 'check_site.py', 'verify_public.py',
     'legacy_cleanup.py', 'release.py', 'test_site.py', 'content_render.py', 'lyrics_render.py',
-    'credits_build.py', 'release_render.py', 'songs_build.py', 'covers_build.py', 'live_render.py',
+    'credits_build.py', 'release_render.py', 'research_render.py', 'songs_build.py', 'covers_build.py', 'live_render.py',
     'artist_profile.py', 'test_common.py', 'video_catalog.py',
 ]
 

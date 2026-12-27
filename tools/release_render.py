@@ -19,6 +19,7 @@ import lyrics_render as LR
 import live_render as LV
 import artist_profile as AP
 import video_catalog as VC
+import research_render as RES
 from songs_build import key as skey
 
 HERE = pathlib.Path(__file__).resolve().parent.parent
@@ -96,6 +97,7 @@ class Ctx:
         self.by_single = {(x['single'], x['track']): sg for sg in self.songs.values() for x in sg['singles']}
         self.live = LV.load(A.id)                               # v6.0: 라이브·영상 작품
         self.live_idx = LV.song_index(self.live) if self.live else {}
+        self.res_store = RES.ResearchStore(A.id)                # 확장 연구 아카이브(data/research/<artist>/)
 
     def live_block(self, R, sg):
         """곡 항목의 「라이브·영상 수록」 미니 카드(접기). 수록 영상이 없으면 빈 문자열."""
@@ -373,8 +375,15 @@ class Ctx:
             vers += self.lyrics_compare(R, sg, page_id, anchor)
         relh = ''.join(rel)
         relh = ('<div class="rel-row">%s</div>' % relh) if relh else ''
-        return '<article class="song%s" id="%s" aria-labelledby="%s-t">%s<div class="song-body">%s%s%s%s%s%s%s</div></article>' % (
-            '' if full else ' song--compact', anchor, anchor, head, mv, lyr, tc_detail, link, story, vers, relh)
+        callout = ''
+        if sg and self.res_store and self.res_store.enabled:
+            co_html = RES.render_song_callout(self.res_store, sg.get('id'), R)
+            if co_html:
+                ckey = '<!--RES_CO:%s:%s-->' % (page_id, anchor)
+                self.cards[ckey] = co_html
+                callout = ckey
+        return '<article class="song%s" id="%s" aria-labelledby="%s-t">%s<div class="song-body">%s%s%s%s%s%s%s%s</div></article>' % (
+            '' if full else ' song--compact', anchor, anchor, head, mv, lyr, tc_detail, link, story, vers, relh, callout)
 
 
 def refs_html(refs):
@@ -648,9 +657,27 @@ def render_release(cx, rid, out_root):
         if c_html:
             body.append(c_html)
             toc.append(c_toc)
+    res_src_key = ''
+    if cx.res_store and cx.res_store.enabled:
+        tr_anc_map = {}
+        for di_, d_ in enumerate(r['discs']):
+            for t_ in d_['tracks']:
+                a_ = ('d%d-track-%02d' % (di_ + 1, t_['no'])) if multi else 'track-%02d' % t_['no']
+                sg_ = cx.song(t_.get('song') or t_['title'])
+                if sg_ and sg_.get('id') not in tr_anc_map:
+                    tr_anc_map[sg_['id']] = a_
+        res_html, res_src_html, res_toc = RES.render_release_dossier(cx.res_store, rid, R, tr_anc_map)
+        if res_html:
+            rkey = '<!--RES_DOSSIER:%s-->' % rid
+            cx.cards[rkey] = res_html
+            body.append(rkey)
+            toc.append(res_toc)
+        if res_src_html:
+            res_src_key = '<!--RES_SRC:%s-->' % rid
+            cx.cards[res_src_key] = '<div class="research-dossier research-dossier--sources" data-research-lang="ko" style="margin-top:20px">%s</div>' % res_src_html
     refs.mark(r.get('sources'), '기본 정보·수록곡')
     body.append(section('sources', '참고문헌', '<p class="tracklist-note">본문의 [번호]는 아래 목록으로 이어진다. 외부 기사 문장은 옮기지 않고 한국어로 요약했으며, '
-                                            '목록마다 실제로 열람한 범위를 적었다.</p>' + refs_html(refs)))
+                                            '목록마다 실제로 열람한 범위를 적었다.</p>' + refs_html(refs) + res_src_key))
     toc.append(('sources', '참고문헌'))
     hh = CR.research_holds(content, research)
     if hh:
@@ -751,9 +778,26 @@ def render_single(cx, s, out_root):
         )
         body.append(section('editions', '발매 판본', '<div class="table-wrap"><table class="data-table stack"><thead><tr><th scope="col">판본</th><th scope="col">발매일</th><th scope="col">형태</th><th scope="col">품번</th><th scope="col">비고</th></tr></thead><tbody>%s</tbody></table></div>' % erows))
         toc.append(('editions', '발매 판본'))
+    res_src_key = ''
+    if cx.res_store and cx.res_store.enabled:
+        tr_anc_map = {}
+        for t_ in s['tracks']:
+            a_ = 'track-%02d' % t_['no']
+            sg_ = cx.by_single.get((s['id'], t_['no'])) or cx.song(t_['song'])
+            if sg_ and sg_.get('id') not in tr_anc_map:
+                tr_anc_map[sg_['id']] = a_
+        res_html, res_src_html, res_toc = RES.render_release_dossier(cx.res_store, s['id'], R, tr_anc_map)
+        if res_html:
+            rkey = '<!--RES_DOSSIER:%s-->' % s['id']
+            cx.cards[rkey] = res_html
+            body.append(rkey)
+            toc.append(res_toc)
+        if res_src_html:
+            res_src_key = '<!--RES_SRC:%s-->' % s['id']
+            cx.cards[res_src_key] = '<div class="research-dossier research-dossier--sources" data-research-lang="ko" style="margin-top:20px">%s</div>' % res_src_html
     base_ref_keys = [k for k in (list(s['refs']) if s.get('refs') else (['page', 'list'] if osite else [])) if k in rdefs]
     refs.mark(base_ref_keys, '싱글 기본 정보')
-    body.append(section('sources', '참고문헌', refs_html(refs)))
+    body.append(section('sources', '참고문헌', refs_html(refs) + res_src_key))
     toc.append(('sources', '참고문헌'))
     sl = single_label(s)
     info = [('번호', esc(sl)), ('발매일', '<span class="num">%s</span>' % fdate(s['date'])),
@@ -786,7 +830,7 @@ def render_single(cx, s, out_root):
 def main(out_root, research, artist='spitz'):
     cx = Ctx(research, artist)
     return {'releases': [render_release(cx, rid, out_root) for rid in cx.rel], 'singles': [render_single(cx, s, out_root) for s in cx.S],
-            'videos': LV.main(cx, out_root, research)}
+            'videos': LV.main(cx, out_root, research), 'song_pages': RES.render_all_songs(cx, out_root)}
 
 
 if __name__ == '__main__':

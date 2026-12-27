@@ -497,7 +497,9 @@ def songs_index(artist='spitz', R='../../'):
 
     # Load official video presence map via SongVideoCatalog (song-centric, public-safe keep/replace only)
     import video_catalog as VC
+    import research_render as RES
     vc_cat = VC.load_catalog(A.id, {sg['id']: sg for sg in b['songs']}) if A.data('videos').exists() else None
+    res_store = RES.ResearchStore(A.id)
 
     rows = []
     for idx, sg in enumerate(sorted(b['songs'], key=lambda x: (x.get('firstDate') or '9999', x['title'])), 1):
@@ -520,28 +522,49 @@ def songs_index(artist='spitz', R='../../'):
             home_label = w_obj['title']
         has_mv = bool(vc_cat and vc_cat.has_any_video(song_id=sg['id'], slug=slug_k, anchor=h.get('anchor', '')))
         has_live = sg['id'] in live_idx
+        res_m = res_store.song_by_site_id.get(sg['id']) if res_store.enabled else None
+        has_res = bool(res_m)
+        song_detail_href = ('%s/index.html' % res_m['song_slug']) if res_m else ''
         app_n = len(sg.get('appearances', [])) + len(sg.get('singles', []))
         if app_n == 0 and h.get('type') == 'video':
             app_n = len(live_idx.get(sg['id'], []))
         badges = []
+        if has_res:
+            badges.append('<span class="badge">연구</span>')
         if has_mv:
             badges.append('<span class="badge">영상</span>')
         if has_live:
             badges.append('<span class="badge badge--line">Live</span>')
         yr = (sg.get('firstDate') or '')[:4]
+        if res_store.enabled and not yr:
+            if res_m:
+                sg_res = res_store.get_song_by_slug(res_m['song_slug'])
+                yr = ((sg_res or {}).get('first_release') or {}).get('date', '')[:4]
+            if not yr:
+                all_dts = [a.get('date') for a in sg.get('appearances', []) if a.get('date')] + [x.get('date') for x in sg.get('singles', []) if x.get('date')]
+                yr = min(all_dts)[:4] if all_dts else ''
         search_txt = '%s %s %s' % (sg['title'], home_label, yr)
-        title_cell = ('<a href="%s" lang="ja"><b>%s</b></a>' % (attr(home_href), esc(sg['title']))) if home_href else ('<b lang="ja">%s</b>' % esc(sg['title']))
+        title_href = song_detail_href or home_href
+        title_cell = ('<a href="%s" lang="ja"><b>%s</b></a>' % (attr(title_href), esc(sg['title']))) if title_href else ('<b lang="ja">%s</b>' % esc(sg['title']))
         work_cell = ('<a href="%s" lang="ja">%s</a>' % (attr(home_href), esc(home_label))) if home_href else esc(home_label)
+        res_attr = (' data-res="%d"' % (1 if has_res else 0)) if res_store.enabled else ''
         rows.append(
-            '<tr data-search="%s" data-mv="%d" data-live="%d">'
+            '<tr data-search="%s" data-mv="%d" data-live="%d"%s>'
             '<td class="num muted" data-l="#">%d</td>'
             '<td data-l="곡명">%s</td>'
             '<td data-l="대표 수록">%s</td>'
             '<td class="num" data-l="최초 연도">%s</td>'
             '<td class="r num" data-l="수록">%d</td>'
             '<td class="r" data-l="기록">%s</td></tr>'
-            % (attr(search_txt), 1 if has_mv else 0, 1 if has_live else 0, idx, title_cell, work_cell, esc(yr or '—'), app_n, ' '.join(badges) or '—')
+            % (attr(search_txt), 1 if has_mv else 0, 1 if has_live else 0, res_attr, idx, title_cell, work_cell, esc(yr or '—'), app_n, ' '.join(badges) or '—')
         )
+
+    songs_lead = (
+        f'고유 수록곡 {len(rows)}곡 색인. 곡명을 누르면 전용 곡 연구 페이지(해설·녹음·출처)로, 대표 수록을 누르면 음반·싱글의 해당 트랙 앵커로 바로 이동합니다.'
+        if res_store.enabled else
+        f'고유 수록곡 {len(rows)}곡 색인. 곡명을 누르면 대표 수록 위치(Home)의 해당 트랙 앵커로 바로 이동합니다.'
+    )
+    res_btn = '\n        <button type="button" data-song-filter="res" aria-pressed="false">연구 해설 있음</button>' if res_store.enabled else ''
 
     return M.mark_ja(f'''<!DOCTYPE html>
 <html lang="ko" data-root="{R}" data-page-type="songs"{A.html_attr()}>
@@ -558,14 +581,14 @@ def songs_index(artist='spitz', R='../../'):
   <header class="page-head--inline">
     <nav class="breadcrumb" aria-label="현재 위치"><a href="{R}index.html">홈</a><span class="sep">/</span><a href="../index.html"{A.lang_attr()}>{esc(A.name)}</a><span class="sep">/</span><span aria-current="page">Songs</span></nav>
     <h1>Songs</h1>
-    <p class="lead-sm">고유 수록곡 {len(rows)}곡 색인. 곡명을 누르면 대표 수록 위치(Home)의 해당 트랙 앵커로 바로 이동합니다.</p>
+    <p class="lead-sm">{songs_lead}</p>
   </header>
 
   <div class="disco-bar--inline">
     <div class="disco-controls">
       <input class="field" id="songs-q" type="search" placeholder="곡명 · 수록 음반 · 연도 검색" aria-label="곡명, 수록 음반, 연도 검색" autocomplete="off">
       <div class="seg" role="group" aria-label="곡 필터">
-        <button type="button" data-song-filter="all" aria-pressed="true">전체</button>
+        <button type="button" data-song-filter="all" aria-pressed="true">전체</button>{res_btn}
         <button type="button" data-song-filter="mv" aria-pressed="false">공식 영상 있음</button>
         {('<button type="button" data-song-filter="live" aria-pressed="false">라이브 수록</button>' if b['videos'] else '')}
       </div>

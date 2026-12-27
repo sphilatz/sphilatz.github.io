@@ -273,6 +273,11 @@
       var tab = doc.querySelector('.cd-tabs [role="tab"][aria-controls="' + p.id + '"]');
       if (tab) tab.click();
     }
+    var cur = el;
+    while (cur && cur !== doc.body) {
+      if (cur.tagName === 'DETAILS' && !cur.open) cur.open = true;
+      cur = cur.parentElement;
+    }
   }
   function scrollToElement(el, behavior) {
     if (!el) return;
@@ -758,7 +763,7 @@
       var shown = 0;
       rows.forEach(function (tr) {
         var okQ = !qv || norm(tr.getAttribute('data-search') || tr.textContent).indexOf(qv) !== -1;
-        var okF = sFilter === 'all' || (sFilter === 'mv' && tr.getAttribute('data-mv') === '1') || (sFilter === 'live' && tr.getAttribute('data-live') === '1');
+        var okF = sFilter === 'all' || (sFilter === 'mv' && tr.getAttribute('data-mv') === '1') || (sFilter === 'live' && tr.getAttribute('data-live') === '1') || (sFilter === 'res' && tr.getAttribute('data-res') === '1');
         var vis = okQ && okF;
         tr.hidden = !vis;
         if (vis) shown++;
@@ -812,5 +817,69 @@
     };
     if (rq) rq.addEventListener('input', applyRefs);
     applyRefs();
+  }
+
+  /* ---- 14. Research Archive Dossier (KO/JA/Both + Scroll Anchor + Expand All) */
+  var dossiers = $$('.research-dossier');
+  if (dossiers.length) {
+    var RES_LANG_KEY = 'sphilatz-research-lang';
+    var savedLang = store(RES_LANG_KEY);
+    if (savedLang !== 'ko' && savedLang !== 'ja' && savedLang !== 'both') savedLang = 'ko';
+
+    function findAnchorPara() {
+      var off = calcStickyOffset();
+      var paras = $$('[data-para-key]');
+      var best = null, bestDist = 1e9;
+      for (var i = 0; i < paras.length; i++) {
+        var el = paras[i];
+        if (!el.offsetParent) continue;
+        var rect = el.getBoundingClientRect();
+        if (rect.bottom < off) continue;
+        var d = Math.abs(rect.top - off);
+        if (d < bestDist) { bestDist = d; best = el; }
+        if (rect.top >= off) break;
+      }
+      return best ? { el: best, top: best.getBoundingClientRect().top } : null;
+    }
+
+    function applyResearchLang(lang, preserveScroll) {
+      var anchor = preserveScroll ? findAnchorPara() : null;
+      dossiers.forEach(function (d) {
+        d.setAttribute('data-research-lang', lang);
+        $$('[data-res-lang]', d).forEach(function (b) {
+          b.setAttribute('aria-pressed', String(b.getAttribute('data-res-lang') === lang));
+        });
+      });
+      if (anchor && anchor.el) {
+        var newTop = anchor.el.getBoundingClientRect().top;
+        var delta = newTop - anchor.top;
+        if (Math.abs(delta) > 2) window.scrollBy(0, delta);
+      }
+    }
+
+    applyResearchLang(savedLang, false);
+
+    dossiers.forEach(function (d) {
+      $$('[data-res-lang]', d).forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var lang = btn.getAttribute('data-res-lang') || 'ko';
+          store(RES_LANG_KEY, lang);
+          applyResearchLang(lang, true);
+        });
+      });
+      var expBtn = $('[data-res-expand-all]', d);
+      if (expBtn) {
+        expBtn.addEventListener('click', function () {
+          var secs = $$('details.res-sec', d);
+          var openNow = expBtn.getAttribute('aria-expanded') === 'true';
+          var next = !openNow;
+          secs.forEach(function (s) { s.open = next; });
+          expBtn.setAttribute('aria-expanded', String(next));
+          expBtn.innerHTML = next
+            ? '<span class="rl-ko">섹션 모두 접기</span><span class="rl-ja" lang="ja">すべて閉じる</span>'
+            : '<span class="rl-ko">섹션 모두 펼치기</span><span class="rl-ja" lang="ja">すべて開く</span>';
+        });
+      }
+    });
   }
 })();
