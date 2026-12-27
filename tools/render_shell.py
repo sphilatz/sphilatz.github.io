@@ -20,6 +20,7 @@ import migrate_album as M
 import lyrics_render as LR
 import live_render as LV
 import artist_profile as AP
+import biography_render as BR
 
 HERE = M.HERE
 LIVE = M.SITE
@@ -317,12 +318,25 @@ def home(R=''):
 ''')
 
 
-def overview(artist='spitz', R='../'):
+def overview(artist='spitz', R='../', bio_override=None, preview_mode=False):
     """안 A Artist Overview (<artist>/index.html) — Refined Archive C02 + 선택적 #<cat> 해시 호환."""
     A = AP.use(artist)
     b = _load_artist_bundle(A)
     persons = _load_persons()
     cred_idx = _member_credits_index(A, b, persons)
+
+    bio_card = ''
+    if bio_override is not None:
+        bio_card = BR.overview_card_html(A, bio_override, R, preview_mode=preview_mode)
+    elif A.module_enabled('biography'):
+        try:
+            bio_obj = json.loads(A.data('biography').read_text(encoding='utf-8'))
+            ok_bio, _ = BR.validate_biography_publishable(bio_obj)
+            if ok_bio:
+                bio_card = BR.overview_card_html(A, bio_obj, R, preview_mode=False)
+        except Exception:
+            bio_card = ''
+    bio_card_block = ('\n\n  ' + bio_card) if bio_card else ''
 
     # Dynamic hash compatibility script (AG-02 §3.1): ONLY redirect known discography category hashes!
     cat_ids = ['all'] + [c['id'] for c in b['disco']['categories'] if c.get('enabled')]
@@ -396,7 +410,7 @@ def overview(artist='spitz', R='../'):
       <a class="btn" href="songs/index.html">전체 수록곡 색인 ({b['song_count']}곡)</a>
     </div>
     <noscript><p class="muted" style="font-size:var(--fs-xs)">카테고리 바로가기: {nos_cats}</p></noscript>
-  </section>
+  </section>{bio_card_block}
 
   <section class="stat-strip" id="ov-stats" aria-label="아카이브 주요 통계">{stats_html}</section>
 
@@ -1007,6 +1021,30 @@ def components(R='../'):
 ''').replace('<!--LYRICS:demo-->', LR.card('demo', '견본 곡', DEMO_LYRICS, ' · 견본 문장', title_lang='ko'))
 
 
+def biography_index(artist='spitz', R='../../', bio_override=None, preview_mode=False):
+    """Biography (<artist>/biography/index.html) — 승인된 원고 또는 격리 비공개 프리뷰 전용."""
+    A = AP.use(artist)
+    b = _load_artist_bundle(A)
+    if bio_override is not None:
+        bio = bio_override
+    else:
+        if not A.module_enabled('biography'):
+            raise SystemExit('Biography 모듈이 비활성 또는 미승인 상태입니다: %s' % A.id)
+        bio = json.loads(A.data('biography').read_text(encoding='utf-8'))
+        ok_bio, reasons = BR.validate_biography_publishable(bio)
+        if not ok_bio:
+            raise SystemExit('Biography 공개 게이트 차단(%s): %s' % (A.id, ', '.join(reasons)))
+    return BR.render_page(
+        A, b, bio, R,
+        rail_html=_rail_html(R, A, b, 'biography', compact=True),
+        head_html=head(R, artist=A),
+        header_html=M.header(R, A.id, 'biography'),
+        footer_html=M.footer_html(R),
+        mark_ja_fn=M.mark_ja,
+        preview_mode=preview_mode,
+    )
+
+
 def render_artist_modules(A, out_root):
     """아티스트 1팀의 활성 모듈 페이지 전체를 생성한다 (선택적 모듈 4단계 활성화 규칙 준수)."""
     out = pathlib.Path(out_root)
@@ -1016,6 +1054,11 @@ def render_artist_modules(A, out_root):
         p = out / A.page_dir / 'index.html'
         p.parent.mkdir(parents=True, exist_ok=True)
         p.write_text(overview(A.id), encoding='utf-8', newline='\n')
+        generated.append(p.relative_to(out).as_posix())
+    if 'biography' in mods:
+        p = out / A.page_dir / 'biography' / 'index.html'
+        p.parent.mkdir(parents=True, exist_ok=True)
+        p.write_text(biography_index(A.id), encoding='utf-8', newline='\n')
         generated.append(p.relative_to(out).as_posix())
     if 'discography' in mods:
         p = out / A.page_dir / 'discography' / 'index.html'

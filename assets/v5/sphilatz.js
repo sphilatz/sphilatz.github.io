@@ -882,4 +882,71 @@
       }
     });
   }
+
+  /* ---- 15. Biography Reading Progress, Sticky TOC & Mobile Collapsible TOC ---- */
+  var bioArticle = $('.bio-article');
+  if (bioArticle) {
+    var progBar = $('#bio-progress .bio-progress-bar');
+    if (progBar) {
+      var progTick = false;
+      var syncProgress = function () {
+        progTick = false;
+        var rect = bioArticle.getBoundingClientRect();
+        var total = Math.max(1, bioArticle.offsetHeight - window.innerHeight * 0.65);
+        var passed = Math.max(0, -rect.top);
+        var pct = Math.max(0, Math.min(100, (passed / total) * 100));
+        progBar.style.width = pct.toFixed(1) + '%';
+      };
+      addEventListener('scroll', function () {
+        if (!progTick) { progTick = true; requestAnimationFrame(syncProgress); }
+      }, { passive: true });
+      addEventListener('resize', syncProgress, { passive: true });
+      syncProgress();
+    }
+
+    var bioToggle = $('#bio-toc-toggle'), bioPanel = $('#bio-toc-mobile-panel');
+    if (bioToggle && bioPanel) {
+      var setBioToc = function (open) {
+        bioPanel.hidden = !open;
+        bioToggle.setAttribute('aria-expanded', String(open));
+      };
+      bioToggle.addEventListener('click', function () {
+        setBioToc(bioPanel.hidden);
+      });
+      bioPanel.addEventListener('click', function (e) {
+        if (e.target.closest && e.target.closest('a[href^="#"]')) setBioToc(false);
+      });
+      doc.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape' && !bioPanel.hidden) {
+          setBioToc(false);
+          bioToggle.focus();
+        }
+      });
+    }
+
+    var bioLinks = $$('#bio-toc-nav a[href^="#"], #bio-toc-mobile-panel a[href^="#"]');
+    var bioSections = $$('.bio-section[id]');
+    if (bioLinks.length && bioSections.length && 'IntersectionObserver' in window) {
+      var setBioCurrent = function (id) {
+        bioLinks.forEach(function (a) {
+          if (a.getAttribute('href') === '#' + id) {
+            a.setAttribute('aria-current', 'location');
+          } else {
+            a.removeAttribute('aria-current');
+          }
+        });
+      };
+      var bioIo = new IntersectionObserver(function (entries) {
+        entries.forEach(function (en) {
+          if (en.isIntersecting) setBioCurrent(en.target.id);
+        });
+      }, { rootMargin: '-90px 0px -72% 0px' });
+      bioSections.forEach(function (s) { bioIo.observe(s); });
+      if (location.hash && location.hash.length > 1) {
+        setBioCurrent(location.hash.slice(1));
+      } else {
+        setBioCurrent(bioSections[0].id);
+      }
+    }
+  }
 })();

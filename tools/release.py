@@ -29,7 +29,7 @@ SITE_TOOLS = [
     'build.py', 'migrate_album.py', 'render_shell.py', 'check_site.py', 'verify_public.py',
     'legacy_cleanup.py', 'release.py', 'test_site.py', 'content_render.py', 'lyrics_render.py',
     'credits_build.py', 'release_render.py', 'research_render.py', 'songs_build.py', 'covers_build.py', 'live_render.py',
-    'artist_profile.py', 'test_common.py', 'video_catalog.py',
+    'artist_profile.py', 'biography_render.py', 'test_common.py', 'video_catalog.py',
 ]
 
 
@@ -72,6 +72,26 @@ def main():
     artists = AP.active()
     if any(x.legacy for x in artists) and not a.legacy:
         sys.exit('--legacy <옛 v4 저장소 사본>이 필요하다(호환 모드 아티스트: %s)' % ', '.join(x.id for x in artists if x.legacy))
+
+    # 0. Biography 공개 게이트 사전 검증 (fail-closed)
+    import biography_render as BR
+    for A in artists:
+        bp = A.data('biography')
+        cfg = A.module_cfg('biography')
+        bio_requested = cfg.get('mode') not in ('disabled', 'not_applicable') or bool(cfg.get('publishReady'))
+        if bp.exists():
+            try:
+                bio_obj = json.loads(bp.read_text(encoding='utf-8'))
+            except Exception:
+                bio_obj = None
+            if bio_obj is not None and BR.has_hold_markers(bio_obj) and bio_requested:
+                sys.exit('PUBLICATION_HOLD 차단(%s): 게시 보류 상태의 Biography를 공개 빌드할 수 없다.' % A.id)
+            if bio_requested:
+                ok_bio, reasons = BR.validate_biography_publishable(bio_obj)
+                if not ok_bio:
+                    sys.exit('Biography 공개 게이트 차단(%s): %s' % (A.id, ', '.join(reasons)))
+        elif bio_requested and cfg.get('mode') == 'enabled':
+            sys.exit('Biography 공개 게이트 차단(%s): 모듈이 활성화되어 있으나 data/biography/%s.json이 없다.' % (A.id, A.id))
 
     # 1. 사이트 공통 정적 자산 및 스키마 데이터
     common_files = [
@@ -177,6 +197,8 @@ def release_artist(A, a, out):
 
     # 안 A 활성 모듈 페이지 생성 (Overview, Discography, Songs, Members, Live, Timeline, References)
     RS.render_artist_modules(A, out)
+    if A.module_enabled('biography') and A.data('biography').exists():
+        copy(A.data('biography'), out / A.data('biography').relative_to(HERE))
 
     AP.use(A)
     if A.legacy:

@@ -120,9 +120,8 @@
      "publishReady": true
     },
     "biography": {
-     "mode": "disabled",
-     "publishReady": false,
-     "note": "AG-05에서 『旅の途中』 및 1차 자료 기반 장문 서사 구축 예정"
+     "mode": "auto",
+     "publishReady": true
     },
     "live": {
      "mode": "auto",

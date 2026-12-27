@@ -163,6 +163,7 @@ def main():
     search_artists = []
     search_works = []
     search_songs = []
+    search_biography = []
     artist_stats_map = {}
 
     for artist in [x for x in active if x in found]:
@@ -293,6 +294,31 @@ def main():
             'songs': data.get('songCount', 0),
         })
 
+        # Biography search entries (ONLY if strictly approved & site_public; title + section titles + URLs only, ZERO body text)
+        if A.module_enabled('biography') and A.data('biography').exists():
+            try:
+                bio_d = json.loads(A.data('biography').read_text(encoding='utf-8'))
+                import biography_render as BR
+                ok_bio, _ = BR.validate_biography_publishable(bio_d)
+                if ok_bio:
+                    b_base = '%s/biography/index.html' % A.page_dir
+                    search_biography.append({
+                        'a': artist,
+                        'an': A.name,
+                        't': bio_d.get('title') or 'Biography',
+                        'p': b_base,
+                    })
+                    for ch in bio_d.get('chapters', []):
+                        search_biography.append({
+                            'a': artist,
+                            'an': A.name,
+                            't': ch.get('title', ''),
+                            'part': ch.get('part', ''),
+                            'p': '%s#%s' % (b_base, ch.get('id', '')),
+                        })
+            except Exception:
+                pass
+
         js = (
             '/* 자동 생성: tools/build.py ← data/%s. 원본 JSON을 수정한 뒤 다시 생성한다. */\n'
             'window.SPHILATZ_DATA=window.SPHILATZ_DATA||{};\n'
@@ -332,6 +358,8 @@ def main():
 
     # Write global public search index (assets/data/search-index.js)
     search_payload = {'artists': search_artists, 'works': search_works, 'songs': search_songs}
+    if search_biography:
+        search_payload['biography'] = search_biography
     (ROOT / 'assets/data/search-index.js').write_text(
         '/* 자동 생성: tools/build.py — 전역 공개 검색 인덱스(아티스트·작품·곡명·상세 URL만 포함, 가사·전사 미포함) */\n'
         'window.SPHILATZ_SEARCH = %s;\n' % json.dumps(search_payload, ensure_ascii=False, separators=(',', ':')),

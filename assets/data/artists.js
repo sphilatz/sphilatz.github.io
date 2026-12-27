@@ -60,6 +60,7 @@ window.SPHILATZ_DATA.artists = [
   ],
   "activeModules": [
    "overview",
+   "biography",
    "discography",
    "songs",
    "members",

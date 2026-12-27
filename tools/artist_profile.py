@@ -16,7 +16,7 @@ HERE = pathlib.Path(__file__).resolve().parent.parent
 REG_PATH = HERE / 'data/artists.json'
 LEGACY = 'legacy-v6'
 DEFAULT_ARTIST = 'spitz'
-MODULE_ORDER = ('overview', 'discography', 'songs', 'members', 'biography', 'live', 'library', 'timeline', 'references')
+MODULE_ORDER = ('overview', 'biography', 'discography', 'songs', 'members', 'live', 'library', 'timeline', 'references')
 
 
 def registry():
@@ -143,8 +143,13 @@ class Artist:
             p = self.data('biography')
             if not p.exists():
                 return False
-            bio = json.loads(p.read_text(encoding='utf-8'))
-            return any(ch.get('editorialStatus') == 'approved' and ch.get('publishScope') == 'site_public' for ch in bio.get('chapters', []))
+            try:
+                bio = json.loads(p.read_text(encoding='utf-8'))
+            except Exception:
+                return False
+            import biography_render as BR
+            ok, _ = BR.validate_biography_publishable(bio)
+            return ok
         if key == 'library':
             p = self.data('sources')
             if not p.exists():

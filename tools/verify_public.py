@@ -13,6 +13,7 @@
 종료 코드: 현재 파일에 문제가 있으면 1 (이력 경고만 있으면 0)
 """
 import json, pathlib, re, subprocess, sys
+sys.dont_write_bytecode = True
 
 if hasattr(sys.stdout, 'reconfigure'):
     sys.stdout.reconfigure(encoding='utf-8', errors='replace')
@@ -31,6 +32,9 @@ PATH_RULES = [
     (r'번역본[^/]*\.txt$', '가사·번역 원본 파일'),
     (r'vault-manifest\.json$', '로컬 보관소 매니페스트'),
     (r'future_video_assets', '로컬 향후 자산 등록부'),
+    (r'(^|/)PUBLIC_CANDIDATE(/|$)', 'Biography 공개 후보 원고 폴더'),
+    (r'(^|/)PUBLIC_CORE_CANDIDATE(/|$)', 'Biography 핵심 후보 원고 폴더'),
+    (r'BIO_(PRIVATE|EVENT_INDEX|CLAIM_VALIDATION|PUBLIC_CONTENT|CORE_CONTENT|PUBLIC_MANUSCRIPT|ARTIST_TOP_LEAD)', 'Biography 후보·비공개 산출물'),
 ]
 CONTENT_RULES = [
     (r'개인 열람용|GitHub에 업로드하지 마세요', '비공개 안내 배너'),
@@ -48,18 +52,20 @@ CONTENT_RULES = [
     (r'첨부 자료:|사용자 제공|사용자 첨부|보완할 예정입니다|공개 권한 확인 후 게시', '내부 작업 문구'),
     (r'"action":\s*"remove"|"status":\s*"unverifiable"', '비공식·미확인 영상 검수 기록'),
     (r'"stanzas"\s*:|lyrics_sources', '가사 데이터·원본 경로'),
+    (r'PUBLICATION_HOLD|LOCAL_PRIVATE_PREVIEW_ONLY|DO_NOT_PUBLISH', '게시 보류·비공개 프리뷰 표식'),
+    (r'BIO_PRIVATE|BIO_EVENT_INDEX|BIO_CLAIM_VALIDATION|PUBLIC_CANDIDATE|PUBLIC_CORE_CANDIDATE', 'Biography 비공개·후보 경로/파일명'),
 ]
 READER_HTML_RULES = [
     (r'원본 그대로 표시|원본 비율 그대로|권리 미확인|아카이브 표시용|가사 공개 권한 미확인|웹 가져오기 도구의 추출 결과|이번 빌드에서 재검증|운영자 제공|운영자 검증|운영자 직접 검증|아카이브 운영자|fetched \(summary\)|search snippet', '독자용 HTML 내부 관리 문구'),
 ]
-TEXT = {'.html', '.js', '.css', '.json', '.md', '.txt', '.py'}
+TEXT = {'.html', '.js', '.css', '.json', '.md', '.txt', '.py', '.xml', '.map'}
 SELF = {
     'verify_public.py', 'verify_source_data.py', 'release.py', 'legacy_cleanup.py', 'migrate_album.py',
     'extract_private.py', 'check_site.py', 'test_site.py', 'content_render.py', 'legacy-text-rules.json',
     'lyrics_render.py', 'lyrics_import.py', 'lyrics_report.py', 'lyrics_review.py', 'lyrics_ref.py',
     'credits_build.py', 'video_report.py', 'release_render.py', 'songs_build.py', 'covers_build.py',
     'lyrics_import56.py', 'live_render.py', 'test_common.py', 'test_artist_spitz.py', 'artist_profile.py',
-    'render_shell.py', 'build.py',
+    'biography_render.py', 'render_shell.py', 'build.py',
 }
 ALLOWED_CONTENT_KINDS = {'lyrics', 'translation', 'book_excerpt', 'interview_transcript'}
 ALLOWED_WORK_TYPES = {'album', 'single', 'video', 'book', 'interview'}
@@ -215,6 +221,103 @@ def scan_fingerprints(root, source_site):
     return bad
 
 
+def scan_biography(root, source_site):
+    """Biography 공개 게이트 및 유출 차단 검증 (fail-closed)."""
+    bad = []
+    sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+    try:
+        import biography_render as BR
+    except Exception:
+        BR = None
+
+    reg_p = root / 'data/artists.json'
+    artists = json.loads(reg_p.read_text(encoding='utf-8')).get('artists', []) if reg_p.exists() else []
+    pub_enabled_aids = set()
+
+    for a in artists:
+        aid = a.get('id', '')
+        if not aid:
+            continue
+        is_pub = a.get('publishStatus', 'published' if a.get('status') == 'active' else 'planned') == 'published'
+        bcfg = (a.get('modules') or {}).get('biography') or {'mode': 'disabled', 'publishReady': False}
+        wants_bio = is_pub and bcfg.get('mode') not in ('disabled', 'not_applicable') and bool(bcfg.get('publishReady'))
+
+        # Check biography data file in dist or source
+        dist_bp = root / 'data/biography' / (aid + '.json')
+        src_bp = (source_site / 'data/biography' / (aid + '.json')) if source_site else None
+        bp = dist_bp if dist_bp.exists() else (src_bp if (src_bp and src_bp.exists()) else None)
+
+        bio_ok = False
+        if wants_bio:
+            if not bp:
+                bad.append(('data/artists.json', 'Biography 활성화(%s)되었으나 data/biography/%s.json 없음' % (aid, aid)))
+            else:
+                try:
+                    bio_obj = json.loads(bp.read_text(encoding='utf-8'))
+                except Exception as exc:
+                    bad.append((bp.name, 'Biography JSON 파싱 오류(%s): %s' % (aid, exc)))
+                    bio_obj = None
+                if bio_obj is not None and BR is not None:
+                    ok_bio, reasons = BR.validate_biography_publishable(bio_obj)
+                    if ok_bio:
+                        bio_ok = True
+                    else:
+                        bad.append(('data/biography/%s.json' % aid, 'Biography 공개 게이트 미충족: %s' % '; '.join(reasons[:5])))
+
+        if bio_ok:
+            pub_enabled_aids.add(aid)
+        else:
+            # Must NOT have any biography page or data file in dist
+            bdir = root / aid / 'biography'
+            if bdir.exists():
+                for bf in sorted(bdir.rglob('*')):
+                    if bf.is_file():
+                        bad.append((bf.relative_to(root).as_posix(), '비활성/미승인 아티스트의 잔존 Biography 파일(%s)' % aid))
+            if dist_bp.exists():
+                bad.append((dist_bp.relative_to(root).as_posix(), '비활성/미승인 아티스트의 Biography 데이터 파일(%s)' % aid))
+
+    # For disabled artists, ensure ZERO biography links/references/sentinels across dist HTML/JS/XML/JSON
+    sentinels = (
+        '2007년까지의 이야기는 네 사람이 번갈아 화자로 나서는 밴드의 자서전',
+        '이 글은 책 『旅の途中』의 회고를 쓰지 않고',
+        '스핏츠, 네 개의 기억 1986~2026',
+    )
+    for f in sorted(root.rglob('*')):
+        if not f.is_file() or '.git' in f.parts:
+            continue
+        rel = f.relative_to(root).as_posix()
+        if rel.startswith('tools/') or f.name in SELF:
+            continue
+        if f.suffix not in ('.html', '.js', '.json', '.xml', '.txt', '.map'):
+            continue
+        txt = f.read_text(encoding='utf-8', errors='ignore')
+        # Check disabled artist biography links
+        if rel == 'assets/data/artists.js':
+            m_art = re.search(r'window\.SPHILATZ_DATA\.artists\s*=\s*(\[.*?\]);', txt, re.S)
+            if m_art:
+                try:
+                    for item in json.loads(m_art.group(1)):
+                        iaid = item.get('id', '')
+                        if iaid and iaid not in pub_enabled_aids and 'biography' in (item.get('activeModules') or []):
+                            bad.append((rel, '비활성 Biography 메타 노출(%s)' % iaid))
+                except Exception:
+                    bad.append((rel, 'artists.js 파싱 오류'))
+        for a in artists:
+            aid = a.get('id', '')
+            if not aid or aid in pub_enabled_aids:
+                continue
+            if rel.startswith(aid + '/') and 'biography/index.html' in txt:
+                bad.append((rel, '비활성 Biography 링크 잔존(%s)' % aid))
+            if rel == 'assets/data/search-index.js' or rel.endswith('.xml'):
+                if ('%s/biography/' % aid) in txt:
+                    bad.append((rel, '비활성 Biography 색인/사이트맵 노출(%s)' % aid))
+        if not pub_enabled_aids:
+            for snt in sentinels:
+                if snt in txt:
+                    bad.append((rel, '미승인 Biography 본문/제목 표지 문장 유출'))
+    return bad
+
+
 def artist_rules(root):
     p = root / 'data/artists.json'
     if not p.exists():
@@ -234,7 +337,7 @@ if __name__ == '__main__':
         if (cand / '_private').is_dir() and (cand / 'data/lyrics').is_dir():
             source_site = cand
     artist_rules(root)
-    bad = scan_tree(root) + scan_lyrics(root) + scan_fingerprints(root, source_site)
+    bad = scan_tree(root) + scan_lyrics(root) + scan_biography(root, source_site) + scan_fingerprints(root, source_site)
     print('[단일 사이트 게시 안전성 검사] 문제 %d건' % len(bad))
     for r in bad[:200]:
         print('  ✗', *r)
