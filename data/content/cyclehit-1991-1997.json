@@ -1,57 +1,256 @@
 {
   "intro": [
-    "『CYCLE HIT 1991-1997 Spitz Complete Single Collection』은 데뷔 15주년을 맞은 2006년 3월, 『1997-2005』와 함께 나온 싱글 컬렉션이다. 데뷔 싱글 「ヒバリのこころ」부터 15th 「スカーレット」까지 표제곡 15곡을 발매 순서대로 실었다.",
-    "음반사는 이 시리즈를 '베스트 앨범이 아니라 싱글 컬렉션 앨범'이라고 소개한다. 1999년 멤버의 뜻과 달리 나온 『RECYCLE』과 달리 멤버가 인정한 첫 싱글 모음이며, 제목은 'RECYCLE'과 야구의 '사이클 안타'를 겹친 말이다."
+    "데뷔 15주년인 2006년 3월 25일 <a href=\"../../albums/cyclehit-1997-2005/index.html\">『CYCLE HIT 1997-2005』</a>와 함께 나온 싱글 모음이다. 데뷔곡 「ヒバリのこころ」부터 15번째 싱글 「スカーレット」까지의 표제곡 15곡을 발매순으로 실었다. 멤버들이 인정하고 직접 관여한 첫 싱글 모음이다.",
+    "전곡이 싱글로 나왔던 음원이다. 그 가운데 여섯 곡은 오리지널 앨범에 실린 것과 믹스나 길이, 보컬 녹음이 다르다. 2006년 초회반의 보너스 CD에는 「空も飛べるはず」의 데모 「めざめ」가 들어 있다."
   ],
   "introRefs": [
+    "spitzweb_001",
     "off_ch9197_2006",
-    "utaten_10231",
-    "jawiki_cyclehit"
+    "jawiki_002",
+    "fragolatorta_011",
+    "hmv_006"
   ],
   "story": {
-    "title": "발매 이야기",
+    "title": "작품 해설",
+    "toc": "작품 해설",
+    "lede": "싱글마다의 제작 과정은 싱글 페이지에서 볼 수 있다. 여기서는 이 음반이 왜 만들어졌고, 어떤 음원이 실렸으며, 판본에 따라 무엇이 다른지를 다룬다.",
     "chapters": [
       {
         "id": "ch-name",
-        "h": "'CYCLE HIT'",
+        "h": "‘RE’를 떼어 낸 제목",
         "body": [
-          "일본어 위키백과에 따르면 제목의 CYCLE은 RECYCLE을 비튼 말이고, 작은 히트부터 밀리언셀러까지 고루 갖췄다는 뜻에서 야구의 사이클 안타에서 따왔다. 2017년 음반사 발표문도 『CYCLE HIT』은 베스트 앨범이 아니라 싱글 곡을 모은 '싱글 컬렉션 앨범'이라고 밝혔다."
+          "1999년 12월 레코드 회사는 멤버와 소속사의 뜻에 반해 베스트 앨범 <a href=\"../../albums/recycle-greatest-hits/index.html\">『RECYCLE Greatest Hits of SPITZ』</a>를 냈다. 1993년부터 1998년까지의 히트곡 위주였고 약 220만 장이 팔렸다. 베스트 앨범은 해산할 때나 내는 것이라던 멤버들에게는 받아들이기 어려운 음반이었다.",
+          "2006년 데뷔 15주년과 싱글 30장을 맞아 멤버들은 지금까지의 일을 스스로 정리하기로 했다. 두 장의 『CYCLE HIT』가 결정되자 『RECYCLE』은 2006년 1월 말로 생산이 끝났다. 데뷔 싱글부터 20번째 『流れ星』까지의 싱글 CD 20종도 함께 생산을 마쳤다.",
+          "제목은 『RECYCLE』에서 ‘RE’를 뗀 말이고, 야구에서 단타부터 홈런까지 모두 치는 사이클링 히트와도 겹친다. 큰 히트곡만 고르지 않고 차트에 들지 못한 초기 싱글까지 똑같이 싣는다는 뜻이다. 부제에도 베스트가 아니라 싱글 모음이라고 적었다."
         ],
         "refs": [
-          "jawiki_cyclehit",
-          "utaten_10231"
-        ]
-      },
-      {
-        "id": "ch-bonus",
-        "h": "초회반 보너스 CD 「めざめ」",
-        "body": [
-          "2006년 초회반(UPCH-9231)은 슬리브 케이스에 보너스 CD가 딸려 있었고, 그 CD에 「空も飛べるはず」의 데모 음원 「めざめ」가 실렸다. 통상반과 2017년 리마스터판에는 없다.",
-          "이 아카이브가 받은 가사 자료로 비교하면 「めざめ」는 17줄 가운데 12줄이 『空の飛び方』의 「空も飛べるはず」와 같고 5줄이 다르다. 녹음 시기와 녹음 경위는 이번 조사에서 확인하지 못했다."
-        ],
-        "refs": [
-          "jawiki_cyclehit"
-        ]
-      },
-      {
-        "id": "ch-2017",
-        "h": "2017년 리마스터",
-        "body": [
-          "결성 30주년인 2017년 7월 5일, 『2006-2017』과 30주년 BOX가 나온 날 이 음반도 Marcussen Mastering 리마스터로 다시 나왔다(UPCH-2129). 앨범 아트도 2006년판과 다르다 — 기본 표시 이미지는 2006년판이다."
-        ],
-        "refs": [
-          "utaten_10231",
-          "off_ch9197_2017"
+          "spitzweb_001",
+          "jawiki_002",
+          "hmv_005",
+          "cdjournal_004",
+          "e_049"
         ]
       },
       {
         "id": "ch-tracks",
-        "h": "수록 음원",
+        "h": "앨범과 다른 싱글 음원 여섯 곡",
         "body": [
-          "일본어 위키백과에 따르면 「ヒバリのこころ」와 「日なたの窓に憧れて」는 싱글 버전으로 실렸고, 두 곡의 싱글 버전은 이 음반이 첫 앨범 수록이다. TSUTAYA의 2017년 게시물에 따르면 이 음반은 누적 렌털 197만 회를 넘었다."
+          "싱글 CD의 생산이 끝난 뒤로 아래 여섯 곡의 싱글 음원을 CD로 들을 수 있는 음반은 사실상 『CYCLE HIT』뿐이다."
         ],
         "refs": [
-          "jawiki_cyclehit"
+          "fragolatorta_011",
+          "cdjournal_004",
+          "jawiki_002",
+          "off_ch9197_2006"
+        ],
+        "table": {
+          "caption": "앨범판과 싱글판의 차이",
+          "head": [
+            "곡",
+            "이 음반의 싱글판",
+            "앨범판",
+            "차이"
+          ],
+          "rows": [
+            [
+              "ヒバリのこころ",
+              "4:23",
+              "<a href=\"../../albums/spitz/index.html\">『スピッツ』</a> 4:49",
+              "앨범판은 페이드아웃이 26~30초 늦게 시작"
+            ],
+            [
+              "日なたの窓に憧れて",
+              "6:14",
+              "<a href=\"../../albums/hoshi-no-kakera/index.html\">『惑星のかけら』</a> 6:10",
+              "싱글판은 시퀀스만 남은 끝부분이 서서히 사라지고, 앨범판은 사라지지 않고 끝남"
+            ],
+            [
+              "空も飛べるはず",
+              "4:31",
+              "<a href=\"../../albums/sora-no-tobikata/index.html\">『空の飛び方』</a> 약 4:29",
+              "앨범판은 노래를 다시 녹음하고 믹스를 바꿈"
+            ],
+            [
+              "青い車",
+              "4:59",
+              "『空の飛び方』 4:39",
+              "앨범판은 후렴의 화음이 늘고 끝부분이 짧음"
+            ],
+            [
+              "渚",
+              "4:43",
+              "<a href=\"../../albums/indigo-chiheisen/index.html\">『インディゴ地平線』</a> 4:48",
+              "앨범판은 전주가 약 5초 김. 음반에는 따로 표시가 없음"
+            ],
+            [
+              "スカーレット",
+              "3:33",
+              "<a href=\"../../albums/fake-fur/index.html\">『フェイクファー』</a> 3:33",
+              "앨범판은 기타의 위치 등이 다른 Album Mix"
+            ]
+          ]
+        },
+        "moreTables": [
+          {
+            "caption": "15장의 싱글",
+            "head": [
+              "싱글",
+              "발매일",
+              "커플링",
+              "편곡"
+            ],
+            "rows": [
+              [
+                "<a href=\"../../singles/single-01/index.html\">1 ヒバリのこころ</a>",
+                "1991.03.25",
+                "ビー玉",
+                "스핏츠"
+              ],
+              [
+                "<a href=\"../../singles/single-02/index.html\">2 夏の魔物</a>",
+                "1991.06.25",
+                "ニノウデの世界",
+                "스핏츠"
+              ],
+              [
+                "<a href=\"../../singles/single-03/index.html\">3 魔女旅に出る</a>",
+                "1991.10.25",
+                "鳥になって",
+                "스핏츠, 관현악 하세가와 토모키"
+              ],
+              [
+                "<a href=\"../../singles/single-04/index.html\">4 惑星のかけら</a>",
+                "1992.08.26",
+                "マーメイド",
+                "스핏츠"
+              ],
+              [
+                "<a href=\"../../singles/single-05/index.html\">5 日なたの窓に憧れて</a>",
+                "1992.11.26",
+                "コスモス",
+                "스핏츠"
+              ],
+              [
+                "<a href=\"../../singles/single-06/index.html\">6 裸のままで</a>",
+                "1993.07.25",
+                "心の底から",
+                "사사지 마사노리, 스핏츠"
+              ],
+              [
+                "<a href=\"../../singles/single-07/index.html\">7 君が思い出になる前に</a>",
+                "1993.10.25",
+                "夏が終わる",
+                "사사지 마사노리, 스핏츠"
+              ],
+              [
+                "<a href=\"../../singles/single-08/index.html\">8 空も飛べるはず</a>",
+                "1994.04.25",
+                "ベビーフェイス",
+                "히지카타 타카유키, 스핏츠"
+              ],
+              [
+                "<a href=\"../../singles/single-09/index.html\">9 青い車</a>",
+                "1994.07.20",
+                "猫になりたい",
+                "히지카타 타카유키, 스핏츠"
+              ],
+              [
+                "<a href=\"../../singles/single-10/index.html\">10 スパイダー</a>",
+                "1994.10.26",
+                "恋は夕暮れ",
+                "사사지 마사노리, 스핏츠"
+              ],
+              [
+                "<a href=\"../../singles/single-11/index.html\">11 ロビンソン</a>",
+                "1995.04.05",
+                "俺のすべて",
+                "사사지 마사노리, 스핏츠"
+              ],
+              [
+                "<a href=\"../../singles/single-12/index.html\">12 涙がキラリ☆</a>",
+                "1995.07.07",
+                "ルナルナ",
+                "사사지 마사노리, 스핏츠"
+              ],
+              [
+                "<a href=\"../../singles/single-13/index.html\">13 チェリー</a>",
+                "1996.04.10",
+                "バニーガール",
+                "사사지 마사노리, 스핏츠"
+              ],
+              [
+                "<a href=\"../../singles/single-14/index.html\">14 渚</a>",
+                "1996.09.09",
+                "旅人",
+                "사사지 마사노리, 스핏츠"
+              ],
+              [
+                "<a href=\"../../singles/single-15/index.html\">15 スカーレット</a>",
+                "1997.01.29",
+                "うめぼし（Live Version）",
+                "사사지 마사노리, 스핏츠"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "ch-bonus",
+        "h": "초회반에만 있는 「めざめ」",
+        "body": [
+          "보너스 CD는 처음에 8cm로 안내됐다가 발매 전에 12cm로 바뀌었다. 이 곡은 2017년의 리마스터반과 30주년 BOX, 2024년의 『空の飛び方』 30주년 기념반에 실리지 않았고 디지털 음원으로도 나오지 않았다. 지금도 2006년 초회반이 아니면 들을 수 없다.",
+          "「君が思い出になる前に」의 데모라고 적은 당시 기사가 있지만 「空も飛べるはず」의 데모가 맞다."
+        ],
+        "refs": [
+          "hmv_006",
+          "cdjournal_004",
+          "hmv_005"
+        ]
+      },
+      {
+        "id": "ch-design",
+        "h": "조개껍데기 열다섯 개",
+        "body": [
+          "아트 디렉션과 디자인은 키무라 유타카(木村豊, Central67). 재킷에 조개껍데기를 늘어놓았는데 개수가 곡 수와 같은 15개다. 가사 카드에는 조개의 그림자가 곡마다 하나씩 있어 어느 조개가 어느 노래인지 찾을 수 있다. 『1997-2005』는 손잡이, 『2006-2017』은 가위, BOX는 단추가 주제다.",
+          "부클릿에는 싱글 15장의 재킷 사진과 공개되지 않았던 멤버 사진이 실렸다. 전곡 해설은 데뷔 때부터 디렉터를 맡은 타케우치 오사무(竹内修)가 썼다."
+        ],
+        "refs": [
+          "jawiki_007",
+          "e_049",
+          "ameblo_050",
+          "hmv_005",
+          "ameblo_012"
+        ]
+      },
+      {
+        "id": "ch-2017",
+        "h": "2006년판과 2017년판",
+        "body": [
+          "두 판 모두 로스앤젤레스의 스티븐 마커슨(Stephen Marcussen)이 마스터링했다. 2017년판은 소리가 더 크지만 악기가 또렷하고, 극적으로 바뀌지는 않았다는 청취평이 있다. 부클릿에는 2006년 뒤의 음반 목록과 새 타이업 정보가 더해졌고 해설도 조금 고쳤다.",
+          "2017년 12월에는 세 장의 『CYCLE HIT』를 묶은 LP 여섯 장짜리 BOX가 나왔다. 이 음반은 그 안에서 LP 두 장이고 A면 4곡, B면 3곡, C면 4곡, D면 4곡이다. 낱장으로는 팔지 않았다. BOX는 <a href=\"../../albums/cyclehit-box-1991-2017/index.html\">따로 정리한 페이지</a>에서 다룬다.",
+          "음악 서비스에서 발매일이 2006년 3월 25일로 적혀 있어도 실제 음원은 2017년의 리마스터인 경우가 있다. 음원의 식별 번호로 확인된 사실이다."
+        ],
+        "refs": [
+          "momabd_013",
+          "spitzweb_001",
+          "universalmusic_030",
+          "kikinaoshi_014"
+        ]
+      },
+      {
+        "id": "ch-chart",
+        "h": "CM에서 영화로, 11년 뒤의 1위로",
+        "body": [
+          "2006년의 텔레비전 광고를 만든 오미야 에리(大宮エリー)는 그 인연으로 스핏츠의 노래로 엮은 영화 『海でのはなし。』를 감독했다. 미야자키 아오이와 니시지마 히데토시가 나오고 「ロビンソン」과 「青い車」 등이 흐른다. 2017년 광고에는 배우 안(杏)이 나와 「ロビンソン」이 처음 산 싱글이라고 말했다.",
+          "오리콘 주간 차트에서는 발매 3주째인 2006년 4월 17일 자에 1위에 올랐다. 그해 연간 14위였고 오리콘 계열 매체는 누적 76만 6천 장으로 보도했다. 2017년 7월의 『30th Anniversary BOX』도 첫 주 약 13만 1천 장으로 1위를 했다. TSUTAYA의 2017년 집계에서는 누적 렌털 197만 회를 넘겼다."
+        ],
+        "refs": [
+          "spitzweb_001",
+          "utanet_069",
+          "oricon_070",
+          "jawiki_002",
+          "kazenoyukue_048",
+          "jawiki_077"
         ]
       }
     ]
@@ -59,10 +258,155 @@
   "songs": {
     "bonus-01": {
       "body": [
-        "「空も飛べるはず」의 데모 음원으로, 2006년 초회반 보너스 CD에만 실렸다. 가사 자료를 비교하면 17줄 중 5줄이 정식판과 다르다. 이 차이 외의 편곡·녹음 차이는 확인하지 못했고, 음원을 들어 비교하지도 않았다."
+        "1993년 12월 24일 하루 만에 녹음한 데모다. 「めざめ」(눈뜸)는 당시의 제목이다. 편곡의 뼈대와 기타 악구는 완성판과 거의 같지만 멜로디와 가사의 일부가 다르다. 후렴 첫머리에서 만남을 가리키는 낱말이 데모에서는 ‘아픔’에 가깝고 완성판에서는 ‘기적’이다. 기존 가사 대조 기준으로 17줄 가운데 12줄이 정식판과 같고 5줄이 다르다."
       ],
       "refs": [
-        "jawiki_cyclehit"
+        "jawiki_007",
+        "kumanekodou_052"
+      ]
+    },
+    "track-01": {
+      "body": [
+        "메이저 데뷔 싱글의 음원이 앨범에 실린 것은 이 음반이 처음이다. 첫 앨범에는 같은 녹음이지만 페이드아웃이 늦은 판이 들어 있다. 1998년 나가노 동계 올림픽 때 NHK 광고에 쓰였다."
+      ],
+      "refs": [
+        "jawiki_002",
+        "fragolatorta_011",
+        "jawiki_046"
+      ]
+    },
+    "track-02": {
+      "body": [
+        "이 음반에서 가장 짧은 곡이다. 첫 앨범에서 싱글로 나왔다. 쿠사노는 2024년 라디오에서 당시 인디즈 시절의 포크 같은 인상을 지우고 얼터너티브를 의식한 밴드로 보이고 싶었다고 말했다."
+      ],
+      "refs": [
+        "jawiki_002",
+        "fragolatorta_106"
+      ]
+    },
+    "track-03": {
+      "body": [
+        "관현악을 쓴 첫 싱글이자 광고에 쓰인 첫 곡이다. 이시카와현의 스키장 광고였다. 현악 외에 트롬본, 프렌치 호른, 피콜로, 글로켄슈필 연주자의 이름이 이 음반의 크레디트에 적혀 있다. 편곡한 하세가와 토모키와는 이듬해 <a href=\"../../albums/aurora/index.html\">미니 앨범</a>을 함께 만들었다."
+      ],
+      "refs": [
+        "jawiki_002",
+        "note_112",
+        "enwiki_065"
+      ]
+    },
+    "track-04": {
+      "body": [
+        "관현악 미니 앨범의 반동으로 만든 일그러진 기타 록이다. 앨범보다 한 달 먼저 싱글로 나왔다."
+      ],
+      "refs": [
+        "fragolatorta_106"
+      ]
+    },
+    "track-05": {
+      "body": [
+        "이 음반에서 가장 길다. 반복되는 시퀀스는 크레디트에 마키노 에이지(牧野英司)의 프로그래밍으로 적혀 있다. 싱글판은 그 시퀀스만 남은 채 서서히 사라진다. 이 곡으로 스핏츠는 처음 텔레비전 스튜디오에 나갔다."
+      ],
+      "refs": [
+        "jawiki_002",
+        "fragolatorta_011",
+        "jawiki_129"
+      ]
+    },
+    "track-06": {
+      "body": [
+        "팔리지 않으면 밴드를 계속할 수 없고 애써 준 스태프에게도 보답하고 싶다는 마음으로 사사지 마사노리(笹路正徳)를 불러 가장 먼저 녹음한 곡이다. 현악과 색소폰이 들어간 밝은 팝이다. 그래도 차트에는 들지 못했다."
+      ],
+      "refs": [
+        "jawiki_092",
+        "jawiki_002"
+      ]
+    },
+    "track-07": {
+      "body": [
+        "스핏츠의 싱글로 처음 오리콘 차트에 들었다. 제목은 요시다 타쿠로(吉田拓郎)의 「春だったね」 첫 소절에서 빌렸다. 미와의 전기 시타르와 사사지의 피아노가 들어 있다. 1997년 광고에 쓰이면서 싱글을 더 찍었는데, 이때 재킷이 바뀌어 처음 판과 두 가지가 있다."
+      ],
+      "refs": [
+        "music_094",
+        "jawiki_139",
+        "jawiki_002"
+      ]
+    },
+    "track-08": {
+      "body": [
+        "드라마 『白線流し』에 쓰인 것은 <a href=\"../../albums/sora-no-tobikata/index.html\">『空の飛び方』</a>에 실린 앨범판이다. 이 음반에는 그보다 먼저 나온 1994년 4월의 싱글판이 있다. 사사지 마사노리의 권유로 후렴에서 음을 한 단 올렸고, 프로듀스는 히지카타 타카유키가 했다.",
+        "1994년에는 최고 28위였다가 1996년 2월 드라마와 함께 스핏츠의 첫 1위가 됐다."
+      ],
+      "refs": [
+        "fragolatorta_011",
+        "news_132",
+        "jawiki_002",
+        "jawiki_053"
+      ]
+    },
+    "track-09": {
+      "body": [
+        "히지카타 타카유키와 만든 두 번째 싱글. 앨범판보다 끝부분이 길고 후렴의 화음이 적다."
+      ],
+      "refs": [
+        "fragolatorta_011",
+        "jawiki_002"
+      ]
+    },
+    "track-10": {
+      "body": [
+        "앨범에서 싱글로 나온 곡이고 음원도 같다. 뮤직비디오는 이 시기 거의 모든 곡을 찍은 타케우치 테츠로 대신 이노우에 츠요시(井上強)가 감독했다."
+      ],
+      "refs": [
+        "note_163",
+        "spitzweb_109"
+      ]
+    },
+    "track-11": {
+      "body": [
+        "스핏츠의 첫 오리콘 10위 안 히트이자 160만 장이 넘게 팔린 싱글이다. 2026년 12월 오리콘의 누적 재생 3억 회를 넘었다. 앨범과 같은 음원이다.",
+        "프로듀서 사사지 마사노리에 따르면 전주의 아르페지오는 미와가 직접 만들어 왔다. 그 부분을 녹음한 날은 한신·아와지 대지진이 일어난 1995년 1월 17일이었다. 녹음실에서 재해 지역의 화면을 보며 망설이다가, 할 수 있는 일을 하자며 예정대로 진행했다고 한다."
+      ],
+      "refs": [
+        "jawiki_053",
+        "oricon_084",
+        "jawiki_051",
+        "namu_063",
+        "news_132"
+      ]
+    },
+    "track-12": {
+      "body": [
+        "크리스마스만이 연인의 날로 여겨지던 때, 칠석을 내세워 보자는 멤버들의 생각으로 7월 7일에 냈다."
+      ],
+      "refs": [
+        "weblio_045"
+      ]
+    },
+    "track-13": {
+      "body": [
+        "클라리넷과 색소폰 네 대, 현악이 들어 있다. 이 음반에서 손꼽히게 많은 연주자가 참여했다. 3주째에 1위에 올랐고 약 161만 장이 팔렸다."
+      ],
+      "refs": [
+        "jawiki_002",
+        "kazenoyukue_043"
+      ]
+    },
+    "track-14": {
+      "body": [
+        "처음으로 첫 주에 1위를 했다. 앨범에 실린 판은 전주가 약 5초 긴데 음반에는 그렇다는 표시가 없다."
+      ],
+      "refs": [
+        "drumsmagazine_095",
+        "fragolatorta_011"
+      ]
+    },
+    "track-15": {
+      "body": [
+        "1996년 11월과 12월에 녹음했다. 새로 녹음한 싱글로는 사사지 마사노리와의 마지막 작업이어서 이 음반이 닫는 시기와 맞아떨어진다. 앨범에는 기타의 위치가 다른 믹스로 실렸다."
+      ],
+      "refs": [
+        "jawiki_191",
+        "fragolatorta_011"
       ]
     }
   },
@@ -97,6 +441,469 @@
       "kind": "공식 자료",
       "url": "https://spitz-web.com/discography/cycle-hit-1991-1997-spitz-complete-single-collection/",
       "note": "페이지 열람 · 열람 2026.12.05"
+    },
+    "spitzweb_001": {
+      "title": "BIOGRAPHY | SPITZ OFFICIAL WEB SITE",
+      "pub": "スピッツ公式サイト",
+      "url": "https://spitz-web.com/profile/biography/",
+      "kind": "공식 자료"
+    },
+    "jawiki_002": {
+      "title": "CYCLE HIT - Wikipedia",
+      "pub": "Wikipedia日本語版",
+      "url": "https://ja.wikipedia.org/wiki/CYCLE_HIT",
+      "kind": "2차 자료(백과사전)"
+    },
+    "fragolatorta_011": {
+      "title": "【2024最新版】スピッツソング バージョン違い一覧まとめ",
+      "pub": "fragolatorta.com",
+      "url": "https://fragolatorta.com/2024%E6%9C%80%E6%96%B0%E7%89%88%E3%82%B9%E3%83%94%E3%83%83%E3%83%84%E3%82%BD%E3%83%B3%E3%82%B0-%E3%83%90%E3%83%BC%E3%82%B8%E3%83%A7%E3%83%B3%E9%81%95%E3%81%84%E4%B8%80%E8%A6%A7%E3%81%BE%E3%81%A8",
+      "kind": "웹 자료"
+    },
+    "hmv_006": {
+      "title": "【中古:盤質B】 CYCLE HIT 1991-1997 Spitz Complete Single",
+      "pub": "HMV&BOOKS online",
+      "url": "https://www.hmv.co.jp/artist_%E3%82%B9%E3%83%94%E3%83%83%E3%83%84_000000000012708/item_%E3%80%90%E4%B8%AD%E5%8F%A4-%E7%9B%A4%E8%B3%AAB%E3%80%91-CYCLE-HIT-1991-1997-Spitz-Complete-Single-Collection_17188607",
+      "kind": "음반 데이터베이스·판매처"
+    },
+    "hmv_009": {
+      "title": "【中古:盤質A】 CYCLE HIT 1991-1997 Spitz Complete Single",
+      "pub": "HMV&BOOKS online",
+      "url": "https://www.hmv.co.jp/artist_%E3%82%B9%E3%83%94%E3%83%83%E3%83%84_000000000012708/item_%E3%80%90%E4%B8%AD%E5%8F%A4-%E7%9B%A4%E8%B3%AAA%E3%80%91-CYCLE-HIT-1991-1997-Spitz-Complete-Single-Collection_17327808",
+      "kind": "음반 데이터베이스·판매처"
+    },
+    "cdjournal_004": {
+      "title": "スピッツ、シングル集2タイトルを同時リリース！",
+      "pub": "CDJournal",
+      "url": "https://www.cdjournal.com/news/spitz/10559",
+      "kind": "음악 매체·보도"
+    },
+    "hmv_005": {
+      "title": "スピッツ、デビュー15周年記念ベスト！ - HMV&BOOKS online",
+      "pub": "HMV&BOOKS online",
+      "url": "https://www.hmv.co.jp/news/article/601060116/",
+      "kind": "음반 데이터베이스·판매처"
+    },
+    "universalmusic_018": {
+      "title": "CYCLE HIT 1991-1997 Spitz Complete Single Collection [通常盤][CD]",
+      "pub": "UNIVERSAL MUSIC JAPAN",
+      "url": "https://www.universal-music.co.jp/spitz/products/upch-2129/",
+      "kind": "공식 자료"
+    },
+    "momabd_013": {
+      "title": "CYCLE HIT 1991-2017 Spitz Complete Single Collection-30th",
+      "pub": "moma-bd.com",
+      "url": "https://moma-bd.com/spitz.cyclehit30th.htm",
+      "kind": "팬 기록·블로그"
+    },
+    "e_049": {
+      "title": "『CYCLE HIT 1991-2017 Spitz Complete Single Collection -30th",
+      "pub": "e.usen.com",
+      "url": "https://e.usen.com/archive/sub-archive/19335.html",
+      "kind": "웹 자료"
+    },
+    "jawiki_007": {
+      "title": "空も飛べるはず - Wikipedia",
+      "pub": "Wikipedia日本語版",
+      "url": "https://ja.wikipedia.org/wiki/%E7%A9%BA%E3%82%82%E9%A3%9B%E3%81%B9%E3%82%8B%E3%81%AF%E3%81%9A",
+      "kind": "2차 자료(백과사전)"
+    },
+    "ameblo_050": {
+      "title": "スピッツのトリビア２",
+      "pub": "ameblo.jp",
+      "url": "https://ameblo.jp/yumeoi-spitz/entry-12847130688.html",
+      "kind": "팬 기록·블로그"
+    },
+    "ameblo_012": {
+      "title": "CYCLE HIT 1991～2017 / スピッツ その1 | A Flood of Music",
+      "pub": "ameblo.jp",
+      "url": "https://ameblo.jp/mr-keyboard88/entry-12292626374.html",
+      "kind": "팬 기록·블로그"
+    },
+    "universalmusic_030": {
+      "title": "CYCLE HIT 1991-2017 Spitz Complete Single Collection -30th",
+      "pub": "UNIVERSAL MUSIC JAPAN",
+      "url": "https://www.universal-music.co.jp/spitz/products/upjh-9053/",
+      "kind": "공식 자료"
+    },
+    "kikinaoshi_014": {
+      "title": "スピッツ「空も飛べるはず」シングル系・Album Version・リ",
+      "pub": "kikinaoshi.jp",
+      "url": "https://kikinaoshi.jp/guides/sora-mo-toberu-hazu-single-album-remaster-obihiro",
+      "kind": "웹 자료"
+    },
+    "utanet_069": {
+      "title": "スピッツ 青い車 歌詞 - 歌ネット",
+      "pub": "歌ネット",
+      "url": "https://www.uta-net.com/song/10049/",
+      "kind": "음반 데이터베이스·판매처"
+    },
+    "oricon_070": {
+      "title": "杏、スピッツのシングル全集CM出演「初めて買ったCDは",
+      "pub": "ORICON NEWS",
+      "url": "https://www.oricon.co.jp/news/2093200/full/",
+      "kind": "음악 매체·보도"
+    },
+    "kazenoyukue_048": {
+      "title": "CYCLE HIT 1991-1997 Spitz Complete Single Collection スピッツ",
+      "pub": "kazeno-yukue.com",
+      "url": "https://kazeno-yukue.com/spitz-cyclehit-19911997/",
+      "kind": "웹 자료"
+    },
+    "jawiki_077": {
+      "title": "スピッツ - ナムウィキ",
+      "pub": "ja.namu.wiki",
+      "url": "https://ja.namu.wiki/w/%EC%8A%A4%ED%95%8F%EC%B8%A0",
+      "kind": "웹 자료"
+    },
+    "jawiki_046": {
+      "title": "ヒバリのこころ - Wikipedia",
+      "pub": "Wikipedia日本語版",
+      "url": "https://ja.wikipedia.org/wiki/%E3%83%92%E3%83%90%E3%83%AA%E3%81%AE%E3%81%93%E3%81%93%E3%82%8D",
+      "kind": "2차 자료(백과사전)"
+    },
+    "fragolatorta_106": {
+      "title": "【書き起こし】草野マサムネ本人が語るスピッツのアルバム制作",
+      "pub": "fragolatorta.com",
+      "url": "https://fragolatorta.com/%E6%9B%B8%E3%81%8D%E8%B5%B7%E3%81%93%E3%81%97%E8%8D%89%E9%87%8E%E3%83%9E%E3%82%B5%E3%83%A0%E3%83%8D%E6%9C%AC%E4%BA%BA%E3%81%8C%E8%AA%9E%E3%82%8B%E3%82%B9%E3%83%94%E3%83%83%E3%83%84%E3%81%AE%E3%82%A2",
+      "kind": "웹 자료"
+    },
+    "note_112": {
+      "title": "スピッツ『名前をつけてやる』｜高橋知秋",
+      "pub": "note",
+      "url": "https://note.com/ct_note/n/na16151856776",
+      "kind": "팬 기록·블로그"
+    },
+    "enwiki_065": {
+      "title": "Spitz discography",
+      "pub": "Wikipedia(영어판)",
+      "url": "https://en.wikipedia.org/wiki/Spitz_discography",
+      "kind": "2차 자료(백과사전)"
+    },
+    "jawiki_129": {
+      "title": "日なたの窓に憧れて - Wikipedia",
+      "pub": "Wikipedia日本語版",
+      "url": "https://ja.wikipedia.org/wiki/%E6%97%A5%E3%81%AA%E3%81%9F%E3%81%AE%E7%AA%93%E3%81%AB%E6%86%A7%E3%82%8C%E3%81%A6",
+      "kind": "2차 자료(백과사전)"
+    },
+    "jawiki_092": {
+      "title": "裸のままで - Wikipedia",
+      "pub": "Wikipedia日本語版",
+      "url": "https://ja.wikipedia.org/wiki/%E8%A3%B8%E3%81%AE%E3%81%BE%E3%81%BE%E3%81%A7",
+      "kind": "2차 자료(백과사전)"
+    },
+    "music_094": {
+      "title": "스핏츠 결성 30주년 기사 (2017년 6월)",
+      "pub": "music.fanplus.co.jp",
+      "url": "https://music.fanplus.co.jp/pickUp/20170610087afc263.html",
+      "kind": "웹 자료"
+    },
+    "jawiki_139": {
+      "title": "君が思い出になる前に - Wikipedia",
+      "pub": "Wikipedia日本語版",
+      "url": "https://ja.wikipedia.org/wiki/%E5%90%9B%E3%81%8C%E6%80%9D%E3%81%84%E5%87%BA%E3%81%AB%E3%81%AA%E3%82%8B%E5%89%8D%E3%81%AB",
+      "kind": "2차 자료(백과사전)"
+    },
+    "news_132": {
+      "title": "スピッツ『ロビンソン』の創作秘話 プロデューサー・笹路正徳",
+      "pub": "news.1242.com",
+      "url": "https://news.1242.com/article/128071",
+      "kind": "웹 자료"
+    },
+    "jawiki_053": {
+      "title": "スピッツ (バンド) - Wikipedia",
+      "pub": "Wikipedia日本語版",
+      "url": "https://ja.wikipedia.org/wiki/%E3%82%B9%E3%83%94%E3%83%83%E3%83%84_(%E3%83%90%E3%83%B3%E3%83%89)",
+      "kind": "2차 자료(백과사전)"
+    },
+    "note_163": {
+      "title": "スピッツ歌詞考察（第121回）恋は夕暮れ｜のぉ",
+      "pub": "note",
+      "url": "https://note.com/lygalph/n/n06a422c932d8",
+      "kind": "팬 기록·블로그"
+    },
+    "spitzweb_109": {
+      "title": "ソラトビデオCOMPLETE 1991-2011 | SPITZ OFFICIAL WEB SITE",
+      "pub": "スピッツ公式サイト",
+      "url": "https://spitz-web.com/discography/video-11/",
+      "kind": "공식 자료"
+    },
+    "oricon_084": {
+      "title": "CYCLE HIT 1991-1997 Spitz Complete Single Collection | スピッツ",
+      "pub": "ORICON NEWS",
+      "url": "https://www.oricon.co.jp/prof/96133/products/1231949/1/",
+      "kind": "음악 매체·보도"
+    },
+    "jawiki_051": {
+      "title": "ロビンソン (曲) - Wikipedia",
+      "pub": "Wikipedia日本語版",
+      "url": "https://ja.wikipedia.org/wiki/%E3%83%AD%E3%83%93%E3%83%B3%E3%82%BD%E3%83%B3_(%E6%9B%B2)",
+      "kind": "2차 자료(백과사전)"
+    },
+    "namu_063": {
+      "title": "스핏츠 - 나무위키",
+      "pub": "namu.wiki",
+      "url": "https://namu.wiki/w/%EC%8A%A4%ED%95%8F%EC%B8%A0",
+      "kind": "웹 자료"
+    },
+    "weblio_045": {
+      "title": "涙がキラリ とは？ わかりやすく解説 - Weblio辞書",
+      "pub": "Weblio",
+      "url": "https://www.weblio.jp/content/%E6%B6%99%E3%81%8C%E3%82%AD%E3%83%A9%E3%83%AA%E2%98%86",
+      "kind": "2차 자료(백과사전)"
+    },
+    "kazenoyukue_043": {
+      "title": "【2026年最新】スピッツ 売上・再生回数・人気曲ランキングを語る",
+      "pub": "kazeno-yukue.com",
+      "url": "https://kazeno-yukue.com/spitz-sales-ranking/",
+      "kind": "웹 자료"
+    },
+    "drumsmagazine_095": {
+      "title": "スピッツ、デビュー35周年記念｜﨑山龍男のドラミングから辿る90",
+      "pub": "drumsmagazine.jp",
+      "url": "https://drumsmagazine.jp/special/spitz-tatsuo-sakiyama-discography-1990s/",
+      "kind": "웹 자료"
+    },
+    "jawiki_191": {
+      "title": "スカーレット (スピッツの曲)",
+      "pub": "Wikipedia日本語版",
+      "url": "https://ja.wikipedia.org/wiki/%E3%82%B9%E3%82%AB%E3%83%BC%E3%83%AC%E3%83%83%E3%83%88_(%E3%82%B9%E3%83%94%E3%83%83%E3%83%84%E3%81%AE%E6%9B%B2)",
+      "kind": "2차 자료(백과사전)"
+    },
+    "kumanekodou_052": {
+      "title": "スピッツ「空も飛べるはず」と「めざめ」について - くまねこ堂",
+      "pub": "kumanekodou.com",
+      "url": "https://www.kumanekodou.com/35203/",
+      "kind": "웹 자료"
     }
+  },
+  "creditsSection": {
+    "id": "credits-detail",
+    "title": "세부 제작진",
+    "toc": "세부 제작진",
+    "lede": "음반 전체의 제작진과 곡별로 적힌 참여자다. 기본 연주는 멤버 네 명이다.",
+    "groups": [
+      {
+        "category": "core-staff",
+        "title": "음반 제작",
+        "items": [
+          {
+            "role": "마스터링",
+            "entries": [
+              {
+                "name": "스티븐 마커슨",
+                "original": "Stephen Marcussen",
+                "note": "2006년, 2017년"
+              }
+            ],
+            "refs": [
+              "momabd_013"
+            ]
+          },
+          {
+            "role": "아트 디렉션·디자인",
+            "entries": [
+              {
+                "name": "키무라 유타카",
+                "original": "木村豊",
+                "note": "Central67"
+              }
+            ],
+            "refs": [
+              "jawiki_007"
+            ]
+          },
+          {
+            "role": "곡 해설",
+            "entries": [
+              {
+                "name": "타케우치 오사무",
+                "original": "竹内修"
+              }
+            ],
+            "refs": [
+              "ameblo_012"
+            ]
+          },
+          {
+            "role": "래커 커팅",
+            "entries": [
+              {
+                "name": "고테츠 토오루",
+                "original": "小鐡徹",
+                "works": "2017년 LP BOX"
+              }
+            ],
+            "refs": [
+              "universalmusic_030"
+            ]
+          }
+        ]
+      },
+      {
+        "category": "guests",
+        "title": "곡별 참여자",
+        "items": [
+          {
+            "role": "건반",
+            "entries": [
+              {
+                "name": "사사지 마사노리",
+                "original": "笹路正徳",
+                "works": "「裸のままで」 「君が思い出になる前に」 「スパイダー」 「ロビンソン」 「チェリー」 「渚」 「スカーレット」"
+              }
+            ],
+            "refs": [
+              "jawiki_002"
+            ]
+          },
+          {
+            "role": "프로그래밍",
+            "entries": [
+              {
+                "name": "마키노 에이지",
+                "original": "牧野英司",
+                "works": "「日なたの窓に憧れて」"
+              },
+              {
+                "name": "요코야마 츠요시",
+                "original": "横山剛",
+                "works": "「チェリー」 「渚」"
+              }
+            ],
+            "refs": [
+              "jawiki_002"
+            ]
+          },
+          {
+            "role": "현악",
+            "entries": [
+              {
+                "name": "토모다 그룹",
+                "original": "友田グループ",
+                "works": "「魔女旅に出る」"
+              },
+              {
+                "name": "시노자키 스트링스",
+                "original": "篠崎ストリングス",
+                "works": "「裸のままで」 「チェリー」"
+              }
+            ],
+            "refs": [
+              "jawiki_002"
+            ]
+          },
+          {
+            "role": "트롬본",
+            "entries": [
+              {
+                "name": "오카다 스미오",
+                "original": "岡田澄雄",
+                "works": "「魔女旅に出る」"
+              },
+              {
+                "name": "히라우치 야스오",
+                "original": "平内保夫",
+                "works": "「魔女旅に出る」"
+              }
+            ],
+            "refs": [
+              "jawiki_002"
+            ]
+          },
+          {
+            "role": "프렌치 호른",
+            "entries": [
+              {
+                "name": "미나미 히로유키",
+                "original": "南浩之",
+                "works": "「魔女旅に出る」"
+              },
+              {
+                "name": "후지타 오토히코",
+                "original": "藤田乙比古",
+                "works": "「魔女旅に出る」",
+                "note": "이 음반의 크레디트에는 藤田之比古로 인쇄"
+              }
+            ],
+            "refs": [
+              "jawiki_002"
+            ]
+          },
+          {
+            "role": "피콜로",
+            "entries": [
+              {
+                "name": "아사히 타카시",
+                "original": "旭孝",
+                "works": "「魔女旅に出る」"
+              }
+            ],
+            "refs": [
+              "jawiki_002"
+            ]
+          },
+          {
+            "role": "글로켄슈필",
+            "entries": [
+              {
+                "name": "신타니 쇼코",
+                "original": "新谷祥子",
+                "works": "「魔女旅に出る」"
+              }
+            ],
+            "refs": [
+              "jawiki_002"
+            ]
+          },
+          {
+            "role": "클라리넷",
+            "entries": [
+              {
+                "name": "제이크 H. 콘셉시온",
+                "original": "ジェイク・H・コンセプシオン",
+                "works": "「チェリー」"
+              }
+            ],
+            "refs": [
+              "jawiki_002"
+            ]
+          },
+          {
+            "role": "색소폰",
+            "entries": [
+              {
+                "name": "히라하라 마코토",
+                "original": "平原まこと",
+                "works": "「裸のままで」"
+              },
+              {
+                "name": "타카노 마사모토",
+                "original": "高野正幹",
+                "works": "「チェリー」"
+              },
+              {
+                "name": "야기누마 히로시",
+                "original": "柳沼寛",
+                "works": "「チェリー」"
+              },
+              {
+                "name": "모리 마모루",
+                "original": "森守",
+                "works": "「チェリー」"
+              },
+              {
+                "name": "우에자토 미노루",
+                "original": "上里稔",
+                "works": "「チェリー」"
+              }
+            ],
+            "refs": [
+              "jawiki_002"
+            ]
+          }
+        ]
+      }
+    ]
   }
 }

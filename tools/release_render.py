@@ -584,7 +584,9 @@ def render_release(cx, rid, out_root):
                 skip_shared=VC.should_skip_shared(t),
             )
             has_vid = bool(v_prim or v_more)
-            show = full or (full_cat and not multi) or has_vid
+            s_rec = (content.get('songs') or {}).get(anchor)
+            has_story = bool(s_rec and (research or not s_rec.get('hold')))
+            show = full or (full_cat and not multi) or has_vid or has_story
             sub = []
             if t.get('origin'):
                 sub.append(esc(t['origin']))

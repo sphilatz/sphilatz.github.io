@@ -1,50 +1,171 @@
 {
   "intro": [
-    "『99ep』는 1999년 새해 첫날 나온 세 곡짜리 EP다. 전곡을 스핏츠가 스스로 프로듀스했고, 키보드의 クジヒロコ가 처음 녹음에 참여했다. 2004년 스페셜 앨범 『色色衣』에 세 곡이 모두 실리면서 생산을 마쳤다."
+    "『99ep』는 1999년 1월 1일에 나온 세 곡짜리 EP다. 외부 프로듀서 없이 멤버 네 명과 키보디스트 쿠지 히로코(クジヒロコ)가 함께 편곡했다. 쿠지가 스핏츠의 녹음에 참여한 첫 음반이다.",
+    "세 곡이 모두 2004년 <a href=\"../../albums/iroirogoromo/index.html\">『色色衣』</a>에 실리면서 생산이 끝났다. 그런데 두 곡은 그때 새로 믹스됐다. 1999년의 믹스는 지금도 이 CD에서만 들을 수 있고, 디지털 음원으로는 공개되지 않았다."
   ],
   "introRefs": [
+    "spitzweb_001",
+    "jawiki_99ep",
     "off_99ep",
-    "jawiki_99ep"
+    "discogs_005",
+    "momabd_015"
   ],
   "story": {
-    "title": "제작 이야기",
+    "title": "작품 해설",
+    "toc": "작품 해설",
+    "lede": "발매할 생각 없이 녹음한 세 곡이다. 왜 싱글도 앨범도 아닌 EP였는지, 원래 믹스와 새 믹스가 어떻게 다른지를 정리한다.",
     "chapters": [
       {
-        "id": "ch-name",
-        "h": "'ep'라는 이름",
+        "id": "ch-tour",
+        "h": "투어의 기세를 그대로",
         "body": [
-          "일본어 위키백과가 인용한 당시 인터뷰에 따르면 草野는 세 곡에 같은 무게를 두고 싶어 한 곡의 제목을 음반 제목으로 삼지 않았다고 한다. 'ep'는 해외 아티스트의 맥시 싱글에도 쓰이는 이름이라 골랐다.",
-          "처음부터 발매를 전제로 녹음한 것은 아니었고, 田村明浩는 세밀하게 다듬기보다 그 자리의 분위기와 기세를 우선했다고 말했다."
+          "『フェイクファー』를 낸 스핏츠는 1998년 5월부터 12월까지 61회의 투어를 돌았다. 이 투어에서 만난 쿠지 히로코는 지금까지 밴드와 함께 연주하고 있다. 디렉터 타케우치 오사무(竹内修)는 발매 계획 없이 신곡이 생겼으니 투어 멤버로 다듬어 보자는 정도였다고 떠올렸다.",
+          "쿠사노는 투어를 함께하며 쿠지가 프로듀서처럼 상담할 수 있는 사람이라는 것을 알았다고 했다. 타무라는 꼼꼼히 다듬기보다 그 자리의 분위기를 녹음하려 했고, 라이브의 느낌을 세 곡에 가두고 싶었다고 말했다.",
+          "녹음 시기는 1998년 8월로 전해진다. 타무라는 투어가 끝난 뒤라고 말했지만, 투어의 마지막은 12월이고 CD는 그해 말에 이미 매장에 있었다. 투어의 한 구간이 끝났을 무렵으로 보는 편이 앞뒤가 맞는다."
         ],
         "refs": [
-          "jawiki_99ep"
+          "spitzweb_001",
+          "jawiki_99ep",
+          "itukamitaniji_006"
+        ]
+      },
+      {
+        "id": "ch-name",
+        "h": "한 곡만 앞세우고 싶지 않았다",
+        "body": [
+          "쿠사노는 세 곡이 같은 힘을 갖게 하고 싶어서 한 곡의 제목을 음반 이름으로 쓰지 않았다고 설명했다. 외국 음악가의 맥시 싱글에 ‘ep’가 붙는 것이 멋있어 보이기도 했다.",
+          "12cm CD에 세 곡이니 겉모습은 맥시 싱글이다. 그러나 공식 사이트는 앨범으로 분류하고, 오리콘에서도 멤버들의 뜻에 따라 앨범으로 집계됐다. 오리지널 앨범의 번호에는 들어가지 않는다. 스핏츠의 첫 맥시 싱글은 이듬해의 <a href=\"../../singles/single-21/index.html\">『ホタル』</a>다.",
+          "새해의 포부가 담긴 음반이냐는 질문에 쿠사노는 『フェイクファー』의 찌꺼기 같은 것이라며 웃었다. 발매를 정하지 않고 밴드끼리 신곡을 녹음해 두었다가 싱글의 커플링으로 내는 방식은 이 음반에서 시작됐다."
+        ],
+        "refs": [
+          "jawiki_99ep",
+          "spitzweb_001",
+          "ameblo_057"
         ]
       },
       {
         "id": "ch-spec",
-        "h": "발매 사양",
+        "h": "우키요에와 오미쿠지, 그리고 로고",
         "body": [
-          "12cm CD(POCH-1750)로 나왔고 초회반은 3면 디지팩에 오미쿠지와 특제 스티커가 들어 있었다. 앨범 아트에는 歌川広重의 「月に雁」과 葛飾北斎의 「凱風快晴」을 썼다. 오리콘 주간 8위에 올랐으며, 멤버들의 뜻에 따라 오리콘 집계상 앨범으로 다뤄졌다."
+          "새해 첫날에 나오는 음반답게 재킷에는 우타가와 히로시게의 「月に雁」과 가쓰시카 호쿠사이의 「凱風快晴」이 들어 있다. 초회반의 오미쿠지에는 운세와 함께 「魚」의 노랫말에 맞춘 문구가 적힌 것도 있었다.",
+          "된장 가게의 옥호처럼 산 모양 아래에 ‘ス’를 적은 스핏츠의 로고는 이 음반의 재킷을 위해 키무라 유타카(木村豊)가 처음 만들었다. 모양을 조금씩 바꿔 가며 2001년의 싱글들과 결성 20주년, 라이브 이벤트에서도 쓰였다."
         ],
         "refs": [
-          "off_99ep",
-          "jawiki_99ep"
+          "jawiki_99ep",
+          "jp_042",
+          "spiski_022"
+        ]
+      },
+      {
+        "id": "ch-chart",
+        "h": "성적과 평가",
+        "body": [
+          "오리콘 주간 최고 8위, 7주 진입. 2차 집계로는 첫 주 약 11만 7천 장, 누계 약 21만 3천 장이다.",
+          "쿠사노는 나중에 이 음반을 어중간한 작품이라고 불렀다. 같은 때 활동하던 넘버 걸의 열기와 비교하면 어정쩡했고, 그 어정쩡함을 떨쳐 낸 것이 『ハヤブサ』였다고 했다.",
+          "평가는 뒤에 달라졌다. 2026년 11월 음악 매체 NiEW의 특집에서 Homecomings의 후쿠토미 유키(福富優樹)는 「魚」와 「青春生き残りゲーム」를 2000년대 이후 스핏츠의 출발점으로 꼽았다. 맑은 울림, 세고 약함이 뚜렷한 일그러진 기타, 모든 악기와 목소리가 또렷한 소리가 『ハヤブサ』를 거쳐 『kettle』까지 이어진다는 설명이다."
+        ],
+        "refs": [
+          "oricon_008",
+          "momabd_015",
+          "jawiki_99ep",
+          "slapsticker_067",
+          "niewmedia_024"
         ]
       },
       {
         "id": "ch-iro",
-        "h": "『色色衣』로",
+        "h": "『色色衣』로 옮겨 간 세 곡",
         "body": [
-          "세 곡은 2004년 『色色衣』에 모두 실렸다. 그중 「ハイファイ・ローファイ」와 「青春生き残りゲーム」은 새로 믹스한 NEW MIX로 실렸고, 「魚」에는 따로 표기가 없다. 공식 사이트는 『色色衣』 발매에 따라 이 EP의 생산을 끝냈다고 안내한다."
+          "2004년판의 새 믹스는 「三日月ロック その3」를 맡았던 야마구치 슈지(山口州治)가 했다. 다운로드와 스트리밍, 2021년의 LP에 들어 있는 것도 모두 2004년판이다. 곡목에 “NEW MIX”가 적혀 있지 않은 곳이 많으니 길이로 구분하면 된다."
         ],
         "refs": [
-          "off_iroirogoromo",
-          "off_99ep"
-        ]
+          "discogs_005",
+          "ototoy_011",
+          "jawiki_012",
+          "itukamitaniji_006",
+          "fragolatorta_083"
+        ],
+        "table": {
+          "caption": "『99ep』와 『色色衣』의 차이",
+          "head": [
+            "곡",
+            "『99ep』(1999)",
+            "『色色衣』(2004)",
+            "차이"
+          ],
+          "rows": [
+            [
+              "ハイファイ・ローファイ",
+              "2:23",
+              "2:20",
+              "첫머리의 카운트를 자름. 간주 앞 코러스와 효과음이 작아짐"
+            ],
+            [
+              "魚",
+              "4:00",
+              "4:01",
+              "믹스는 같고 마스터링만 다름"
+            ],
+            [
+              "青春生き残りゲーム",
+              "4:36",
+              "4:51",
+              "간주 앞에 폭발음 추가. 기타의 좌우 위치 변경. 페이드아웃이 15초 길어짐"
+            ]
+          ]
+        }
       }
     ]
   },
-  "songs": {},
+  "songs": {
+    "track-01": {
+      "body": [
+        "1998년 투어 중에 만든 곡이다. 11월 16일 아카사카 BLITZ에서 쿠사노는 투어를 도는 동안 한 곡 만들었다며 이 노래를 소개했다. 그날의 연주가 라이브 비디오 <a href=\"../../videos/jamboree-2/index.html\">『JAMBOREE 2』</a>와 <a href=\"../../videos/jamboree-deluxe/index.html\">『ジャンボリー・デラックス』</a>에 실려 있다.",
+        "펑키하게 녹음하려던 곡에 쿠지 히로코의 오르간이 얹히자 술집에서 연주하는 펍 록 같은 소리가 됐다. 녹음은 미야지마 테츠히로(宮島哲博)가 맡았다.",
+        "세 곡 중 라이브에서 가장 자주 연주했다. 2003년 이후 오래 쉬다가 2019년 8월부터 10월까지 다섯 공연에서 다시 연주했다."
+      ],
+      "refs": [
+        "samo_051",
+        "jawiki_054",
+        "jawiki_99ep",
+        "itukamitaniji_006",
+        "livefans_026"
+      ]
+    },
+    "track-02": {
+      "body": [
+        "세 곡 가운데 이 곡만 투어에서 미리 연주한 기록이 없다. 물을 떠올리게 하는 소리를 만들려고 다른 두 곡과 달리 마키노 에이지(牧野英司)에게 녹음과 믹스를 맡겼다. 쿠지 히로코의 투명한 건반이 차가운 물속 같은 느낌을 낸다.",
+        "쿠사노는 사람이라는 척추동물의 바탕이 물고기라고 생각해 사람이 물고기라는 테마로 곡을 만들고 싶었다고 했다. 떠올린 풍경은 바다 밑바닥에 붙어 살아가는 모습이다.",
+        "2005년에 두 번 화면에 쓰였다. 5월 1일에 방송된 BS-i 드라마 『恋する日曜日』의 「魚」 편에서는 스핏츠의 원곡이 오프닝에, 주연 배우 쿠로카와 메이(黒川芽以)의 커버가 엔딩에 흘렀다. 6월 24일의 애니메이션 『ハチミツとクローバー』 10화에도 삽입됐다. 드라마의 방송 연도를 2003년으로 적은 자료가 많지만 방송 기록은 2005년이다.",
+        "2015년과 2018년 팬클럽 투어의 투표에서 상위에 들었다. 2020년 11월 26일의 <a href=\"../../videos/nekochigura-2020/index.html\">『猫ちぐらの夕べ』</a>에서 일곱 번째로 연주해 처음으로 공식 영상과 라이브 CD에 남았다."
+      ],
+      "refs": [
+        "jawiki_99ep",
+        "itukamitaniji_006",
+        "jawiki_020",
+        "tvdramadb_021",
+        "jawiki_091",
+        "livefans_093",
+        "universalmusic_027"
+      ]
+    },
+    "track-03": {
+      "body": [
+        "가제는 「キルト」(퀼트)였다. 1998년 여름 쿠사노가 AC/DC를 듣고 있던 영향으로 첫머리의 기타 리프가 그 밴드와 조금 닮았다. 미와가 노래한 판도 녹음했지만 발표하지 않았다.",
+        "제목은 ‘살아남기 게임’이라는 보드게임에서 왔다. 이유는 뚜렷하지 않고 말의 울림이 재미있어 멤버들이 신이 났다고 한다. 긴 간주에 대해 사키야마는 마디 수를 세기가 힘들다고 했고 미와는 그렇게 긴 줄 잊고 있었다고 했다.",
+        "노래의 바탕에는 불안이 있다. 쿠사노는 석유가 끊겨 전기를 쓸 수 없게 되는 상황까지 상상한다며, 안정을 바라기보다 불안정한 곳에서 어떻게 살아남을지가 중요하다고 말했다.",
+        "1999년 팬클럽 투어 뒤로 연주하지 않다가 2023년 11월 12일 요코하마 K아레나에서 약 24년 만에 다시 연주했다. 『HIMITSU STUDIO』 투어의 아레나 일곱 공연에서 들을 수 있었다. 공식 라이브 영상은 아직 없다."
+      ],
+      "refs": [
+        "jawiki_99ep",
+        "itukamitaniji_056",
+        "ameblo_057",
+        "livefans_061",
+        "billboardjapan_025",
+        "amattare8823_108"
+      ]
+    }
+  },
   "slug": "99ep",
   "about": "v5.6 신규 음반 해설(비정규 음반). 외부 기사 문장은 옮기지 않고 한국어로 요약. 출처 키는 refs 참조.",
   "refs": {
@@ -68,6 +189,253 @@
       "kind": "공식 자료",
       "url": "https://spitz-web.com/discography/album-iroirogoromo/",
       "note": "페이지 열람 · 열람 2026.12.05"
+    },
+    "spitzweb_001": {
+      "title": "BIOGRAPHY | SPITZ OFFICIAL WEB SITE",
+      "pub": "スピッツ公式サイト",
+      "url": "https://spitz-web.com/profile/biography/",
+      "kind": "공식 자료"
+    },
+    "discogs_005": {
+      "title": "スピッツ – 色色衣 - Discogs",
+      "pub": "Discogs",
+      "url": "https://www.discogs.com/release/20214880-%E3%82%B9%E3%83%94%E3%83%83%E3%83%84-%E8%89%B2%E8%89%B2%E8%A1%A3",
+      "kind": "음반 데이터베이스·판매처"
+    },
+    "momabd_015": {
+      "title": "99ep",
+      "pub": "moma-bd.com",
+      "url": "https://moma-bd.com/spitz.99ep.htm",
+      "kind": "팬 기록·블로그"
+    },
+    "universalmusic_009": {
+      "title": "『99ep』 상품 정보 (POCH-1750)",
+      "pub": "UNIVERSAL MUSIC JAPAN",
+      "url": "https://www.universal-music.co.jp/spitz/products/poch-1750/",
+      "kind": "공식 자료"
+    },
+    "jp_042": {
+      "title": "【希少】スピッツ 1999年グッズセット（カレンダー・おみくじ",
+      "pub": "jp.mercari.com",
+      "url": "https://jp.mercari.com/item/m67842272806",
+      "kind": "음반 데이터베이스·판매처"
+    },
+    "itukamitaniji_006": {
+      "title": "アルバム講義：Special Album『色色衣』 - スピッツ大学",
+      "pub": "itukamitaniji.hatenablog.com",
+      "url": "https://itukamitaniji.hatenablog.com/entry/2018/09/09/164036",
+      "kind": "팬 기록·블로그"
+    },
+    "ameblo_057": {
+      "title": "『ROCKIN'ON JAPAN』 1999년 1월호 인터뷰 발췌 블로그",
+      "pub": "ameblo.jp",
+      "url": "https://ameblo.jp/sh1n06u/entry-12504387506.html",
+      "kind": "팬 기록·블로그"
+    },
+    "spiski_022": {
+      "title": "「ヤマス」の進化 その① - 惑星スピッツ - ココログ",
+      "pub": "spiski.cocolog-nifty.com",
+      "url": "http://spiski.cocolog-nifty.com/blog/2016/02/post-38da.html",
+      "kind": "웹 자료"
+    },
+    "oricon_008": {
+      "title": "『99ep』 작품 정보",
+      "pub": "ORICON NEWS",
+      "url": "https://www.oricon.co.jp/prof/96133/products/195153/1/",
+      "kind": "음악 매체·보도"
+    },
+    "slapsticker_067": {
+      "title": "スピッツ 全フルアルバム感想 -中期② - WITHOUT SOUNDS - FC2",
+      "pub": "slapsticker.blog.fc2.com",
+      "url": "https://slapsticker.blog.fc2.com/blog-entry-292.html",
+      "kind": "팬 기록·블로그"
+    },
+    "niewmedia_024": {
+      "title": "NiEW 스핏츠 특집 3쪽 (2026년 11월)",
+      "pub": "niewmedia.com",
+      "url": "https://niewmedia.com/specials/2611spitz_edokd_wrftm/3/",
+      "kind": "웹 자료"
+    },
+    "ototoy_011": {
+      "title": "『色色衣』 음원 판매 페이지",
+      "pub": "OTOTOY",
+      "url": "https://ototoy.jp/_/default/p/346313",
+      "kind": "음반 데이터베이스·판매처"
+    },
+    "jawiki_012": {
+      "title": "色色衣 - Wikipedia",
+      "pub": "Wikipedia日本語版",
+      "url": "https://ja.wikipedia.org/wiki/%E8%89%B2%E8%89%B2%E8%A1%A3",
+      "kind": "2차 자료(백과사전)"
+    },
+    "fragolatorta_083": {
+      "title": "【2024最新版】スピッツソング バージョン違い一覧まとめ",
+      "pub": "fragolatorta.com",
+      "url": "https://fragolatorta.com/2024%E6%9C%80%E6%96%B0%E7%89%88%E3%82%B9%E3%83%94%E3%83%83%E3%83%84%E3%82%BD%E3%83%B3%E3%82%B0-%E3%83%90%E3%83%BC%E3%82%B8%E3%83%A7%E3%83%B3%E9%81%95%E3%81%84%E4%B8%80%E8%A6%A7%E3%81%BE%E3%81%A8",
+      "kind": "웹 자료"
+    },
+    "samo_051": {
+      "title": "spitz(ＢＬＩＴＺ)",
+      "pub": "samo.my.coocan.jp",
+      "url": "http://samo.my.coocan.jp/spitz/report/report-blitz.html",
+      "kind": "팬 기록·블로그"
+    },
+    "jawiki_054": {
+      "title": "JAMBOREE 2 - Wikipedia",
+      "pub": "Wikipedia日本語版",
+      "url": "https://ja.wikipedia.org/wiki/JAMBOREE_2",
+      "kind": "2차 자료(백과사전)"
+    },
+    "livefans_026": {
+      "title": "ハイファイ・ローファイ/スピッツ(SPITZ)の演奏されたライブ",
+      "pub": "LiveFans",
+      "url": "https://www.livefans.jp/songs/8307",
+      "kind": "음반 데이터베이스·판매처"
+    },
+    "jawiki_020": {
+      "title": "恋する日曜日 - Wikipedia",
+      "pub": "Wikipedia日本語版",
+      "url": "https://ja.wikipedia.org/wiki/%E6%81%8B%E3%81%99%E3%82%8B%E6%97%A5%E6%9B%9C%E6%97%A5",
+      "kind": "2차 자료(백과사전)"
+    },
+    "tvdramadb_021": {
+      "title": "恋する日曜日(2)（第５回）魚 - ドラマ詳細データ",
+      "pub": "tvdrama-db.com",
+      "url": "https://www.tvdrama-db.com/drama_info/p/id-38319",
+      "kind": "웹 자료"
+    },
+    "jawiki_091": {
+      "title": "ハチミツとクローバー - Wikipedia",
+      "pub": "Wikipedia日本語版",
+      "url": "https://ja.wikipedia.org/wiki/%E3%83%8F%E3%83%81%E3%83%9F%E3%83%84%E3%81%A8%E3%82%AF%E3%83%AD%E3%83%BC%E3%83%90%E3%83%BC",
+      "kind": "2차 자료(백과사전)"
+    },
+    "livefans_093": {
+      "title": "スピッツ ＠ Zepp DiverCity (東京都) (2015.05.23) | ライブ・セット",
+      "pub": "LiveFans",
+      "url": "https://www.livefans.jp/events/455259",
+      "kind": "음반 데이터베이스·판매처"
+    },
+    "universalmusic_027": {
+      "title": "『スピッツ コンサート 2020 “猫ちぐらの夕べ”』 상품 정보 (UPXH-1080)",
+      "pub": "UNIVERSAL MUSIC JAPAN",
+      "url": "https://www.universal-music.co.jp/spitz/products/upxh-1080/",
+      "kind": "공식 자료"
+    },
+    "itukamitaniji_056": {
+      "title": "스핏츠 곡 감상 블로그 글 (2015-12-16)",
+      "pub": "itukamitaniji.hatenablog.com",
+      "url": "https://itukamitaniji.hatenablog.com/entry/2015/12/16/204323",
+      "kind": "팬 기록·블로그"
+    },
+    "livefans_061": {
+      "title": "곡별 연주 기록",
+      "pub": "LiveFans",
+      "url": "https://www.livefans.jp/songs/8317",
+      "kind": "음반 데이터베이스·판매처"
+    },
+    "billboardjapan_025": {
+      "title": "＜ライブレポート＞スピッツの音楽は色褪せない――新旧ナンバー",
+      "pub": "Billboard JAPAN",
+      "url": "https://www.billboard-japan.com/d_news/detail/133692/2",
+      "kind": "음악 매체·보도"
+    },
+    "amattare8823_108": {
+      "title": "ひみスタinワールド記念ホールDay2 - あまったれ日記 - JUGEMブログ",
+      "pub": "amattare-8823.jugem.jp",
+      "url": "https://amattare-8823.jugem.jp/?eid=316",
+      "kind": "팬 기록·블로그"
     }
+  },
+  "creditsSection": {
+    "id": "credits-detail",
+    "title": "세부 제작진",
+    "toc": "세부 제작진",
+    "lede": "전곡 작사와 작곡은 쿠사노, 프로듀스는 스핏츠, 편곡은 스핏츠와 쿠지 히로코다.",
+    "groups": [
+      {
+        "category": "core-staff",
+        "title": "제작",
+        "items": [
+          {
+            "role": "프로듀스",
+            "entries": [
+              {
+                "name": "스핏츠",
+                "original": "スピッツ"
+              }
+            ],
+            "refs": [
+              "spitzweb_001"
+            ]
+          },
+          {
+            "role": "편곡·키보드",
+            "entries": [
+              {
+                "name": "쿠지 히로코",
+                "original": "クジヒロコ",
+                "works": "전곡",
+                "note": "편곡은 스핏츠와 공동"
+              }
+            ],
+            "refs": [
+              "jawiki_99ep"
+            ]
+          }
+        ]
+      },
+      {
+        "category": "recording-sound",
+        "title": "녹음과 믹스",
+        "items": [
+          {
+            "role": "녹음",
+            "entries": [
+              {
+                "name": "미야지마 테츠히로",
+                "original": "宮島哲博",
+                "works": "「ハイファイ・ローファイ」 「青春生き残りゲーム」"
+              }
+            ],
+            "refs": [
+              "jawiki_99ep"
+            ]
+          },
+          {
+            "role": "녹음·믹스",
+            "entries": [
+              {
+                "name": "마키노 에이지",
+                "original": "牧野英司",
+                "works": "「魚」"
+              }
+            ],
+            "refs": [
+              "jawiki_99ep"
+            ]
+          }
+        ]
+      },
+      {
+        "category": "design",
+        "title": "디자인",
+        "items": [
+          {
+            "role": "로고 제작",
+            "entries": [
+              {
+                "name": "키무라 유타카",
+                "original": "木村豊",
+                "note": "Central67"
+              }
+            ],
+            "refs": [
+              "spiski_022"
+            ]
+          }
+        ]
+      }
+    ]
   }
 }

@@ -1,11 +1,13 @@
 {
   "intro": [
-    "『花鳥風月+』는 1999년 스페셜 앨범 『花鳥風月』에 메이저 데뷔 전 인디 미니 앨범 『ヒバリのこころ』(1990)의 곡을 더한 확장판이다. 새로 만든 앨범이 아니라, 같은 13곡에 인디반의 나머지 4곡을 합쳐 모두 17곡으로 다시 엮었다.",
-    "인디반 『ヒバリのこころ』는 초회 생산분만 유통되어 팬들 사이에서 '환상의 작품'으로 불렸다. 1999년판이 그중 2곡만 골랐던 반면, 이 확장판에서 처음으로 인디반 6곡이 모두 한 음반에 모였다."
+    "『花鳥風月+』는 1999년의 <a href=\"../../albums/kachofugetsu/index.html\">『花鳥風月』</a> 13곡에 1990년 인디즈반 <a href=\"../../albums/hibari-no-kokoro-indies/index.html\">『ヒバリのこころ』</a>에서 빠져 있던 네 곡을 더한 확장판이다. 2021년 9월 15일 데뷔 30주년 기획으로 CD와 2LP, 디지털로 나왔다. 전곡을 스티븐 마커슨(Stephen Marcussen)이 다시 마스터링했다.",
+    "1999년판에 인디즈반의 두 곡이 이미 들어 있었으므로 합계는 19곡이 아니라 17곡이다. 인디즈반의 여섯 곡은 이 음반의 12번부터 17번까지에 원래 순서대로 놓였다."
   ],
   "introRefs": [
-    "bbj_kacho_plus",
-    "off_kachofugetsu_plus"
+    "universalmusic_004",
+    "off_kachofugetsu_plus",
+    "universalmusic_005",
+    "jawiki_006"
   ],
   "introTable": {
     "caption": "『花鳥風月』(1999)와의 비교",
@@ -39,50 +41,169 @@
     "note": "공식 사이트의 곡별 출처 표기와 ぴあ 발매 기사(●·■ 표기), 일본어 위키백과 기준."
   },
   "story": {
-    "title": "확장판이 나오기까지",
+    "title": "작품 해설",
+    "toc": "작품 해설",
+    "lede": "1999년판의 기획과 신녹음 과정은 『花鳥風月』 쪽에 정리했다. 여기서는 2021년판에서 달라진 것과, 이 음반으로 다시 들을 수 있게 된 인디즈 음원을 중심으로 다룬다.",
     "chapters": [
       {
         "id": "ch-announce",
-        "h": "발표",
+        "h": "투어 취소를 알린 봄, 아날로그 세 장을 발표하다",
         "body": [
-          "2021년 5월 6일, 스핏츠는 『花鳥風月』에 인디반 4곡을 더한 『花鳥風月+』를 9월 15일에 CD와 아날로그 2LP로 낸다고 발표했다."
+          "스핏츠는 2021년 3월 25일 메이저 데뷔 30주년을 맞았다. 1년 가까이 미뤄 온 『MIKKE』 투어의 취소를 4월 12일에 알렸고, 그 대신 6월 18일부터 9월 15일까지 여섯 도시를 도는 아레나 투어 『NEW MIKKE』를 열었다. 음반 소식은 5월 6일에 나왔다. 발매일은 투어의 마지막 날인 오사카성홀 공연과 같은 날이다.",
+          "이 음반이 나올 때까지 1999년의 CD는 한 번도 다시 마스터링되지 않았다. 1집부터 8집까지를 다시 낸 2002년에도, 오리지널 앨범을 LP로 낸 2017년에도 대상이 아니었다."
         ],
         "refs": [
-          "bbj_kacho_plus"
+          "spitzweb_037",
+          "biccamera_042",
+          "jawiki_026"
         ]
       },
       {
         "id": "ch-indies",
-        "h": "인디반 『ヒバリのこころ』",
+        "h": "2,000장뿐이던 인디즈반을 온전히",
         "body": [
-          "『ヒバリのこころ』는 1990년 3월 인디 레이블 ミストラル에서 나온 6곡짜리 미니 앨범 CD로, 메이저 데뷔 전 스핏츠의 유일한 미니 앨범이다. 초회 생산분만 유통되었다.",
-          "같은 제목의 곡은 1991년 3월 메이저 데뷔 싱글로 다시 녹음되었다. 이 확장판의 12번 「ヒバリのこころ」는 메이저판이 아니라 인디반 음원이다."
+          "『ヒバリのこころ』는 1990년 3월 21일 인디 레이블 미스트랄에서 2,000장만 찍은 여섯 곡짜리 CD다. 다시 찍은 적이 없어 중고 시장에서 한때 10만 엔 가까운 값이 붙었다. 1999년판은 여기에서 「トゲトゲの木」와 「おっぱい」만 골랐다.",
+          "2021년판은 나머지 네 곡을 넣으면서 여섯 곡의 순서도 원반대로 돌려놓았다. 새로 들어온 네 곡이 일반 매장에 나온 것은 31년 만이고, 디지털로는 처음이다.",
+          "곡은 1999년의 녹음에서 시작해 1990년의 녹음으로 거슬러 올라간다. 10번과 11번은 1991년, 12번부터는 1990년이다. 「野生のチューリップ」의 1999년 리믹스를 맡은 마키노 “Q” 에이지가 바로 뒤에 이어지는 인디즈반의 프로듀서이자 엔지니어였다."
         ],
         "refs": [
-          "bbj_kacho_plus",
-          "jawiki_hibari"
+          "jawiki_002",
+          "universalmusic_005",
+          "jawiki_006"
         ]
       },
       {
         "id": "ch-sound",
-        "h": "리마스터와 아날로그",
+        "h": "되돌린 편집, 22년 만의 리마스터",
         "body": [
-          "CD는 모든 곡을 Stephen Marcussen이 리마스터했다. 2LP는 180g 중량반으로 小鐡徹가 커팅했고 완전 수주 한정 생산이었다. 같은 날 『色色衣』와 『おるたな』도 처음으로 아날로그 2LP로 나왔다."
+          "네 곡을 덧붙이기만 한 음반은 아니다. 1999년판에서 짧게 편집했던 「俺のすべて」와 「おっぱい」는 원래 길이로 돌아왔고 「トゲトゲの木」도 1990년반의 길이와 같아졌다. 「鳥になって」도 3초 길지만 이유는 발표되지 않았다.",
+          "스티븐 마커슨은 2000년의 『ハヤブサ』부터 스핏츠의 음반 대부분을 마스터링해 온 엔지니어다. 1990년의 인디즈 음원과 1999년의 신녹음을 이어 들어도 소리의 크기와 균형이 튀지 않는다는 평이 있다."
         ],
         "refs": [
-          "pia_182993",
-          "bbj_kacho_plus"
+          "jawiki_006",
+          "jawiki_002",
+          "momabd_027"
+        ],
+        "table": {
+          "caption": "1999년판과 달라진 점",
+          "head": [
+            "항목",
+            "『花鳥風月』(1999)",
+            "『花鳥風月+』(2021)"
+          ],
+          "rows": [
+            [
+              "곡 수와 길이",
+              "13곡, 54분 23초",
+              "17곡, 71분 38초"
+            ],
+            [
+              "LP",
+              "10인치 2장. A면 3곡, B면 4곡, C면 3곡, D면 3곡",
+              "12인치 180g 2장. A면 5곡, B·C·D면 4곡"
+            ],
+            [
+              "俺のすべて",
+              "4:03 (멈춤을 짧게 편집)",
+              "4:04 (싱글과 같음)"
+            ],
+            [
+              "おっぱい",
+              "3:48 (첫머리를 자름)",
+              "3:53 (인디즈반과 같음)"
+            ],
+            [
+              "トゲトゲの木",
+              "4:24",
+              "4:21 (인디즈반과 같음)"
+            ],
+            [
+              "鳥になって",
+              "5:12",
+              "5:15"
+            ],
+            [
+              "신녹음 두 곡의 안내 문구",
+              "new recording for this album",
+              "new recording for 『花鳥風月』"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "ch-art",
+        "h": "대숲의 기모노",
+        "body": [
+          "재킷은 1999년의 사진을 이어 쓴다. 대숲을 배경으로 기모노 자락과 게타를 신은 여성의 발치만 남긴 구도다. 아트 디렉션은 쿠사노 마사무네와 키무라 유타카(木村豊, Central67), 사진은 아사카와 히데로(浅川英郎)다.",
+          "1999년의 10인치 LP는 모델의 발 각도가 다른 사진을 썼고 기모노를 입은 멤버들의 사진이 가사 카드에 있었다. 2021년의 LP는 이 음반을 위한 재킷으로 새로 만들었다."
+        ],
+        "refs": [
+          "discogs_032",
+          "note_052",
+          "diskunionshinjukutyuukocenter_056",
+          "megamix_058",
+          "natalie_051"
         ]
       },
       {
         "id": "ch-result",
-        "h": "성적과 그 뒤",
+        "h": "2위, 그리고 아날로그 차트의 1·2·3위",
         "body": [
-          "발매 첫 주 Billboard JAPAN Top Albums Sales에서 19,353장으로 2위에 올랐다. 이 확장판이 나오면서 1999년판 『花鳥風月』는 출하를 마쳤다."
+          "오리콘 주간 2위(CD 첫 주 19,911장). 1999년판의 최고 3위보다 한 계단 높다. Billboard JAPAN에서도 종합 앨범 차트와 판매 차트 모두 2위였다.",
+          "같은 날 LP로 처음 나온 <a href=\"../../albums/iroirogoromo/index.html\">『色色衣』</a>, <a href=\"../../albums/orutana/index.html\">『おるたな』</a>와 함께 Billboard JAPAN 아날로그 차트의 1위부터 3위를 차지했다. 이 음반의 LP가 5,450장으로 1위였다. 『色色衣』와 『おるたな』는 CD를 새로 내지 않아 그 주 판매의 거의 전부가 LP였다.",
+          "타워레코드의 “NO MUSIC, NO LIFE.” 광고에 스핏츠가 11년 만에 나왔고, 시부야와 신주쿠점에서 밴드의 30년을 돌아보는 패널전이 열렸다. 발매 다음 날에는 음악 서비스 AWA에서 팬들이 함께 듣는 온라인 행사가 있었다."
         ],
         "refs": [
+          "jawiki_006",
           "bbj_fukayomi_2021",
-          "pia_198341"
+          "spitzweb_068",
+          "spitzweb_071"
+        ],
+        "table": {
+          "caption": "2021년 9월 13~19일의 판매(Billboard JAPAN 집계)",
+          "head": [
+            "음반",
+            "전체",
+            "아날로그",
+            "아날로그 차트",
+            "종합 판매 차트"
+          ],
+          "rows": [
+            [
+              "『花鳥風月+』",
+              "19,353장",
+              "5,450장",
+              "1위",
+              "2위"
+            ],
+            [
+              "『色色衣』",
+              "3,896장",
+              "3,880장",
+              "2위",
+              "12위"
+            ],
+            [
+              "『おるたな』",
+              "3,608장",
+              "3,573장",
+              "3위",
+              "14위"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "ch-review",
+        "h": "왜 한 장처럼 들리는가",
+        "body": [
+          "Real Sound에 글을 쓴 imdkm은 커플링, 셀프 커버, 인디즈 음원을 섞은 음반이 뜻밖에 잘 맞아 들어가는 까닭을 쿠사노가 음표에 말을 얹는 방식에서 찾았다. 예로 든 곡이 「猫になりたい」다. 후렴 첫머리에서 한 음절이 두 박자로 늘어나고, 음표가 점점 길어지며 속도가 느려지는 듯한 느낌을 준다고 설명했다.",
+          "『ROCKIN'ON JAPAN』 2021년 11월호에는 이노우에 다카코(井上貴子)가 전곡을 주제별로 풀이한 특집이 실렸다."
+        ],
+        "refs": [
+          "realsound_034",
+          "realsound_078",
+          "rockinon_079"
         ]
       }
     ]
@@ -90,20 +211,161 @@
   "songs": {
     "track-14": {
       "body": [
-        "인디 미니 앨범 『ヒバリのこころ』에 실렸던 곡이다. 메이저 음반에 실린 것은 이 확장판이 처음이다."
+        "군마현 기류시에서 니가타현 가시와자키시까지 이어지는 국도 353호가 제목이다. 가시와자키의 바다로 내려가는 풍경이 가사에 나온다. 「国道353号線のうた」라고 적은 옛 자료도 있다.",
+        "코러스에 애니메이션 『キテレツ大百科』의 주제가로 알려진 밴드 CHICKS의 두 사람과 마사아키(マサアキ)가 참여했다. 메이저 데뷔 뒤 다시 녹음하지 않았고 라이브 영상도 없어, 이 음반이 나올 때까지 인디즈반이 아니면 들을 수 없었다."
       ],
       "refs": [
-        "off_kachofugetsu_plus",
-        "bbj_kacho_plus"
+        "jawiki_002",
+        "samo_133"
       ]
     },
     "track-17": {
       "body": [
-        "인디 미니 앨범 『ヒバリのこころ』에 실렸던 곡이다. 메이저 음반에 실린 것은 이 확장판이 처음이다."
+        "펑크의 속도감이 남은 곡인데 끝의 2분 가까이가 긴 연주다. 키보드와 관악기 같은 소리가 겹겹이 쌓인다. 스튜디오 음원은 오랫동안 구하기 어려웠고, 1991년의 라이브가 2001년 <a href=\"../../videos/jamboree-deluxe/index.html\">『ジャンボリー・デラックス』</a>에 일부 실렸다.",
+        "쿠사노는 라디오에서 라이브하우스의 추억을 이야기한 날 첫 곡으로 이 노래를 틀고, 학생 때의 목소리가 젊어서 웃음이 난다고 했다. 인디즈반의 마지막 곡이 그대로 이 음반의 마지막 곡이 됐다."
       ],
       "refs": [
-        "off_kachofugetsu_plus",
-        "bbj_kacho_plus"
+        "note_143",
+        "jawiki_002",
+        "tfm_145",
+        "skysilvia_147",
+        "off_kachofugetsu_plus"
+      ]
+    },
+    "track-01": {
+      "body": [
+        "헨미 에미리(辺見えみり)판은 1996년 9월 21일 싱글로 나왔다. 닛폰 TV 『スーパーJOCKY』의 엔딩 테마였고, 스핏츠의 노래 세 곡을 커버한 앨범의 표제곡이 됐다. 스핏츠의 녹음은 1999년판과 같은 연주다. 녹음 과정과 뮤직비디오는 <a href=\"../../albums/kachofugetsu/index.html#track-01\">『花鳥風月』의 곡 해설</a>에 있다."
+      ],
+      "refs": [
+        "jawiki_048",
+        "jawiki_006"
+      ]
+    },
+    "track-02": {
+      "body": [
+        "PUFFY의 프로듀서 오쿠다 타미오가 곡을 쓸 수 없던 때, 잡지 『月刊カドカワ』의 기획으로 쿠사노와 토타스 마츠모토(トータス松本) 등에게 곡을 부탁한 것이 계기였다. 쿠사노는 이 곡과 「恋のエチュード」 두 곡을 주었다. PUFFY판은 시세이도 “TISS” 광고에 쓰였고 2001년 영화 『ウォーターボーイズ』에도 나왔다. 2022년에는 TikTok에서 다시 유행했다.",
+        "스핏츠 스튜디오판의 편성과 라이브판은 <a href=\"../../albums/kachofugetsu/index.html#track-02\">『花鳥風月』 쪽</a>에 정리했다."
+      ],
+      "refs": [
+        "jawiki_091",
+        "jawiki_006"
+      ]
+    },
+    "track-03": {
+      "body": [
+        "1997년 10월 『フェイクファー』를 위해 가장 먼저 녹음한 곡이다. 「運命の人」와 어느 쪽을 싱글로 낼지 저울질하다 앨범의 색깔과 맞지 않아 묻어 두었는데, 일본항공 광고가 정해지면서 1998년에 발매됐다.",
+        "8cm 싱글은 앞뒤 표지가 같은 디자인이고 한쪽에는 「楓」, 다른 쪽에는 「スピカ」라고 적혀 있다. 앞뒤가 바뀐 것도 있어 사실상 두 가지 재킷이 팔렸다. 애니메이션 『ハチミツとクローバー』 24화에 쓰였고, 2002년 헌정 음반에서는 시이나 링고(椎名林檎)가 불렀다."
+      ],
+      "refs": [
+        "jawiki_047"
+      ]
+    },
+    "track-04": {
+      "body": [
+        "1996년 5월, 『インディゴ地平線』의 녹음에서 가장 먼저 녹음한 곡이다. 쿠사노는 1999년의 대담에서 추억이 적은 곡이라고 솔직하게 말했다. 켈리 찬(陳慧琳)의 광둥어판은 금성무 주연의 영화 『天涯海角』에 삽입됐다."
+      ],
+      "refs": [
+        "jawiki_049"
+      ]
+    },
+    "track-05": {
+      "body": [
+        "1995년 초 「ロビンソン」과 이 곡 중 어느 쪽을 A면으로 할지 정하지 않은 채 연습은 이 곡부터 시작했다. 쿠사노도 이쪽을 더 좋아했다. 하지만 제목과 가사에 남자다운 1인칭 ‘俺’를 쓴 것이 갑작스럽게 느껴져 A면으로 내기를 망설였다.",
+        "1999년판보다 1초 길다. 마지막 후렴 앞의 멈춤이 싱글과 같은 길이로 돌아왔다. 사사지 마사노리가 프로듀스하고 요코야마 츠요시(横山剛)가 프로그래밍을 맡았다. 라이브에서는 쿠사노가 탬버린을 치며 부른다."
+      ],
+      "refs": [
+        "jawiki_033",
+        "jawiki_006"
+      ]
+    },
+    "track-06": {
+      "body": [
+        "싱글 『青い車』의 재킷에 고양이 장식물이 있는 것은 원래 이 곡이 A면이 될 예정이었기 때문이다. 표제곡이 바뀐 뒤에도 사진은 그대로 썼다. 팬클럽 투표에서 처음으로 ‘전당’에 오른 곡이고, 2002년 헌정 음반에서는 츠지 아야노(つじあやの)가 불렀다.",
+        "라이브 영상은 <a href=\"../../videos/jamboree-deluxe/index.html\">『ジャンボリー・デラックス』</a>와 <a href=\"../../videos/nekochigura-2020/index.html\">『猫ちぐらの夕べ』</a>에 있다."
+      ],
+      "refs": [
+        "jawiki_046",
+        "rockinon_103"
+      ]
+    },
+    "track-07": {
+      "body": [
+        "1993년 4월 녹음. 색소폰은 히라하라 마코토(平原まこと), 휘파람은 우에시바 하지메(上柴はじめ)가 맡았다. 표제곡 「裸のままで」처럼 가사에 사랑한다는 말이 직접 나온다."
+      ],
+      "refs": [
+        "jawiki_106",
+        "jawiki_006"
+      ]
+    },
+    "track-08": {
+      "body": [
+        "1992년 5월 FREEDOM STUDIO에서 녹음했다. 쿠사노는 2026년 12월 라디오에서 노래의 첫 대목이 스틱스(Styx)의 「Mr. Roboto」에 바치는 인사라고 밝혔다."
+      ],
+      "refs": [
+        "jawiki_109"
+      ]
+    },
+    "track-09": {
+      "body": [
+        "「マーメイド」와 같은 때 같은 스튜디오에서 녹음했다. 이 음반이 나온 뒤에는 계절 모음집이나 발라드 모음집에도 2021년의 리마스터 음원이 쓰인다. 노래의 배경은 <a href=\"../../albums/kachofugetsu/index.html#track-09\">『花鳥風月』의 곡 해설</a>에서 다룬다."
+      ],
+      "refs": [
+        "jawiki_111",
+        "ototoy_007"
+      ]
+    },
+    "track-10": {
+      "body": [
+        "1991년 나카무라 타츠야(中村辰也)가 녹음하고 1999년 마키노 “Q” 에이지가 리믹스했다. 2021년판은 그 리믹스를 다시 마스터링한 것이다."
+      ],
+      "refs": [
+        "jawiki_006"
+      ]
+    },
+    "track-11": {
+      "body": [
+        "1988년의 소노시트는 1,000장을 만들었다고 전해진다. 한 번 제대로 녹음해 두고 싶다는 멤버들의 뜻으로 1991년 여름에 다시 녹음한 것이 이 음원이다. 소노시트의 녹음은 CD가 된 적이 없다."
+      ],
+      "refs": [
+        "jawiki_124",
+        "jawiki_026"
+      ]
+    },
+    "track-12": {
+      "body": [
+        "메이저 데뷔 싱글과 제목이 같지만 1990년 인디즈반의 녹음이다. 리듬과 기타 솔로가 크게 다르고 가사도 일부 다르다. 吉俣良司의 키보드가 들어간다.",
+        "이 노래의 스튜디오 음원은 네 가지다. 1989년 9월의 시험 녹음과 1990년의 인디즈판, 그리고 1991년 3월 25일에 나온 <a href=\"../../singles/single-01/index.html\">데뷔 싱글판</a>과 <a href=\"../../albums/spitz/index.html\">첫 앨범</a>판이다. 뒤의 둘은 같은 녹음이고 끝나는 자리만 다르다. 이 음반으로 두 번째 것을 31년 만에 다시 들을 수 있게 됐다. 자세한 비교는 <a href=\"../../albums/hibari-no-kokoro-indies/index.html\">『ヒバリのこころ』</a> 쪽에 있다."
+      ],
+      "refs": [
+        "jawiki_hibari",
+        "jawiki_002"
+      ]
+    },
+    "track-13": {
+      "body": [
+        "1999년판에서는 앨범을 닫는 곡이었다. 2021년판에서도 같은 13번이지만 인디즈반의 두 번째 곡이던 자리로 돌아와 「ヒバリのこころ」와 「353号線のうた」 사이에 놓인다."
+      ],
+      "refs": [
+        "jawiki_002"
+      ]
+    },
+    "track-15": {
+      "body": [
+        "1988년 무렵 쿠사노가 어쿠스틱 기타로 만든 첫 곡이다. 펑크를 하던 밴드의 방향이 이 곡으로 바뀌었다. 여덟 박자만 치던 사키야마는 어떻게 쳐야 할지 고민했고, 미와는 스핏츠의 방향이 이 곡에서 정해졌다고 말했다.",
+        "<a href=\"../../albums/namae-wo-tsukete-yaru/index.html\">『名前をつけてやる』</a>의 판은 아르페지오가 중심이고, 이 인디즈판은 일그러진 리듬 기타와 키보드가 앞에 나온다."
+      ],
+      "refs": [
+        "jawiki_002",
+        "jawiki_138"
+      ]
+    },
+    "track-16": {
+      "body": [
+        "첫머리가 잘리지 않은 1990년의 음원이 메이저 음반에 실린 것은 처음이다. 멤버 네 명만으로 연주했고 타무라는 8현 베이스를 쳤다. 제목에 대한 쿠사노의 설명은 <a href=\"../../albums/kachofugetsu/index.html#track-12\">『花鳥風月』의 곡 해설</a>에 있다."
+      ],
+      "refs": [
+        "jawiki_002",
+        "jawiki_006"
       ]
     }
   },
@@ -163,6 +425,436 @@
       "url": "https://lp.p.pia.jp/article/news/202028/index.html",
       "note": "검색 결과 발췌만 확인(본문 전체는 열람하지 못함) · 열람 2026.12.05",
       "date": "2021"
+    },
+    "universalmusic_004": {
+      "title": "花鳥風月+[CD] - スピッツ - UNIVERSAL MUSIC JAPAN",
+      "pub": "UNIVERSAL MUSIC JAPAN",
+      "url": "https://www.universal-music.co.jp/spitz/products/upch-2224/",
+      "kind": "공식 자료"
+    },
+    "universalmusic_005": {
+      "title": "9月15日（水）スペシャル・アルバム『花鳥風月』にレア楽曲を加え",
+      "pub": "UNIVERSAL MUSIC JAPAN",
+      "url": "https://www.universal-music.co.jp/spitz/news/2021-05-06/",
+      "kind": "공식 자료"
+    },
+    "jawiki_006": {
+      "title": "花鳥風月 (スピッツのアルバム)",
+      "pub": "Wikipedia日本語版",
+      "url": "https://ja.wikipedia.org/wiki/%E8%8A%B1%E9%B3%A5%E9%A2%A8%E6%9C%88_(%E3%82%B9%E3%83%94%E3%83%83%E3%83%84%E3%81%AE%E3%82%A2%E3%83%AB%E3%83%90%E3%83%A0)",
+      "kind": "2차 자료(백과사전)"
+    },
+    "momabd_027": {
+      "title": "花鳥風月+",
+      "pub": "moma-bd.com",
+      "url": "https://moma-bd.com/spitz.katyouhugetsu.htm",
+      "kind": "팬 기록·블로그"
+    },
+    "tower_022": {
+      "title": "花鳥風月+＜完全受注限定生産盤/180g重量盤＞/スピッツ",
+      "pub": "TOWER RECORDS ONLINE",
+      "url": "https://tower.jp/item/5195903",
+      "kind": "음반 데이터베이스·판매처"
+    },
+    "ototoy_007": {
+      "title": "スピッツ / 花鳥風月+ - OTOTOY",
+      "pub": "OTOTOY",
+      "url": "https://ototoy.jp/_/default/p/946229",
+      "kind": "음반 데이터베이스·판매처"
+    },
+    "music_015": {
+      "title": "花鳥風月+ - スピッツのアルバム - Apple Music",
+      "pub": "Apple Music",
+      "url": "https://music.apple.com/jp/album/kachoufuugetsuplus/1585118599",
+      "kind": "음반 데이터베이스·판매처"
+    },
+    "spitzweb_037": {
+      "title": "BIOGRAPHY | SPITZ OFFICIAL WEB SITE",
+      "pub": "スピッツ公式サイト",
+      "url": "https://spitz-web.com/profile/biography/",
+      "kind": "공식 자료"
+    },
+    "biccamera_042": {
+      "title": "スピッツ/ 花鳥風月＋ 【CD】 - ビックカメラ",
+      "pub": "biccamera.com",
+      "url": "https://www.biccamera.com/bc/item/9273532/",
+      "kind": "음반 데이터베이스·판매처"
+    },
+    "jawiki_026": {
+      "title": "スピッツの作品 - Wikipedia",
+      "pub": "Wikipedia日本語版",
+      "url": "https://ja.wikipedia.org/wiki/%E3%82%B9%E3%83%94%E3%83%83%E3%83%84%E3%81%AE%E4%BD%9C%E5%93%81",
+      "kind": "2차 자료(백과사전)"
+    },
+    "jawiki_002": {
+      "title": "ヒバリのこころ (アルバム)",
+      "pub": "Wikipedia日本語版",
+      "url": "https://ja.wikipedia.org/wiki/%E3%83%92%E3%83%90%E3%83%AA%E3%81%AE%E3%81%93%E3%81%93%E3%82%8D_(%E3%82%A2%E3%83%AB%E3%83%90%E3%83%A0)",
+      "kind": "2차 자료(백과사전)"
+    },
+    "discogs_032": {
+      "title": "スピッツ – 花鳥風月 – CD (Album, Compilation, Stereo ... - Discogs",
+      "pub": "Discogs",
+      "url": "https://www.discogs.com/ja/release/9068280-%E3%82%B9%E3%83%94%E3%83%83%E3%83%84-%E8%8A%B1%E9%B3%A5%E9%A2%A8%E6%9C%88",
+      "kind": "음반 데이터베이스·판매처"
+    },
+    "note_052": {
+      "title": "スピッツのジャケットデザインの何がすごいのかデザイナーが解説",
+      "pub": "note",
+      "url": "https://note.com/hoxai/n/n191e8e97fe2a",
+      "kind": "팬 기록·블로그"
+    },
+    "diskunionshinjukutyuukocenter_056": {
+      "title": "12/8(日) 日本のロック・ポップス中古レコード入荷情報",
+      "pub": "diskunion-shinjukutyuukocenter.blog.jp",
+      "url": "https://diskunion-shinjukutyuukocenter.blog.jp/archives/27474463.html",
+      "kind": "팬 기록·블로그"
+    },
+    "megamix_058": {
+      "title": "$ スピッツ / 花鳥風月 (LP) 10インチ2枚組 (POJH-1032/3) YYT3-4-4",
+      "pub": "megamix.ocnk.net",
+      "url": "https://megamix.ocnk.net/product/3339",
+      "kind": "음반 데이터베이스·판매처"
+    },
+    "natalie_051": {
+      "title": "スピッツがインディーズ曲追加収録した「花鳥風月＋」発売 - ナタリー",
+      "pub": "音楽ナタリー",
+      "url": "https://natalie.mu/music/news/427183",
+      "kind": "음악 매체·보도"
+    },
+    "spitzweb_068": {
+      "title": "タワレコ「NO MUSIC, NO LIFE.」「NO VINYL, NO LIFE.」にスピッツ",
+      "pub": "スピッツ公式サイト",
+      "url": "https://spitz-web.com/news/6515/",
+      "kind": "공식 자료"
+    },
+    "spitzweb_071": {
+      "title": "AWAで『花鳥風月＋』リリース記念オンライン・イベント開催 - Spitz",
+      "pub": "スピッツ公式サイト",
+      "url": "https://spitz-web.com/news/6522/",
+      "kind": "공식 자료"
+    },
+    "realsound_034": {
+      "title": "スピッツ『花鳥風月＋』、アルバムチャートで好調 身体性豊かな",
+      "pub": "Real Sound",
+      "url": "https://realsound.jp/2021/09/post-866639.html",
+      "kind": "음악 매체·보도"
+    },
+    "realsound_078": {
+      "title": "スピッツ 草野マサムネの節回しに宿る身体性",
+      "pub": "Real Sound",
+      "url": "https://realsound.jp/2021/09/post-866639_2.html",
+      "kind": "음악 매체·보도"
+    },
+    "rockinon_079": {
+      "title": "【JAPAN最新号】スピッツ、再見っけ！ 名曲集『花鳥風月＋』全曲",
+      "pub": "rockinon.com",
+      "url": "https://rockinon.com/news/detail/200237",
+      "kind": "음악 매체·보도"
+    },
+    "jawiki_048": {
+      "title": "流れ星 (スピッツの曲) - Wikipedia",
+      "pub": "Wikipedia日本語版",
+      "url": "https://ja.wikipedia.org/wiki/%E6%B5%81%E3%82%8C%E6%98%9F_(%E3%82%B9%E3%83%94%E3%83%83%E3%83%84%E3%81%AE%E6%9B%B2)",
+      "kind": "2차 자료(백과사전)"
+    },
+    "jawiki_091": {
+      "title": "愛のしるし - Wikipedia",
+      "pub": "Wikipedia日本語版",
+      "url": "https://ja.wikipedia.org/wiki/%E6%84%9B%E3%81%AE%E3%81%97%E3%82%8B%E3%81%97",
+      "kind": "2차 자료(백과사전)"
+    },
+    "jawiki_047": {
+      "title": "楓/スピカ - Wikipedia",
+      "pub": "Wikipedia日本語版",
+      "url": "https://ja.wikipedia.org/wiki/%E6%A5%93/%E3%82%B9%E3%83%94%E3%82%AB",
+      "kind": "2차 자료(백과사전)"
+    },
+    "jawiki_049": {
+      "title": "渚 (曲) - Wikipedia",
+      "pub": "Wikipedia日本語版",
+      "url": "https://ja.wikipedia.org/wiki/%E6%B8%9A_(%E6%9B%B2)",
+      "kind": "2차 자료(백과사전)"
+    },
+    "jawiki_033": {
+      "title": "ロビンソン (曲) - Wikipedia",
+      "pub": "Wikipedia日本語版",
+      "url": "https://ja.wikipedia.org/wiki/%E3%83%AD%E3%83%93%E3%83%B3%E3%82%BD%E3%83%B3_(%E6%9B%B2)",
+      "kind": "2차 자료(백과사전)"
+    },
+    "jawiki_046": {
+      "title": "青い車 (曲) - Wikipedia",
+      "pub": "Wikipedia日本語版",
+      "url": "https://ja.wikipedia.org/wiki/%E9%9D%92%E3%81%84%E8%BB%8A_(%E6%9B%B2)",
+      "kind": "2차 자료(백과사전)"
+    },
+    "rockinon_103": {
+      "title": "スピッツ、5年ぶりのライブ映像作品を10/19に2作同時リリース",
+      "pub": "rockinon.com",
+      "url": "https://rockinon.com/news/detail/203271",
+      "kind": "음악 매체·보도"
+    },
+    "jawiki_106": {
+      "title": "裸のままで - Wikipedia",
+      "pub": "Wikipedia日本語版",
+      "url": "https://ja.wikipedia.org/wiki/%E8%A3%B8%E3%81%AE%E3%81%BE%E3%81%BE%E3%81%A7",
+      "kind": "2차 자료(백과사전)"
+    },
+    "jawiki_109": {
+      "title": "惑星のかけら (曲) - Wikipedia",
+      "pub": "Wikipedia日本語版",
+      "url": "https://ja.wikipedia.org/wiki/%E6%83%91%E6%98%9F%E3%81%AE%E3%81%8B%E3%81%91%E3%82%89_(%E6%9B%B2)",
+      "kind": "2차 자료(백과사전)"
+    },
+    "jawiki_111": {
+      "title": "日なたの窓に憧れて - Wikipedia",
+      "pub": "Wikipedia日本語版",
+      "url": "https://ja.wikipedia.org/wiki/%E6%97%A5%E3%81%AA%E3%81%9F%E3%81%AE%E7%AA%93%E3%81%AB%E6%86%A7%E3%82%8C%E3%81%A6",
+      "kind": "2차 자료(백과사전)"
+    },
+    "jawiki_124": {
+      "title": "スピッツ (バンド) - Wikipedia",
+      "pub": "Wikipedia日本語版",
+      "url": "https://ja.wikipedia.org/wiki/%E3%82%B9%E3%83%94%E3%83%83%E3%83%84_(%E3%83%90%E3%83%B3%E3%83%89)",
+      "kind": "2차 자료(백과사전)"
+    },
+    "samo_133": {
+      "title": "仮タイトル",
+      "pub": "samo.my.coocan.jp",
+      "url": "https://samo.my.coocan.jp/spitz/title/title.html",
+      "kind": "팬 기록·블로그"
+    },
+    "jawiki_138": {
+      "title": "名前をつけてやる - Wikipedia",
+      "pub": "Wikipedia日本語版",
+      "url": "https://ja.wikipedia.org/wiki/%E5%90%8D%E5%89%8D%E3%82%92%E3%81%A4%E3%81%91%E3%81%A6%E3%82%84%E3%82%8B",
+      "kind": "2차 자료(백과사전)"
+    },
+    "note_143": {
+      "title": "音楽感想記 #1 — スピッツ 「死にもの狂いのカゲロウを見ていた」",
+      "pub": "note",
+      "url": "https://note.com/nimeizan/n/n5a3aa2b9a716",
+      "kind": "팬 기록·블로그"
+    },
+    "tfm_145": {
+      "title": "2025年2月9日オンエアリスト | SPITZ 草野マサムネのロック大陸漫",
+      "pub": "tfm.co.jp",
+      "url": "https://www.tfm.co.jp/manyuki/report/46187",
+      "kind": "음악 매체·보도"
+    },
+    "skysilvia_147": {
+      "title": "ライブハウスの思い出で漫遊記 - 青空の二重螺旋",
+      "pub": "skysilvia.exblog.jp",
+      "url": "https://skysilvia.exblog.jp/34454838/",
+      "kind": "팬 기록·블로그"
     }
+  },
+  "creditsSection": {
+    "id": "credits-detail",
+    "title": "세부 제작진",
+    "toc": "세부 제작진",
+    "lede": "곡별 제작진 가운데 2021년판에서 새로 들어온 인디즈 음원과 리마스터 작업을 중심으로 적었다. 1번부터 11번까지의 곡별 표는 『花鳥風月』 쪽에 있다.",
+    "groups": [
+      {
+        "category": "core-staff",
+        "title": "인디즈반 여섯 곡(12~17번)",
+        "items": [
+          {
+            "role": "프로듀스·녹음·믹스",
+            "entries": [
+              {
+                "name": "스핏츠",
+                "original": "スピッツ"
+              },
+              {
+                "name": "마키노 “Q” 에이지",
+                "original": "牧野“Q”英司"
+              }
+            ],
+            "refs": [
+              "jawiki_002"
+            ]
+          },
+          {
+            "role": "키보드",
+            "entries": [
+              {
+                "name": "吉俣良司",
+                "original": "吉俣良司",
+                "works": "12~15번 곡"
+              }
+            ],
+            "refs": [
+              "jawiki_006",
+              "jawiki_002"
+            ]
+          },
+          {
+            "role": "코러스",
+            "entries": [
+              {
+                "name": "아사코",
+                "original": "アサコ",
+                "note": "CHICKS"
+              },
+              {
+                "name": "사나에",
+                "original": "サナエ",
+                "note": "CHICKS"
+              },
+              {
+                "name": "마사아키",
+                "original": "マサアキ",
+                "works": "「353号線のうた」"
+              }
+            ],
+            "refs": [
+              "jawiki_002"
+            ]
+          },
+          {
+            "role": "보조 엔지니어",
+            "entries": [
+              {
+                "name": "唐鎌明彦",
+                "original": "唐鎌明彦"
+              },
+              {
+                "name": "池田哲也",
+                "original": "池田哲也"
+              },
+              {
+                "name": "佐々木剛",
+                "original": "佐々木剛"
+              }
+            ],
+            "refs": [
+              "jawiki_002"
+            ]
+          },
+          {
+            "role": "총괄",
+            "entries": [
+              {
+                "name": "荒弘二",
+                "original": "荒弘二",
+                "note": "공동 프로듀서·매니지먼트"
+              },
+              {
+                "name": "佐藤文雄",
+                "original": "佐藤文雄",
+                "note": "이그제큐티브 프로듀서"
+              }
+            ],
+            "refs": [
+              "jawiki_002"
+            ]
+          }
+        ]
+      },
+      {
+        "category": "recording-sound",
+        "title": "2021년의 작업",
+        "items": [
+          {
+            "role": "리마스터링",
+            "entries": [
+              {
+                "name": "스티븐 마커슨",
+                "original": "Stephen Marcussen",
+                "works": "전곡"
+              }
+            ],
+            "refs": [
+              "universalmusic_004"
+            ]
+          },
+          {
+            "role": "래커 커팅",
+            "entries": [
+              {
+                "name": "고테츠 토오루",
+                "original": "小鐡徹",
+                "works": "2LP"
+              }
+            ],
+            "refs": [
+              "universalmusic_005"
+            ]
+          }
+        ]
+      },
+      {
+        "category": "design",
+        "title": "디자인",
+        "items": [
+          {
+            "role": "아트 디렉션",
+            "entries": [
+              {
+                "name": "쿠사노 마사무네",
+                "original": "草野マサムネ"
+              },
+              {
+                "name": "키무라 유타카",
+                "original": "木村豊",
+                "note": "Central67"
+              }
+            ],
+            "refs": [
+              "discogs_032"
+            ]
+          },
+          {
+            "role": "사진",
+            "entries": [
+              {
+                "name": "아사카와 히데로",
+                "original": "浅川英郎"
+              }
+            ],
+            "refs": [
+              "discogs_032"
+            ]
+          },
+          {
+            "role": "스타일링",
+            "entries": [
+              {
+                "name": "오하시 마리",
+                "original": "大橋マリ"
+              }
+            ],
+            "refs": [
+              "discogs_032"
+            ]
+          },
+          {
+            "role": "헤어·메이크업",
+            "entries": [
+              {
+                "name": "요다 유타카",
+                "original": "依田豊"
+              }
+            ],
+            "refs": [
+              "discogs_032"
+            ]
+          },
+          {
+            "role": "모델",
+            "entries": [
+              {
+                "name": "宗村訓世",
+                "original": "宗村訓世"
+              }
+            ],
+            "refs": [
+              "discogs_032"
+            ]
+          }
+        ]
+      }
+    ]
   }
 }

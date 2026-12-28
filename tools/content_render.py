@@ -96,13 +96,31 @@ def attach(block, marker):
     return block[:i] + marker + block[i:]
 
 
+_UNSAFE_HTML_RE = re.compile(
+    r'<\s*/?\s*(?:script|iframe|object|embed|style|form|input|svg|math|base|meta|link)\b'
+    r'|\bon[a-z]+\s*='
+    r'|\b(?:javascript|vbscript|data)\s*:',
+    re.I,
+)
+
+
+def assert_safe_html(s, where=''):
+    """공개 본문·표 HTML의 위험 태그·이벤트 핸들러·위험 스킴(javascript:/data:) 차단 (fail-closed)."""
+    if not isinstance(s, str) or not s:
+        return s
+    m = _UNSAFE_HTML_RE.search(s)
+    if m:
+        raise ValueError('위험 HTML/URI 검출(%s): %r' % (where or 'content', m.group(0)))
+    return s
+
+
 def paras(body):
     out = []
     for b in body or []:
         if isinstance(b, dict) and b.get('list'):
-            out.append('<ul class="bullets">%s</ul>' % ''.join('<li>%s</li>' % x for x in b['list']))
+            out.append('<ul class="bullets">%s</ul>' % ''.join('<li>%s</li>' % assert_safe_html(x, 'list') for x in b['list']))
         else:
-            out.append('<p>%s</p>' % b)
+            out.append('<p>%s</p>' % assert_safe_html(b, 'para'))
     return ''.join(out)
 
 
@@ -114,6 +132,7 @@ def table(t):
     for r in t['rows']:
         cells = []
         for i, c in enumerate(r):
+            c = assert_safe_html(c, 'table-cell')
             lab = esc(t['head'][i]) if t.get('head') and i < len(t['head']) else ''
             cells.append(('<th scope="row">%s</th>' % c) if (i == 0 and not t.get('head')) else ('<td data-l="%s">%s</td>' % (lab, c)))
         rows.append('<tr>%s</tr>' % ''.join(cells))
@@ -121,7 +140,7 @@ def table(t):
     return '<div class="table-wrap"><table class="%s">%s%s<tbody>%s</tbody></table></div>%s' % (
         cls, ('<caption>%s</caption>' % esc(t['caption'])) if t.get('caption') else '',
         ('<thead><tr>%s</tr></thead>' % head) if head else '', ''.join(rows),
-        ('<p class="tracklist-note">%s</p>' % t['note']) if t.get('note') else '')
+        ('<p class="tracklist-note">%s</p>' % assert_safe_html(t['note'], 'table-note')) if t.get('note') else '')
 
 
 def hold_box(items, research):
@@ -153,10 +172,11 @@ def story(c, refs, R, research):
         qh = ''
         if q:
             qh = '<figure class="pullquote"><blockquote>%s</blockquote><figcaption>%s</figcaption></figure>' % (q['text'], q['who'])
-        body.append('<section class="chapter" id="%s" aria-labelledby="%s-t"%s><h3 id="%s-t">%s</h3>%s%s%s%s%s</section>' % (
+        more_tbls = ''.join(table(mt) for mt in (ch.get('moreTables') or []))
+        body.append('<section class="chapter" id="%s" aria-labelledby="%s-t"%s><h3 id="%s-t">%s</h3>%s%s%s%s%s%s</section>' % (
             ch['id'], ch['id'], ' data-status="draft"' if ch.get('hold') else '', ch['id'], esc(ch['h']),
             figure(ch.get('figure'), R), attach(paras(ch['body']), refs.line(ch.get('refs'), where)), qh, table(ch.get('table')),
-            hold_box(ch.get('holds'), research)))
+            more_tbls, hold_box(ch.get('holds'), research)))
     voices = ''
     if s.get('voices'):
         vs = []

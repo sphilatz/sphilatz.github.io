@@ -1,41 +1,706 @@
 {
   "intro": [
-    "메이저 데뷔 35주년인 2026년 3월 25일부터 1년 동안 기간 한정 공개되는 디지털 플레이리스트다. 실물 음반이 아니라 스트리밍 서비스용 디지털 플레이리스트로, 최신 싱글 「灯を護る」(2025)부터 데뷔 싱글 「ヒバリのこころ」(1991)까지 거슬러 올라가는 순서로 51곡을 담았다.",
-    "각 곡에는 오리지널 발매일이 함께 적혀 있다. 2017년의 신곡 3곡과 『おるたな』의 「タイム・トラベル」도 들어 있고, 양A면 싱글은 첫 곡만 실렸다. 플레이리스트 공개 뒤 나온 48th 「見知らぬ糸」(2026년 8월)는 들어 있지 않다."
+    "메이저 데뷔 35주년인 2026년 3월 25일 0시부터 2027년 3월 24일까지 스트리밍으로만 들을 수 있는 싱글 모음이다. 2025년의 「灯を護る」에서 1991년의 「ヒバリのこころ」까지 51곡을 새 곡에서 옛 곡 순서로 놓았다. 합치면 3시간 37분이다.",
+    "CD나 다운로드 상품으로는 나오지 않았다. 새로 녹음하거나 믹스한 곡은 없다. 다만 2020년의 「猫ちぐら」와 2025년의 「灯を護る」는 앨범 형태의 모음에 실린 것이 이번이 처음이다."
   ],
   "introRefs": [
     "off_playlist",
-    "realsound_2344478",
-    "prtimes_playlist"
+    "spitzweb_003",
+    "music_008",
+    "sp_002",
+    "jawiki_018"
   ],
   "story": {
-    "title": "음원 공개 정보",
+    "title": "작품 해설",
+    "toc": "작품 해설",
+    "lede": "각 싱글의 제작 과정은 싱글 페이지에 있다. 이 글은 플레이리스트를 어떻게 골랐는지와 어떤 판본이 쓰였는지를 다룬다. 곡 길이는 Apple Music 표기다.",
     "chapters": [
       {
         "id": "ch-period",
-        "h": "공개 기간과 특전",
+        "h": "35주년의 1년",
         "body": [
-          "음반사 보도자료에 따르면 공개 기간은 2026년 3월 25일 0시부터 2027년 3월 24일까지다. 같은 날부터 CD 숍에서 스핏츠의 CD·DVD·Blu-ray·LP·카세트테이프를 산 사람에게 선착순으로 이 플레이리스트의 앨범 아트 스티커를 주었다."
+          "발표는 하루 전인 3월 24일에 나왔다. 2023년의 『ひみつスタジオ』 이후 밴드는 『空の飛び方』와 『ハチミツ』의 30주년 기념반을 냈고, 레코드 회사는 봄과 가을에 팬 투표로 고른 스트리밍 모음을 공개해 왔다. 2025년 10월에는 2년 반 만의 신곡 「灯を護る」가, 12월에는 1998년의 노래에서 출발한 영화 『楓』가 나왔다.",
+          "공개 뒤에는 8월 7일 48번째 싱글 「見知らぬ糸」, 11월 25일 18번째 앨범 <a href=\"../../albums/kettle/index.html\">『kettle』</a>이 이어졌다. 공개가 끝나는 2027년 3월 24일은 『kettle』 투어가 시작된 뒤다.",
+          "3월 25일부터 전국 음반점에서 스핏츠의 CD, DVD, Blu-ray, LP, 카세트를 사면 선착순으로 이 플레이리스트의 재킷 스티커를 줬다. 팬이 축하 카드를 만들어 SNS에 올리는 기획도 함께 열렸다."
         ],
         "refs": [
-          "prtimes_playlist",
-          "realsound_2344478"
+          "universalmusic_004",
+          "universalmusic_041",
+          "barks_040",
+          "natalie_046",
+          "universalmusic_050",
+          "kaedemovie_052",
+          "spitzweb_003"
         ]
       },
       {
         "id": "ch-diff",
-        "h": "『CYCLE HIT』 시리즈와의 차이",
+        "h": "51곡을 고른 규칙",
         "body": [
-          "2017년 BOX가 발매 순서로 45곡을 담은 데 비해 이 플레이리스트는 최신곡에서 데뷔곡으로 거슬러 올라가며, 2019~2025년 싱글 6곡이 더해져 51곡이 되었다. 공식 사이트는 이 작품을 앨범 목록에 'CYCLE HIT 2025→1991 Spitz Debut 35th Limited-time Edition'으로 올려 두었다."
+          "2017년 『CYCLE HIT 1991-2017』의 45곡을 그대로 넣고, 그 뒤의 싱글 여섯 곡(2019년 「優しいあの子」부터 2025년 「灯を護る」까지)을 더했다. 세어 보면 싱글 47장의 첫 곡, 드라마 주제가였던 커버 「タイム・トラベル」, 2017년의 신곡 세 곡이다.",
+          "더블 A사이드 싱글은 첫 곡만 넣는다는 『CYCLE HIT』의 원칙도 이어졌다. 그래서 「謝々!」 「スピカ」 「放浪カモメはどこまでも」 「テクテク」 「ビギナー」 「僕はきっと旅に出る」 여섯 곡은 없다. 같은 날 나온 곡도 순서를 뒤집어, 2002년 8월 7일의 두 싱글은 「水色の街」가 앞에 온다. 공개 뒤에 나온 「見知らぬ糸」는 추가되지 않았다. 공식 사이트 앨범 목록에는 ‘CYCLE HIT 2025→1991 Spitz Debut 35th Limited-time Edition’으로 올라 있다."
         ],
         "refs": [
-          "off_albums",
-          "off_playlist"
+          "jawiki_018",
+          "off_playlist",
+          "jawiki_060"
+        ]
+      },
+      {
+        "id": "ch-versions",
+        "h": "싱글로 나왔던 바로 그 판",
+        "body": [
+          "오리지널 앨범에는 다른 믹스나 다른 편곡으로 실린 곡이 적지 않다. 여기에는 싱글로 발표된 쪽이 들어 있다."
+        ],
+        "refs": [
+          "jawiki_018",
+          "jawiki_102",
+          "samo_101",
+          "news_085"
+        ],
+        "table": {
+          "caption": "앨범판과 다른 싱글판이 실린 곡",
+          "head": [
+            "곡",
+            "이 모음의 판",
+            "앨범에 실린 다른 판",
+            "차이"
+          ],
+          "rows": [
+            [
+              "愛のことば",
+              "2014년 새 믹스, 4:24",
+              "<a href=\"../../albums/hachimitsu/index.html\">『ハチミツ』</a> (1995)",
+              "드라마를 위해 타카야마 토오루가 2014년 5월에 새로 믹스"
+            ],
+            [
+              "遥か",
+              "싱글판, 4:21",
+              "<a href=\"../../albums/mikazuki-rock/index.html\">『三日月ロック』</a> (2002)의 album mix",
+              "싱글은 첫머리의 전주를 생략"
+            ],
+            [
+              "メモリーズ",
+              "싱글판, 3:01",
+              "<a href=\"../../albums/hayabusa/index.html\">『ハヤブサ』</a> (2000)의 「メモリーズ・カスタム」",
+              "앨범판은 새 멜로디와 가사를 더한 재편곡"
+            ],
+            [
+              "運命の人",
+              "싱글판, 5:09",
+              "<a href=\"../../albums/fake-fur/index.html\">『フェイクファー』</a> (1998)의 Album Version",
+              "앨범판은 다시 녹음했고 반음 낮음"
+            ],
+            [
+              "夢じゃない",
+              "1997년 리믹스, 4:29",
+              "<a href=\"../../albums/crispy/index.html\">『Crispy!』</a> (1993)",
+              "1993년 녹음을 드라마 주제가로 쓰면서 새로 믹스"
+            ],
+            [
+              "スカーレット",
+              "싱글판, 3:33",
+              "『フェイクファー』의 Album Mix",
+              "믹스가 다름"
+            ],
+            [
+              "渚",
+              "싱글판, 4:41",
+              "<a href=\"../../albums/indigo-chiheisen/index.html\">『インディゴ地平線』</a> (1996)",
+              "앞뒤 파도 소리와 간주의 여백이 다름"
+            ],
+            [
+              "青い車",
+              "싱글판, 4:59",
+              "<a href=\"../../albums/sora-no-tobikata/index.html\">『空の飛び方』</a> (1994)의 Album Version",
+              "앨범판은 20초 짧음"
+            ],
+            [
+              "空も飛べるはず",
+              "싱글판, 4:31",
+              "『空の飛び方』의 Album Version",
+              "앨범판은 사사지 마사노리가 감수한 다른 믹스"
+            ],
+            [
+              "ヒバリのこころ",
+              "싱글판, 4:21",
+              "<a href=\"../../albums/spitz/index.html\">『スピッツ』</a> (1991)",
+              "앨범판은 약 30초 김"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "ch-master",
+        "h": "새 리마스터는 아니다",
+        "body": [
+          "날짜가 새로 붙었다고 새 음원은 아니다. 음원 정보를 비교한 사이트에 따르면 「空も飛べるはず」의 식별 번호와 길이가 2017년의 리마스터반 <a href=\"../../albums/cyclehit-1991-1997/index.html\">『CYCLE HIT 1991-1997』</a>과 같다. 레코드 회사도 새 리마스터를 발표하지 않았다. 나머지 50곡의 식별 번호가 모두 비교된 것은 아니다.",
+          "「灯を護る」만 돌비 애트모스 입체 음향으로 들을 수 있다. 스핏츠의 신곡으로 처음 이 형식에 대응한 싱글이고, 그 음원을 그대로 넣었기 때문이다."
+        ],
+        "refs": [
+          "kikinaoshi_012",
+          "sp_002",
+          "universalmusic_013",
+          "jawiki_018",
+          "jawiki_020"
+        ]
+      },
+      {
+        "id": "ch-design",
+        "h": "사진과 차트",
+        "body": [
+          "재킷 사진은 사사하라 키요아키(笹原清明)가 찍었다. 밴드 Spangle call Lilli line의 기타리스트이기도 하다. 디자이너의 이름은 공개되지 않았다. 레이블은 스핏츠의 평소 음반과 달리 유니버설이 과거 음원의 기획에 쓰는 브랜드 uDiscover Music이다.",
+          "Billboard JAPAN의 종합 앨범 차트에서 2026년 4월 6일 자 57위에 올랐다. CD 판매도 다운로드도 없이 재생만으로 들어간 순위다."
+        ],
+        "refs": [
+          "lmg_022",
+          "prtimes_005",
+          "billboardjapan_035",
+          "jawiki_018",
+          "universalmusic_041",
+          "youtube_123",
+          "natalie_046",
+          "spitzweb_057"
+        ],
+        "table": {
+          "caption": "스핏츠의 싱글 모음과 기간 한정 모음",
+          "head": [
+            "제목",
+            "공개",
+            "형태",
+            "곡 수",
+            "고른 기준"
+          ],
+          "rows": [
+            [
+              "<a href=\"../../albums/cyclehit-1991-1997/index.html\">『CYCLE HIT 1991-1997』</a>, <a href=\"../../albums/cyclehit-1997-2005/index.html\">『1997-2005』</a>",
+              "2006.03.25, 2017년 리마스터",
+              "CD",
+              "각 15",
+              "1~30번째 싱글의 첫 곡, 발매순"
+            ],
+            [
+              "<a href=\"../../albums/cyclehit-box-1991-2017/index.html\">『CYCLE HIT 1991-2017』 BOX</a>",
+              "2017.07.05",
+              "CD 3장, LP",
+              "45",
+              "1~41번째 싱글과 커버, 신곡 3곡. 발매순"
+            ],
+            [
+              "『春に聴きたいスピッツ』",
+              "2024.03.25, 봄 한정",
+              "스트리밍",
+              "10",
+              "팬 투표"
+            ],
+            [
+              "『秋に聴きたいスピッツ』",
+              "2024.09.21, 연말까지",
+              "스트리밍",
+              "10",
+              "팬 투표"
+            ],
+            [
+              "『新しい季節に聴きたいスピッツ』",
+              "2025.04.05, 기간 한정",
+              "스트리밍",
+              "15",
+              "팬 투표. 1번 곡 「ロビンソン」"
+            ],
+            [
+              "『CYCLE HIT PLAYLIST 2025→1991』",
+              "2026.03.25, 1년",
+              "스트리밍",
+              "51",
+              "1~47번째 싱글과 커버, 신곡 3곡. 발매 역순"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "ch-producers",
+        "h": "거꾸로 듣는 프로듀서의 역사",
+        "body": [
+          "편곡자 이름을 뒤에서부터 읽으면 밴드의 제작 체제가 네 시기로 나뉜다. 1991년과 1992년에는 밴드가 직접 편곡했다. 1993년부터 1997년까지는 사사지 마사노리가 맡았고, 1994년의 두 곡만 히지카타 타카유키가 대신했다. 1997년 말부터 2001년까지는 타나야 유이치, 시라이 료메이, 이시다 쇼키치와 차례로 작업했다.",
+          "2001년 12월의 「さわって・変わって」부터는 카메다 세이지다. 27번부터 1번까지 가운데 그가 참여하지 않은 것은 옛 녹음을 새로 믹스한 「愛のことば」와 멤버끼리 원격으로 만든 「猫ちぐら」뿐이다."
+        ],
+        "refs": [
+          "jawiki_018",
+          "jawiki_083",
+          "jawiki_062",
+          "tfm_088"
         ]
       }
     ]
   },
-  "songs": {},
+  "songs": {
+    "track-01": {
+      "body": [
+        "애니메이션 『SPY×FAMILY』 Season 3의 오프닝. 쿠사노는 귀여운 이야기의 바탕에 늘 슬픔이 있다며 그 슬픔에서 달아나지 않는 노래를 만들고 싶었다고 했다. 이 모음에 먼저 실린 뒤 『kettle』의 11번 곡이 됐다. <a href=\"../../singles/single-47/index.html\">47번째 싱글</a>"
+      ],
+      "refs": [
+        "jawiki_020",
+        "news_120",
+        "jawiki_018"
+      ]
+    },
+    "track-02": {
+      "body": [
+        "2023년 극장판 『名探偵コナン 黒鉄の魚影』의 주제가. 2026년 5월 오리콘의 누적 재생 4억 회를 넘어 스핏츠의 곡으로는 처음이었다. <a href=\"../../singles/single-46/index.html\">46번째 싱글</a>"
+      ],
+      "refs": [
+        "music_093",
+        "news_125",
+        "jawiki_126"
+      ]
+    },
+    "track-03": {
+      "body": [
+        "영화 『劇場版 きのう何食べた？』의 주제가. 쿠사노는 주제가 정해진 편이 곡을 만들기 쉽다고 말했고 이 곡은 술술 완성됐다. <a href=\"../../singles/single-45/index.html\">45번째 싱글</a>"
+      ],
+      "refs": [
+        "natalie_133",
+        "billboardjapan_136",
+        "jawiki_126"
+      ]
+    },
+    "track-04": {
+      "body": [
+        "데뷔 30주년 날에 공개된 뉴스 프로그램의 엔딩 곡. 심각한 소식과 야구 소식 중 어느 뒤에 흘러도 어울리는 튼튼한 곡을 목표로 했다. <a href=\"../../singles/single-44/index.html\">44번째 싱글</a>"
+      ],
+      "refs": [
+        "jawiki_096",
+        "jawiki_126"
+      ]
+    },
+    "track-05": {
+      "body": [
+        "2020년 외출을 자제하던 때 멤버들이 한 번도 모이지 않고 소리를 주고받아 만들었다. <a href=\"../../albums/himitsu-studio/index.html\">『ひみつスタジオ』</a>에 실리지 않아, 앨범 형태로는 이 모음에서만 들을 수 있다. <a href=\"../../singles/single-43/index.html\">43번째 싱글</a>"
+      ],
+      "refs": [
+        "jawiki_019",
+        "niewmedia_078",
+        "jawiki_018"
+      ]
+    },
+    "track-06": {
+      "body": [
+        "NHK 연속 텔레비전 소설 『なつぞら』의 주제가. 쿠사노는 무대인 홋카이도 도카치를 여러 번 찾아가 그 하늘에서 힘을 얻어 썼다고 했다. <a href=\"../../singles/single-42/index.html\">42번째 싱글</a>"
+      ],
+      "refs": [
+        "sp_097",
+        "note_153"
+      ]
+    },
+    "track-07": {
+      "body": [
+        "이 모음에서 가장 짧다. 결성 30주년에 비트 펑크 밴드 스핏츠의 신곡이라는 설정으로 썼다. 자세한 이야기는 <a href=\"../../albums/cyclehit-2006-2017/index.html\">『CYCLE HIT 2006-2017』</a>에 있다."
+      ],
+      "refs": [
+        "music_058",
+        "music_008"
+      ]
+    },
+    "track-08": {
+      "body": [
+        "영화 『先生！ 、、、好きになってもいいですか？』의 주제가. 미키 타카히로(三木孝浩) 감독이 영화의 뒷이야기를 담은 짧은 영상을 따로 찍었다."
+      ],
+      "refs": [
+        "note_098",
+        "jawiki_060"
+      ]
+    },
+    "track-09": {
+      "body": [
+        "후지 TV 『めざましテレビ』의 2017년 테마송. 감독이 회의에서 제목을 ‘헤비메탈’로 잘못 들은 것이 뮤직비디오의 착상이 됐다."
+      ],
+      "refs": [
+        "itukamitaniji_176",
+        "universalmusic_180"
+      ]
+    },
+    "track-10": {
+      "body": [
+        "휘파람 간주가 있는 2016년의 싱글. 2년 11개월 만의 CD 싱글이었다. 뮤직비디오는 전편 흑백이다. <a href=\"../../singles/single-41/index.html\">41번째 싱글</a>"
+      ],
+      "refs": [
+        "natalie_184",
+        "universalmusic_180"
+      ]
+    },
+    "track-11": {
+      "body": [
+        "드라마 『不便な便利屋』의 엔딩 곡으로 쓴 디지털 싱글. 쿠사노는 상상력을 있는 대로 끌어올려 눈 덮인 고장을 그렸다고 했다. <a href=\"../../singles/single-40/index.html\">40번째 싱글</a>"
+      ],
+      "refs": [
+        "jawiki_194",
+        "billboardjapan_196",
+        "jawiki_062"
+      ]
+    },
+    "track-12": {
+      "body": [
+        "1995년 『ハチミツ』의 곡을 19년 뒤 드라마 『あすなろ三三七拍子』의 주제가로 쓰면서 새로 믹스해 디지털 싱글로 냈다. <a href=\"../../singles/single-39/index.html\">39번째 싱글</a>"
+      ],
+      "refs": [
+        "youtube_091",
+        "jawiki_060"
+      ]
+    },
+    "track-13": {
+      "body": [
+        "더블 A사이드의 첫 곡. 함께 나온 「僕はきっと旅に出る」는 규칙에 따라 빠졌다. <a href=\"../../singles/single-38/index.html\">38번째 싱글</a>"
+      ],
+      "refs": [
+        "off_playlist",
+        "spitzweb_065"
+      ]
+    },
+    "track-14": {
+      "body": [
+        "51곡 가운데 유일하게 쿠사노가 쓰지 않았다. 하라다 신지의 1978년 노래다. 싱글로 나온 적은 없지만 드라마 주제가로 널리 알려져 2017년부터 싱글 모음에 들어 있다. 배경은 <a href=\"../../albums/orutana/index.html#track-06\">『おるたな』의 곡 해설</a>에 있다."
+      ],
+      "refs": [
+        "jawiki_018",
+        "jawiki_220"
+      ]
+    },
+    "track-15": {
+      "body": [
+        "화장품 회사 메나드의 광고에 쓰였다. 뮤직비디오를 맡은 키타야마 다이스케(北山大介)는 이후 스핏츠의 영상을 여러 편 감독한다. <a href=\"../../singles/single-37/index.html\">37번째 싱글</a>"
+      ],
+      "refs": [
+        "youtube_123",
+        "spiski_181"
+      ]
+    },
+    "track-16": {
+      "body": [
+        "카메다 세이지의 현 편곡과 킨바라 치에코의 현악이 들어간 곡. <a href=\"../../singles/single-36/index.html\">36번째 싱글</a>"
+      ],
+      "refs": [
+        "jawiki_060"
+      ]
+    },
+    "track-17": {
+      "body": [
+        "CG 애니메이션 영화 『ホッタラケの島 〜遥と魔法の鏡〜』의 주제가. <a href=\"../../singles/single-35/index.html\">35번째 싱글</a>"
+      ],
+      "refs": [
+        "animeanime_237"
+      ]
+    },
+    "track-18": {
+      "body": [
+        "영화 『櫻の園』의 주제가. 벚꽃이 진 뒤에는 어린잎이라는 연상에서 제목이 나왔다. 미와가 만돌린을 친다. <a href=\"../../singles/single-34/index.html\">34번째 싱글</a>"
+      ],
+      "refs": [
+        "natalie_243",
+        "jawiki_063"
+      ]
+    },
+    "track-19": {
+      "body": [
+        "오하시 다쿠야(大橋卓弥)와 우에무라 가나(植村花菜)가 코러스로 참여해 처음부터 끝까지 세 목소리로 부른다. <a href=\"../../singles/single-33/index.html\">33번째 싱글</a>"
+      ],
+      "refs": [
+        "cdjournal_249"
+      ]
+    },
+    "track-20": {
+      "body": [
+        "결성 20주년의 싱글. 뮤직비디오에 옛 뮤직비디오의 소품이 숨어 있다는 팬의 분석이 있다. <a href=\"../../singles/single-32/index.html\">32번째 싱글</a>"
+      ],
+      "refs": [
+        "rockinon_217",
+        "spitzweb_264"
+      ]
+    },
+    "track-21": {
+      "body": [
+        "영화 『ハチミツとクローバー』의 주제가. <a href=\"../../albums/cyclehit-2006-2017/index.html\">『CYCLE HIT 2006-2017』</a>의 첫 곡이기도 하다. <a href=\"../../singles/single-31/index.html\">31번째 싱글</a>"
+      ],
+      "refs": [
+        "ttcg_267",
+        "jawiki_060"
+      ]
+    },
+    "track-22": {
+      "body": [
+        "『スーベニア』의 첫 곡이었다가 음료 광고가 정해지면서 싱글이 됐다. 같은 화음 위에서 후렴 중간에 멜로디가 옮겨 가는 구조가 해설에서 자주 다뤄진다. <a href=\"../../singles/single-30/index.html\">30번째 싱글</a>"
+      ],
+      "refs": [
+        "jawiki_061",
+        "youtube_277"
+      ]
+    },
+    "track-23": {
+      "body": [
+        "드라마 『めだか』의 주제가. 2020년 <a href=\"../../videos/nekochigura-2020/index.html\">『猫ちぐらの夕べ』</a>의 본편을 닫은 곡이다. <a href=\"../../singles/single-29/index.html\">29번째 싱글</a>"
+      ],
+      "refs": [
+        "jawiki_220",
+        "xnpckb2bza8gzh_285"
+      ]
+    },
+    "track-24": {
+      "body": [
+        "오리콘 1위에 오른 『あいのり』의 주제가. 오리지널 앨범에는 없고 <a href=\"../../albums/iroirogoromo/index.html#track-01\">『色色衣』</a>에 실렸다. <a href=\"../../singles/single-28/index.html\">28번째 싱글</a>"
+      ],
+      "refs": [
+        "jawiki_048",
+        "jdwyl_287",
+        "jawiki_100"
+      ]
+    },
+    "track-25": {
+      "body": [
+        "「ハネモノ」 한 곡이 『三日月ロック』을 대표하는 것을 피하려고 같은 날 두 장을 냈다. 디렉터는 후렴이 거의 ‘라라라’인 곡이 싱글이 되면 통쾌하겠다고 생각했다. <a href=\"../../singles/single-27/index.html\">27번째 싱글</a>"
+      ],
+      "refs": [
+        "tfm_088"
+      ]
+    },
+    "track-26": {
+      "body": [
+        "칼피스 광고를 위해 쓴 곡. 사키야마가 지금도 쓰는 그레치 드럼은 이 무렵부터다. <a href=\"../../singles/single-26/index.html\">26번째 싱글</a>"
+      ],
+      "refs": [
+        "tfm_088",
+        "grooveorbit_240"
+      ]
+    },
+    "track-27": {
+      "body": [
+        "카메다 세이지와 처음 함께한 싱글. 옆 스튜디오에 있던 카메다에게서 타무라가 베이스를 싸게 넘겨받은 인연이 있었다. 후렴의 코러스는 여성의 목소리를 떠올리며 쿠사노가 직접 불렀다. <a href=\"../../singles/single-25/index.html\">25번째 싱글</a>"
+      ],
+      "refs": [
+        "tfm_088",
+        "jwave_089",
+        "jwave_301"
+      ]
+    },
+    "track-28": {
+      "body": [
+        "끝부분의 목소리는 노래의 첫 대목을 거꾸로 돌린 것이다. 오리지널 앨범에는 없고 <a href=\"../../albums/iroirogoromo/index.html#track-13\">『色色衣』</a>에 실렸다. <a href=\"../../singles/single-24/index.html\">24번째 싱글</a>"
+      ],
+      "refs": [
+        "jawiki_060",
+        "samo_101"
+      ]
+    },
+    "track-29": {
+      "body": [
+        "드라마 『Love Story』의 주제가. 스핏츠의 TBS 연속극 주제가는 2026년의 「見知らぬ糸」까지 25년 동안 없었다. 전주를 생략한 싱글판이 실렸다. <a href=\"../../singles/single-23/index.html\">23번째 싱글</a>"
+      ],
+      "refs": [
+        "thetv_310",
+        "universalmusic_054",
+        "samo_101"
+      ]
+    },
+    "track-30": {
+      "body": [
+        "이시다 쇼키치가 손대기 전의 원곡판이다. <a href=\"../../albums/iroirogoromo/index.html#track-06\">『色色衣』의 곡 해설</a>에 두 판의 차이가 있다. <a href=\"../../singles/single-22/index.html\">22번째 싱글</a>"
+      ],
+      "refs": [
+        "jawiki_103",
+        "jawiki_060"
+      ]
+    },
+    "track-31": {
+      "body": [
+        "12cm CD로 처음 나온 스핏츠의 싱글. 레코드 회사가 낸 베스트 앨범의 충격 뒤에 이시다 쇼키치와 만들었다. <a href=\"../../singles/single-21/index.html\">21번째 싱글</a>"
+      ],
+      "refs": [
+        "jawiki_048",
+        "jawiki_062"
+      ]
+    },
+    "track-32": {
+      "body": [
+        "8cm CD로 처음 나온 마지막 싱글이다. 51곡 가운데 시라이 료메이가 참여한 유일한 곡이기도 하다. <a href=\"../../singles/single-20/index.html\">20번째 싱글</a>"
+      ],
+      "refs": [
+        "jawiki_048",
+        "jawiki_018"
+      ]
+    },
+    "track-33": {
+      "body": [
+        "2025년 12월 이 노래를 원안과 주제가로 삼은 영화 『楓』가 개봉했다. 타무라 겐이치(田村玄一)의 페달 스틸이 들어 있다. <a href=\"../../singles/single-19/index.html\">19번째 싱글</a>"
+      ],
+      "refs": [
+        "kaedemovie_052",
+        "jawiki_060"
+      ]
+    },
+    "track-34": {
+      "body": [
+        "『フェイクファー』보다 일주일 먼저 나온 싱글. 코니카 광고에 쓰였다. <a href=\"../../singles/single-18/index.html\">18번째 싱글</a>"
+      ],
+      "refs": [
+        "jawiki_059",
+        "youtube_334"
+      ]
+    },
+    "track-35": {
+      "body": [
+        "사사지 마사노리를 떠나 타나야 유이치와 만든 첫 싱글. 앨범판보다 반음 높다. <a href=\"../../singles/single-17/index.html\">17번째 싱글</a>"
+      ],
+      "refs": [
+        "jawiki_062",
+        "jawiki_102"
+      ]
+    },
+    "track-36": {
+      "body": [
+        "1993년의 앨범 곡이 1997년 드라마 『ふたり』의 주제가가 되면서 새 믹스로 싱글이 됐다. <a href=\"../../singles/single-16/index.html\">16번째 싱글</a>"
+      ],
+      "refs": [
+        "jawiki_102",
+        "jawiki_108"
+      ]
+    },
+    "track-37": {
+      "body": [
+        "투어 중에 들어온 드라마 주제가 의뢰로 쓴 곡. 새로 녹음한 싱글로는 사사지 마사노리와의 마지막 작업이다. <a href=\"../../singles/single-15/index.html\">15번째 싱글</a>"
+      ],
+      "refs": [
+        "weblio_343",
+        "jawiki_344"
+      ]
+    },
+    "track-38": {
+      "body": [
+        "스핏츠의 싱글로는 처음 오리콘 첫 주 1위. 포키 광고에 쓰였다. 앨범판과는 파도 소리의 길이가 다르다. <a href=\"../../singles/single-14/index.html\">14번째 싱글</a>"
+      ],
+      "refs": [
+        "cafeokona_351",
+        "jawiki_102"
+      ]
+    },
+    "track-39": {
+      "body": [
+        "2025년 6월 다운로드 100만 건, 2026년 1월 재생 3억 회로 일본레코드협회의 인증을 받았다. 제이크 H. 콘셉시온의 클라리넷이 들어 있다. <a href=\"../../singles/single-13/index.html\">13번째 싱글</a>"
+      ],
+      "refs": [
+        "musicman_357",
+        "bizm_359",
+        "jawiki_060"
+      ]
+    },
+    "track-40": {
+      "body": [
+        "칠석에 나온 싱글. 오리콘 2위로 처음 등장했다. 뮤직비디오는 야나기다 요시아키(柳田芳明)가 감독했다. <a href=\"../../singles/single-12/index.html\">12번째 싱글</a>"
+      ],
+      "refs": [
+        "dhits_033",
+        "note_105"
+      ]
+    },
+    "track-41": {
+      "body": [
+        "제목은 쿠사노가 태국에서 본 백화점 이름이고 가사에는 나오지 않는다. 미와가 만든 전주는 1995년 1월 17일, 한신·아와지 대지진이 난 날에 녹음했다. <a href=\"../../singles/single-11/index.html\">11번째 싱글</a>"
+      ],
+      "refs": [
+        "kiokunokiroku_086",
+        "jawiki_111"
+      ]
+    },
+    "track-42": {
+      "body": [
+        "『空の飛び方』에서 싱글로 나온 곡. <a href=\"../../singles/single-10/index.html\">10번째 싱글</a>"
+      ],
+      "refs": [
+        "jawiki_062",
+        "jawiki_048"
+      ]
+    },
+    "track-43": {
+      "body": [
+        "앨범판보다 20초 긴 싱글판이다. 히지카타 타카유키가 프로듀스했다. <a href=\"../../singles/single-09/index.html\">9번째 싱글</a>"
+      ],
+      "refs": [
+        "jawiki_048",
+        "news_085"
+      ]
+    },
+    "track-44": {
+      "body": [
+        "2년 뒤 드라마 『白線流し』의 주제가가 되며 크게 팔렸다. 이 모음의 음원이 2017년 리마스터와 같다는 사실이 확인된 곡이다. <a href=\"../../singles/single-08/index.html\">8번째 싱글</a>"
+      ],
+      "refs": [
+        "jawiki_323",
+        "kikinaoshi_012"
+      ]
+    },
+    "track-45": {
+      "body": [
+        "미와가 전기 시타르를 친다. <a href=\"../../singles/single-07/index.html\">7번째 싱글</a>"
+      ],
+      "refs": [
+        "jawiki_060",
+        "jawiki_113"
+      ]
+    },
+    "track-46": {
+      "body": [
+        "사사지 마사노리와 처음 만든 싱글. 사사지는 쿠사노의 높은 목소리를 밴드의 무기로 보고 높은 조로 부르게 했다. 1999년의 <a href=\"../../albums/recycle-greatest-hits/index.html\">베스트 앨범</a>에는 빠졌고 2006년의 <a href=\"../../albums/cyclehit-1991-1997/index.html\">『CYCLE HIT 1991-1997』</a>에 처음 모였다. <a href=\"../../singles/single-06/index.html\">6번째 싱글</a>"
+      ],
+      "refs": [
+        "jawiki_083",
+        "kiokunokiroku_086",
+        "jawiki_060"
+      ]
+    },
+    "track-47": {
+      "body": [
+        "51곡 가운데 가장 길다. 1992년 5월 FREEDOM STUDIO에서 녹음했다. <a href=\"../../singles/single-05/index.html\">5번째 싱글</a>"
+      ],
+      "refs": [
+        "music_008",
+        "jawiki_102"
+      ]
+    },
+    "track-48": {
+      "body": [
+        "인디즈반의 엔지니어 마키노 에이지를 다시 불러 만든 앨범의 표제곡. <a href=\"../../singles/single-04/index.html\">4번째 싱글</a>"
+      ],
+      "refs": [
+        "detail_390",
+        "jawiki_102"
+      ]
+    },
+    "track-49": {
+      "body": [
+        "관현악을 처음 쓴 곡. 편곡한 하세가와 토모키와의 작업은 다음 해 미니 앨범 <a href=\"../../albums/aurora/index.html\">『オーロラになれなかった人のために』</a>로 이어졌다. <a href=\"../../singles/single-03/index.html\">3번째 싱글</a>"
+      ],
+      "refs": [
+        "jawiki_084",
+        "jawiki_394"
+      ]
+    },
+    "track-50": {
+      "body": [
+        "첫 앨범에서 나온 싱글. 녹음은 1990년 10월과 11월이다. <a href=\"../../singles/single-02/index.html\">2번째 싱글</a>"
+      ],
+      "refs": [
+        "jungle_115",
+        "jawiki_048"
+      ]
+    },
+    "track-51": {
+      "body": [
+        "1991년 3월 25일 첫 앨범과 같은 날 나온 데뷔곡. 앨범판보다 30초쯤 짧은 싱글판이다. 35년 뒤 같은 날에 공개된 이 모음이 이 노래로 끝난다. <a href=\"../../singles/single-01/index.html\">데뷔 싱글</a>"
+      ],
+      "refs": [
+        "jawiki_048",
+        "rockinon_036",
+        "sp_002"
+      ]
+    }
+  },
   "slug": "cyclehit-playlist-2025-1991",
   "about": "v5.6 신규 음반 해설(비정규 음반). 외부 기사 문장은 옮기지 않고 한국어로 요약. 출처 키는 refs 참조.",
   "refs": {
@@ -76,6 +741,522 @@
       "url": "https://www.oricon.co.jp/news/2444375/full/",
       "note": "검색 결과 발췌만 확인(본문 전체는 열람하지 못함) · 열람 2026.12.05",
       "date": "2026.03.24"
+    },
+    "spitzweb_003": {
+      "title": "Spitz",
+      "pub": "スピッツ公式サイト",
+      "url": "https://spitz-web.com/",
+      "kind": "공식 자료"
+    },
+    "music_008": {
+      "title": "CYCLE HIT PLAYLIST 2025→1991 Spitz Debut 35th Limited-time",
+      "pub": "Apple Music",
+      "url": "https://music.apple.com/jp/album/cycle-hit-playlist-2025-1991-spitz-debut-35th-limited/1886812544",
+      "kind": "음반 데이터베이스·판매처"
+    },
+    "sp_002": {
+      "title": "CYCLE HIT PLAYLIST 2025→1991｜ SPITZ mobile",
+      "pub": "sp.spimo.net",
+      "url": "https://sp.spimo.net/feature/Release_20260325",
+      "kind": "웹 자료"
+    },
+    "jawiki_018": {
+      "title": "『CYCLE HIT PLAYLIST 2025→1991 Spitz Debut 35th Limited-time",
+      "pub": "Wikipedia日本語版",
+      "url": "https://ja.wikipedia.org/wiki/CYCLE_HIT_PLAYLIST_2025%E2%86%921991_Spitz_Debut_35th_Limited-time_Edition",
+      "kind": "2차 자료(백과사전)"
+    },
+    "spitz_025": {
+      "title": "CYCLE HIT PLAYLIST 2025→1991 Spitz Debut 35th Limited-time",
+      "pub": "spitz.lnk.to",
+      "url": "https://spitz.lnk.to/cyclehitplaylist35",
+      "kind": "공식 자료"
+    },
+    "universalmusic_004": {
+      "title": "デビュー35周年記念 全シングル曲網羅のプレイリスト 期間限定配信",
+      "pub": "UNIVERSAL MUSIC JAPAN",
+      "url": "https://www.universal-music.co.jp/spitz/news/2026-03-24/",
+      "kind": "공식 자료"
+    },
+    "universalmusic_041": {
+      "title": "2024年春限定 デジタルコンピレーションアルバム『春に聴きたい",
+      "pub": "UNIVERSAL MUSIC JAPAN",
+      "url": "https://www.universal-music.co.jp/spitz/news/2024-03-25/",
+      "kind": "공식 자료"
+    },
+    "barks_040": {
+      "title": "『秋に聴きたいスピッツ』、収録曲決定＆サブスク配信スタート",
+      "pub": "BARKS",
+      "url": "https://barks.jp/news/538201/",
+      "kind": "음악 매체·보도"
+    },
+    "natalie_046": {
+      "title": "スピッツ「ロビンソン」発売から30年、新しい季節に聴きたい15曲",
+      "pub": "音楽ナタリー",
+      "url": "https://natalie.mu/music/news/618858",
+      "kind": "음악 매체·보도"
+    },
+    "universalmusic_050": {
+      "title": "スピッツ2年半ぶりのシングル配信リリース決定！TVアニメ『SPY",
+      "pub": "UNIVERSAL MUSIC JAPAN",
+      "url": "https://www.universal-music.co.jp/spitz/news/2025-09-28/",
+      "kind": "공식 자료"
+    },
+    "kaedemovie_052": {
+      "title": "映画『楓』公式サイト | 12月19日（金）公開",
+      "pub": "kaede-movie.asmik-ace.co.jp",
+      "url": "https://kaede-movie.asmik-ace.co.jp/",
+      "kind": "웹 자료"
+    },
+    "jawiki_060": {
+      "title": "CYCLE HIT - Wikipedia",
+      "pub": "Wikipedia日本語版",
+      "url": "https://ja.wikipedia.org/wiki/CYCLE_HIT",
+      "kind": "2차 자료(백과사전)"
+    },
+    "jawiki_102": {
+      "title": "ハヤブサ (アルバム) - Wikipedia",
+      "pub": "Wikipedia日本語版",
+      "url": "https://ja.wikipedia.org/wiki/%E3%83%8F%E3%83%A4%E3%83%96%E3%82%B5_(%E3%82%A2%E3%83%AB%E3%83%90%E3%83%A0)",
+      "kind": "2차 자료(백과사전)"
+    },
+    "samo_101": {
+      "title": "シングル/アルバム バージョン相違点一覧表",
+      "pub": "samo.my.coocan.jp",
+      "url": "https://samo.my.coocan.jp/spitz/melody/difference.html",
+      "kind": "팬 기록·블로그"
+    },
+    "news_085": {
+      "title": "スピッツ『ロビンソン』の創作秘話 プロデューサー・笹路正徳",
+      "pub": "news.1242.com",
+      "url": "https://news.1242.com/article/128071",
+      "kind": "웹 자료"
+    },
+    "kikinaoshi_012": {
+      "title": "スピッツ「空も飛べるはず」シングル系・Album Version・リ",
+      "pub": "kikinaoshi.jp",
+      "url": "https://kikinaoshi.jp/guides/sora-mo-toberu-hazu-single-album-remaster-obihiro",
+      "kind": "웹 자료"
+    },
+    "universalmusic_013": {
+      "title": "祝！結成30周年記念！！ 全シングル曲に新曲3曲を加えた“年内期間",
+      "pub": "UNIVERSAL MUSIC JAPAN",
+      "url": "https://www.universal-music.co.jp/spitz/news/2017-04-14/",
+      "kind": "공식 자료"
+    },
+    "jawiki_020": {
+      "title": "灯を護る - Wikipedia",
+      "pub": "Wikipedia日本語版",
+      "url": "https://ja.wikipedia.org/wiki/%E7%81%AF%E3%82%92%E8%AD%B7%E3%82%8B",
+      "kind": "2차 자료(백과사전)"
+    },
+    "lmg_022": {
+      "title": "Kiyoaki Sasahara（笹原清明） | Member（メンバー一覧）",
+      "pub": "l-mg.jp",
+      "url": "https://l-mg.jp/member/kiyoaki_sasahara/",
+      "kind": "웹 자료"
+    },
+    "prtimes_005": {
+      "title": "スピッツ、デビュー35周年記念プレイリスト『CYCLE HIT",
+      "pub": "prtimes.jp",
+      "url": "https://prtimes.jp/main/html/rd/p/000002104.000000664.html",
+      "kind": "음악 매체·보도"
+    },
+    "billboardjapan_035": {
+      "title": "Billboard Japan Hot Albums | Charts",
+      "pub": "Billboard JAPAN",
+      "url": "https://www.billboard-japan.com/charts/detail?a=hot_albums&year=2026&month=04&day=06",
+      "kind": "음악 매체·보도"
+    },
+    "youtube_123": {
+      "title": "Beautiful Fin - YouTube",
+      "pub": "YouTube",
+      "url": "https://www.youtube.com/watch?v=EZnzLkrpMh0",
+      "kind": "영상 플랫폼"
+    },
+    "spitzweb_057": {
+      "title": "CYCLE HIT 1991-2017 Spitz Complete Single Collection",
+      "pub": "スピッツ公式サイト",
+      "url": "https://spitz-web.com/discography/cycle-hit-1991-2017-spitz-complete-single-collection-30th-anniversary-box/",
+      "kind": "공식 자료"
+    },
+    "jawiki_083": {
+      "title": "魔女旅に出る - Wikipedia",
+      "pub": "Wikipedia日本語版",
+      "url": "https://ja.wikipedia.org/wiki/%E9%AD%94%E5%A5%B3%E6%97%85%E3%81%AB%E5%87%BA%E3%82%8B",
+      "kind": "2차 자료(백과사전)"
+    },
+    "jawiki_062": {
+      "title": "スピッツ (バンド) - Wikipedia",
+      "pub": "Wikipedia日本語版",
+      "url": "https://ja.wikipedia.org/wiki/%E3%82%B9%E3%83%94%E3%83%83%E3%83%84_(%E3%83%90%E3%83%B3%E3%83%89)",
+      "kind": "2차 자료(백과사전)"
+    },
+    "tfm_088": {
+      "title": "10月2日O.A.〜Music Maestro〜「さわって・変わって」スピッツ",
+      "pub": "tfm.co.jp",
+      "url": "https://www.tfm.co.jp/song/smartphone/archive/65648",
+      "kind": "음악 매체·보도"
+    },
+    "news_120": {
+      "title": "スピッツが夜の遊園地で演奏する「灯を護る」ミュージックビデオ",
+      "pub": "news.nicovideo.jp",
+      "url": "https://news.nicovideo.jp/watch/nw18380744?from=a_newslist_494738",
+      "kind": "웹 자료"
+    },
+    "music_093": {
+      "title": "美しい鰭 - スピッツの曲（歌詞付き） - Apple Music",
+      "pub": "Apple Music",
+      "url": "https://music.apple.com/jp/song/%E7%BE%8E%E3%81%97%E3%81%84%E9%B0%AD/1680093755",
+      "kind": "음반 데이터베이스·판매처"
+    },
+    "news_125": {
+      "title": "スピッツが全曲解説『ひみつスタジオ』 コナン主題歌は「本当に",
+      "pub": "news.j-wave.co.jp",
+      "url": "https://news.j-wave.co.jp/2023/05/content-1783.html",
+      "kind": "음악 매체·보도"
+    },
+    "jawiki_126": {
+      "title": "松居大悟 - Wikipedia",
+      "pub": "Wikipedia日本語版",
+      "url": "https://ja.wikipedia.org/wiki/%E6%9D%BE%E5%B1%85%E5%A4%A7%E6%82%9F",
+      "kind": "2차 자료(백과사전)"
+    },
+    "natalie_133": {
+      "title": "劇場版「きのう何食べた？」主題歌はスピッツの新曲「大好物」",
+      "pub": "音楽ナタリー",
+      "url": "https://natalie.mu/comic/news/439550",
+      "kind": "음악 매체·보도"
+    },
+    "billboardjapan_136": {
+      "title": "スピッツ、新曲「大好物」MVは猫＆鳥の小さな大冒険 | Daily News",
+      "pub": "Billboard JAPAN",
+      "url": "https://www.billboard-japan.com/d_news/detail/105772/2",
+      "kind": "음악 매체·보도"
+    },
+    "jawiki_096": {
+      "title": "優しいあの子 - Wikipedia",
+      "pub": "Wikipedia日本語版",
+      "url": "https://ja.wikipedia.org/wiki/%E5%84%AA%E3%81%97%E3%81%84%E3%81%82%E3%81%AE%E5%AD%90",
+      "kind": "2차 자료(백과사전)"
+    },
+    "jawiki_019": {
+      "title": "猫ちぐら (スピッツの曲) - Wikipedia",
+      "pub": "Wikipedia日本語版",
+      "url": "https://ja.wikipedia.org/wiki/%E7%8C%AB%E3%81%A1%E3%81%90%E3%82%89_(%E3%82%B9%E3%83%94%E3%83%83%E3%83%84%E3%81%AE%E6%9B%B2)",
+      "kind": "2차 자료(백과사전)"
+    },
+    "niewmedia_078": {
+      "title": "Spangle call Lilli lineが働きながら歩んだ28年。藤枝憲が「今は過渡",
+      "pub": "niewmedia.com",
+      "url": "https://niewmedia.com/specials/2611spanglecalllilliline_edokd_wrkzm/",
+      "kind": "웹 자료"
+    },
+    "sp_097": {
+      "title": "CYCLE HIT Spitz Complete Single Collection｜ SPITZ mobile",
+      "pub": "sp.spimo.net",
+      "url": "https://sp.spimo.net/feature/30th_cyclehit",
+      "kind": "웹 자료"
+    },
+    "note_153": {
+      "title": "北の大地へ。【「優しいスピッツ」ライブレポート 第1回】 - WOWOW",
+      "pub": "WOWOW",
+      "url": "https://note.wowow.co.jp/n/nb2b171d3ead6",
+      "kind": "웹 자료"
+    },
+    "music_058": {
+      "title": "スピッツ“年内期間限定出荷”の30周年記念3枚組CD BOX、2006",
+      "pub": "music.fanplus.co.jp",
+      "url": "https://music.fanplus.co.jp/news/20170409710f30a31.html",
+      "kind": "웹 자료"
+    },
+    "note_098": {
+      "title": "スピッツ歌詞考察（第176回）ヘビーメロウ｜のぉ",
+      "pub": "note",
+      "url": "https://note.com/lygalph/n/n2b0d35b4584f",
+      "kind": "팬 기록·블로그"
+    },
+    "itukamitaniji_176": {
+      "title": "227時限目：ヘビーメロウ - スピッツ大学 - はてなブログ",
+      "pub": "itukamitaniji.hatenablog.com",
+      "url": "https://itukamitaniji.hatenablog.com/entry/2018/11/25/005652",
+      "kind": "팬 기록·블로그"
+    },
+    "universalmusic_180": {
+      "title": "30th Anniversary BOX- 』収録曲 新曲「ヘビーメロウ」Music Video",
+      "pub": "UNIVERSAL MUSIC JAPAN",
+      "url": "https://www.universal-music.co.jp/spitz/news/2017-06-14/",
+      "kind": "공식 자료"
+    },
+    "natalie_184": {
+      "title": "スピッツ待望シングルは「みなと」、新ビジュアルも解禁 - ナタリー",
+      "pub": "音楽ナタリー",
+      "url": "https://natalie.mu/music/news/179650",
+      "kind": "음악 매체·보도"
+    },
+    "jawiki_194": {
+      "title": "雪風 (曲) - Wikipedia",
+      "pub": "Wikipedia日本語版",
+      "url": "https://ja.wikipedia.org/wiki/%E9%9B%AA%E9%A2%A8_(%E6%9B%B2)",
+      "kind": "2차 자료(백과사전)"
+    },
+    "billboardjapan_196": {
+      "title": "スピッツ 岡田将生主演ドラマ『不便な便利屋』ED書き下ろし バンド",
+      "pub": "Billboard JAPAN",
+      "url": "https://www.billboard-japan.com/d_news/detail/26586/2",
+      "kind": "음악 매체·보도"
+    },
+    "youtube_091": {
+      "title": "スピッツ / 猫ちぐら (映画『スピッツ コンサート 2020 “猫 ...",
+      "pub": "YouTube",
+      "url": "https://www.youtube.com/watch?v=FOtgYKCB4Qo",
+      "kind": "영상 플랫폼"
+    },
+    "spitzweb_065": {
+      "title": "さらさら／僕はきっと旅に出る | SPITZ OFFICIAL WEB SITE",
+      "pub": "スピッツ公式サイト",
+      "url": "https://spitz-web.com/discography/single-38/",
+      "kind": "공식 자료"
+    },
+    "jawiki_220": {
+      "title": "おるたな - Wikipedia",
+      "pub": "Wikipedia日本語版",
+      "url": "https://ja.wikipedia.org/wiki/%E3%81%8A%E3%82%8B%E3%81%9F%E3%81%AA",
+      "kind": "2차 자료(백과사전)"
+    },
+    "spiski_181": {
+      "title": "スピッツ「ヘビーメロウ」MV完成 ～めざましテレビで解禁～その③",
+      "pub": "spiski.cocolog-nifty.com",
+      "url": "http://spiski.cocolog-nifty.com/blog/2017/06/mv-243a.html",
+      "kind": "웹 자료"
+    },
+    "animeanime_237": {
+      "title": "｢ホッタラケの島｣の主題歌にスピッツ 新曲「君は太陽」で",
+      "pub": "animeanime.jp",
+      "url": "https://animeanime.jp/article/2009/07/08/4900.html",
+      "kind": "웹 자료"
+    },
+    "natalie_243": {
+      "title": "スピッツが話題の映画「櫻の園」に主題歌書き下ろし - 音楽ナタリー",
+      "pub": "音楽ナタリー",
+      "url": "https://natalie.mu/music/news/8375",
+      "kind": "음악 매체·보도"
+    },
+    "jawiki_063": {
+      "title": "とげまる - Wikipedia",
+      "pub": "Wikipedia日本語版",
+      "url": "https://ja.wikipedia.org/wiki/%E3%81%A8%E3%81%92%E3%81%BE%E3%82%8B",
+      "kind": "2차 자료(백과사전)"
+    },
+    "cdjournal_249": {
+      "title": "スピッツ、植村花菜／大橋卓弥も参加のニュー・シングルを発表！",
+      "pub": "CDJournal",
+      "url": "https://www.cdjournal.com/main/news/-/15559",
+      "kind": "음악 매체·보도"
+    },
+    "rockinon_217": {
+      "title": "来年2月1日に原田真二のカバー曲“タイム・トラベル”などを収録した",
+      "pub": "rockinon.com",
+      "url": "https://rockinon.com/news/detail/61717",
+      "kind": "음악 매체·보도"
+    },
+    "spitzweb_264": {
+      "title": "さざなみCD | SPITZ OFFICIAL WEB SITE",
+      "pub": "スピッツ公式サイト",
+      "url": "https://spitz-web.com/discography/album-12/",
+      "kind": "공식 자료"
+    },
+    "ttcg_267": {
+      "title": "ハチミツとクローバー【リバイバル上映】 |テアトルシネマグループ",
+      "pub": "ttcg.jp",
+      "url": "https://ttcg.jp/movie/1357100.html",
+      "kind": "웹 자료"
+    },
+    "jawiki_061": {
+      "title": "春の歌/テクテク - Wikipedia",
+      "pub": "Wikipedia日本語版",
+      "url": "https://ja.wikipedia.org/wiki/%E6%98%A5%E3%81%AE%E6%AD%8C/%E3%83%86%E3%82%AF%E3%83%86%E3%82%AF",
+      "kind": "2차 자료(백과사전)"
+    },
+    "youtube_277": {
+      "title": "Spitz - Harunouta (Music Video)",
+      "pub": "YouTube",
+      "url": "https://www.youtube.com/watch?v=94uxNQqmknk",
+      "kind": "영상 플랫폼"
+    },
+    "xnpckb2bza8gzh_285": {
+      "title": "スターゲイザー（スピッツ）｜楽譜・曲の解説 - ソングブック",
+      "pub": "xn--pckb2bza8gzh.com",
+      "url": "https://www.xn--pckb2bza8gzh.com/song/song-16035/",
+      "kind": "웹 자료"
+    },
+    "jawiki_048": {
+      "title": "スピッツの作品 - Wikipedia",
+      "pub": "Wikipedia日本語版",
+      "url": "https://ja.wikipedia.org/wiki/%E3%82%B9%E3%83%94%E3%83%83%E3%83%84%E3%81%AE%E4%BD%9C%E5%93%81",
+      "kind": "2차 자료(백과사전)"
+    },
+    "jdwyl_287": {
+      "title": "スピッツの「スターゲイザー」の魅力を語る。歌詞の意味も独自解釈",
+      "pub": "jdwyl.com",
+      "url": "https://jdwyl.com/favoritesongs_stargazer/",
+      "kind": "웹 자료"
+    },
+    "jawiki_100": {
+      "title": "三日月ロック - Wikipedia",
+      "pub": "Wikipedia日本語版",
+      "url": "https://ja.wikipedia.org/wiki/%E4%B8%89%E6%97%A5%E6%9C%88%E3%83%AD%E3%83%83%E3%82%AF",
+      "kind": "2차 자료(백과사전)"
+    },
+    "grooveorbit_240": {
+      "title": "スピッツ「若葉」の紹介 - GrooveOrbit",
+      "pub": "grooveorbit.jp",
+      "url": "https://grooveorbit.jp/artists/spitz/releases/536",
+      "kind": "웹 자료"
+    },
+    "jwave_089": {
+      "title": "TOKIO HOT100 - スピッツ - J-WAVE",
+      "pub": "j-wave.co.jp",
+      "url": "https://www.j-wave.co.jp/original/tokiohot100/guest_past/past_20130512.htm",
+      "kind": "음악 매체·보도"
+    },
+    "jwave_301": {
+      "title": "J-WAVE WEBSITE : TOKIO HOT100",
+      "pub": "j-wave.co.jp",
+      "url": "https://www.j-wave.co.jp/original/tokiohot100/presenter/recommen_20070923.htm",
+      "kind": "음악 매체·보도"
+    },
+    "thetv_310": {
+      "title": "ドラマソング賞 受賞インタビュー 遥か／スピッツ | 第29回",
+      "pub": "thetv.jp",
+      "url": "https://thetv.jp/feature/drama-academy/29/awards/interview/6/",
+      "kind": "웹 자료"
+    },
+    "universalmusic_054": {
+      "title": "TBS系 金曜ドラマ『Tシャツが乾くまで』主題歌を書き下ろし",
+      "pub": "UNIVERSAL MUSIC JAPAN",
+      "url": "https://www.universal-music.co.jp/spitz/news/2026-07-03/",
+      "kind": "공식 자료"
+    },
+    "jawiki_103": {
+      "title": "メモリーズ/放浪カモメはどこまでも",
+      "pub": "Wikipedia日本語版",
+      "url": "https://ja.wikipedia.org/wiki/%E3%83%A1%E3%83%A2%E3%83%AA%E3%83%BC%E3%82%BA/%E6%94%BE%E6%B5%AA%E3%82%AB%E3%83%A2%E3%83%A1%E3%81%AF%E3%81%A9%E3%81%93%E3%81%BE%E3%81%A7%E3%82%82",
+      "kind": "2차 자료(백과사전)"
+    },
+    "jawiki_059": {
+      "title": "冷たい頬/謝々! - Wikipedia",
+      "pub": "Wikipedia日本語版",
+      "url": "https://ja.wikipedia.org/wiki/%E5%86%B7%E3%81%9F%E3%81%84%E9%A0%AC/%E8%AC%9D%E3%80%85!",
+      "kind": "2차 자료(백과사전)"
+    },
+    "youtube_334": {
+      "title": "Tsumetai Hoho - YouTube",
+      "pub": "YouTube",
+      "url": "https://www.youtube.com/watch?v=UPuuBuGU66M",
+      "kind": "영상 플랫폼"
+    },
+    "jawiki_108": {
+      "title": "チェリー (曲) - Wikipedia",
+      "pub": "Wikipedia日本語版",
+      "url": "https://ja.wikipedia.org/wiki/%E3%83%81%E3%82%A7%E3%83%AA%E3%83%BC_(%E6%9B%B2)",
+      "kind": "2차 자료(백과사전)"
+    },
+    "weblio_343": {
+      "title": "スカーレット_(スピッツの曲)とは？ わかりやすく解説 - Weblio辞書",
+      "pub": "Weblio",
+      "url": "https://www.weblio.jp/content/%E3%82%B9%E3%82%AB%E3%83%BC%E3%83%AC%E3%83%83%E3%83%88_%28%E3%82%B9%E3%83%94%E3%83%83%E3%83%84%E3%81%AE%E6%9B%B2%29",
+      "kind": "2차 자료(백과사전)"
+    },
+    "jawiki_344": {
+      "title": "インディゴ地平線 - Wikipedia",
+      "pub": "Wikipedia日本語版",
+      "url": "https://ja.wikipedia.org/wiki/%E3%82%A4%E3%83%B3%E3%83%87%E3%82%A3%E3%82%B4%E5%9C%B0%E5%B9%B3%E7%B7%9A",
+      "kind": "2차 자료(백과사전)"
+    },
+    "cafeokona_351": {
+      "title": "初心者 参考動画 ウクレレ ソロ 渚〜スピッツ - カフェオコナ",
+      "pub": "cafeokona.com",
+      "url": "https://cafeokona.com/post-7181/",
+      "kind": "웹 자료"
+    },
+    "musicman_357": {
+      "title": "2025年6月度DL認定、スピッツ「チェリー」がミリオン ... - Musicman",
+      "pub": "musicman.co.jp",
+      "url": "https://www.musicman.co.jp/chart/684683",
+      "kind": "음악 매체·보도"
+    },
+    "bizm_359": {
+      "title": "ヒットがみえる! エンタメマーケット情報サイト ORICON BiZ online",
+      "pub": "ORICON NEWS",
+      "url": "https://biz-m.oricon.co.jp/article/8442/",
+      "kind": "음악 매체·보도"
+    },
+    "dhits_033": {
+      "title": "スピッツ - dヒッツ",
+      "pub": "dhits.docomo.ne.jp",
+      "url": "https://dhits.docomo.ne.jp/artist/2000000765",
+      "kind": "웹 자료"
+    },
+    "note_105": {
+      "title": "スピッツ歌詞考察（第８回）流れ星｜のぉ",
+      "pub": "note",
+      "url": "https://note.com/lygalph/n/nce9dad59a784",
+      "kind": "팬 기록·블로그"
+    },
+    "kiokunokiroku_086": {
+      "title": "花鳥風月 1999.3.25 - 記憶の記録LIBRARY",
+      "pub": "kiokunokiroku.jp",
+      "url": "https://www.kiokunokiroku.jp/artist/000269/archive/003734",
+      "kind": "음반 데이터베이스·판매처"
+    },
+    "jawiki_111": {
+      "title": "空の飛び方 - Wikipedia",
+      "pub": "Wikipedia日本語版",
+      "url": "https://ja.wikipedia.org/wiki/%E7%A9%BA%E3%81%AE%E9%A3%9B%E3%81%B3%E6%96%B9",
+      "kind": "2차 자료(백과사전)"
+    },
+    "jawiki_323": {
+      "title": "花鳥風月 (スピッツのアルバム)",
+      "pub": "Wikipedia日本語版",
+      "url": "https://ja.wikipedia.org/wiki/%E8%8A%B1%E9%B3%A5%E9%A2%A8%E6%9C%88_(%E3%82%B9%E3%83%94%E3%83%83%E3%83%84%E3%81%AE%E3%82%A2%E3%83%AB%E3%83%90%E3%83%A0)",
+      "kind": "2차 자료(백과사전)"
+    },
+    "jawiki_113": {
+      "title": "惑星のかけら (曲) - Wikipedia",
+      "pub": "Wikipedia日本語版",
+      "url": "https://ja.wikipedia.org/wiki/%E6%83%91%E6%98%9F%E3%81%AE%E3%81%8B%E3%81%91%E3%82%89_(%E6%9B%B2)",
+      "kind": "2차 자료(백과사전)"
+    },
+    "detail_390": {
+      "title": "スピッツについてなんですが・・・・・スピッツのPVで「夏の魔物",
+      "pub": "detail.chiebukuro.yahoo.co.jp",
+      "url": "https://detail.chiebukuro.yahoo.co.jp/qa/question_detail/q1044762565",
+      "kind": "SNS·커뮤니티"
+    },
+    "jawiki_084": {
+      "title": "空も飛べるはず - Wikipedia",
+      "pub": "Wikipedia日本語版",
+      "url": "https://ja.wikipedia.org/wiki/%E7%A9%BA%E3%82%82%E9%A3%9B%E3%81%B9%E3%82%8B%E3%81%AF%E3%81%9A",
+      "kind": "2차 자료(백과사전)"
+    },
+    "jawiki_394": {
+      "title": "オーロラになれなかった人のために",
+      "pub": "Wikipedia日本語版",
+      "url": "https://ja.wikipedia.org/wiki/%E3%82%AA%E3%83%BC%E3%83%AD%E3%83%A9%E3%81%AB%E3%81%AA%E3%82%8C%E3%81%AA%E3%81%8B%E3%81%A3%E3%81%9F%E4%BA%BA%E3%81%AE%E3%81%9F%E3%82%81%E3%81%AB",
+      "kind": "2차 자료(백과사전)"
+    },
+    "jungle_115": {
+      "title": "スピッツ、18作目のオリジナルアルバム「kettle」 11月25日（水",
+      "pub": "jungle.ne.jp",
+      "url": "https://www.jungle.ne.jp/newsfeature/sp1126/",
+      "kind": "웹 자료"
+    },
+    "rockinon_036": {
+      "title": "【JAPAN最新号】スピッツ、祝・デビュー30周年！「4人の30年",
+      "pub": "rockinon.com",
+      "url": "https://rockinon.com/news/detail/198230",
+      "kind": "음악 매체·보도"
     }
   }
 }

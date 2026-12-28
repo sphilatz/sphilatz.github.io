@@ -735,6 +735,52 @@ def promo_videos_html(v):
     )
 
 
+def song_notes_section(v, refs, research=False):
+    """영상 수록곡 해설(songNotes: 앵커 → title·label·body·refs·table).
+    수록 내용 절의 기존 앵커(#v1-01 등)는 그대로 두고 note-<앵커>를 새로 쓰며,
+    존재하지 않는 앵커나 위험 HTML은 fail-closed로 차단한다."""
+    import content_render as CR
+    import release_render as RR
+    notes = v.get('songNotes') or {}
+    if not notes:
+        return '', None
+    order = [anchor(d, it) for d in v['discs'] for it in d.get('items', [])] + [
+        t['id'] for cd in (v.get('cds') or []) for t in cd.get('tracks', [])
+    ]
+    valid = set(order)
+    invalid = [k for k in notes if k not in valid]
+    if invalid:
+        raise ValueError('영상 %s songNotes에 존재하지 않는 수록곡 앵커: %s' % (v.get('slug'), ', '.join(invalid)))
+    ordered_keys = [k for k in sorted(notes, key=lambda x: order.index(x)) if research or not notes[k].get('hold')]
+    if not ordered_keys:
+        return '', None
+    rows, idx_items = [], []
+    for k in ordered_keys:
+        s = notes[k]
+        num_lbl = s.get('label') or ''
+        title_txt = s.get('title') or ''
+        nid = 'note-' + k
+        idx_items.append(
+            '<li><a href="#%s"><span class="num">%s</span> <span lang="ja">%s</span></a></li>'
+            % (attr(nid), esc(num_lbl), esc(title_txt))
+        )
+        more_tbls = ''.join(CR.table(mt) for mt in (s.get('moreTables') or []))
+        body_html = CR.attach(CR.paras(s.get('body')), refs.line(s.get('refs'), '곡별 해설 – ' + title_txt))
+        rows.append(
+            '<section class="chapter" id="%s" aria-labelledby="%s-t">'
+            '<h3 id="%s-t"><a href="#%s"><span class="num">%s</span> <span lang="ja">%s</span></a></h3>'
+            '%s%s%s</section>'
+            % (
+                attr(nid), attr(nid), attr(nid), attr(k), esc(num_lbl), esc(title_txt),
+                body_html, CR.table(s.get('table')), more_tbls,
+            )
+        )
+    nav_html = (
+        '<nav class="chapter-index song-note-index" aria-label="곡별 해설 차례"><ol>%s</ol></nav>' % ''.join(idx_items)
+    ) if len(rows) >= 6 else ''
+    return RR.section('song-notes', '곡별 해설', '%s<div class="prose">%s</div>' % (nav_html, ''.join(rows)), '%d곡' % len(rows)), ('song-notes', '곡별 해설')
+
+
 def render(cx, L, v, out_root, research, order):
     import release_render as RR
     import content_render as CR
@@ -751,9 +797,17 @@ def render(cx, L, v, out_root, research, order):
     single = C[main_ids[0]] if len(main_ids) == 1 else None
     body, toc = [], []
     # 개요
-    ov = ''.join('<p>%s%s</p>' % (esc(t), refs.line(k, '개요')) for t, k in v['overview'])
+    li_ = v.get('leadIntro') or {}
+    lead_ = CR.attach(CR.paras(li_.get('body')), refs.line(li_.get('refs'), '소개')) if li_.get('body') else ''
+    ov = lead_ + ''.join('<p>%s%s</p>' % (esc(t), refs.line(k, '개요')) for t, k in v['overview'])
     body.append(RR.section('overview', '개요', '<div class="prose">%s</div>%s' % (ov, promo_videos_html(v))))
     toc.append(('overview', '개요'))
+    # 작품 해설 (STEP 11D — story가 있을 때만 출력, 없으면 기존 출력 바이트 동일)
+    if v.get('story'):
+        st_html, st_toc = CR.story(v, refs, R, research)
+        if st_html:
+            body.append(st_html)
+            toc.append(st_toc)
     # 공통 메시지 카드 섹션 (부클릿 메시지·기고문 등)
     msg_html, msg_toc = CR.messages_section(v, refs)
     if msg_html:
@@ -872,6 +926,11 @@ def render(cx, L, v, out_root, research, order):
               '<pre class="setlist-full" id="video-text" lang="ja" hidden>%s</pre>') % (attr('SPHILATZ_%s_video.txt' % v['slug']), esc(vtxt))
     body.append(RR.section('contents', '수록 내용', lead + ''.join(parts) + vtools))
     toc.append(('contents', '수록 내용'))
+    # 곡별 해설 (STEP 11D — songNotes가 있을 때만 출력, 없으면 기존 출력 바이트 동일)
+    sn_html, sn_toc = song_notes_section(v, refs, research)
+    if sn_html:
+        body.append(sn_html)
+        toc.append(sn_toc)
     # v6.0.2 LIVE CD — 실물 디스크 단위(탭), 디스크별·전체 복사·TXT
     if v.get('cds'):
         body.append(cd_section(cx, L, v, refs, R))

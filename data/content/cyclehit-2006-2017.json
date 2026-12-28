@@ -1,48 +1,159 @@
 {
   "intro": [
-    "『CYCLE HIT 2006-2017 Spitz Complete Single Collection』은 결성 30주년인 2017년 7월에 나온 싱글 컬렉션이다. 31st 「魔法のコトバ」부터 41st 「みなと」까지의 싱글과 디지털 싱글 2곡, 『おるたな』의 커버 「タイム・トラベル」, 그리고 이 음반을 위해 만든 신곡 3곡을 실었다."
+    "스핏츠가 결성 30주년을 맞은 2017년 7월 5일에 낸 세 번째 싱글 모음이다. 2006년의 「魔法のコトバ」부터 2016년의 「みなと」까지 열두 곡에 새로 녹음한 세 곡을 더했다. 앞선 두 장이 나온 지 11년 만이다.",
+    "신곡이 들어간 『CYCLE HIT』는 이것이 처음이다. 2014년의 「愛のことば -2014mix-」는 스핏츠의 앨범에 처음 실렸고, 2015년의 디지털 싱글 「雪風」는 이 음반으로 처음 CD가 됐다."
   ],
   "introRefs": [
     "off_ch0617",
-    "utaten_10231",
-    "jawiki_cyclehit"
+    "jawiki_002",
+    "momabd_007"
   ],
   "story": {
-    "title": "발매 이야기",
+    "title": "작품 해설",
+    "toc": "작품 해설",
+    "lede": "앞의 두 장은 이미 나온 싱글을 모은 음반이었다. 이 음반은 마지막 세 곡이 신곡이어서, 여기서만 들을 수 있는 이야기가 많다.",
     "chapters": [
       {
         "id": "ch-30th",
-        "h": "결성 30주년",
+        "h": "서른 해, 모두 쉰 살",
         "body": [
-          "1987년 6월에 만난 네 사람은 같은 해 7월 17일 三輪와 﨑山의 모교 文化服装学院에서 첫 라이브를 했고, 그 뒤 활동 휴지나 멤버 교체 없이 이어 왔다. 2017년 음반사 발표문은 이 결성 30년을 기념해 『CYCLE HIT』 BOX와 이 음반을 낸다고 밝혔다.",
-          "같은 발표문에서 草野マサムネ는 전작 『CYCLE HIT』 뒤 11년 만에 다시 싱글 컬렉션을 낼 수 있었던 것은 활동이 고이지 않았다는 증거라며 신곡도 세 곡 만들었다고 했다. 田村明浩는 마지막에 녹음한 신곡이 가장 새로운 곡이며 아마추어 시절의 편곡도 살려 녹음하며 분위기가 달아올랐다고 했다."
+          "멤버 네 사람은 1987년 6월에 만나 7월 17일 미와와 사키야마가 다니던 문화복장학원에서 첫 공연을 했다. 2017년에는 모두 쉰 살이 됐다. 그동안 활동을 멈추거나 멤버가 바뀐 적은 없다.",
+          "쿠사노는 11년 사이 음악을 듣는 환경이 크게 달라졌는데도 다시 싱글집을 낼 수 있는 것은 쉬지 않고 활동했다는 증거라 고맙다고 했다. 그래서 의욕을 내어 신곡을 세 곡 만들었다. 두 곡은 요즘의 스핏츠다운 곡, 한 곡은 비트 펑크 밴드 스핏츠의 신곡이라는 설정이다."
         ],
         "refs": [
-          "utaten_10231"
+          "oricon_003",
+          "billboardjapan_005",
+          "natalie_009"
         ]
+      },
+      {
+        "id": "ch-tracks",
+        "h": "싱글이 줄어든 시대의 싱글집",
+        "body": [
+          "한 장에 15곡, 발매순, 더블 A사이드는 첫 곡만이라는 규칙은 앞의 두 장과 같다. 이 규칙에 따라 <a href=\"../../albums/togemaru/index.html\">『とげまる』</a>의 첫 곡이기도 한 「ビギナー」와 <a href=\"../../albums/chiisana-ikimono/index.html\">『小さな生き物』</a>에 실린 「僕はきっと旅に出る」가 빠졌다.",
+          "달라진 점도 있다. 2010년 9월부터 2013년 5월까지 CD 싱글이 없던 자리에는 드라마 주제가로 녹음한 커버 「タイム・トラベル」이 들어갔다. 세 장의 45곡 가운데 유일한 커버이고, 신곡을 빼면 싱글로 나온 적이 없는 유일한 곡이다. 디지털로만 나온 싱글 두 장도 번호대로 실었다."
+        ],
+        "refs": [
+          "jawiki_002",
+          "emmus_062",
+          "universalmusic_004",
+          "momabd_007",
+          "yodobashi_016",
+          "jawiki_073"
+        ],
+        "table": {
+          "caption": "다른 음반과 음원이 다른 곡",
+          "head": [
+            "곡",
+            "이 음반의 음원",
+            "다른 음원"
+          ],
+          "rows": [
+            [
+              "愛のことば",
+              "2014년 5월 타카야마 토오루가 새로 믹스한 판",
+              "<a href=\"../../albums/hachimitsu/index.html\">『ハチミツ』</a> (1995)의 원래 믹스"
+            ],
+            [
+              "雪風",
+              "2015년 디지털 싱글의 보컬",
+              "<a href=\"../../albums/samenai/index.html\">『醒めない』</a> (2016)에는 노래를 다시 녹음한 판"
+            ],
+            [
+              "タイム・トラベル",
+              "『おるたな』와 같은 녹음의 리마스터, 4:31",
+              "<a href=\"../../albums/orutana/index.html\">『おるたな』</a> (2012), 디지털 표기 4:26"
+            ]
+          ]
+        }
       },
       {
         "id": "ch-new",
         "h": "신곡 세 곡",
         "body": [
-          "「ヘビーメロウ」는 4월부터 フジテレビ 『めざましテレビ』의 2017년 테마송으로 쓰였고 6월 9일 선공개되었다. 「歌ウサギ」는 영화 『先生！、、、好きになってもいいですか？』의 주제가다. 「1987→」는 'いちきゅうはちなな'로 읽으며, 일본어 위키백과에 따르면 결성 당시의 비트펑크 노선을 염두에 둔 곡으로 인트로와 간주의 기타 솔로는 인디 시절 곡 「泥だらけ」의 프레이즈를 그대로 되살렸다.",
-          "가제는 각각 「デザート」(ヘビーメロウ), 「ベニシジミ」(歌ウサギ)였다고 한다."
+          "스핏츠가 모음집에 신곡을 세 곡이나 넣은 것은 처음이었다. 4월 14일 음반을 발표할 때는 제목을 숨긴 채 ‘신곡 1, 2, 3’이라고만 적었고, 여름까지 한 곡씩 공개했다."
         ],
         "refs": [
-          "off_ch0617",
-          "jawiki_cyclehit"
+          "momabd_007",
+          "universalmusic_004",
+          "spitzweb_058",
+          "rockinon_018",
+          "wwws_065",
+          "spice_017",
+          "ameblo_196",
+          "jawiki_002"
+        ],
+        "table": {
+          "caption": "신곡 세 곡이 공개된 순서",
+          "head": [
+            "곡",
+            "쓰인 곳",
+            "공개",
+            "가제"
+          ],
+          "rows": [
+            [
+              "ヘビーメロウ",
+              "후지 TV 『めざましテレビ』 테마송, 4월 3일부터 1년",
+              "6월 9일 디지털 선공개, 6월 14일 뮤직비디오",
+              "デザート"
+            ],
+            [
+              "歌ウサギ",
+              "영화 『先生！、、、好きになってもいいですか？』 주제가",
+              "6월 13일 제목 공개, 10월 3일 단편 영상",
+              "ベニシジミ"
+            ],
+            [
+              "1987→",
+              "없음",
+              "6월 23일 『ミュージックステーション』에서 첫 공개, 26일 뮤직비디오 공개",
+              "-"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "ch-sound",
+        "h": "카메다 세이지와의 11년",
+        "body": [
+          "열네 곡이 스핏츠와 카메다 세이지의 공동 프로듀스와 편곡이다. 예외는 1995년에 녹음한 「愛のことば」로, 사사지 마사노리의 이름이 적혀 있다. 마스터링은 스티븐 마커슨(Stephen Marcussen)이고, 같은 날 앞의 두 장도 같은 방침으로 다시 마스터링해 냈다.",
+          "재킷은 키무라 유타카(木村豊, Central67)가 디자인했다."
+        ],
+        "refs": [
+          "jawiki_002",
+          "universalmusic_004",
+          "rockinon_074"
         ]
       },
       {
-        "id": "ch-tracks",
-        "h": "수록 음원",
+        "id": "ch-tour",
+        "h": "『THIRTY30FIFTY50』 투어",
         "body": [
-          "「愛のことば -2014mix-」는 2014년 드라마 주제가로 쓰인 39th 디지털 싱글로, 스핏츠 앨범에 실린 것은 이 음반이 처음이다. 「雪風」는 싱글 버전이 처음 CD에 실렸다. 양A면 싱글의 두 번째 곡 「ビギナー」와 「僕はきっと旅に出る」는 빠졌다.",
-          "「タイム・トラベル」은 싱글이 아니라 2011년 착우타(벨소리)로 음원 공개된 커버곡으로, 45곡 가운데 草野正宗가 작사·작곡하지 않은 유일한 곡이다. 수록 이유를 밝힌 자료는 찾지 못했다."
+          "음반이 나오기 나흘 전인 7월 1일 시즈오카에서 결성 30주년 투어가 시작됐다. 10월 1일까지 11곳에서 22회 공연했고 스핏츠의 투어로는 가장 많은 관객이 들었다. 신곡 세 곡도 모두 연주했다. 8월 24일 요코하마 아레나의 연주가 <a href=\"../../videos/thirty30fifty50/index.html\">영상과 라이브 CD</a>로 나와 있다.",
+          "텔레비전 광고에는 배우 안(杏)이 나왔고, 타워레코드에서는 스핏츠와의 첫 협업 카페가 열렸다."
         ],
         "refs": [
-          "jawiki_cyclehit",
-          "off_single_pages"
+          "rockinon_040",
+          "spitzweb_058",
+          "barks_084",
+          "spitzweb_088"
+        ]
+      },
+      {
+        "id": "ch-chart",
+        "h": "열아홉 장이 함께 차트에",
+        "body": [
+          "같은 날 45곡을 모두 담은 세 장짜리 <a href=\"../../albums/cyclehit-box-1991-2017/index.html\">BOX</a>가 4,212엔에 나왔다. 이 음반 한 장이 2,700엔이었으니 많은 사람이 BOX를 골랐다. BOX는 첫 주 13만 1천 장으로 오리콘 1위, 이 음반은 8위였다.",
+          "오리지널 앨범의 LP 16종도 같은 날 나왔다. 그 주 오리콘 앨범 차트 100위 안에 스핏츠의 음반 19장이 들었다. AKB48과 같은 최다 기록이고, 남성 음악가로는 마이클 잭슨과 비틀스의 16장을 넘어섰다.",
+          "음악 필자 시미즈 코지(清水浩司)는 이 음반을 대지진 등의 위기를 지나온 밴드의 각성편이라고 불렀다. 효고 신지(兵庫慎司)는 「1987→」이 초기의 스타일을 지금의 실력으로 되살렸다고 칭찬했다."
+        ],
+        "refs": [
+          "universalmusic_004",
+          "jawiki_002",
+          "rockinon_013",
+          "e_010",
+          "rockinon_102"
         ]
       }
     ]
@@ -50,28 +161,154 @@
   "songs": {
     "track-13": {
       "body": [
-        "フジテレビ 『めざましテレビ』의 2017년 테마송으로 4월부터 방송에 쓰였고, 6월 9일 선공개되었다. MV가 있으며 가제는 「デザート」였다. 작사·작곡은 草野正宗."
+        "평일 아침마다 방송된 정보 프로그램의 테마송이다. 쿠사노는 하루를 조금이라도 밝게 시작하도록 통통 튀는 리듬으로 만들었지만, 가사에는 스핏츠의 특기인 비굴하고 부정적인 데가 있을지도 모른다고 덧붙였다. 자기는 야행성이라 이번 일을 계기로 아침형으로 바뀌고 싶다고도 했다.",
+        "기타를 가볍게 끊어 치는 위에 사이토 유타의 로즈 피아노가 얹힌다. 전주가 「チェリー」를 떠올리게 한다는 평이 있다.",
+        "제목을 처음 들은 뮤직비디오 감독 키타야마 다이스케는 ‘헤비메탈’로 알아들었다. 그 착각에서 태양을 동경하는 늑대가 나오는 메탈풍의 영상이 나왔다. 그림은 스야마 나츠키(須山奈津希)가 그렸다."
       ],
       "refs": [
-        "off_ch0617",
-        "jawiki_cyclehit"
+        "spitzweb_067",
+        "jawiki_002",
+        "e_010",
+        "universalmusic_163"
       ]
     },
     "track-14": {
       "body": [
-        "ワーナー・ブラザース 영화 『先生！、、、好きになってもいいですか？』의 주제가다. 가제는 「ベニシジミ」였다. 작사·작곡은 草野正宗."
+        "이쿠타 토마와 히로세 스즈가 나온 영화의 주제가다. 원작 만화를 그린 카와하라 카즈네(河原和音)는 연재할 때 스핏츠를 들으며 이야기를 키웠고, 감독 미키 타카히로(三木孝浩)도 각본과 의상을 정할 때부터 스핏츠의 노래를 들었다. 제작진의 부탁으로 새 노래가 만들어졌다.",
+        "쿠사노는 연애가 깨끗하기만 한 일은 아니며 고민하고 발버둥 치는 것이 묘미라고 아저씨들은 생각한다고 말했다. 부끄러운 추억과 마주하며 썼다고 한다. 미나가와 마코토가 로즈 피아노를 쳤다.",
+        "제목은 ‘노래하는 토끼’이면서 ‘사기’라는 말도 들린다는 해석이 있다. 밴드가 나오는 뮤직비디오 대신, 졸업한 주인공의 뒷이야기를 담은 단편 영상을 미키 감독이 새로 찍었다."
       ],
       "refs": [
-        "off_ch0617",
-        "jawiki_cyclehit"
+        "wwws_065",
+        "cinemacafe_212",
+        "jawiki_002",
+        "rockinon_220",
+        "spitzweb_222"
       ]
     },
     "track-15": {
       "body": [
-        "'いちきゅうはちなな'로 읽는다. 일본어 위키백과에 따르면 결성 당시의 비트펑크 노선을 염두에 두고 만든 곡으로, 인트로와 간주의 기타 솔로는 인디 시절 곡 「泥だらけ」의 프레이즈를 그대로 재현했다. MV가 있다. 작사·작곡은 草野正宗."
+        "‘이치큐하치나나’라고 읽고 화살표는 소리 내지 않는다. 세 장의 『CYCLE HIT』 45곡을 닫는 곡이며 이 음반에서 가장 짧다.",
+        "전주와 간주의 기타는 1988년의 자체 제작 음원에 있던 초기 곡 「泥だらけ」에서 가져왔다. 신곡 셋 가운데 마지막으로 녹음했다. 타무라는 아마추어 때의 편곡과 악구를 그대로 써서 녹음실이 달아올랐고, 결성 때의 자기에게 지고 싶지 않아 기타 솔로를 받치는 다운피킹에 고집을 부렸다고 했다.",
+        "연주는 멤버 네 명뿐이다. 뮤직비디오는 옛 라이브 영상으로 30년을 되짚고, 끝에서 제목의 화살표가 계속 늘어난다. Billboard JAPAN의 라디오 지표에서 1위를 했다. 2017년 투어의 본편을 닫는 곡이었다."
       ],
       "refs": [
-        "jawiki_cyclehit"
+        "detail_224",
+        "jawiki_002",
+        "billboardjapan_005",
+        "music_231",
+        "ongakunojouhou_011",
+        "musicman_233",
+        "rockinon_040"
+      ]
+    },
+    "track-01": {
+      "body": [
+        "영화 『ハチミツとクローバー』를 위해 쓴 곡. 카메다 세이지는 이 무렵 현악을 넣고 싶어 했다고 돌아봤다. 16년 뒤인 2022년 드라마 『silent』에서 두 주인공이 이어폰을 나눠 끼고 듣는 노래로 쓰였다. <a href=\"../../singles/single-31/index.html\">31번째 싱글</a>"
+      ],
+      "refs": [
+        "spitzweb_058",
+        "jawiki_002",
+        "jawiki_104"
+      ]
+    },
+    "track-02": {
+      "body": [
+        "제목은 영어 ‘Looking for’를 소리대로 적은 것이다. 외부 연주자 없이 네 사람만으로 녹음했다. <a href=\"../../singles/single-32/index.html\">32번째 싱글</a>"
+      ],
+      "refs": [
+        "samo_057",
+        "discogs_106"
+      ]
+    },
+    "track-03": {
+      "body": [
+        "오하시 다쿠야와 우에무라 가나가 코러스를 맡았다. 뮤직비디오에서는 두 사람의 몫을 개그 콤비 안가루즈가 토끼 탈을 쓰고 대신한다. 감독은 오미야 에리. <a href=\"../../singles/single-33/index.html\">33번째 싱글</a>"
+      ],
+      "refs": [
+        "spitzweb_058",
+        "barks_125",
+        "jawiki_126"
+      ]
+    },
+    "track-04": {
+      "body": [
+        "영화 『櫻の園』의 주제가. 미나가와 마코토의 해먼드 오르간이 들어 있다. 스핏츠가 실사 영화의 주제가를 다시 쓰는 것은 9년 뒤의 「歌ウサギ」다. <a href=\"../../singles/single-34/index.html\">34번째 싱글</a>"
+      ],
+      "refs": [
+        "natalie_132",
+        "jawiki_002",
+        "wwws_065"
+      ]
+    },
+    "track-05": {
+      "body": [
+        "이 음반에서 가장 긴 곡. 뮤직비디오는 애니메이션과 연주하는 멤버를 이어 붙였다. <a href=\"../../singles/single-35/index.html\">35번째 싱글</a>"
+      ],
+      "refs": [
+        "jawiki_002",
+        "youtube_144"
+      ]
+    },
+    "track-06": {
+      "body": [
+        "2022년에 공개된 <a href=\"../../videos/yasashii-spitz-obihiro/index.html\">『優しいスピッツ』</a>를 여는 곡이다. 드라마 『silent』의 주인공 이름이 ‘츠무기’여서 함께 이야기되기도 했다. <a href=\"../../singles/single-36/index.html\">36번째 싱글</a>"
+      ],
+      "refs": [
+        "mezamashi_108"
+      ]
+    },
+    "track-07": {
+      "body": [
+        "메나드 화장품 광고에 쓰였다. 함께 나온 「ビギナー」는 규칙에 따라 빠졌다. <a href=\"../../singles/single-37/index.html\">37번째 싱글</a>"
+      ],
+      "refs": [
+        "youtube_159",
+        "jawiki_002"
+      ]
+    },
+    "track-08": {
+      "body": [
+        "하라다 신지의 1978년 노래를 2011년에 새로 녹음했다. 사이토 유타의 피아노가 들어 있다. 자세한 배경은 <a href=\"../../albums/orutana/index.html#track-06\">『おるたな』의 곡 해설</a>에 있다."
+      ],
+      "refs": [
+        "jawiki_002",
+        "universalmusic_064"
+      ]
+    },
+    "track-09": {
+      "body": [
+        "동일본대지진 뒤에 스핏츠가 처음 낸 싱글이다. <a href=\"../../singles/single-38/index.html\">38번째 싱글</a>"
+      ],
+      "refs": [
+        "e_010"
+      ]
+    },
+    "track-10": {
+      "body": [
+        "드라마 『あすなろ三三七拍子』를 위해 1995년의 녹음을 새로 믹스했다. 드라마의 사운드트랙 CD에 먼저 실렸고, 스핏츠의 앨범에는 여기가 처음이다. <a href=\"../../singles/single-39/index.html\">39번째 싱글</a>"
+      ],
+      "refs": [
+        "momabd_007",
+        "jawiki_002"
+      ]
+    },
+    "track-11": {
+      "body": [
+        "『醒めない』에 실린 것과 보컬 녹음이 다르다. 디지털로만 팔던 2015년의 음원이 여기서 처음 CD가 됐다. 디지털 싱글의 재킷은 쿠사노가 여행한 노르웨이 스발바르 제도의 눈 덮인 풍경이다. <a href=\"../../singles/single-40/index.html\">40번째 싱글</a>"
+      ],
+      "refs": [
+        "momabd_007",
+        "jawiki_002"
+      ]
+    },
+    "track-12": {
+      "body": [
+        "간주의 휘파람은 스카트의 사와베 와타루(澤部渡)가 불었다. 감독 키타야마 다이스케는 항구에 혼자 선 사람과 그 위를 도는 큰 새를 떠올리며 흑백 뮤직비디오를 만들었다. <a href=\"../../singles/single-41/index.html\">41번째 싱글</a>"
+      ],
+      "refs": [
+        "jawiki_189",
+        "natalie_193"
       ]
     }
   },
@@ -106,6 +343,429 @@
       "kind": "공식 자료",
       "url": "https://spitz-web.com/discography/single-01/",
       "note": "페이지 열람 · 열람 2026.12.05"
+    },
+    "jawiki_002": {
+      "title": "CYCLE HIT - Wikipedia",
+      "pub": "Wikipedia日本語版",
+      "url": "https://ja.wikipedia.org/wiki/CYCLE_HIT",
+      "kind": "2차 자료(백과사전)"
+    },
+    "momabd_007": {
+      "title": "CYCLE HIT 2006～2017 Spitz Complete Single Collection",
+      "pub": "moma-bd.com",
+      "url": "https://moma-bd.com/spitz.cyclehit2006.htm",
+      "kind": "팬 기록·블로그"
+    },
+    "universalmusic_004": {
+      "title": "祝！結成30周年記念！！ 全シングル曲に新曲3曲を加えた“年内期間",
+      "pub": "UNIVERSAL MUSIC JAPAN",
+      "url": "https://www.universal-music.co.jp/spitz/news/2017-04-14/",
+      "kind": "공식 자료"
+    },
+    "fangoods_042": {
+      "title": "環球唱片購物網- Spitz _ CYCLE HIT 2006-2017 Spitz Complete",
+      "pub": "fangoods.com.tw",
+      "url": "http://www.fangoods.com.tw/UMG/Default.aspx?m=80E3CEC5ACBCD193F672C3247B4575D4BE1D743F00B33C6A&ItemId=10171",
+      "kind": "웹 자료"
+    },
+    "eslite_044": {
+      "title": "CYCLE HIT 2006-2017 Spitz 單曲精選 誠品線上",
+      "pub": "eslite.com",
+      "url": "https://www.eslite.com/product/1004123082605459",
+      "kind": "웹 자료"
+    },
+    "oricon_003": {
+      "title": "スピッツ、30周年記念に全シングル集 45曲入りで3900円",
+      "pub": "ORICON NEWS",
+      "url": "https://www.oricon.co.jp/news/2089172/full/",
+      "kind": "음악 매체·보도"
+    },
+    "billboardjapan_005": {
+      "title": "スピッツ「全シングル表題曲＋新曲3曲」収録のCD BOX＆アルバム",
+      "pub": "Billboard JAPAN",
+      "url": "https://www.billboard-japan.com/d_news/detail/49913/2",
+      "kind": "음악 매체·보도"
+    },
+    "natalie_009": {
+      "title": "スピッツの30年を網羅する全シングル集に新曲3曲 - 音楽ナタリー",
+      "pub": "音楽ナタリー",
+      "url": "https://natalie.mu/music/news/228713",
+      "kind": "음악 매체·보도"
+    },
+    "emmus_062": {
+      "title": "スピッツの曲一覧｜代表曲・主題歌と収録アルバムがすぐわかる",
+      "pub": "emmus.jp",
+      "url": "https://emmus.jp/spitz-songs-albums-guide/",
+      "kind": "웹 자료"
+    },
+    "yodobashi_016": {
+      "title": "CYCLE HIT 2006～2017 Spitz Complete Single Collection - ヨドバシ",
+      "pub": "yodobashi.com",
+      "url": "https://www.yodobashi.com/product/100000009002779656/",
+      "kind": "음반 데이터베이스·판매처"
+    },
+    "jawiki_073": {
+      "title": "ハチミツ (アルバム) - Wikipedia",
+      "pub": "Wikipedia日本語版",
+      "url": "https://ja.wikipedia.org/wiki/%E3%83%8F%E3%83%81%E3%83%9F%E3%83%84_(%E3%82%A2%E3%83%AB%E3%83%90%E3%83%A0)",
+      "kind": "2차 자료(백과사전)"
+    },
+    "spitzweb_058": {
+      "title": "BIOGRAPHY | SPITZ OFFICIAL WEB SITE",
+      "pub": "スピッツ公式サイト",
+      "url": "https://spitz-web.com/profile/biography/",
+      "kind": "공식 자료"
+    },
+    "rockinon_018": {
+      "title": "「ヘビーメロウ」 선행 공개 기사 (2017년 6월)",
+      "pub": "rockinon.com",
+      "url": "https://rockinon.com/news/detail/161915",
+      "kind": "음악 매체·보도"
+    },
+    "wwws_065": {
+      "title": "主題歌 MUSIC - 映画『先生！",
+      "pub": "wwws.warnerbros.co.jp",
+      "url": "https://wwws.warnerbros.co.jp/sensei/sp/music/",
+      "kind": "웹 자료"
+    },
+    "spice_017": {
+      "title": "「1987→」 뮤직비디오 기사 (2017년 6월)",
+      "pub": "SPICE",
+      "url": "https://spice.eplus.jp/articles/131846",
+      "kind": "음악 매체·보도"
+    },
+    "ameblo_196": {
+      "title": "キョンキョン | スピッツと一緒に 。.:＊・゜",
+      "pub": "ameblo.jp",
+      "url": "https://ameblo.jp/haiji31/entry-12321286533.html",
+      "kind": "팬 기록·블로그"
+    },
+    "rockinon_074": {
+      "title": "スピッツ初のアートブック『スピッツのデザイン』発売。草野",
+      "pub": "rockinon.com",
+      "url": "https://rockinon.com/news/detail/166091",
+      "kind": "음악 매체·보도"
+    },
+    "rockinon_040": {
+      "title": "スピッツ、結成30周年記念ツアー横アリ公演を映像化&シングル",
+      "pub": "rockinon.com",
+      "url": "https://rockinon.com/news/detail/167803",
+      "kind": "음악 매체·보도"
+    },
+    "barks_084": {
+      "title": "杏お気に入りの3曲使用、スピッツ全シングル集CMが完成 - BARKS",
+      "pub": "BARKS",
+      "url": "https://barks.jp/news/794625/",
+      "kind": "음악 매체·보도"
+    },
+    "spitzweb_088": {
+      "title": "タワーレコード “SPITZ 30th ANNIVERSARY CAFE” 開催決定！さらに",
+      "pub": "スピッツ公式サイト",
+      "url": "https://spitz-web.com/news/5033/",
+      "kind": "공식 자료"
+    },
+    "rockinon_013": {
+      "title": "結成30周年記念盤が首位に。過去作品も全19作がTOP100入り",
+      "pub": "rockinon.com",
+      "url": "https://rockinon.com/news/detail/163599",
+      "kind": "음악 매체·보도"
+    },
+    "e_010": {
+      "title": "『CYCLE HIT 1991-2017 Spitz Complete Single Collection -30th",
+      "pub": "e.usen.com",
+      "url": "https://e.usen.com/archive/sub-archive/19338.html",
+      "kind": "웹 자료"
+    },
+    "rockinon_102": {
+      "title": "『CYCLE HIT 2006-2017』 음반 평",
+      "pub": "rockinon.com",
+      "url": "https://rockinon.com/disc/detail/163251",
+      "kind": "음악 매체·보도"
+    },
+    "jawiki_104": {
+      "title": "魔法のコトバ - Wikipedia",
+      "pub": "Wikipedia日本語版",
+      "url": "https://ja.wikipedia.org/wiki/%E9%AD%94%E6%B3%95%E3%81%AE%E3%82%B3%E3%83%88%E3%83%90",
+      "kind": "2차 자료(백과사전)"
+    },
+    "samo_057": {
+      "title": "スピッツ年表",
+      "pub": "samo.my.coocan.jp",
+      "url": "https://samo.my.coocan.jp/spitz/nenpyou/index.html",
+      "kind": "팬 기록·블로그"
+    },
+    "discogs_106": {
+      "title": "Spitz – SazanamiCD – CD (Album, Stereo), 2007 [r20341423]",
+      "pub": "Discogs",
+      "url": "https://www.discogs.com/release/20341423-Spitz-SazanamiCD",
+      "kind": "음반 데이터베이스·판매처"
+    },
+    "barks_125": {
+      "title": "スピッツ、芸人に転職!? 話題騒然の新曲PV - BARKS",
+      "pub": "BARKS",
+      "url": "https://barks.jp/news/598055/",
+      "kind": "음악 매체·보도"
+    },
+    "jawiki_126": {
+      "title": "群青 (スピッツの曲) - Wikipedia",
+      "pub": "Wikipedia日本語版",
+      "url": "https://ja.wikipedia.org/wiki/%E7%BE%A4%E9%9D%92_(%E3%82%B9%E3%83%94%E3%83%83%E3%83%84%E3%81%AE%E6%9B%B2)",
+      "kind": "2차 자료(백과사전)"
+    },
+    "natalie_132": {
+      "title": "スピッツが話題の映画「櫻の園」に主題歌書き下ろし - 音楽ナタリー",
+      "pub": "音楽ナタリー",
+      "url": "https://natalie.mu/music/news/8375",
+      "kind": "음악 매체·보도"
+    },
+    "youtube_144": {
+      "title": "Spitz - Kimi Wa Taiyou (Music Video)",
+      "pub": "YouTube",
+      "url": "https://www.youtube.com/watch?v=BXuR4yTV2mc",
+      "kind": "영상 플랫폼"
+    },
+    "mezamashi_108": {
+      "title": "あの考察の真相は？スピッツとの関連は？村瀬健Pが明かす『silent",
+      "pub": "mezamashi.media",
+      "url": "https://mezamashi.media/articles/-/22768",
+      "kind": "웹 자료"
+    },
+    "youtube_159": {
+      "title": "Spitz - Shirokuma (Music Video)",
+      "pub": "YouTube",
+      "url": "https://www.youtube.com/watch?v=UiYl1r5m5a0",
+      "kind": "영상 플랫폼"
+    },
+    "universalmusic_064": {
+      "title": "iTunes Store にて『おるたな』プレオーダー スタート！",
+      "pub": "UNIVERSAL MUSIC JAPAN",
+      "url": "https://www.universal-music.co.jp/spitz/news/2012-02-20120125news/",
+      "kind": "공식 자료"
+    },
+    "jawiki_189": {
+      "title": "みなと (スピッツの曲) - Wikipedia",
+      "pub": "Wikipedia日本語版",
+      "url": "https://ja.wikipedia.org/wiki/%E3%81%BF%E3%81%AA%E3%81%A8_(%E3%82%B9%E3%83%94%E3%83%83%E3%83%84%E3%81%AE%E6%9B%B2)",
+      "kind": "2차 자료(백과사전)"
+    },
+    "natalie_193": {
+      "title": "スピッツ新曲「みなと」MV公開、演奏シーンとアニメを合成",
+      "pub": "音楽ナタリー",
+      "url": "https://natalie.mu/music/news/183485",
+      "kind": "음악 매체·보도"
+    },
+    "spitzweb_067": {
+      "title": "「めざましテレビ」で新曲のオンエアがスタート！ - Spitz",
+      "pub": "スピッツ公式サイト",
+      "url": "https://spitz-web.com/news/4908/",
+      "kind": "공식 자료"
+    },
+    "universalmusic_163": {
+      "title": "30th Anniversary BOX- 』収録曲 新曲「ヘビーメロウ」Music Video",
+      "pub": "UNIVERSAL MUSIC JAPAN",
+      "url": "https://www.universal-music.co.jp/spitz/news/2017-06-14/",
+      "kind": "공식 자료"
+    },
+    "cinemacafe_212": {
+      "title": "영화 『先生！、、、好きになってもいいですか？』 주제가 기사 (2017-06-13)",
+      "pub": "cinemacafe.net",
+      "url": "https://www.cinemacafe.net/article/2017/06/13/50177.html",
+      "kind": "웹 자료"
+    },
+    "rockinon_220": {
+      "title": "今週の一枚 スピッツ『SPITZ 30th ANNIVERSARY TOUR",
+      "pub": "rockinon.com",
+      "url": "https://rockinon.com/news/detail/171490",
+      "kind": "음악 매체·보도"
+    },
+    "spitzweb_222": {
+      "title": "「歌ウサギ」スペシャルショートムービー(監督・三木孝浩 - Spitz",
+      "pub": "スピッツ公式サイト",
+      "url": "https://spitz-web.com/news/5206/",
+      "kind": "공식 자료"
+    },
+    "detail_224": {
+      "title": "スピッツの「1987→」という曲は、口で読むとき何と読みますか",
+      "pub": "detail.chiebukuro.yahoo.co.jp",
+      "url": "https://detail.chiebukuro.yahoo.co.jp/qa/question_detail/q10185926125",
+      "kind": "SNS·커뮤니티"
+    },
+    "music_231": {
+      "title": "1987→ - スピッツの曲（歌詞付き） - Apple Music",
+      "pub": "Apple Music",
+      "url": "https://music.apple.com/jp/song/1987/1886812836",
+      "kind": "음반 데이터베이스·판매처"
+    },
+    "ongakunojouhou_011": {
+      "title": "【歌詞考察】スピッツは新曲1987→でインディーズ時代の”泥だらけ",
+      "pub": "ongakunojouhou.com",
+      "url": "https://www.ongakunojouhou.com/entry/2017/07/04/021655",
+      "kind": "웹 자료"
+    },
+    "musicman_233": {
+      "title": "ビルボードジャパンチャート7/10付およびRADIO ON AIR DATA 6",
+      "pub": "musicman.co.jp",
+      "url": "https://www.musicman.co.jp/business/16265",
+      "kind": "음악 매체·보도"
     }
+  },
+  "creditsSection": {
+    "id": "credits-detail",
+    "title": "세부 제작진",
+    "toc": "세부 제작진",
+    "lede": "신곡을 포함해 곡별로 확인되는 참여자다. 기본 연주는 멤버 네 명이고 편곡은 「愛のことば」를 뺀 전곡이 스핏츠와 카메다 세이지다.",
+    "groups": [
+      {
+        "category": "core-staff",
+        "title": "음반 제작",
+        "items": [
+          {
+            "role": "공동 프로듀스·편곡",
+            "entries": [
+              {
+                "name": "카메다 세이지",
+                "original": "亀田誠治",
+                "works": "1~9번, 11~15번 곡"
+              },
+              {
+                "name": "사사지 마사노리",
+                "original": "笹路正徳",
+                "works": "「愛のことば」"
+              }
+            ],
+            "refs": [
+              "jawiki_002"
+            ]
+          },
+          {
+            "role": "마스터링",
+            "entries": [
+              {
+                "name": "스티븐 마커슨",
+                "original": "Stephen Marcussen"
+              }
+            ],
+            "refs": [
+              "universalmusic_004"
+            ]
+          },
+          {
+            "role": "아트 디렉션·디자인",
+            "entries": [
+              {
+                "name": "키무라 유타카",
+                "original": "木村豊",
+                "note": "Central67"
+              }
+            ],
+            "refs": [
+              "rockinon_074"
+            ]
+          },
+          {
+            "role": "새 믹스",
+            "entries": [
+              {
+                "name": "타카야마 토오루",
+                "original": "高山徹",
+                "works": "「愛のことば -2014mix-」"
+              }
+            ],
+            "refs": [
+              "jawiki_002"
+            ]
+          }
+        ]
+      },
+      {
+        "category": "guests",
+        "title": "곡별 참여자",
+        "items": [
+          {
+            "role": "현악",
+            "entries": [
+              {
+                "name": "킨바라 치에코 그룹",
+                "original": "金原千恵子グループ",
+                "works": "「魔法のコトバ」 「つぐみ」"
+              }
+            ],
+            "refs": [
+              "jawiki_002"
+            ]
+          },
+          {
+            "role": "코러스",
+            "entries": [
+              {
+                "name": "오하시 다쿠야",
+                "original": "大橋卓弥",
+                "works": "「群青」"
+              },
+              {
+                "name": "우에무라 가나",
+                "original": "植村花菜",
+                "works": "「群青」"
+              }
+            ],
+            "refs": [
+              "spitzweb_058"
+            ]
+          },
+          {
+            "role": "해먼드 오르간·로즈 피아노",
+            "entries": [
+              {
+                "name": "미나가와 마코토",
+                "original": "皆川真人",
+                "works": "「若葉」 「シロクマ」 「雪風」 「歌ウサギ」"
+              }
+            ],
+            "refs": [
+              "jawiki_002"
+            ]
+          },
+          {
+            "role": "피아노·로즈 피아노",
+            "entries": [
+              {
+                "name": "사이토 유타",
+                "original": "斎藤有太",
+                "works": "「タイム・トラベル」 「ヘビーメロウ」"
+              }
+            ],
+            "refs": [
+              "jawiki_002"
+            ]
+          },
+          {
+            "role": "프로그래밍",
+            "entries": [
+              {
+                "name": "도요다 야스타카",
+                "original": "豊田泰孝",
+                "works": "「雪風」"
+              }
+            ],
+            "refs": [
+              "jawiki_002"
+            ]
+          },
+          {
+            "role": "휘파람",
+            "entries": [
+              {
+                "name": "사와베 와타루",
+                "original": "澤部渡",
+                "works": "「みなと」"
+              }
+            ],
+            "refs": [
+              "jawiki_189"
+            ]
+          }
+        ]
+      }
+    ]
   }
 }
