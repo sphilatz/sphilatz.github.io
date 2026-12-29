@@ -13,6 +13,7 @@ HERE = pathlib.Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(HERE / 'tools'))
 import migrate_album as M
 import artist_profile as AP
+import lyrics_render as LR
 
 esc = lambda s: html.escape(str(s), quote=False)
 attr = lambda s: html.escape(str(s), quote=True)
@@ -1229,6 +1230,52 @@ def render_song_page(cx, store, slug, prev_m, next_m, out_root):
     # Included Works cover gallery (below Hero, before Research Dossier)
     included_works_html = render_included_works_section(cx, store, sg, primary, R)
 
+    # Public Lyrics Card (5-tuple publish-policy allowlist)
+    lyrics_sec_html = ''
+    m_entry = store.song_by_slug.get(slug) or {}
+    site_sg = cx.songs.get(m_entry.get('site_id')) if m_entry.get('site_id') else cx.song(title)
+    if site_sg:
+        def _resolve_song_lyr(sl, anc, wt):
+            if not (sl and anc):
+                return None
+            rec = cx.lyrics(sl).get(anc)
+            cur_sl, cur_anc, cur_wt = sl, anc, wt
+            if rec and rec.get('status') == 'ref' and isinstance(rec.get('ref'), dict):
+                cur_sl, cur_anc = rec['ref'].get('file', ''), rec['ref'].get('track', '')
+                cur_wt = 'single' if cur_sl in cx.singles else ('video' if (cx.live and any(v['slug'] == cur_sl for v in cx.live.get('videos', []))) else 'album')
+                rec = cx.lyrics(cur_sl).get(cur_anc)
+            if rec and rec.get('status') == 'lyrics' and rec.get('stanzas'):
+                return (cur_wt, cur_sl, cur_anc, rec)
+            return None
+
+        resolved_lyr = None
+        sh = site_sg.get('home') or {}
+        if sh:
+            ht = sh.get('type')
+            hsl = sh.get('release') if ht == 'release' else (sh.get('single') if ht == 'single' else sh.get('video'))
+            hwt = 'album' if ht == 'release' else (ht or 'album')
+            resolved_lyr = _resolve_song_lyr(hsl, sh.get('anchor'), hwt)
+        if not resolved_lyr:
+            for app in site_sg.get('appearances', []):
+                resolved_lyr = _resolve_song_lyr(app.get('release'), app.get('anchor'), 'album')
+                if resolved_lyr:
+                    break
+        if not resolved_lyr:
+            for sx in site_sg.get('singles', []):
+                resolved_lyr = _resolve_song_lyr(sx.get('single'), 'track-%02d' % sx['track'], 'single')
+                if resolved_lyr:
+                    break
+        if resolved_lyr:
+            l_wt, l_sl, l_anc, l_rec = resolved_lyr
+            if LR.is_lyrics_allowed(A.id, l_wt, l_sl, l_anc):
+                sref = '%s:%s:%s:%s' % (A.id, l_wt, l_sl, l_anc)
+                l_card = LR.card('song-lyrics', title, l_rec['stanzas'], edition=l_rec.get('edition', ''), source_ref=sref)
+                lyrics_sec_html = (
+                    '<section class="section wrap" id="song-lyrics" aria-labelledby="h-song-lyrics">'
+                    '<div class="section-head"><h2 id="h-song-lyrics">가사</h2></div>'
+                    '%s</section>\n' % l_card
+                )
+
     # Narrative sections in canonical order
     secs = sorted(
         sg.get('sections') or [],
@@ -1387,6 +1434,8 @@ def render_song_page(cx, store, slug, prev_m, next_m, out_root):
         % (R, R, A.href, A.lang_attr(), esc(A.name), esc(title))
     )
     toc_prefix = '<a href="#included-works">수록 작품</a>' if included_works_html else ''
+    if lyrics_sec_html:
+        toc_prefix += '<a href="#song-lyrics">가사</a>'
     toc_html = toc_prefix + ''.join('<a href="#%s">%s</a>' % (attr(cid), esc(lko)) for cid, lko, _ in toc_chips)
 
     prev_html = ('<a class="prev" href="../%s/index.html"><span><small>← 이전 곡 · %s</small><b lang="ja">%s</b></span></a>' % (
@@ -1419,6 +1468,7 @@ def render_song_page(cx, store, slug, prev_m, next_m, out_root):
         '</div>\n</div></section>\n'
         '<nav class="toc" aria-label="곡 연구 목차"><div class="wrap">{toc}</div></nav>\n'
         '{included_works}\n'
+        '{lyrics_sec}'
         '<section class="section wrap research-dossier" id="research" data-research-lang="ko" aria-labelledby="h-research">\n'
         '<div class="section-head"><h2 id="h-research">{h2}</h2><span class="meta num">{np}개 단락 · {ns} 출처</span></div>\n'
         '{bar}<div class="res-stack">{secs}</div>\n'
@@ -1431,7 +1481,7 @@ def render_song_page(cx, store, slug, prev_m, next_m, out_root):
         t=esc(title), an=esc(A.name), ahref=A.href, alang=A.lang_attr(), desc=attr(desc),
         header=M.header(R, A.id, 'songs'), subnav=M.artist_subnav(R, A, 'songs'),
         cov=cov_inner, cov_cap=cov_cap, bc=breadcrumb, ko_sub=esc(ko_sub), info=info_html,
-        toc=toc_html, included_works=included_works_html,
+        toc=toc_html, included_works=included_works_html, lyrics_sec=lyrics_sec_html,
         h2=biling('곡 연구 아카이브', '楽曲研究アーカイブ'), np=n_paras, ns=len(rsrc.order),
         bar=bar, secs=''.join(sec_blocks),
         sources_sec=('<section class="section wrap research-dossier research-dossier--sources" id="sources" data-research-lang="ko" aria-labelledby="h-sources"><div class="section-head"><h2 id="h-sources">%s</h2><span class="meta num">%d건</span></div>%s</section>\n' % (biling('참고 출처', '出典一覧'), len(rsrc.order), src_html)) if src_html else '',

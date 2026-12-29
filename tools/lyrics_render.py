@@ -26,43 +26,54 @@ def load(artist, slug):
     return {t['track']: t for t in json.loads(p.read_text(encoding='utf-8'))['tracks']}
 
 
-def public_policy_5tuple():
-    """data/publish-policy.json 의 5튜플 (contentKind, artist, workType, slug, itemId) 집합."""
-    p = HERE / 'data/publish-policy.json'
-    out = set()
-    if p.exists():
-        raw = json.loads(p.read_text(encoding='utf-8'))
+_POLICY_CACHE = {'key': None, 'p5': set(), 'p3': set()}
+
+
+def _load_policy_sets():
+    pp = HERE / 'data/publish-policy.json'
+    po = HERE / 'data/lyrics-public.json'
+    key = (
+        (pp.stat().st_mtime_ns, pp.stat().st_size) if pp.exists() else None,
+        (po.stat().st_mtime_ns, po.stat().st_size) if po.exists() else None,
+    )
+    if _POLICY_CACHE['key'] == key:
+        return _POLICY_CACHE['p5'], _POLICY_CACHE['p3']
+    p5 = set()
+    if pp.exists():
+        raw = json.loads(pp.read_text(encoding='utf-8'))
         for r in raw.get('rules', []):
             if not isinstance(r, dict):
                 continue
             vals = (r.get('contentKind'), r.get('artist'), r.get('workType'), r.get('slug'), r.get('itemId'))
             if all(isinstance(v, str) and v.strip() for v in vals) and r.get('rightsBasis') and r.get('confirmedOn'):
-                out.add(vals)
-    return out
+                p5.add(vals)
+    p3 = {(a, sl, tr) for ck, a, wt, sl, tr in p5 if ck == 'lyrics'}
+    if po.exists():
+        for t in json.loads(po.read_text(encoding='utf-8')).get('tracks', []):
+            if isinstance(t, dict) and t.get('artist') and t.get('slug') and t.get('track') and t.get('rightsBasis') and t.get('confirmedOn'):
+                p3.add((t['artist'], t['slug'], t['track']))
+    _POLICY_CACHE['key'] = key
+    _POLICY_CACHE['p5'] = p5
+    _POLICY_CACHE['p3'] = p3
+    return p5, p3
+
+
+def public_policy_5tuple():
+    """data/publish-policy.json 의 5튜플 (contentKind, artist, workType, slug, itemId) 집합."""
+    return set(_load_policy_sets()[0])
 
 
 def public_allowlist():
     """하위 호환 3튜플 (artist, slug, track) 집합 — publish-policy.json + lyrics-public.json 통합."""
-    out = {(a, sl, tr) for ck, a, wt, sl, tr in public_policy_5tuple() if ck == 'lyrics'}
-    p = HERE / 'data/lyrics-public.json'
-    if p.exists():
-        for t in json.loads(p.read_text(encoding='utf-8')).get('tracks', []):
-            if isinstance(t, dict) and t.get('artist') and t.get('slug') and t.get('track') and t.get('rightsBasis') and t.get('confirmedOn'):
-                out.add((t['artist'], t['slug'], t['track']))
-    return out
+    return set(_load_policy_sets()[1])
 
 
 def is_lyrics_allowed(artist, work_type, slug, track):
     """5튜플 게시 권한 확인 (하위 호환 3튜플 포함)."""
-    p5 = public_policy_5tuple()
+    p5, p3 = _load_policy_sets()
     if ('lyrics', artist, work_type, slug, track) in p5:
         return True
-    p_old = HERE / 'data/lyrics-public.json'
-    if p_old.exists():
-        for t in json.loads(p_old.read_text(encoding='utf-8')).get('tracks', []):
-            if isinstance(t, dict) and (t.get('artist'), t.get('slug'), t.get('track')) == (artist, slug, track) and t.get('rightsBasis') and t.get('confirmedOn'):
-                return True
-    return False
+    return (artist, slug, track) in p3
 
 
 def ja(s):
@@ -76,7 +87,7 @@ def ja(s):
     return ''.join(out)
 
 
-def card(aid, title, stanzas, legend_note='', title_lang='ja', edition=''):
+def card(aid, title, stanzas, legend_note='', title_lang='ja', edition='', source_ref='', extra_style=''):
     """곡 하나의 가사 카드 v2 (AG-03 R2 규격 승격).
     - .lyrics-meta-group + .lyrics-track-ref(접힘 상태에서도 곡명 상시 표시) + .lyrics-legend
     - 독립 3버튼 토글(✓/○ 아이콘 병기, 색상 비의존) + 접기 버튼(회전 화살표)
@@ -150,16 +161,18 @@ def card(aid, title, stanzas, legend_note='', title_lang='ja', edition=''):
     )
     avail_attr = ''.join(k for k in ('o', 'r', 'k') if avail[k])
     ed = (' data-edition="%s"' % html.escape(edition)) if edition else ''
+    sref = (' data-lyrics-src="%s"' % html.escape(source_ref, quote=True)) if source_ref else ''
+    st_attr = (' style="%s"' % html.escape(extra_style, quote=True)) if extra_style else ''
     tref = ('<span class="lyrics-track-ref" lang="%s">%s</span>' % (html.escape(title_lang, quote=True), html.escape(title))) if title else ''
     return (
-        '<section class="lyrics is-folded" id="%s" aria-labelledby="%s-h" data-lyrics-card data-lines="%d" data-stanzas="%d" data-avail="%s"%s>'
+        '<section class="lyrics is-folded" id="%s" aria-labelledby="%s-h" data-lyrics-card data-lines="%d" data-stanzas="%d" data-avail="%s"%s%s%s>'
         '<div class="lyrics-head">'
         '<div class="lyrics-meta-group">'
         '<h4 class="lyrics-title" id="%s-h"><span>가사</span>%s</h4>'
         '<span class="lyrics-legend">%s%s</span>'
         '</div>%s</div>'
         '<div class="lyrics-body" id="%s-body" hidden>%s</div>%s</section>'
-        % (cid, cid, total_lines, len(stanzas), avail_attr, ed, cid, tref, html.escape(legend_text), legend_note, tools, cid, body, notice)
+        % (cid, cid, total_lines, len(stanzas), avail_attr, ed, sref, st_attr, cid, tref, html.escape(legend_text), legend_note, tools, cid, body, notice)
     )
 
 

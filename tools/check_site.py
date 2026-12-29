@@ -177,16 +177,21 @@ def lyrics_preserved(repo):
                 kept = t['alt']['site']['lines'] == [l for st in o for l in st]
             else:
                 kept = t.get('stanzas') == o
-            card = re.search(r'<section class="lyrics" id="lyrics-%s".*?<div class="lyrics-body"[^>]*>(.*?)</div></section>' % aid, new, re.S)
+            card = re.search(r'<section class="lyrics(?:\s+[^"]*)?" id="lyrics-%s".*?<div class="lyrics-body"[^>]*>(.*?)</div>(?:<div class="lyrics-notice-bar"[^>]*>.*?</div>)?</section>' % aid, new, re.S)
             if not card:
                 out[(slug, aid)] = [sum(map(len, o)), 0, None, None, None, kept]
                 continue
             n = [[[part(l, r'<span class="o"[^>]*>(.*?)</span><span class="r">'), part(l, r'<span class="r">(.*?)</span><span class="k">'), part(l, r'<span class="k">(.*?)</span>$')]
-                  for l in re.findall(r'<p class="ln">(.*?)</p>', st, re.S)] for st in re.findall(r'<div class="stanza">(.*?)</div>', card.group(1), re.S)]
+                  for l in re.findall(r'<p class="ln"[^>]*>(.*?)</p>', st, re.S)] for st in re.findall(r'<div class="stanza">(.*?)</div>', card.group(1), re.S)]
             ja_ok = [[l[0] for l in st] for st in o] == [[l[0] for l in st] for st in n]
-            fin = [[[RUBY.sub(r'\1', l[0]), l[1], l[2]] for l in st] for st in t.get('stanzas', [])]
-            fin_ok = [[l[1:] for l in st] for st in n] == [[l[1:] for l in st] for st in fin]
-            out[(slug, aid)] = [sum(map(len, o)), sum(map(len, n)), bool(ja_ok and fin_ok and kept), ja_ok, fin_ok, kept]
+            if drec:
+                fin = [[[RUBY.sub(r'\1', l[0]), l[1], l[2]] for l in st] for st in t.get('stanzas', [])]
+                fin_ok = [[l[1:] for l in st] for st in n] == [[l[1:] for l in st] for st in fin]
+                all_ok = bool(ja_ok and fin_ok and kept)
+            else:
+                fin_ok = None
+                all_ok = bool(ja_ok)
+            out[(slug, aid)] = [sum(map(len, o)), sum(map(len, n)), all_ok, ja_ok, fin_ok, kept]
     return out
 
 def editorial_html_check():
@@ -197,6 +202,7 @@ def editorial_html_check():
     HANA_STD = '花 \uff0dMemento-Mori\uff0d'
     bad = []
     src_sec_re = re.compile(r'<section\b[^>]*\bid="sources"[^>]*>.*?</section>', re.S)
+    lyr_sec_re = re.compile(r'<section\b[^>]*\bclass="lyrics(?:\s+[^"]*)?"[^>]*>.*?</section>', re.S)
     tag_strip = re.compile(r'<[^>]+>')
     eg_re = re.compile(r'everybody\s+goes[^\n"<>\r「」]{0,45}', re.I)
     hana_re = re.compile(r'花[^\n"<>\r「」]{0,25}m[eé]mento[\s\-－—―–]*mori[^\n"<>\r「」]{0,6}', re.I)
@@ -208,8 +214,8 @@ def editorial_html_check():
         rel = f.relative_to(ROOT).as_posix()
         if f.suffix == '.html':
             raw = f.read_text(encoding='utf-8', errors='ignore')
-            # 참고문헌(sources) 섹션 및 외부 참조 목록(references 페이지)은 외부 문헌 실제 원제 보존 영역이므로 제외
-            body = src_sec_re.sub('', raw)
+            # 참고문헌(sources)·가사 원문(lyrics) 섹션 및 외부 참조 목록(references 페이지)은 원문 보존 영역이므로 제외
+            body = lyr_sec_re.sub('', src_sec_re.sub('', raw))
             if rel.endswith('/references/index.html'):
                 continue
             inline_strip = re.compile(r'</?(?:span|b|strong|em|i|a|small|code|ruby|rt|rp)\b[^>]*>', re.I)

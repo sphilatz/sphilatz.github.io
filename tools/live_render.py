@@ -784,7 +784,9 @@ def song_notes_section(v, refs, research=False):
 def render(cx, L, v, out_root, research, order):
     import release_render as RR
     import content_render as CR
+    import lyrics_render as LR
     R = '../../../'
+    v_lyr = LR.load(cx.A.id, v['slug'])
     C = {c['id']: c for c in L['concerts']}
     sub = {s['id']: s for s in L['subtypes']}
     src = {s['id']: s for s in L['sources']}
@@ -893,9 +895,16 @@ def render(cx, L, v, out_root, research, order):
                     sub_.append('<a href="https://www.youtube.com/watch?v=%s" target="_blank" rel="noopener noreferrer">▶ 공식 MV</a>' % attr(mv))
             alias = ''.join('<span class="anchor-alias" id="%s"></span>' % attr(x) for x in it.get('legacy', []))
             li_cls = ' class="has-live"' if live_btn else ''
-            lis.append((it['no'], '<li id="%s"%s>%s<span class="no num">%s</span><span class="t">%s%s%s</span>%s</li>' % (
-                anchor(d, it), li_cls, alias, esc(it['label'] if not it.get('encore') else ('%02d' % it['no'])), t, ''.join(' ' + x for x in tags),
-                ('<small>%s</small>' % ' · '.join(sub_)) if sub_ else '', live_btn)))
+            anc = anchor(d, it)
+            lyr_key = ''
+            lrec = v_lyr.get(anc)
+            if lrec and lrec.get('status') == 'lyrics' and lrec.get('stanzas') and LR.is_lyrics_allowed(cx.A.id, 'video', v['slug'], anc):
+                lyr_key = '<!--LYRICS:vid-%s-->' % anc
+                sref = '%s:video:%s:%s' % (cx.A.id, v['slug'], anc)
+                cx.cards[lyr_key] = LR.card(anc, it['title'], lrec['stanzas'], edition=lrec.get('edition', ''), source_ref=sref, extra_style='grid-column:1/-1;margin-top:8px')
+            lis.append((it['no'], '<li id="%s"%s>%s<span class="no num">%s</span><span class="t">%s%s%s</span>%s%s</li>' % (
+                anc, li_cls, alias, esc(it['label'] if not it.get('encore') else ('%02d' % it['no'])), t, ''.join(' ' + x for x in tags),
+                ('<small>%s</small>' % ' · '.join(sub_)) if sub_ else '', live_btn, lyr_key)))
         if lis:
             # 영상 디스크가 판에 따라 여러 장으로 나뉘는 자리(예: DVD 2장) — 목록을 나눠 표시(번호는 그대로)
             cuts = sorted(d.get('splits', []), key=lambda x: x['before'])

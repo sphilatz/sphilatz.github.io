@@ -69,7 +69,7 @@ SELF = {
 }
 ALLOWED_CONTENT_KINDS = {'lyrics', 'translation', 'book_excerpt', 'interview_transcript'}
 ALLOWED_WORK_TYPES = {'album', 'single', 'video', 'book', 'interview'}
-DIR_TO_WORKTYPE = {'albums': 'album', 'singles': 'single', 'videos': 'video', 'library': 'book'}
+DIR_TO_WORKTYPE = {'albums': 'album', 'singles': 'single', 'videos': 'video', 'library': 'book', 'songs': 'song'}
 
 
 def scan_tree(root):
@@ -138,7 +138,10 @@ def scan_lyrics(root):
                 continue
             allow3.add((aid, slug, trk))
 
-    page_re = re.compile(r'^([^/]+)/(albums|singles|videos|library)/([^/]+)/index\.html$')
+    page_re = re.compile(r'^([^/]+)/(albums|singles|videos|library|songs)/([^/]+)/index\.html$')
+    card_re = re.compile(r'<section class="lyrics(?:\s+[^"]*)?" id="lyrics-([\w-]+)"([^>]*)>(.*?)</section>', re.S)
+    src_attr_re = re.compile(r'data-lyrics-src="([^"]+)"')
+    ln_re = re.compile(r'<p class="ln(?:\s|>)')
     for f in sorted(root.rglob('*.html')):
         if '.git' in f.parts:
             continue
@@ -150,16 +153,24 @@ def scan_lyrics(root):
         else:
             artist, wt, slug = '', '', ''
         ok_lines, n_bad = 0, 0
-        for cid, body in re.findall(r'<section class="lyrics" id="lyrics-([\w-]+)"(.*?)</section>', s, re.S):
+        for cid, attrs, body in card_re.findall(s):
+            sm = src_attr_re.search(attrs)
+            src_allowed = False
+            if sm:
+                sparts = sm.group(1).split(':')
+                if len(sparts) == 4:
+                    sa, swt, ssl, strk = sparts
+                    src_allowed = (('lyrics', sa, swt, ssl, strk) in allow5 or (sa, ssl, strk) in allow3)
             allowed_here = (
                 (rel == 'design/components.html' and cid == 'demo')
+                or src_allowed
                 or (artist and slug and (('lyrics', artist, wt, slug, cid) in allow5 or (artist, slug, cid) in allow3))
             )
             if allowed_here:
-                ok_lines += body.count('<p class="ln">')
+                ok_lines += len(ln_re.findall(body))
             else:
                 n_bad += 1
-        stray = s.count('<p class="ln">') - ok_lines
+        stray = len(ln_re.findall(s)) - ok_lines
         if n_bad:
             bad.append((rel, '공개 권한 미확인 가사 카드 ×%d' % n_bad))
         elif stray > 0:
@@ -171,8 +182,21 @@ def scan_fingerprints(root, source_site):
     """SOURCE의 미허용 가사·전사 원문 지문이 dist/site에 1줄도 유출되지 않았는지 교차 대조."""
     if not source_site or not source_site.is_dir():
         return []
+    # Build allowlisted lyrics set from dist publish-policy.json + lyrics-public.json
+    allow_lyrics = set()
+    pp = root / 'data/publish-policy.json'
+    if pp.exists():
+        for r in json.loads(pp.read_text(encoding='utf-8')).get('rules', []):
+            if isinstance(r, dict) and r.get('contentKind') == 'lyrics' and r.get('artist') and r.get('slug') and r.get('itemId') and r.get('rightsBasis') and r.get('confirmedOn'):
+                allow_lyrics.add((r['artist'], r['slug'], r['itemId']))
+    pub = root / 'data/lyrics-public.json'
+    if pub.exists():
+        for t in json.loads(pub.read_text(encoding='utf-8')).get('tracks', []):
+            if isinstance(t, dict) and t.get('artist') and t.get('slug') and t.get('track') and t.get('rightsBasis') and t.get('confirmedOn'):
+                allow_lyrics.add((t['artist'], t['slug'], t['track']))
+
     fingerprints = set()
-    # Collect distinctive long lines (>= 18 chars) from private transcripts & lyrics JSONs (excluding song titles)
+    # Collect distinctive long lines (>= 18 chars) from private transcripts & non-allowlisted lyrics JSONs (excluding song titles)
     known_titles = set()
     for sp in (source_site / 'data/songs').glob('*.json'):
         if sp.stem.endswith('-overrides'):
@@ -180,7 +204,7 @@ def scan_fingerprints(root, source_site):
         for sg in json.loads(sp.read_text(encoding='utf-8')).get('songs', []):
             known_titles.add(sg['title'].strip())
 
-    # 1) Liner Voice+ transcripts (Mr.Children Ep1-3 + Spitz Ep3)
+    # 1) Liner Voice+ transcripts (Mr.Children Ep1-3 + Spitz Ep3) — ALWAYS protected
     for tp in (source_site / '_private/research_inputs').rglob('*.txt'):
         if 'liner_voice' not in tp.as_posix().lower():
             continue
@@ -189,12 +213,16 @@ def scan_fingerprints(root, source_site):
             if len(s) >= 24 and s not in known_titles:
                 fingerprints.add(s)
 
-    # 2) Lyrics lines (translation/pronunciation lines >= 20 chars from Spitz & Mr.Children JSONs)
+    # 2) Non-allowlisted lyrics lines (translation/pronunciation lines >= 22 chars)
     for lp in (source_site / 'data/lyrics').rglob('*.json'):
         if 'review' in lp.parts or 'compare' in lp.parts:
             continue
+        art_id = lp.parent.name
+        sl_id = lp.stem
         d = json.loads(lp.read_text(encoding='utf-8'))
         for tr in d.get('tracks', []):
+            if (art_id, sl_id, tr.get('track')) in allow_lyrics:
+                continue
             for st in tr.get('stanzas', []):
                 for ln in st:
                     for col in (1, 2):

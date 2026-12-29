@@ -1,8 +1,4982 @@
 {
   "schemaVersion": "2.0.0",
-  "about": "SPHILATZ 단일 사이트 게시 권한 정책(AG-04). 모든 제한 콘텐츠의 공개 여부는 5튜플 (contentKind, artist, workType, slug, itemId) 단위로 관리하며, 명시적으로 승인된 항목만 dist/site에 포함한다.",
-  "tupleFields": ["contentKind", "artist", "workType", "slug", "itemId"],
-  "allowedContentKinds": ["lyrics", "translation", "book_excerpt", "interview_transcript"],
-  "allowedWorkTypes": ["album", "single", "video", "book", "interview"],
-  "rules": []
+  "about": "SPHILATZ 단일 사이트 게시 권한 정책(AG-04 · 2026-12-29 운영 지침 §17 정정 반영). 모든 제한 콘텐츠의 공개 여부는 5튜플 (contentKind, artist, workType, slug, itemId) 단위로 관리하며, 명시적으로 승인된 항목만 dist/site에 포함한다.",
+  "tupleFields": [
+    "contentKind",
+    "artist",
+    "workType",
+    "slug",
+    "itemId"
+  ],
+  "allowedContentKinds": [
+    "lyrics",
+    "translation",
+    "book_excerpt",
+    "interview_transcript"
+  ],
+  "allowedWorkTypes": [
+    "album",
+    "single",
+    "video",
+    "book",
+    "interview"
+  ],
+  "previousPublicRightsStatus": "unconfirmed",
+  "rightsConfirmation": {
+    "status": "operator_confirmed",
+    "confirmedBy": "site_operator",
+    "confirmedOn": "2026-12-30",
+    "policyReference": "EDITORIAL_STYLE_GUIDE §17 (2026-12-29)",
+    "scope": {
+      "spitz": 278,
+      "mrchildren": 271,
+      "totalTracks": 549,
+      "jsonFiles": 58,
+      "totalLines": 13819
+    },
+    "note": "기존 가사 JSON 원본 내 과거 publicRights(\"unconfirmed\") 기록은 보존하면서, 사이트 운영자가 기존 가사 549곡의 공개 이용 권한 확인 상태와 전체 공개 배포 승인을 명시한 사실을 분리 기록함. 존재하지 않는 허락 번호나 외부 증빙 문서는 생성하지 않음."
+  },
+  "rules": [
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "aurora",
+      "itemId": "track-01",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "aurora",
+      "itemId": "track-02",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "aurora",
+      "itemId": "track-03",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "aurora",
+      "itemId": "track-04",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "aurora",
+      "itemId": "track-05",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "chiisana-ikimono",
+      "itemId": "track-01",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "chiisana-ikimono",
+      "itemId": "track-02",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "chiisana-ikimono",
+      "itemId": "track-03",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "chiisana-ikimono",
+      "itemId": "track-04",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "chiisana-ikimono",
+      "itemId": "track-05",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "chiisana-ikimono",
+      "itemId": "track-06",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "chiisana-ikimono",
+      "itemId": "track-07",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "chiisana-ikimono",
+      "itemId": "track-09",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "chiisana-ikimono",
+      "itemId": "track-10",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "chiisana-ikimono",
+      "itemId": "track-11",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "chiisana-ikimono",
+      "itemId": "track-12",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "chiisana-ikimono",
+      "itemId": "track-13",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "chiisana-ikimono",
+      "itemId": "track-14",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "crispy",
+      "itemId": "track-01",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "crispy",
+      "itemId": "track-02",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "crispy",
+      "itemId": "track-03",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "crispy",
+      "itemId": "track-04",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "crispy",
+      "itemId": "track-05",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "crispy",
+      "itemId": "track-06",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "crispy",
+      "itemId": "track-07",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "crispy",
+      "itemId": "track-08",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "crispy",
+      "itemId": "track-09",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "crispy",
+      "itemId": "track-10",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "cyclehit-1991-1997",
+      "itemId": "bonus-01",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "cyclehit-1997-2005",
+      "itemId": "bonus-01",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "cyclehit-2006-2017",
+      "itemId": "track-13",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "cyclehit-2006-2017",
+      "itemId": "track-14",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "cyclehit-2006-2017",
+      "itemId": "track-15",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "fake-fur",
+      "itemId": "track-01",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "fake-fur",
+      "itemId": "track-02",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "fake-fur",
+      "itemId": "track-03",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "fake-fur",
+      "itemId": "track-04",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "fake-fur",
+      "itemId": "track-05",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "fake-fur",
+      "itemId": "track-06",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "fake-fur",
+      "itemId": "track-07",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "fake-fur",
+      "itemId": "track-08",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "fake-fur",
+      "itemId": "track-09",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "fake-fur",
+      "itemId": "track-10",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "fake-fur",
+      "itemId": "track-11",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "fake-fur",
+      "itemId": "track-12",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "hachimitsu",
+      "itemId": "track-01",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "hachimitsu",
+      "itemId": "track-02",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "hachimitsu",
+      "itemId": "track-03",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "hachimitsu",
+      "itemId": "track-04",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "hachimitsu",
+      "itemId": "track-05",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "hachimitsu",
+      "itemId": "track-06",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "hachimitsu",
+      "itemId": "track-07",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "hachimitsu",
+      "itemId": "track-08",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "hachimitsu",
+      "itemId": "track-09",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "hachimitsu",
+      "itemId": "track-10",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "hachimitsu",
+      "itemId": "track-11",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "hayabusa",
+      "itemId": "track-01",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "hayabusa",
+      "itemId": "track-02",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "hayabusa",
+      "itemId": "track-03",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "hayabusa",
+      "itemId": "track-04",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "hayabusa",
+      "itemId": "track-05",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "hayabusa",
+      "itemId": "track-06",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "hayabusa",
+      "itemId": "track-07",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "hayabusa",
+      "itemId": "track-09",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "hayabusa",
+      "itemId": "track-10",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "hayabusa",
+      "itemId": "track-11",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "hayabusa",
+      "itemId": "track-12",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "hayabusa",
+      "itemId": "track-13",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "hayabusa",
+      "itemId": "track-14",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "himitsu-studio",
+      "itemId": "track-01",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "himitsu-studio",
+      "itemId": "track-02",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "himitsu-studio",
+      "itemId": "track-03",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "himitsu-studio",
+      "itemId": "track-04",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "himitsu-studio",
+      "itemId": "track-05",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "himitsu-studio",
+      "itemId": "track-06",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "himitsu-studio",
+      "itemId": "track-07",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "himitsu-studio",
+      "itemId": "track-08",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "himitsu-studio",
+      "itemId": "track-09",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "himitsu-studio",
+      "itemId": "track-10",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "himitsu-studio",
+      "itemId": "track-11",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "himitsu-studio",
+      "itemId": "track-12",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "himitsu-studio",
+      "itemId": "track-13",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "hoshi-no-kakera",
+      "itemId": "track-01",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "hoshi-no-kakera",
+      "itemId": "track-02",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "hoshi-no-kakera",
+      "itemId": "track-03",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "hoshi-no-kakera",
+      "itemId": "track-04",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "hoshi-no-kakera",
+      "itemId": "track-05",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "hoshi-no-kakera",
+      "itemId": "track-06",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "hoshi-no-kakera",
+      "itemId": "track-07",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "hoshi-no-kakera",
+      "itemId": "track-08",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "hoshi-no-kakera",
+      "itemId": "track-09",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "hoshi-no-kakera",
+      "itemId": "track-10",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "indigo-chiheisen",
+      "itemId": "track-01",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "indigo-chiheisen",
+      "itemId": "track-02",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "indigo-chiheisen",
+      "itemId": "track-03",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "indigo-chiheisen",
+      "itemId": "track-04",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "indigo-chiheisen",
+      "itemId": "track-05",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "indigo-chiheisen",
+      "itemId": "track-06",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "indigo-chiheisen",
+      "itemId": "track-07",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "indigo-chiheisen",
+      "itemId": "track-08",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "indigo-chiheisen",
+      "itemId": "track-09",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "indigo-chiheisen",
+      "itemId": "track-10",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "indigo-chiheisen",
+      "itemId": "track-11",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "indigo-chiheisen",
+      "itemId": "track-12",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "iroirogoromo",
+      "itemId": "track-01",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "iroirogoromo",
+      "itemId": "track-02",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "iroirogoromo",
+      "itemId": "track-03",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "iroirogoromo",
+      "itemId": "track-04",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "iroirogoromo",
+      "itemId": "track-05",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "iroirogoromo",
+      "itemId": "track-06",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "iroirogoromo",
+      "itemId": "track-07",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "iroirogoromo",
+      "itemId": "track-08",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "iroirogoromo",
+      "itemId": "track-09",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "iroirogoromo",
+      "itemId": "track-10",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "iroirogoromo",
+      "itemId": "track-11",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "iroirogoromo",
+      "itemId": "track-12",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "iroirogoromo",
+      "itemId": "track-13",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "iroirogoromo",
+      "itemId": "track-14",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "kachofugetsu-plus",
+      "itemId": "track-14",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "kachofugetsu-plus",
+      "itemId": "track-17",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "kachofugetsu",
+      "itemId": "track-01",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "kachofugetsu",
+      "itemId": "track-02",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "kachofugetsu",
+      "itemId": "track-03",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "kachofugetsu",
+      "itemId": "track-04",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "kachofugetsu",
+      "itemId": "track-05",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "kachofugetsu",
+      "itemId": "track-06",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "kachofugetsu",
+      "itemId": "track-07",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "kachofugetsu",
+      "itemId": "track-08",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "kachofugetsu",
+      "itemId": "track-09",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "kachofugetsu",
+      "itemId": "track-10",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "kachofugetsu",
+      "itemId": "track-11",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "kachofugetsu",
+      "itemId": "track-12",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "kachofugetsu",
+      "itemId": "track-13",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "kettle",
+      "itemId": "track-01",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "kettle",
+      "itemId": "track-02",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "kettle",
+      "itemId": "track-03",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "kettle",
+      "itemId": "track-04",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "kettle",
+      "itemId": "track-05",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "kettle",
+      "itemId": "track-06",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "kettle",
+      "itemId": "track-07",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "kettle",
+      "itemId": "track-08",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "kettle",
+      "itemId": "track-09",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "kettle",
+      "itemId": "track-10",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "kettle",
+      "itemId": "track-11",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "kettle",
+      "itemId": "track-12",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "kettle",
+      "itemId": "track-13",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "mikazuki-rock",
+      "itemId": "track-01",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "mikazuki-rock",
+      "itemId": "track-02",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "mikazuki-rock",
+      "itemId": "track-03",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "mikazuki-rock",
+      "itemId": "track-04",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "mikazuki-rock",
+      "itemId": "track-05",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "mikazuki-rock",
+      "itemId": "track-06",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "mikazuki-rock",
+      "itemId": "track-07",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "mikazuki-rock",
+      "itemId": "track-08",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "mikazuki-rock",
+      "itemId": "track-09",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "mikazuki-rock",
+      "itemId": "track-10",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "mikazuki-rock",
+      "itemId": "track-11",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "mikazuki-rock",
+      "itemId": "track-12",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "mikazuki-rock",
+      "itemId": "track-13",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "mikke",
+      "itemId": "track-01",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "mikke",
+      "itemId": "track-02",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "mikke",
+      "itemId": "track-03",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "mikke",
+      "itemId": "track-04",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "mikke",
+      "itemId": "track-05",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "mikke",
+      "itemId": "track-06",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "mikke",
+      "itemId": "track-07",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "mikke",
+      "itemId": "track-08",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "mikke",
+      "itemId": "track-09",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "mikke",
+      "itemId": "track-10",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "mikke",
+      "itemId": "track-11",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "mikke",
+      "itemId": "track-12",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "mikke",
+      "itemId": "track-13",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "namae-wo-tsukete-yaru",
+      "itemId": "track-01",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "namae-wo-tsukete-yaru",
+      "itemId": "track-02",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "namae-wo-tsukete-yaru",
+      "itemId": "track-03",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "namae-wo-tsukete-yaru",
+      "itemId": "track-04",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "namae-wo-tsukete-yaru",
+      "itemId": "track-05",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "namae-wo-tsukete-yaru",
+      "itemId": "track-06",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "namae-wo-tsukete-yaru",
+      "itemId": "track-07",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "namae-wo-tsukete-yaru",
+      "itemId": "track-08",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "namae-wo-tsukete-yaru",
+      "itemId": "track-09",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "namae-wo-tsukete-yaru",
+      "itemId": "track-10",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "namae-wo-tsukete-yaru",
+      "itemId": "track-11",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "orutana",
+      "itemId": "track-01",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "orutana",
+      "itemId": "track-02",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "orutana",
+      "itemId": "track-03",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "orutana",
+      "itemId": "track-04",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "orutana",
+      "itemId": "track-05",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "orutana",
+      "itemId": "track-06",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "orutana",
+      "itemId": "track-07",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "orutana",
+      "itemId": "track-08",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "orutana",
+      "itemId": "track-09",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "orutana",
+      "itemId": "track-10",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "orutana",
+      "itemId": "track-11",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "orutana",
+      "itemId": "track-12",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "orutana",
+      "itemId": "track-13",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "orutana",
+      "itemId": "track-14",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "samenai",
+      "itemId": "track-01",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "samenai",
+      "itemId": "track-02",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "samenai",
+      "itemId": "track-03",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "samenai",
+      "itemId": "track-04",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "samenai",
+      "itemId": "track-05",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "samenai",
+      "itemId": "track-06",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "samenai",
+      "itemId": "track-07",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "samenai",
+      "itemId": "track-08",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "samenai",
+      "itemId": "track-09",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "samenai",
+      "itemId": "track-10",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "samenai",
+      "itemId": "track-11",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "samenai",
+      "itemId": "track-12",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "samenai",
+      "itemId": "track-13",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "samenai",
+      "itemId": "track-14",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "sazanami-cd",
+      "itemId": "track-01",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "sazanami-cd",
+      "itemId": "track-02",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "sazanami-cd",
+      "itemId": "track-03",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "sazanami-cd",
+      "itemId": "track-04",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "sazanami-cd",
+      "itemId": "track-05",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "sazanami-cd",
+      "itemId": "track-06",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "sazanami-cd",
+      "itemId": "track-07",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "sazanami-cd",
+      "itemId": "track-08",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "sazanami-cd",
+      "itemId": "track-09",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "sazanami-cd",
+      "itemId": "track-10",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "sazanami-cd",
+      "itemId": "track-11",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "sazanami-cd",
+      "itemId": "track-12",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "sazanami-cd",
+      "itemId": "track-13",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "single",
+      "slug": "single-42",
+      "itemId": "track-02",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "single",
+      "slug": "single-43",
+      "itemId": "track-01",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "single",
+      "slug": "single-46",
+      "itemId": "track-02",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "single",
+      "slug": "single-46",
+      "itemId": "track-03",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "sora-no-tobikata",
+      "itemId": "track-01",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "sora-no-tobikata",
+      "itemId": "track-02",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "sora-no-tobikata",
+      "itemId": "track-03",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "sora-no-tobikata",
+      "itemId": "track-04",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "sora-no-tobikata",
+      "itemId": "track-05",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "sora-no-tobikata",
+      "itemId": "track-06",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "sora-no-tobikata",
+      "itemId": "track-07",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "sora-no-tobikata",
+      "itemId": "track-08",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "sora-no-tobikata",
+      "itemId": "track-09",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "sora-no-tobikata",
+      "itemId": "track-10",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "sora-no-tobikata",
+      "itemId": "track-11",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "souvenir",
+      "itemId": "track-01",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "souvenir",
+      "itemId": "track-02",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "souvenir",
+      "itemId": "track-03",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "souvenir",
+      "itemId": "track-04",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "souvenir",
+      "itemId": "track-05",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "souvenir",
+      "itemId": "track-06",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "souvenir",
+      "itemId": "track-07",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "souvenir",
+      "itemId": "track-08",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "souvenir",
+      "itemId": "track-09",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "souvenir",
+      "itemId": "track-10",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "souvenir",
+      "itemId": "track-11",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "souvenir",
+      "itemId": "track-12",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "souvenir",
+      "itemId": "track-13",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "spitz",
+      "itemId": "track-01",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "spitz",
+      "itemId": "track-02",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "spitz",
+      "itemId": "track-03",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "spitz",
+      "itemId": "track-04",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "spitz",
+      "itemId": "track-05",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "spitz",
+      "itemId": "track-06",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "spitz",
+      "itemId": "track-07",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "spitz",
+      "itemId": "track-08",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "spitz",
+      "itemId": "track-09",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "spitz",
+      "itemId": "track-10",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "spitz",
+      "itemId": "track-11",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "spitz",
+      "itemId": "track-12",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "togemaru",
+      "itemId": "track-01",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "togemaru",
+      "itemId": "track-02",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "togemaru",
+      "itemId": "track-03",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "togemaru",
+      "itemId": "track-04",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "togemaru",
+      "itemId": "track-05",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "togemaru",
+      "itemId": "track-06",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "togemaru",
+      "itemId": "track-07",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "togemaru",
+      "itemId": "track-08",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "togemaru",
+      "itemId": "track-09",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "togemaru",
+      "itemId": "track-10",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "togemaru",
+      "itemId": "track-11",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "togemaru",
+      "itemId": "track-12",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "togemaru",
+      "itemId": "track-13",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "spitz",
+      "workType": "album",
+      "slug": "togemaru",
+      "itemId": "track-14",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "album",
+      "slug": "an-imitation-blood-orange",
+      "itemId": "track-01",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "album",
+      "slug": "an-imitation-blood-orange",
+      "itemId": "track-02",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "album",
+      "slug": "an-imitation-blood-orange",
+      "itemId": "track-03",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "album",
+      "slug": "an-imitation-blood-orange",
+      "itemId": "track-04",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "album",
+      "slug": "an-imitation-blood-orange",
+      "itemId": "track-05",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "album",
+      "slug": "an-imitation-blood-orange",
+      "itemId": "track-06",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "album",
+      "slug": "an-imitation-blood-orange",
+      "itemId": "track-07",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "album",
+      "slug": "an-imitation-blood-orange",
+      "itemId": "track-08",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "album",
+      "slug": "an-imitation-blood-orange",
+      "itemId": "track-09",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "album",
+      "slug": "an-imitation-blood-orange",
+      "itemId": "track-10",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "album",
+      "slug": "an-imitation-blood-orange",
+      "itemId": "track-11",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "album",
+      "slug": "atomic-heart",
+      "itemId": "track-02",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "album",
+      "slug": "atomic-heart",
+      "itemId": "track-03",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "album",
+      "slug": "atomic-heart",
+      "itemId": "track-04",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "album",
+      "slug": "atomic-heart",
+      "itemId": "track-05",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "album",
+      "slug": "atomic-heart",
+      "itemId": "track-06",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "album",
+      "slug": "atomic-heart",
+      "itemId": "track-07",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "album",
+      "slug": "atomic-heart",
+      "itemId": "track-08",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "album",
+      "slug": "atomic-heart",
+      "itemId": "track-10",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "album",
+      "slug": "atomic-heart",
+      "itemId": "track-11",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "album",
+      "slug": "atomic-heart",
+      "itemId": "track-12",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "album",
+      "slug": "b-side",
+      "itemId": "d1-track-01",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "album",
+      "slug": "b-side",
+      "itemId": "d1-track-02",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "album",
+      "slug": "b-side",
+      "itemId": "d1-track-04",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "album",
+      "slug": "b-side",
+      "itemId": "d1-track-05",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "album",
+      "slug": "b-side",
+      "itemId": "d1-track-06",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "album",
+      "slug": "b-side",
+      "itemId": "d1-track-07",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "album",
+      "slug": "b-side",
+      "itemId": "d1-track-08",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "album",
+      "slug": "b-side",
+      "itemId": "d1-track-09",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "album",
+      "slug": "b-side",
+      "itemId": "d1-track-10",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "album",
+      "slug": "b-side",
+      "itemId": "d2-track-01",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "album",
+      "slug": "b-side",
+      "itemId": "d2-track-02",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "album",
+      "slug": "b-side",
+      "itemId": "d2-track-03",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "album",
+      "slug": "b-side",
+      "itemId": "d2-track-04",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "album",
+      "slug": "b-side",
+      "itemId": "d2-track-05",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "album",
+      "slug": "b-side",
+      "itemId": "d2-track-06",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "album",
+      "slug": "b-side",
+      "itemId": "d2-track-07",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "album",
+      "slug": "b-side",
+      "itemId": "d2-track-08",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "album",
+      "slug": "b-side",
+      "itemId": "d2-track-09",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "album",
+      "slug": "bolero",
+      "itemId": "track-02",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "album",
+      "slug": "bolero",
+      "itemId": "track-03",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "album",
+      "slug": "bolero",
+      "itemId": "track-04",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "album",
+      "slug": "bolero",
+      "itemId": "track-05",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "album",
+      "slug": "bolero",
+      "itemId": "track-06",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "album",
+      "slug": "bolero",
+      "itemId": "track-07",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "album",
+      "slug": "bolero",
+      "itemId": "track-08",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "album",
+      "slug": "bolero",
+      "itemId": "track-09",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "album",
+      "slug": "bolero",
+      "itemId": "track-10",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "album",
+      "slug": "bolero",
+      "itemId": "track-11",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "album",
+      "slug": "bolero",
+      "itemId": "track-12",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "single",
+      "slug": "digital-10",
+      "itemId": "track-01",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "single",
+      "slug": "digital-11",
+      "itemId": "track-01",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "album",
+      "slug": "discovery",
+      "itemId": "track-01",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "album",
+      "slug": "discovery",
+      "itemId": "track-02",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "album",
+      "slug": "discovery",
+      "itemId": "track-03",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "album",
+      "slug": "discovery",
+      "itemId": "track-04",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "album",
+      "slug": "discovery",
+      "itemId": "track-05",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "album",
+      "slug": "discovery",
+      "itemId": "track-06",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "album",
+      "slug": "discovery",
+      "itemId": "track-07",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "album",
+      "slug": "discovery",
+      "itemId": "track-08",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "album",
+      "slug": "discovery",
+      "itemId": "track-09",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "album",
+      "slug": "discovery",
+      "itemId": "track-10",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "album",
+      "slug": "discovery",
+      "itemId": "track-11",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "album",
+      "slug": "everything",
+      "itemId": "track-01",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "album",
+      "slug": "everything",
+      "itemId": "track-02",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "album",
+      "slug": "everything",
+      "itemId": "track-03",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "album",
+      "slug": "everything",
+      "itemId": "track-04",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "album",
+      "slug": "everything",
+      "itemId": "track-05",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "album",
+      "slug": "everything",
+      "itemId": "track-06",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "album",
+      "slug": "everything",
+      "itemId": "track-07",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "video",
+      "slug": "hikari-no-atelier-documentary",
+      "itemId": "d1-03",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "video",
+      "slug": "hikari-no-atelier-documentary",
+      "itemId": "d1-16",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "album",
+      "slug": "home",
+      "itemId": "track-02",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "album",
+      "slug": "home",
+      "itemId": "track-03",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "album",
+      "slug": "home",
+      "itemId": "track-04",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "album",
+      "slug": "home",
+      "itemId": "track-05",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "album",
+      "slug": "home",
+      "itemId": "track-06",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "album",
+      "slug": "home",
+      "itemId": "track-07",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "album",
+      "slug": "home",
+      "itemId": "track-08",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "album",
+      "slug": "home",
+      "itemId": "track-09",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "album",
+      "slug": "home",
+      "itemId": "track-10",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "album",
+      "slug": "home",
+      "itemId": "track-11",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "album",
+      "slug": "home",
+      "itemId": "track-12",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "album",
+      "slug": "home",
+      "itemId": "track-13",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "album",
+      "slug": "home",
+      "itemId": "track-14",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "album",
+      "slug": "i-love-u",
+      "itemId": "track-01",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "album",
+      "slug": "i-love-u",
+      "itemId": "track-02",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "album",
+      "slug": "i-love-u",
+      "itemId": "track-03",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "album",
+      "slug": "i-love-u",
+      "itemId": "track-04",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "album",
+      "slug": "i-love-u",
+      "itemId": "track-05",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "album",
+      "slug": "i-love-u",
+      "itemId": "track-06",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "album",
+      "slug": "i-love-u",
+      "itemId": "track-07",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "album",
+      "slug": "i-love-u",
+      "itemId": "track-08",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "album",
+      "slug": "i-love-u",
+      "itemId": "track-09",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "album",
+      "slug": "i-love-u",
+      "itemId": "track-10",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "album",
+      "slug": "i-love-u",
+      "itemId": "track-11",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "album",
+      "slug": "i-love-u",
+      "itemId": "track-12",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "album",
+      "slug": "i-love-u",
+      "itemId": "track-13",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "album",
+      "slug": "its-a-wonderful-world",
+      "itemId": "track-02",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "album",
+      "slug": "its-a-wonderful-world",
+      "itemId": "track-03",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "album",
+      "slug": "its-a-wonderful-world",
+      "itemId": "track-04",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "album",
+      "slug": "its-a-wonderful-world",
+      "itemId": "track-05",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "album",
+      "slug": "its-a-wonderful-world",
+      "itemId": "track-06",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "album",
+      "slug": "its-a-wonderful-world",
+      "itemId": "track-07",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "album",
+      "slug": "its-a-wonderful-world",
+      "itemId": "track-08",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "album",
+      "slug": "its-a-wonderful-world",
+      "itemId": "track-09",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "album",
+      "slug": "its-a-wonderful-world",
+      "itemId": "track-10",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "album",
+      "slug": "its-a-wonderful-world",
+      "itemId": "track-11",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "album",
+      "slug": "its-a-wonderful-world",
+      "itemId": "track-12",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "album",
+      "slug": "its-a-wonderful-world",
+      "itemId": "track-13",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "album",
+      "slug": "its-a-wonderful-world",
+      "itemId": "track-14",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "album",
+      "slug": "its-a-wonderful-world",
+      "itemId": "track-15",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "album",
+      "slug": "juryoku-to-kokyu",
+      "itemId": "track-01",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "album",
+      "slug": "juryoku-to-kokyu",
+      "itemId": "track-02",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "album",
+      "slug": "juryoku-to-kokyu",
+      "itemId": "track-03",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "album",
+      "slug": "juryoku-to-kokyu",
+      "itemId": "track-04",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "album",
+      "slug": "juryoku-to-kokyu",
+      "itemId": "track-05",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "album",
+      "slug": "juryoku-to-kokyu",
+      "itemId": "track-06",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "album",
+      "slug": "juryoku-to-kokyu",
+      "itemId": "track-07",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "album",
+      "slug": "juryoku-to-kokyu",
+      "itemId": "track-08",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "album",
+      "slug": "juryoku-to-kokyu",
+      "itemId": "track-09",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "album",
+      "slug": "juryoku-to-kokyu",
+      "itemId": "track-10",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "album",
+      "slug": "kind-of-love",
+      "itemId": "track-01",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "album",
+      "slug": "kind-of-love",
+      "itemId": "track-02",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "album",
+      "slug": "kind-of-love",
+      "itemId": "track-03",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "album",
+      "slug": "kind-of-love",
+      "itemId": "track-04",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "album",
+      "slug": "kind-of-love",
+      "itemId": "track-05",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "album",
+      "slug": "kind-of-love",
+      "itemId": "track-06",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "album",
+      "slug": "kind-of-love",
+      "itemId": "track-07",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "album",
+      "slug": "kind-of-love",
+      "itemId": "track-08",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "album",
+      "slug": "kind-of-love",
+      "itemId": "track-09",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "album",
+      "slug": "kind-of-love",
+      "itemId": "track-10",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "album",
+      "slug": "kind-of-love",
+      "itemId": "track-11",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "album",
+      "slug": "miss-you",
+      "itemId": "track-01",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "album",
+      "slug": "miss-you",
+      "itemId": "track-02",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "album",
+      "slug": "miss-you",
+      "itemId": "track-03",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "album",
+      "slug": "miss-you",
+      "itemId": "track-04",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "album",
+      "slug": "miss-you",
+      "itemId": "track-05",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "album",
+      "slug": "miss-you",
+      "itemId": "track-06",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "album",
+      "slug": "miss-you",
+      "itemId": "track-07",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "album",
+      "slug": "miss-you",
+      "itemId": "track-08",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "album",
+      "slug": "miss-you",
+      "itemId": "track-09",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "album",
+      "slug": "miss-you",
+      "itemId": "track-10",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "album",
+      "slug": "miss-you",
+      "itemId": "track-11",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "album",
+      "slug": "miss-you",
+      "itemId": "track-12",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "album",
+      "slug": "miss-you",
+      "itemId": "track-13",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "album",
+      "slug": "mrchildren-2015-2021-and-now",
+      "itemId": "d1-track-03",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "album",
+      "slug": "mrchildren-2015-2021-and-now",
+      "itemId": "d1-track-13",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "album",
+      "slug": "mrchildren-2015-2021-and-now",
+      "itemId": "d1-track-14",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "album",
+      "slug": "q",
+      "itemId": "track-01",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "album",
+      "slug": "q",
+      "itemId": "track-02",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "album",
+      "slug": "q",
+      "itemId": "track-03",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "album",
+      "slug": "q",
+      "itemId": "track-04",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "album",
+      "slug": "q",
+      "itemId": "track-05",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "album",
+      "slug": "q",
+      "itemId": "track-06",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "album",
+      "slug": "q",
+      "itemId": "track-07",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "album",
+      "slug": "q",
+      "itemId": "track-08",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "album",
+      "slug": "q",
+      "itemId": "track-09",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "album",
+      "slug": "q",
+      "itemId": "track-10",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "album",
+      "slug": "q",
+      "itemId": "track-11",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "album",
+      "slug": "q",
+      "itemId": "track-12",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "album",
+      "slug": "q",
+      "itemId": "track-13",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "album",
+      "slug": "reflection",
+      "itemId": "track-01",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "album",
+      "slug": "reflection",
+      "itemId": "track-02",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "album",
+      "slug": "reflection",
+      "itemId": "track-03",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "album",
+      "slug": "reflection",
+      "itemId": "track-04",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "album",
+      "slug": "reflection",
+      "itemId": "track-05",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "album",
+      "slug": "reflection",
+      "itemId": "track-06",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "album",
+      "slug": "reflection",
+      "itemId": "track-07",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "album",
+      "slug": "reflection",
+      "itemId": "track-08",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "album",
+      "slug": "reflection",
+      "itemId": "track-09",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "album",
+      "slug": "reflection",
+      "itemId": "track-10",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "album",
+      "slug": "reflection",
+      "itemId": "track-11",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "album",
+      "slug": "reflection",
+      "itemId": "track-12",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "album",
+      "slug": "reflection",
+      "itemId": "track-13",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "album",
+      "slug": "reflection",
+      "itemId": "track-14",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "album",
+      "slug": "reflection",
+      "itemId": "track-15",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "album",
+      "slug": "reflection",
+      "itemId": "track-16",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "album",
+      "slug": "reflection",
+      "itemId": "track-17",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "album",
+      "slug": "reflection",
+      "itemId": "track-18",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "album",
+      "slug": "reflection",
+      "itemId": "track-20",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "album",
+      "slug": "reflection",
+      "itemId": "track-21",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "album",
+      "slug": "reflection",
+      "itemId": "track-22",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "album",
+      "slug": "reflection",
+      "itemId": "track-23",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "album",
+      "slug": "sense",
+      "itemId": "track-01",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "album",
+      "slug": "sense",
+      "itemId": "track-02",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "album",
+      "slug": "sense",
+      "itemId": "track-03",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "album",
+      "slug": "sense",
+      "itemId": "track-04",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "album",
+      "slug": "sense",
+      "itemId": "track-05",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "album",
+      "slug": "sense",
+      "itemId": "track-06",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "album",
+      "slug": "sense",
+      "itemId": "track-07",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "album",
+      "slug": "sense",
+      "itemId": "track-08",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "album",
+      "slug": "sense",
+      "itemId": "track-09",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "album",
+      "slug": "sense",
+      "itemId": "track-10",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "album",
+      "slug": "sense",
+      "itemId": "track-11",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "album",
+      "slug": "sense",
+      "itemId": "track-12",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "album",
+      "slug": "shifuku-no-oto",
+      "itemId": "track-01",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "album",
+      "slug": "shifuku-no-oto",
+      "itemId": "track-02",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "album",
+      "slug": "shifuku-no-oto",
+      "itemId": "track-03",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "album",
+      "slug": "shifuku-no-oto",
+      "itemId": "track-04",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "album",
+      "slug": "shifuku-no-oto",
+      "itemId": "track-05",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "album",
+      "slug": "shifuku-no-oto",
+      "itemId": "track-06",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "album",
+      "slug": "shifuku-no-oto",
+      "itemId": "track-07",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "album",
+      "slug": "shifuku-no-oto",
+      "itemId": "track-08",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "album",
+      "slug": "shifuku-no-oto",
+      "itemId": "track-09",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "album",
+      "slug": "shifuku-no-oto",
+      "itemId": "track-10",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "album",
+      "slug": "shifuku-no-oto",
+      "itemId": "track-11",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "album",
+      "slug": "shifuku-no-oto",
+      "itemId": "track-12",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "album",
+      "slug": "shinkai",
+      "itemId": "track-02",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "album",
+      "slug": "shinkai",
+      "itemId": "track-03",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "album",
+      "slug": "shinkai",
+      "itemId": "track-04",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "album",
+      "slug": "shinkai",
+      "itemId": "track-05",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "album",
+      "slug": "shinkai",
+      "itemId": "track-07",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "album",
+      "slug": "shinkai",
+      "itemId": "track-08",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "album",
+      "slug": "shinkai",
+      "itemId": "track-10",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "album",
+      "slug": "shinkai",
+      "itemId": "track-11",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "album",
+      "slug": "shinkai",
+      "itemId": "track-12",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "album",
+      "slug": "shinkai",
+      "itemId": "track-13",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "album",
+      "slug": "shinkai",
+      "itemId": "track-14",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "single",
+      "slug": "single-27",
+      "itemId": "track-04",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "single",
+      "slug": "single-32",
+      "itemId": "track-02",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "single",
+      "slug": "single-33",
+      "itemId": "track-02",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "single",
+      "slug": "single-33",
+      "itemId": "track-03",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "single",
+      "slug": "single-37",
+      "itemId": "track-06",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "album",
+      "slug": "soundtracks",
+      "itemId": "track-01",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "album",
+      "slug": "soundtracks",
+      "itemId": "track-02",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "album",
+      "slug": "soundtracks",
+      "itemId": "track-03",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "album",
+      "slug": "soundtracks",
+      "itemId": "track-04",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "album",
+      "slug": "soundtracks",
+      "itemId": "track-05",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "album",
+      "slug": "soundtracks",
+      "itemId": "track-06",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "album",
+      "slug": "soundtracks",
+      "itemId": "track-07",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "album",
+      "slug": "soundtracks",
+      "itemId": "track-08",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "album",
+      "slug": "soundtracks",
+      "itemId": "track-09",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "album",
+      "slug": "soundtracks",
+      "itemId": "track-10",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "album",
+      "slug": "supermarket-fantasy",
+      "itemId": "track-01",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "album",
+      "slug": "supermarket-fantasy",
+      "itemId": "track-02",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "album",
+      "slug": "supermarket-fantasy",
+      "itemId": "track-03",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "album",
+      "slug": "supermarket-fantasy",
+      "itemId": "track-04",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "album",
+      "slug": "supermarket-fantasy",
+      "itemId": "track-05",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "album",
+      "slug": "supermarket-fantasy",
+      "itemId": "track-06",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "album",
+      "slug": "supermarket-fantasy",
+      "itemId": "track-07",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "album",
+      "slug": "supermarket-fantasy",
+      "itemId": "track-08",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "album",
+      "slug": "supermarket-fantasy",
+      "itemId": "track-09",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "album",
+      "slug": "supermarket-fantasy",
+      "itemId": "track-10",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "album",
+      "slug": "supermarket-fantasy",
+      "itemId": "track-11",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "album",
+      "slug": "supermarket-fantasy",
+      "itemId": "track-12",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "album",
+      "slug": "supermarket-fantasy",
+      "itemId": "track-13",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "album",
+      "slug": "supermarket-fantasy",
+      "itemId": "track-14",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "album",
+      "slug": "ubugoe",
+      "itemId": "track-01",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "album",
+      "slug": "ubugoe",
+      "itemId": "track-02",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "album",
+      "slug": "ubugoe",
+      "itemId": "track-03",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "album",
+      "slug": "ubugoe",
+      "itemId": "track-04",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "album",
+      "slug": "ubugoe",
+      "itemId": "track-05",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "album",
+      "slug": "ubugoe",
+      "itemId": "track-06",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "album",
+      "slug": "ubugoe",
+      "itemId": "track-07",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "album",
+      "slug": "ubugoe",
+      "itemId": "track-08",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "album",
+      "slug": "ubugoe",
+      "itemId": "track-09",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "album",
+      "slug": "ubugoe",
+      "itemId": "track-10",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "album",
+      "slug": "ubugoe",
+      "itemId": "track-11",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "album",
+      "slug": "ubugoe",
+      "itemId": "track-12",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "album",
+      "slug": "ubugoe",
+      "itemId": "track-13",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "album",
+      "slug": "versus",
+      "itemId": "track-01",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "album",
+      "slug": "versus",
+      "itemId": "track-02",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "album",
+      "slug": "versus",
+      "itemId": "track-03",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "album",
+      "slug": "versus",
+      "itemId": "track-04",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "album",
+      "slug": "versus",
+      "itemId": "track-05",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "album",
+      "slug": "versus",
+      "itemId": "track-06",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "album",
+      "slug": "versus",
+      "itemId": "track-07",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "album",
+      "slug": "versus",
+      "itemId": "track-08",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "album",
+      "slug": "versus",
+      "itemId": "track-09",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    },
+    {
+      "contentKind": "lyrics",
+      "artist": "mrchildren",
+      "workType": "album",
+      "slug": "versus",
+      "itemId": "track-10",
+      "rightsBasis": "site-operator-confirmed-public-rights (EDITORIAL_STYLE_GUIDE §17)",
+      "confirmedOn": "2026-12-30"
+    }
+  ]
 }

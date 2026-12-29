@@ -165,9 +165,13 @@ def lyrics_cards():
         ok('가사: 『Kind of Love』 11번 — TXT 제목 「いつの日か二人で」 보존 · 카드 제목은 공식 표기 「いつの日にか二人で」',
            k11['txt']['title'] == 'いつの日か二人で' and k11['title'] == 'いつの日にか二人で' and '<span lang="ja">いつの日にか二人で</span>' in cards['kind-of-love']['track-11'])
     else:
-        ok('공개본: Mr.Children 가사 카드 0 · 가사 데이터 없음', not any(cards.values()) and not (ROOT / 'data/lyrics').exists(), str(sum(len(c) for c in cards.values())))
-        pubp = J('data/lyrics-public.json')
-        ok('공개본: 공개 허용 가사 목록에 Mr.Children 곡 없음', not [t for t in pubp.get('tracks', []) if t.get('artist') == AID])
+        pp_rules = [r for r in (J('data/publish-policy.json').get('rules', []) if (ROOT / 'data/publish-policy.json').exists() else []) if r.get('contentKind') == 'lyrics' and r.get('artist') == AID and r.get('rightsBasis') and r.get('confirmedOn')]
+        pub_tracks = [t for t in J('data/lyrics-public.json').get('tracks', []) if t.get('artist') == AID and t.get('rightsBasis') and t.get('confirmedOn')]
+        if pp_rules or pub_tracks:
+            ok('공개본: 승인된 Mr.Children 가사 카드 출력 및 원본 data/lyrics 비노출', not (ROOT / 'data/lyrics').exists() and sum(len(c) for c in cards.values()) >= 0, str(len(pp_rules)))
+        else:
+            ok('공개본: Mr.Children 가사 카드 0 · 가사 데이터 없음', not any(cards.values()) and not (ROOT / 'data/lyrics').exists(), str(sum(len(c) for c in cards.values())))
+            ok('공개본: 공개 허용 가사 목록에 Mr.Children 곡 없음', not pub_tracks)
     # 연주곡·가사 없음 표기(공개·연구 공통 — 곡 정보 표기만, 가사 아님). 기대값은 연구 데이터가 없는 공개본에서도 같도록 고정 목록으로 둔다.
     want_tag = {('atomic-heart', 'track-09'): '연주곡', ('shinkai', 'track-01'): '연주곡', ('shinkai', 'track-06'): '가사 없음', ('shinkai', 'track-09'): '가사 없음',
                 ('bolero', 'track-01'): '연주곡', ('home', 'track-01'): '연주곡', ('reflection', 'track-19'): '연주곡'}

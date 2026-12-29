@@ -77,6 +77,8 @@ CONTENT = {f.stem: json.loads(f.read_text(encoding='utf-8')) for f in (ROOT / 'd
 RUBY = re.compile(r'\{([^{}|]+)\|([^{}|]+)\}')
 LYR = {f.stem: json.loads(f.read_text(encoding='utf-8')) for f in (ROOT / 'data/lyrics/spitz').glob('*.json')} if (ROOT / 'data/lyrics/spitz').exists() else {}
 PUB_LYR = {(t['slug'], t['track']) for t in json.loads((ROOT / 'data/lyrics-public.json').read_text(encoding='utf-8')).get('tracks', []) if t.get('artist') == 'spitz'}
+if (ROOT / 'data/publish-policy.json').exists():
+    PUB_LYR |= {(r['slug'], r['itemId']) for r in json.loads((ROOT / 'data/publish-policy.json').read_text(encoding='utf-8')).get('rules', []) if r.get('contentKind') == 'lyrics' and r.get('artist') == 'spitz' and r.get('rightsBasis') and r.get('confirmedOn')}
 CRED = {(a['slug'], t['track']): t for a in json.loads((ROOT / 'data/credits/spitz.json').read_text(encoding='utf-8'))['albums'] for t in a['tracks']} if (ROOT / 'data/credits/spitz.json').exists() else {}
 
 

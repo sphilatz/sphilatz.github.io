@@ -310,19 +310,22 @@ class Ctx:
         """(자리표시, 곡 정보 라벨). 참조(ref)는 따라가서 원본 한 벌을 쓴다. 단일 사이트: 5튜플 게시 권한 확인 곡만."""
         rec = self.lyrics(rid).get(anchor) if rid else None
         src = (rid, anchor)
+        src_wt = work_type
         if rec and rec.get('status') == 'ref':
             src = (rec['ref']['file'], rec['ref']['track'])
+            src_wt = 'single' if src[0] in self.singles else ('video' if (self.live and any(v['slug'] == src[0] for v in self.live.get('videos', []))) else 'album')
             rec = self.lyrics(src[0]).get(src[1])
         if not rec:
             return '', ''
         if rec.get('status') in ('instrumental', 'no-lyrics'):
             return '', LR.meta_label(rec)
-        if rec.get('status') != 'lyrics' or not LR.is_lyrics_allowed(self.A.id, work_type, src[0], src[1]):
+        if rec.get('status') != 'lyrics' or not LR.is_lyrics_allowed(self.A.id, src_wt, src[0], src[1]):
             return '', ''
         nmiss = sum(1 for st in rec['stanzas'] for l in st if not (l[1] and l[2]))
         note = (' · <span class="lyr-miss">발음·번역 자료 없는 줄 %d</span>' % nmiss) if nmiss else ''
         key = '<!--LYRICS:%s-->' % cid
-        self.cards[key] = LR.card(cid, name, rec['stanzas'], legend_note=note, edition=rec.get('edition', ''))
+        sref = '%s:%s:%s:%s' % (self.A.id, src_wt, src[0], src[1])
+        self.cards[key] = LR.card(cid, name, rec['stanzas'], legend_note=note, edition=rec.get('edition', ''), source_ref=sref)
         return key, ''
 
     def song_article(self, R, page_id, anchor, no_label, meta_label, t, sg, full, story='', single_ctx=False, video_mode=None):
@@ -754,10 +757,28 @@ def render_single(cx, s, out_root):
                      % (anchor, t['no'], esc(t['title']), ROLE_KO.get(t['role'], t['role']), (' · %s' % esc(t['version'])) if t.get('version') and t['version'] not in t['title'] else '', cx.video_badges(v_prim, v_more), dur))
         story = CR.song_story(content, anchor, 'TRACK %02d %s' % (t['no'], t['title']), refs, cx.research) if content else ''
         art = cx.song_article(R, s['id'], anchor, '%02d' % t['no'], 'TRACK %d' % t['no'], t, sg, own or bool(story or t.get('trackCredits')), story=story, single_ctx=True, video_mode='single')
-        if sg and not own and not t.get('version') and home and home.get('release') and cx.research:
-            card, _ = cx.lyric_card(home['release'], home['anchor'], t['title'], '%s-%s' % (s['id'], anchor))
+        if '<!--LYRICS:' not in art:
+            card = ''
+            ver_text = '%s %s' % (t.get('title') or '', t.get('version') or '')
+            if not re.search(r'\binstrumental\b', ver_text, re.I):
+                card, _ = cx.lyric_card(s['id'], anchor, t['title'], anchor, work_type='single')
+                if not card and sg:
+                    h_type = home.get('type') if home else None
+                    h_slug = home.get('release') if h_type == 'release' else (home.get('single') if h_type == 'single' else home.get('video'))
+                    h_wt = 'album' if h_type == 'release' else (h_type or 'album')
+                    if h_slug and home.get('anchor'):
+                        card, _ = cx.lyric_card(h_slug, home['anchor'], t['title'], anchor, work_type=h_wt)
+                    if not card:
+                        for app in sg.get('appearances', []):
+                            card, _ = cx.lyric_card(app.get('release'), app.get('anchor'), t['title'], anchor, work_type='album')
+                            if card:
+                                break
             if card:
-                art = art.replace('<div class="song-body">', '<div class="song-body">' + card, 1)
+                mv_end = re.search(r'(<div class="mv-group">.*?</div>|<div class="mv-item"[^>]*>.*?</div>\s*</div>)', art, re.S)
+                if mv_end:
+                    art = art[:mv_end.end()] + card + art[mv_end.end():]
+                else:
+                    art = art.replace('<div class="song-body">', '<div class="song-body">' + card, 1)
         articles.append(art)
     body.append(section('tracks', '수록곡', '<ol class="tracklist">%s</ol>' % ''.join(items), '%d곡' % len(s['tracks'])))
     toc.append(('tracks', '수록곡'))

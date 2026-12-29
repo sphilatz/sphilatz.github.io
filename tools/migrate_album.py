@@ -585,7 +585,7 @@ def migrate(repo, slug, out_root, with_notes=False):
         lrec = LYR.get(aid)
         lyr = ''
         if lrec and lrec.get('status') == 'lyrics' and LR.is_lyrics_allowed('spitz', 'album', slug, aid):
-            LYR_CARDS[aid] = LR.card(aid, name, lrec['stanzas'], edition=lrec.get('edition', ''))
+            LYR_CARDS[aid] = LR.card(aid, name, lrec['stanzas'], edition=lrec.get('edition', ''), source_ref='spitz:album:%s:%s' % (slug, aid))
             lyr = '<!--LYRICS:%s-->' % aid
         nolyr = LR.meta_label(lrec)
         story = CR.song_story(content, aid, 'TRACK %s %s' % (num, name), refs, research) if content else ''
